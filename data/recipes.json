@@ -1,0 +1,4217 @@
+[
+ {
+  "n": 1,
+  "id": "3f87171101038187a618dd0f9870784e",
+  "title": "Salată mediteraneeană cu năut",
+  "icon": "🥗",
+  "img": "https://images.rawpixel.com/image_social_square/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDI0LTA0L3Jhd3BpeGVsX29mZmljZV8zNF90b3BfZG93bl9waG90b19vZl9hX21lZGl0ZXJyYW5lYW5fY2hpY2twZWFfc185ZTJhYzE2Yi05ZDY0LTQ5M2EtYTQxNS03YjhmYTQ4NmM3MDdfMS5qcGc.jpg",
+  "imgSource": "Rawpixel",
+  "time": "10 minute",
+  "servings": 1,
+  "kind": "pachet sănătos pentru lucru",
+  "ingredients": [
+   "150 g năut fiert",
+   "1 roșie",
+   "½ castravete",
+   "¼ ceapă roșie",
+   "pătrunjel",
+   "1 linguriță ulei de măsline",
+   "zeamă de lămâie"
+  ],
+  "steps": [
+   "Clătește năutul, taie legumele cubulețe și amestecă totul cu uleiul și lămâia. Se consumă rece."
+  ],
+  "ings": [
+   {
+    "raw": "150 g năut fiert",
+    "qty": 150.0,
+    "unit": "g",
+    "name": "năut fiert",
+    "canon": "năut",
+    "aisle": "leguminoase"
+   },
+   {
+    "raw": "1 roșie",
+    "qty": 1.0,
+    "unit": "",
+    "name": "roșie",
+    "canon": "roșii",
+    "aisle": "legume"
+   },
+   {
+    "raw": "½ castravete",
+    "qty": 0.5,
+    "unit": "",
+    "name": "castravete",
+    "canon": "castraveți",
+    "aisle": "legume"
+   },
+   {
+    "raw": "¼ ceapă roșie",
+    "qty": 0.25,
+    "unit": "",
+    "name": "ceapă roșie",
+    "canon": "ceapă roșie",
+    "aisle": "legume"
+   },
+   {
+    "raw": "pătrunjel",
+    "qty": null,
+    "unit": "",
+    "name": "pătrunjel",
+    "canon": "pătrunjel",
+    "aisle": "ierburi",
+    "optional": true
+   },
+   {
+    "raw": "1 linguriță ulei de măsline",
+    "qty": 1.0,
+    "unit": "linguriță",
+    "name": "ulei de măsline",
+    "canon": "ulei de măsline",
+    "aisle": "uleiuri"
+   },
+   {
+    "raw": "zeamă de lămâie",
+    "qty": null,
+    "unit": "",
+    "name": "zeamă de lămâie",
+    "canon": "lămâie",
+    "aisle": "legume"
+   }
+  ],
+  "proteins": [
+   "leguminoase"
+  ],
+  "diet": "vegan",
+  "minutes": 10,
+  "nocook": true,
+  "meal": "prânz / cină",
+  "notion": "https://app.notion.com/p/3f87171101038187a618dd0f9870784e",
+  "cooked": false,
+  "pack": null,
+  "benefit": null
+ },
+ {
+  "n": 2,
+  "id": "3f87171101038171aca7eba5e32bf564",
+  "title": "Salată de ton cu fasole albă",
+  "icon": "🥗",
+  "img": "https://www.makra-kuchnie-swiata.com/media/recipes/hiszpanska-salatka-z-bialej-fasoli-papryki-i-tunczyka-przepis/hiszpanska-salatka-z-bialej-fasoli-papryki-i-tunczyka-przepis-60b56373.webp",
+  "imgSource": "Makra Kuchnie Świata",
+  "time": "7 minute",
+  "servings": 1,
+  "kind": "prânz sănătos pentru pachet, servit rece",
+  "ingredients": [
+   "100 g ton în apă, scurs",
+   "150 g fasole albă fiartă, scursă și clătită",
+   "½ ardei gras",
+   "¼ ceapă roșie",
+   "Zeama de la ½ lămâie",
+   "1 linguriță ulei de măsline extravirgin",
+   "Piper, pătrunjel, după gust"
+  ],
+  "steps": [
+   "Scurge tonul și clătește bine fasolea.",
+   "Taie ardeiul și ceapa cubulețe mici.",
+   "Amestecă tonul, fasolea și legumele într-un bol.",
+   "Adaugă uleiul, lămâia, piperul și pătrunjelul.",
+   "Pune salata într-o caserolă închisă ermetic și păstreaz-o la frigider."
+  ],
+  "pack": "Transportă salata la rece, într-o geantă termoizolantă cu acumulator rece dacă nu ai acces imediat la frigider. Nu o lăsa la temperatura camerei mai mult de 2 ore.",
+  "benefit": "proteine din ton, fibre din fasole și grăsimi nesaturate din uleiul de măsline.",
+  "ings": [
+   {
+    "raw": "100 g ton în apă, scurs",
+    "qty": 100.0,
+    "unit": "g",
+    "name": "ton în apă, scurs",
+    "canon": "ton în apă",
+    "aisle": "conserve"
+   },
+   {
+    "raw": "150 g fasole albă fiartă, scursă și clătită",
+    "qty": 150.0,
+    "unit": "g",
+    "name": "fasole albă fiartă, scursă și clătită",
+    "canon": "fasole albă",
+    "aisle": "leguminoase"
+   },
+   {
+    "raw": "½ ardei gras",
+    "qty": 0.5,
+    "unit": "",
+    "name": "ardei gras",
+    "canon": "ardei gras",
+    "aisle": "legume"
+   },
+   {
+    "raw": "¼ ceapă roșie",
+    "qty": 0.25,
+    "unit": "",
+    "name": "ceapă roșie",
+    "canon": "ceapă roșie",
+    "aisle": "legume"
+   },
+   {
+    "raw": "Zeama de la ½ lămâie",
+    "qty": 0.5,
+    "unit": "",
+    "name": "suc de lămâie",
+    "canon": "lămâie",
+    "aisle": "legume"
+   },
+   {
+    "raw": "1 linguriță ulei de măsline extravirgin",
+    "qty": 1.0,
+    "unit": "linguriță",
+    "name": "ulei de măsline extravirgin",
+    "canon": "ulei de măsline",
+    "aisle": "uleiuri"
+   },
+   {
+    "raw": "Piper",
+    "qty": null,
+    "unit": "",
+    "name": "Piper",
+    "canon": "piper",
+    "aisle": "condimente",
+    "optional": true
+   },
+   {
+    "raw": "pătrunjel",
+    "qty": null,
+    "unit": "",
+    "name": "pătrunjel",
+    "canon": "pătrunjel",
+    "aisle": "ierburi",
+    "optional": true
+   }
+  ],
+  "proteins": [
+   "ton",
+   "leguminoase"
+  ],
+  "diet": "pește",
+  "minutes": 7,
+  "nocook": true,
+  "meal": "prânz / cină",
+  "notion": "https://app.notion.com/p/3f87171101038171aca7eba5e32bf564",
+  "cooked": false
+ },
+ {
+  "n": 3,
+  "id": "3f871711010381a196d4f06a17036a58",
+  "title": "Quinoa cu legume",
+  "icon": "🥗",
+  "img": "https://saboresdanossa.com/assets/images/eb37b015-c52e-4510-f471-605743a00400",
+  "imgSource": "Sabores da Nossa",
+  "time": "20 minute",
+  "servings": 1,
+  "kind": "pachet sănătos pentru lucru",
+  "ingredients": [
+   "60 g quinoa uscată",
+   "½ dovlecel",
+   "½ ardei",
+   "1 morcov",
+   "1 linguriță ulei de măsline",
+   "oregano"
+  ],
+  "steps": [
+   "Fierbe quinoa 12–15 minute. Sotează legumele 5–7 minute cu puțină apă și ulei. Amestecă și condimentează."
+  ],
+  "ings": [
+   {
+    "raw": "60 g quinoa uscată",
+    "qty": 60.0,
+    "unit": "g",
+    "name": "quinoa uscată",
+    "canon": "quinoa",
+    "aisle": "cereale"
+   },
+   {
+    "raw": "½ dovlecel",
+    "qty": 0.5,
+    "unit": "",
+    "name": "dovlecel",
+    "canon": "dovlecei",
+    "aisle": "legume"
+   },
+   {
+    "raw": "½ ardei",
+    "qty": 0.5,
+    "unit": "",
+    "name": "ardei",
+    "canon": "ardei gras",
+    "aisle": "legume"
+   },
+   {
+    "raw": "1 morcov",
+    "qty": 1.0,
+    "unit": "",
+    "name": "morcov",
+    "canon": "morcovi",
+    "aisle": "legume"
+   },
+   {
+    "raw": "1 linguriță ulei de măsline",
+    "qty": 1.0,
+    "unit": "linguriță",
+    "name": "ulei de măsline",
+    "canon": "ulei de măsline",
+    "aisle": "uleiuri"
+   },
+   {
+    "raw": "oregano",
+    "qty": null,
+    "unit": "",
+    "name": "oregano",
+    "canon": "oregano",
+    "aisle": "condimente",
+    "optional": true
+   }
+  ],
+  "proteins": [],
+  "diet": "vegan",
+  "minutes": 20,
+  "nocook": false,
+  "meal": "prânz / cină",
+  "notion": "https://app.notion.com/p/3f871711010381a196d4f06a17036a58",
+  "cooked": false,
+  "pack": null,
+  "benefit": null
+ },
+ {
+  "n": 4,
+  "id": "3f87171101038186837ecffc30799dc9",
+  "title": "Bulgur cu năut și pătrunjel",
+  "icon": "🥗",
+  "img": "https://snapcalorie-webflow-website.s3.us-east-2.amazonaws.com/media/recipe_pics_v2/medium/middle_eastern_bean_tabbouleh.jpg",
+  "imgSource": "SnapCalorie",
+  "time": "15 minute",
+  "servings": 1,
+  "kind": "pachet sănătos pentru lucru",
+  "ingredients": [
+   "60 g bulgur",
+   "100 g năut fiert",
+   "1 roșie",
+   "pătrunjel",
+   "mentă",
+   "lămâie"
+  ],
+  "steps": [
+   "Prepară bulgurul conform ambalajului, lasă-l să se răcească și amestecă-l cu restul ingredientelor tocate."
+  ],
+  "ings": [
+   {
+    "raw": "60 g bulgur",
+    "qty": 60.0,
+    "unit": "g",
+    "name": "bulgur",
+    "canon": "bulgur",
+    "aisle": "cereale"
+   },
+   {
+    "raw": "100 g năut fiert",
+    "qty": 100.0,
+    "unit": "g",
+    "name": "năut fiert",
+    "canon": "năut",
+    "aisle": "leguminoase"
+   },
+   {
+    "raw": "1 roșie",
+    "qty": 1.0,
+    "unit": "",
+    "name": "roșie",
+    "canon": "roșii",
+    "aisle": "legume"
+   },
+   {
+    "raw": "pătrunjel",
+    "qty": null,
+    "unit": "",
+    "name": "pătrunjel",
+    "canon": "pătrunjel",
+    "aisle": "ierburi",
+    "optional": true
+   },
+   {
+    "raw": "mentă",
+    "qty": null,
+    "unit": "",
+    "name": "mentă",
+    "canon": "mentă",
+    "aisle": "ierburi",
+    "optional": true
+   },
+   {
+    "raw": "lămâie",
+    "qty": null,
+    "unit": "",
+    "name": "lămâie",
+    "canon": "lămâie",
+    "aisle": "legume"
+   }
+  ],
+  "proteins": [
+   "leguminoase"
+  ],
+  "diet": "vegan",
+  "minutes": 15,
+  "nocook": false,
+  "meal": "prânz / cină",
+  "notion": "https://app.notion.com/p/3f87171101038186837ecffc30799dc9",
+  "cooked": false,
+  "pack": null,
+  "benefit": null
+ },
+ {
+  "n": 5,
+  "id": "3f871711010381e793bdf28fadeb4586",
+  "title": "Salată de linte cu morcov",
+  "icon": "🥗",
+  "img": "https://v.cdn.ww.com/media/system/wine/60ed9522ca3b6b001f115587/71b2ac9f-e970-4419-a0ea-76ae86a058b7/aytzg0of5betftg010ud.jpg?enable=upscale&fit=crop&height=800&quality=80&width=800",
+  "imgSource": "WeightWatchers",
+  "time": "10 minute",
+  "servings": 1,
+  "kind": "pachet sănătos pentru lucru",
+  "ingredients": [
+   "180 g linte fiartă",
+   "1 morcov ras",
+   "½ ardei roșu",
+   "o mână de spanac",
+   "1 linguriță muștar",
+   "zeamă de lămâie"
+  ],
+  "steps": [
+   "Amestecă lintea cu legumele. Prepară un dressing din muștar, lămâie și puțină apă."
+  ],
+  "ings": [
+   {
+    "raw": "180 g linte fiartă",
+    "qty": 180.0,
+    "unit": "g",
+    "name": "linte fiartă",
+    "canon": "linte",
+    "aisle": "leguminoase"
+   },
+   {
+    "raw": "1 morcov ras",
+    "qty": 1.0,
+    "unit": "",
+    "name": "morcov ras",
+    "canon": "morcovi",
+    "aisle": "legume"
+   },
+   {
+    "raw": "½ ardei roșu",
+    "qty": 0.5,
+    "unit": "",
+    "name": "ardei roșu",
+    "canon": "ardei gras",
+    "aisle": "legume"
+   },
+   {
+    "raw": "o mână de spanac",
+    "qty": 1,
+    "unit": "mână",
+    "name": "spanac",
+    "canon": "spanac",
+    "aisle": "legume"
+   },
+   {
+    "raw": "1 linguriță muștar",
+    "qty": 1.0,
+    "unit": "linguriță",
+    "name": "muștar",
+    "canon": "muștar",
+    "aisle": "uleiuri"
+   },
+   {
+    "raw": "zeamă de lămâie",
+    "qty": null,
+    "unit": "",
+    "name": "zeamă de lămâie",
+    "canon": "lămâie",
+    "aisle": "legume"
+   }
+  ],
+  "proteins": [
+   "leguminoase"
+  ],
+  "diet": "vegan",
+  "minutes": 10,
+  "nocook": true,
+  "meal": "prânz / cină",
+  "notion": "https://app.notion.com/p/3f871711010381e793bdf28fadeb4586",
+  "cooked": false,
+  "pack": null,
+  "benefit": null
+ },
+ {
+  "n": 6,
+  "id": "3f871711010381eb9ad5d0c853fa0889",
+  "title": "Wrap integral cu pui și hummus",
+  "icon": "🥗",
+  "img": "https://f000.backblazeb2.com/file/recipekit-bucket/20220119050019-chickenhummuswrap_img_9997.jpeg",
+  "imgSource": "Wild Planet Foods",
+  "time": "10 minute",
+  "servings": 1,
+  "kind": "pachet sănătos pentru lucru",
+  "ingredients": [
+   "1 lipie integrală",
+   "100 g piept de pui gătit",
+   "40 g hummus",
+   "salată verde",
+   "roșie",
+   "castravete"
+  ],
+  "steps": [
+   "Unge lipia cu hummus, adaugă puiul fâșii și legumele, apoi rulează strâns."
+  ],
+  "ings": [
+   {
+    "raw": "1 lipie integrală",
+    "qty": 1.0,
+    "unit": "",
+    "name": "lipie integrală",
+    "canon": "lipie integrală",
+    "aisle": "panificatie"
+   },
+   {
+    "raw": "100 g piept de pui gătit",
+    "qty": 100.0,
+    "unit": "g",
+    "name": "piept de pui gătit",
+    "canon": "pui",
+    "aisle": "carne"
+   },
+   {
+    "raw": "40 g hummus",
+    "qty": 40.0,
+    "unit": "g",
+    "name": "hummus",
+    "canon": "hummus",
+    "aisle": "conserve"
+   },
+   {
+    "raw": "salată verde",
+    "qty": null,
+    "unit": "",
+    "name": "salată verde",
+    "canon": "salată verde",
+    "aisle": "legume"
+   },
+   {
+    "raw": "roșie",
+    "qty": null,
+    "unit": "",
+    "name": "roșie",
+    "canon": "roșii",
+    "aisle": "legume"
+   },
+   {
+    "raw": "castravete",
+    "qty": null,
+    "unit": "",
+    "name": "castravete",
+    "canon": "castraveți",
+    "aisle": "legume"
+   }
+  ],
+  "proteins": [
+   "pui"
+  ],
+  "diet": "carne",
+  "minutes": 10,
+  "nocook": true,
+  "meal": "prânz / cină",
+  "notion": "https://app.notion.com/p/3f871711010381eb9ad5d0c853fa0889",
+  "cooked": false,
+  "pack": null,
+  "benefit": null
+ },
+ {
+  "n": 7,
+  "id": "3f8717110103811ba46fe79ba09dedf3",
+  "title": "Sandviș integral cu avocado și ou",
+  "icon": "🥗",
+  "img": "https://132045493.cdn6.editmysite.com/uploads/1/3/2/0/132045493/752P3EGVP7R5DEHZRO5K6IJK.jpeg?optimize=medium&width=2400",
+  "imgSource": "Elixir Espresso Bar",
+  "time": "10 minute",
+  "servings": 1,
+  "kind": "pachet sănătos pentru lucru",
+  "ingredients": [
+   "2 felii pâine integrală",
+   "½ avocado mic",
+   "1 ou fiert",
+   "rucola",
+   "lămâie"
+  ],
+  "steps": [
+   "Zdrobește avocado cu lămâie, întinde-l pe pâine, pune oul feliat și rucola."
+  ],
+  "ings": [
+   {
+    "raw": "2 felii pâine integrală",
+    "qty": 2.0,
+    "unit": "felie",
+    "name": "pâine integrală",
+    "canon": "pâine integrală",
+    "aisle": "panificatie"
+   },
+   {
+    "raw": "½ avocado mic",
+    "qty": 0.5,
+    "unit": "",
+    "name": "avocado mic",
+    "canon": "avocado",
+    "aisle": "legume"
+   },
+   {
+    "raw": "1 ou fiert",
+    "qty": 1.0,
+    "unit": "",
+    "name": "ou fiert",
+    "canon": "ou",
+    "aisle": "lactate"
+   },
+   {
+    "raw": "rucola",
+    "qty": null,
+    "unit": "",
+    "name": "rucola",
+    "canon": "rucola",
+    "aisle": "legume"
+   },
+   {
+    "raw": "lămâie",
+    "qty": null,
+    "unit": "",
+    "name": "lămâie",
+    "canon": "lămâie",
+    "aisle": "legume"
+   }
+  ],
+  "proteins": [
+   "ou"
+  ],
+  "diet": "vegetarian",
+  "minutes": 10,
+  "nocook": true,
+  "meal": "prânz / cină",
+  "notion": "https://app.notion.com/p/3f8717110103811ba46fe79ba09dedf3",
+  "cooked": false,
+  "pack": null,
+  "benefit": null
+ },
+ {
+  "n": 8,
+  "id": "3f871711010381feaea0d8169740921a",
+  "title": "Wrap vegetarian cu hummus",
+  "icon": "🥗",
+  "img": "https://flavorandfeast.com/assets/images/1777798373604-jnkat96t.webp",
+  "imgSource": "Flavor and Feast",
+  "time": "5 minute",
+  "servings": 1,
+  "kind": "pachet sănătos pentru lucru",
+  "ingredients": [
+   "1 lipie integrală",
+   "70 g hummus",
+   "1 morcov mic",
+   "½ castravete",
+   "spanac",
+   "½ ardei"
+  ],
+  "steps": [
+   "Întinde hummusul pe lipie, pune legumele tăiate subțire și rulează. Opțional, adaugă 80 g tofu."
+  ],
+  "ings": [
+   {
+    "raw": "1 lipie integrală",
+    "qty": 1.0,
+    "unit": "",
+    "name": "lipie integrală",
+    "canon": "lipie integrală",
+    "aisle": "panificatie"
+   },
+   {
+    "raw": "70 g hummus",
+    "qty": 70.0,
+    "unit": "g",
+    "name": "hummus",
+    "canon": "hummus",
+    "aisle": "conserve"
+   },
+   {
+    "raw": "1 morcov mic",
+    "qty": 1.0,
+    "unit": "",
+    "name": "morcov mic",
+    "canon": "morcovi",
+    "aisle": "legume"
+   },
+   {
+    "raw": "½ castravete",
+    "qty": 0.5,
+    "unit": "",
+    "name": "castravete",
+    "canon": "castraveți",
+    "aisle": "legume"
+   },
+   {
+    "raw": "spanac",
+    "qty": null,
+    "unit": "",
+    "name": "spanac",
+    "canon": "spanac",
+    "aisle": "legume"
+   },
+   {
+    "raw": "½ ardei",
+    "qty": 0.5,
+    "unit": "",
+    "name": "ardei",
+    "canon": "ardei gras",
+    "aisle": "legume"
+   }
+  ],
+  "proteins": [],
+  "diet": "vegan",
+  "minutes": 5,
+  "nocook": true,
+  "meal": "prânz / cină",
+  "notion": "https://app.notion.com/p/3f871711010381feaea0d8169740921a",
+  "cooked": false,
+  "pack": null,
+  "benefit": null
+ },
+ {
+  "n": 9,
+  "id": "3f8717110103816cb838d6ecac17075d",
+  "title": "Pita integrală cu ton și iaurt",
+  "icon": "🥗",
+  "img": "https://snapcalorie-webflow-website.s3.us-east-2.amazonaws.com/media/recipe_pics_v2/medium/liter_tuna_salad_pitas.jpg",
+  "imgSource": "SnapCalorie",
+  "time": "7 minute",
+  "servings": 1,
+  "kind": "pachet sănătos pentru lucru",
+  "ingredients": [
+   "1 pita integrală",
+   "100 g ton în apă",
+   "2 linguri iaurt grecesc 2%",
+   "castravete",
+   "salată",
+   "mărar"
+  ],
+  "steps": [
+   "Amestecă tonul cu iaurtul și mărarul. Umple pita cu compoziția și legumele."
+  ],
+  "ings": [
+   {
+    "raw": "1 pita integrală",
+    "qty": 1.0,
+    "unit": "",
+    "name": "pita integrală",
+    "canon": "pită integrală",
+    "aisle": "panificatie"
+   },
+   {
+    "raw": "100 g ton în apă",
+    "qty": 100.0,
+    "unit": "g",
+    "name": "ton în apă",
+    "canon": "ton în apă",
+    "aisle": "conserve"
+   },
+   {
+    "raw": "2 linguri iaurt grecesc 2%",
+    "qty": 2.0,
+    "unit": "lingură",
+    "name": "iaurt grecesc 2%",
+    "canon": "iaurt grecesc",
+    "aisle": "lactate"
+   },
+   {
+    "raw": "castravete",
+    "qty": null,
+    "unit": "",
+    "name": "castravete",
+    "canon": "castraveți",
+    "aisle": "legume"
+   },
+   {
+    "raw": "salată",
+    "qty": null,
+    "unit": "",
+    "name": "salată",
+    "canon": "salată verde",
+    "aisle": "legume"
+   },
+   {
+    "raw": "mărar",
+    "qty": null,
+    "unit": "",
+    "name": "mărar",
+    "canon": "mărar",
+    "aisle": "ierburi",
+    "optional": true
+   }
+  ],
+  "proteins": [
+   "ton"
+  ],
+  "diet": "pește",
+  "minutes": 7,
+  "nocook": true,
+  "meal": "prânz / cină",
+  "notion": "https://app.notion.com/p/3f8717110103816cb838d6ecac17075d",
+  "cooked": false,
+  "pack": null,
+  "benefit": null
+ },
+ {
+  "n": 10,
+  "id": "3f87171101038138b124fc0ba01109fe",
+  "title": "Sandviș cu pui și ardei copt",
+  "icon": "🥗",
+  "img": "https://www.floraprofessional.com/nl-be/-/media/Project/Upfield/Brands/VPro/Flora-Professional-BE/Recipe/sync-images/300474_c7e1b360ee834f618911912a0cd25b7a_webimage-broodje-kip-gezond.png?rev=-1&w=1600",
+  "imgSource": "Flora Professional",
+  "time": "8 minute",
+  "servings": 1,
+  "kind": "pachet sănătos pentru lucru",
+  "ingredients": [
+   "2 felii pâine integrală",
+   "100 g pui gătit",
+   "½ ardei copt",
+   "1 linguriță muștar",
+   "salată verde"
+  ],
+  "steps": [
+   "Unge pâinea cu muștar, adaugă puiul, ardeiul și salata. Taie în două și ambalează."
+  ],
+  "ings": [
+   {
+    "raw": "2 felii pâine integrală",
+    "qty": 2.0,
+    "unit": "felie",
+    "name": "pâine integrală",
+    "canon": "pâine integrală",
+    "aisle": "panificatie"
+   },
+   {
+    "raw": "100 g pui gătit",
+    "qty": 100.0,
+    "unit": "g",
+    "name": "pui gătit",
+    "canon": "pui",
+    "aisle": "carne"
+   },
+   {
+    "raw": "½ ardei copt",
+    "qty": 0.5,
+    "unit": "",
+    "name": "ardei copt",
+    "canon": "ardei copt",
+    "aisle": "legume"
+   },
+   {
+    "raw": "1 linguriță muștar",
+    "qty": 1.0,
+    "unit": "linguriță",
+    "name": "muștar",
+    "canon": "muștar",
+    "aisle": "uleiuri"
+   },
+   {
+    "raw": "salată verde",
+    "qty": null,
+    "unit": "",
+    "name": "salată verde",
+    "canon": "salată verde",
+    "aisle": "legume"
+   }
+  ],
+  "proteins": [
+   "pui"
+  ],
+  "diet": "carne",
+  "minutes": 8,
+  "nocook": true,
+  "meal": "prânz / cină",
+  "notion": "https://app.notion.com/p/3f87171101038138b124fc0ba01109fe",
+  "cooked": false,
+  "pack": null,
+  "benefit": null
+ },
+ {
+  "n": 11,
+  "id": "3f871711010381b69c89fdcb4810b651",
+  "title": "Pui cu orez brun și broccoli",
+  "icon": "🥗",
+  "img": "https://cdn.shopify.com/s/files/1/2146/8987/products/ChickenBroccoliRice_Overhead.jpg?v=1602800110",
+  "imgSource": "fit-flavors",
+  "time": "25 minute",
+  "servings": 1,
+  "kind": "pachet sănătos pentru lucru",
+  "ingredients": [
+   "130 g piept de pui",
+   "60 g orez brun uscat cu fierbere rapidă",
+   "150 g broccoli",
+   "usturoi",
+   "boia"
+  ],
+  "steps": [
+   "Fierbe orezul conform ambalajului. Gătește puiul cubulețe complet într-o tigaie antiaderentă și fierbe broccoli la aburi 5–7 minute."
+  ],
+  "ings": [
+   {
+    "raw": "130 g piept de pui",
+    "qty": 130.0,
+    "unit": "g",
+    "name": "piept de pui",
+    "canon": "pui",
+    "aisle": "carne"
+   },
+   {
+    "raw": "60 g orez brun uscat cu fierbere rapidă",
+    "qty": 60.0,
+    "unit": "g",
+    "name": "orez brun uscat cu fierbere rapidă",
+    "canon": "orez",
+    "aisle": "cereale"
+   },
+   {
+    "raw": "150 g broccoli",
+    "qty": 150.0,
+    "unit": "g",
+    "name": "broccoli",
+    "canon": "broccoli",
+    "aisle": "legume"
+   },
+   {
+    "raw": "usturoi",
+    "qty": null,
+    "unit": "",
+    "name": "usturoi",
+    "canon": "usturoi",
+    "aisle": "legume"
+   },
+   {
+    "raw": "boia",
+    "qty": null,
+    "unit": "",
+    "name": "boia",
+    "canon": "boia",
+    "aisle": "condimente",
+    "optional": true
+   }
+  ],
+  "proteins": [
+   "pui"
+  ],
+  "diet": "carne",
+  "minutes": 25,
+  "nocook": false,
+  "meal": "prânz / cină",
+  "notion": "https://app.notion.com/p/3f871711010381b69c89fdcb4810b651",
+  "cooked": false,
+  "pack": null,
+  "benefit": null
+ },
+ {
+  "n": 12,
+  "id": "3f8717110103813fa5c4c75228f7064a",
+  "title": "Paste integrale cu pui și roșii",
+  "icon": "🥗",
+  "img": "https://www.roede.com/cdn-cgi/image/w%3D600%2Ch%3D720%2Cq%3D60%2Cf%3Dauto/https%3A/media.roede.com/2157e96f-14fe-4897-ad2e-d31b5334c30f.jpg",
+  "imgSource": "Grete Roede",
+  "time": "20 minute",
+  "servings": 1,
+  "kind": "pachet sănătos pentru lucru",
+  "ingredients": [
+   "70 g paste integrale",
+   "100 g piept de pui",
+   "150 g roșii pasate",
+   "50 g spanac",
+   "usturoi"
+  ],
+  "steps": [
+   "Fierbe pastele. Gătește complet puiul cubulețe, adaugă roșiile și spanacul, fierbe 5 minute și amestecă cu pastele."
+  ],
+  "ings": [
+   {
+    "raw": "70 g paste integrale",
+    "qty": 70.0,
+    "unit": "g",
+    "name": "paste integrale",
+    "canon": "paste integrale",
+    "aisle": "cereale"
+   },
+   {
+    "raw": "100 g piept de pui",
+    "qty": 100.0,
+    "unit": "g",
+    "name": "piept de pui",
+    "canon": "pui",
+    "aisle": "carne"
+   },
+   {
+    "raw": "150 g roșii pasate",
+    "qty": 150.0,
+    "unit": "g",
+    "name": "roșii pasate",
+    "canon": "roșii pasate",
+    "aisle": "conserve"
+   },
+   {
+    "raw": "50 g spanac",
+    "qty": 50.0,
+    "unit": "g",
+    "name": "spanac",
+    "canon": "spanac",
+    "aisle": "legume"
+   },
+   {
+    "raw": "usturoi",
+    "qty": null,
+    "unit": "",
+    "name": "usturoi",
+    "canon": "usturoi",
+    "aisle": "legume"
+   }
+  ],
+  "proteins": [
+   "pui"
+  ],
+  "diet": "carne",
+  "minutes": 20,
+  "nocook": false,
+  "meal": "prânz / cină",
+  "notion": "https://app.notion.com/p/3f8717110103813fa5c4c75228f7064a",
+  "cooked": false,
+  "pack": null,
+  "benefit": null
+ },
+ {
+  "n": 13,
+  "id": "3f8717110103814791b4e59810e060fe",
+  "title": "Somon cu quinoa și fasole verde",
+  "icon": "🥗",
+  "img": "https://res.cloudinary.com/solin-fitness/image/upload/c_scale%2Cw_800%2Cq_auto%2Cf_auto/single-meal-images/beszxoognqck5fc80a9n",
+  "imgSource": "Solin",
+  "time": "25 minute",
+  "servings": 1,
+  "kind": "pachet sănătos pentru lucru",
+  "ingredients": [
+   "130 g somon",
+   "50 g quinoa uscată",
+   "150 g fasole verde",
+   "lămâie",
+   "mărar"
+  ],
+  "steps": [
+   "Coace somonul la 190°C 12–18 minute, până este complet gătit. Fierbe quinoa și fasolea verde separat, apoi adaugă lămâie."
+  ],
+  "ings": [
+   {
+    "raw": "130 g somon",
+    "qty": 130.0,
+    "unit": "g",
+    "name": "somon",
+    "canon": "somon",
+    "aisle": "peste"
+   },
+   {
+    "raw": "50 g quinoa uscată",
+    "qty": 50.0,
+    "unit": "g",
+    "name": "quinoa uscată",
+    "canon": "quinoa",
+    "aisle": "cereale"
+   },
+   {
+    "raw": "150 g fasole verde",
+    "qty": 150.0,
+    "unit": "g",
+    "name": "fasole verde",
+    "canon": "fasole verde",
+    "aisle": "legume"
+   },
+   {
+    "raw": "lămâie",
+    "qty": null,
+    "unit": "",
+    "name": "lămâie",
+    "canon": "lămâie",
+    "aisle": "legume"
+   },
+   {
+    "raw": "mărar",
+    "qty": null,
+    "unit": "",
+    "name": "mărar",
+    "canon": "mărar",
+    "aisle": "ierburi",
+    "optional": true
+   }
+  ],
+  "proteins": [
+   "somon",
+   "leguminoase"
+  ],
+  "diet": "pește",
+  "minutes": 25,
+  "nocook": false,
+  "meal": "prânz / cină",
+  "notion": "https://app.notion.com/p/3f8717110103814791b4e59810e060fe",
+  "cooked": false,
+  "pack": null,
+  "benefit": null
+ },
+ {
+  "n": 14,
+  "id": "3f871711010381af9133efce31535234",
+  "title": "Chifteluțe de curcan cu cușcuș integral",
+  "icon": "🥗",
+  "img": "https://www.soulfulandhealthy.com/sites/default/files/inline-images/IMG_5320_0.JPG",
+  "imgSource": "Soulful and Healthy",
+  "time": "25 minute",
+  "servings": 1,
+  "kind": "pachet sănătos pentru lucru",
+  "ingredients": [
+   "150 g carne tocată slabă de curcan",
+   "60 g cușcuș integral",
+   "100 g roșii pasate",
+   "pătrunjel",
+   "usturoi"
+  ],
+  "steps": [
+   "Formează chifteluțe mici și gătește-le complet (74°C la interior). Adaugă sosul de roșii și servește cu cușcuș preparat conform ambalajului."
+  ],
+  "ings": [
+   {
+    "raw": "150 g carne tocată slabă de curcan",
+    "qty": 150.0,
+    "unit": "g",
+    "name": "carne tocată slabă de curcan",
+    "canon": "curcan",
+    "aisle": "carne"
+   },
+   {
+    "raw": "60 g cușcuș integral",
+    "qty": 60.0,
+    "unit": "g",
+    "name": "cușcuș integral",
+    "canon": "cușcuș integral",
+    "aisle": "cereale"
+   },
+   {
+    "raw": "100 g roșii pasate",
+    "qty": 100.0,
+    "unit": "g",
+    "name": "roșii pasate",
+    "canon": "roșii pasate",
+    "aisle": "conserve"
+   },
+   {
+    "raw": "pătrunjel",
+    "qty": null,
+    "unit": "",
+    "name": "pătrunjel",
+    "canon": "pătrunjel",
+    "aisle": "ierburi",
+    "optional": true
+   },
+   {
+    "raw": "usturoi",
+    "qty": null,
+    "unit": "",
+    "name": "usturoi",
+    "canon": "usturoi",
+    "aisle": "legume"
+   }
+  ],
+  "proteins": [
+   "curcan"
+  ],
+  "diet": "carne",
+  "minutes": 25,
+  "nocook": false,
+  "meal": "prânz / cină",
+  "notion": "https://app.notion.com/p/3f871711010381af9133efce31535234",
+  "cooked": false,
+  "pack": null,
+  "benefit": null
+ },
+ {
+  "n": 15,
+  "id": "3f87171101038177b831ee0382f34e9e",
+  "title": "Tofu cu legume asiatice",
+  "icon": "🥗",
+  "img": "https://cdn.lisadishes.com/images/971252eb-aacf-42ee-a75d-8851a5eb1bd6_e7f0b4b6.webp",
+  "imgSource": "Lisa Dishes",
+  "time": "15 minute",
+  "servings": 1,
+  "kind": "pachet sănătos pentru lucru",
+  "ingredients": [
+   "150 g tofu ferm",
+   "200 g legume congelate pentru wok",
+   "1 linguriță ulei de măsline",
+   "ghimbir",
+   "sos de soia redus în sare"
+  ],
+  "steps": [
+   "Rumenește cuburile de tofu 4–5 minute. Adaugă legumele, gătește până sunt fragede și condimentează."
+  ],
+  "ings": [
+   {
+    "raw": "150 g tofu ferm",
+    "qty": 150.0,
+    "unit": "g",
+    "name": "tofu ferm",
+    "canon": "tofu",
+    "aisle": "lactate"
+   },
+   {
+    "raw": "200 g legume congelate pentru wok",
+    "qty": 200.0,
+    "unit": "g",
+    "name": "legume congelate pentru wok",
+    "canon": "legume congelate pentru wok",
+    "aisle": "congelate"
+   },
+   {
+    "raw": "1 linguriță ulei de măsline",
+    "qty": 1.0,
+    "unit": "linguriță",
+    "name": "ulei de măsline",
+    "canon": "ulei de măsline",
+    "aisle": "uleiuri"
+   },
+   {
+    "raw": "ghimbir",
+    "qty": null,
+    "unit": "",
+    "name": "ghimbir",
+    "canon": "ghimbir",
+    "aisle": "condimente",
+    "optional": true
+   },
+   {
+    "raw": "sos de soia redus în sare",
+    "qty": null,
+    "unit": "",
+    "name": "sos de soia redus în sare",
+    "canon": "sos de soia redus în sare",
+    "aisle": "uleiuri"
+   }
+  ],
+  "proteins": [
+   "tofu"
+  ],
+  "diet": "vegan",
+  "minutes": 15,
+  "nocook": false,
+  "meal": "prânz / cină",
+  "notion": "https://app.notion.com/p/3f87171101038177b831ee0382f34e9e",
+  "cooked": false,
+  "pack": null,
+  "benefit": null
+ },
+ {
+  "n": 16,
+  "id": "3f8717110103811f9271dbba7456299d",
+  "title": "Frittata cu spanac și ciuperci",
+  "icon": "🥗",
+  "img": "https://recettes.homecookai.com/images/cuisine-saine-regimes-speciaux/frittata-petit-dejeuner-whole30-aux-epinards-et.jpg",
+  "imgSource": "HomecookAI",
+  "time": "15 minute",
+  "servings": 1,
+  "kind": "pachet sănătos pentru lucru",
+  "ingredients": [
+   "1 ou",
+   "2 albușuri",
+   "70 g spanac",
+   "100 g ciuperci",
+   "1 roșie",
+   "piper"
+  ],
+  "steps": [
+   "Sotează ciupercile și spanacul, adaugă ouăle bătute. Acoperă și gătește până se încheagă complet. Servește cu pâine integrală."
+  ],
+  "ings": [
+   {
+    "raw": "1 ou",
+    "qty": 1.0,
+    "unit": "",
+    "name": "ou",
+    "canon": "ou",
+    "aisle": "lactate"
+   },
+   {
+    "raw": "2 albușuri",
+    "qty": 2.0,
+    "unit": "",
+    "name": "albușuri",
+    "canon": "ou (albușuri)",
+    "aisle": "lactate"
+   },
+   {
+    "raw": "70 g spanac",
+    "qty": 70.0,
+    "unit": "g",
+    "name": "spanac",
+    "canon": "spanac",
+    "aisle": "legume"
+   },
+   {
+    "raw": "100 g ciuperci",
+    "qty": 100.0,
+    "unit": "g",
+    "name": "ciuperci",
+    "canon": "ciuperci",
+    "aisle": "legume"
+   },
+   {
+    "raw": "1 roșie",
+    "qty": 1.0,
+    "unit": "",
+    "name": "roșie",
+    "canon": "roșii",
+    "aisle": "legume"
+   },
+   {
+    "raw": "piper",
+    "qty": null,
+    "unit": "",
+    "name": "piper",
+    "canon": "piper",
+    "aisle": "condimente",
+    "optional": true
+   }
+  ],
+  "proteins": [
+   "ou"
+  ],
+  "diet": "vegetarian",
+  "minutes": 15,
+  "nocook": false,
+  "meal": "mic dejun",
+  "notion": "https://app.notion.com/p/3f8717110103811f9271dbba7456299d",
+  "cooked": false,
+  "pack": null,
+  "benefit": null
+ },
+ {
+  "n": 17,
+  "id": "3f871711010381529fe1e6c32c2f317b",
+  "title": "Curry de linte roșie",
+  "icon": "🥗",
+  "img": "https://saltedmint.com/wp-content/uploads/2024/01/red-lentil-curry-dhal-6-720x720.jpg",
+  "imgSource": "Salted Mint",
+  "time": "20 minute",
+  "servings": 1,
+  "kind": "pachet sănătos pentru lucru",
+  "ingredients": [
+   "75 g linte roșie uscată",
+   "150 g roșii pasate",
+   "50 g spanac",
+   "curry",
+   "turmeric",
+   "usturoi"
+  ],
+  "steps": [
+   "Fierbe lintea cu roșiile și 200 ml apă 15–20 minute, completând cu apă dacă trebuie. Adaugă spanacul la final."
+  ],
+  "ings": [
+   {
+    "raw": "75 g linte roșie uscată",
+    "qty": 75.0,
+    "unit": "g",
+    "name": "linte roșie uscată",
+    "canon": "linte roșie",
+    "aisle": "leguminoase"
+   },
+   {
+    "raw": "150 g roșii pasate",
+    "qty": 150.0,
+    "unit": "g",
+    "name": "roșii pasate",
+    "canon": "roșii pasate",
+    "aisle": "conserve"
+   },
+   {
+    "raw": "50 g spanac",
+    "qty": 50.0,
+    "unit": "g",
+    "name": "spanac",
+    "canon": "spanac",
+    "aisle": "legume"
+   },
+   {
+    "raw": "curry",
+    "qty": null,
+    "unit": "",
+    "name": "curry",
+    "canon": "curry",
+    "aisle": "condimente",
+    "optional": true
+   },
+   {
+    "raw": "turmeric",
+    "qty": null,
+    "unit": "",
+    "name": "turmeric",
+    "canon": "turmeric",
+    "aisle": "condimente",
+    "optional": true
+   },
+   {
+    "raw": "usturoi",
+    "qty": null,
+    "unit": "",
+    "name": "usturoi",
+    "canon": "usturoi",
+    "aisle": "legume"
+   }
+  ],
+  "proteins": [
+   "leguminoase"
+  ],
+  "diet": "vegan",
+  "minutes": 20,
+  "nocook": false,
+  "meal": "prânz / cină",
+  "notion": "https://app.notion.com/p/3f871711010381529fe1e6c32c2f317b",
+  "cooked": false,
+  "pack": null,
+  "benefit": null
+ },
+ {
+  "n": 18,
+  "id": "3f8717110103814097dcc687eea15b22",
+  "title": "Tocăniță de năut cu pui",
+  "icon": "🥗",
+  "img": "https://www.washingtonpost.com/wp-apps/imrs.php?h=1800&src=https%3A%2F%2Farc-anglerfish-washpost-prod-washpost.s3.amazonaws.com%2Fpublic%2FHOZ4WTG5CMI6RC5MX7QB7TODUY.jpg&w=1800",
+  "imgSource": "The Washington Post",
+  "time": "20 minute",
+  "servings": 1,
+  "kind": "pachet sănătos pentru lucru",
+  "ingredients": [
+   "100 g piept de pui",
+   "130 g năut fiert",
+   "150 g roșii pasate",
+   "½ ceapă",
+   "½ ardei",
+   "boia"
+  ],
+  "steps": [
+   "Călește ceapa și ardeiul cu puțină apă, adaugă puiul cubulețe, năutul și roșiile. Fierbe până puiul este complet gătit."
+  ],
+  "ings": [
+   {
+    "raw": "100 g piept de pui",
+    "qty": 100.0,
+    "unit": "g",
+    "name": "piept de pui",
+    "canon": "pui",
+    "aisle": "carne"
+   },
+   {
+    "raw": "130 g năut fiert",
+    "qty": 130.0,
+    "unit": "g",
+    "name": "năut fiert",
+    "canon": "năut",
+    "aisle": "leguminoase"
+   },
+   {
+    "raw": "150 g roșii pasate",
+    "qty": 150.0,
+    "unit": "g",
+    "name": "roșii pasate",
+    "canon": "roșii pasate",
+    "aisle": "conserve"
+   },
+   {
+    "raw": "½ ceapă",
+    "qty": 0.5,
+    "unit": "",
+    "name": "ceapă",
+    "canon": "ceapă",
+    "aisle": "legume"
+   },
+   {
+    "raw": "½ ardei",
+    "qty": 0.5,
+    "unit": "",
+    "name": "ardei",
+    "canon": "ardei gras",
+    "aisle": "legume"
+   },
+   {
+    "raw": "boia",
+    "qty": null,
+    "unit": "",
+    "name": "boia",
+    "canon": "boia",
+    "aisle": "condimente",
+    "optional": true
+   }
+  ],
+  "proteins": [
+   "pui",
+   "leguminoase"
+  ],
+  "diet": "carne",
+  "minutes": 20,
+  "nocook": false,
+  "meal": "prânz / cină",
+  "notion": "https://app.notion.com/p/3f8717110103814097dcc687eea15b22",
+  "cooked": false,
+  "pack": null,
+  "benefit": null
+ },
+ {
+  "n": 19,
+  "id": "3f87171101038135ac6fd754b3f94d6d",
+  "title": "Cartof dulce cu fasole neagră",
+  "icon": "🥗",
+  "img": "https://snapcalorie-webflow-website.s3.us-east-2.amazonaws.com/media/recipe_pics_v2/medium/stuffed_sweet_potato_with_black_beans_and_avocado.jpg",
+  "imgSource": "SnapCalorie",
+  "time": "15 minute",
+  "servings": 1,
+  "kind": "pachet sănătos pentru lucru",
+  "ingredients": [
+   "1 cartof dulce mediu (200 g)",
+   "130 g fasole neagră fiartă",
+   "¼ avocado",
+   "1 roșie",
+   "lime"
+  ],
+  "steps": [
+   "Înțeapă cartoful și gătește-l la microunde 6–10 minute, până este moale. Adaugă fasolea încălzită, roșia și avocado."
+  ],
+  "ings": [
+   {
+    "raw": "1 cartof dulce mediu (200 g)",
+    "qty": 1.0,
+    "unit": "",
+    "name": "cartof dulce mediu",
+    "canon": "cartof dulce",
+    "aisle": "legume",
+    "note": "200 g"
+   },
+   {
+    "raw": "130 g fasole neagră fiartă",
+    "qty": 130.0,
+    "unit": "g",
+    "name": "fasole neagră fiartă",
+    "canon": "fasole neagră",
+    "aisle": "leguminoase"
+   },
+   {
+    "raw": "¼ avocado",
+    "qty": 0.25,
+    "unit": "",
+    "name": "avocado",
+    "canon": "avocado",
+    "aisle": "legume"
+   },
+   {
+    "raw": "1 roșie",
+    "qty": 1.0,
+    "unit": "",
+    "name": "roșie",
+    "canon": "roșii",
+    "aisle": "legume"
+   },
+   {
+    "raw": "lime",
+    "qty": null,
+    "unit": "",
+    "name": "lime",
+    "canon": "lime",
+    "aisle": "legume"
+   }
+  ],
+  "proteins": [
+   "leguminoase"
+  ],
+  "diet": "vegan",
+  "minutes": 15,
+  "nocook": false,
+  "meal": "prânz / cină",
+  "notion": "https://app.notion.com/p/3f87171101038135ac6fd754b3f94d6d",
+  "cooked": false,
+  "pack": null,
+  "benefit": null
+ },
+ {
+  "n": 20,
+  "id": "3f87171101038137b981db31fed2dde7",
+  "title": "Chifteluțe de pui cu dovlecel",
+  "icon": "🥗",
+  "img": "https://worldrecipes.eu/storage/484154/conversions/vistienos-kotletai-cover_webp.webp",
+  "imgSource": "WorldRecipes",
+  "time": "25 minute",
+  "servings": 1,
+  "kind": "pachet sănătos pentru lucru",
+  "ingredients": [
+   "150 g carne tocată de pui",
+   "100 g dovlecel ras și stors",
+   "1 lingură fulgi de ovăz",
+   "pătrunjel",
+   "usturoi"
+  ],
+  "steps": [
+   "Amestecă ingredientele, formează chifteluțe și coace la 200°C 18–22 minute, până ating 74°C la interior. Servește cu iaurt 2% și salată."
+  ],
+  "ings": [
+   {
+    "raw": "150 g carne tocată de pui",
+    "qty": 150.0,
+    "unit": "g",
+    "name": "carne tocată de pui",
+    "canon": "pui",
+    "aisle": "carne"
+   },
+   {
+    "raw": "100 g dovlecel ras și stors",
+    "qty": 100.0,
+    "unit": "g",
+    "name": "dovlecel ras și stors",
+    "canon": "dovlecei",
+    "aisle": "legume"
+   },
+   {
+    "raw": "1 lingură fulgi de ovăz",
+    "qty": 1.0,
+    "unit": "lingură",
+    "name": "fulgi de ovăz",
+    "canon": "ovăz",
+    "aisle": "cereale"
+   },
+   {
+    "raw": "pătrunjel",
+    "qty": null,
+    "unit": "",
+    "name": "pătrunjel",
+    "canon": "pătrunjel",
+    "aisle": "ierburi",
+    "optional": true
+   },
+   {
+    "raw": "usturoi",
+    "qty": null,
+    "unit": "",
+    "name": "usturoi",
+    "canon": "usturoi",
+    "aisle": "legume"
+   }
+  ],
+  "proteins": [
+   "pui"
+  ],
+  "diet": "carne",
+  "minutes": 25,
+  "nocook": false,
+  "meal": "prânz / cină",
+  "notion": "https://app.notion.com/p/3f87171101038137b981db31fed2dde7",
+  "cooked": false,
+  "pack": null,
+  "benefit": null
+ },
+ {
+  "n": 21,
+  "id": "3f871711010381fc938bdc7ce6252104",
+  "title": "Brânză cottage cu legume și crackers integrali",
+  "icon": "🥗",
+  "img": "https://snapcalorie-webflow-website.s3.us-east-2.amazonaws.com/media/food_pics_v2/medium/crispbread_with_cottage_cheese.jpg",
+  "imgSource": "SnapCalorie",
+  "time": "5 minute",
+  "servings": 1,
+  "kind": "pachet sănătos pentru lucru",
+  "ingredients": [
+   "180 g brânză cottage slabă",
+   "1 castravete",
+   "6 roșii cherry",
+   "40 g crackers integrali",
+   "mărar"
+  ],
+  "steps": [
+   "Pune brânza cu mărar într-o caserolă, adaugă legumele. Păstrează crackers separat."
+  ],
+  "ings": [
+   {
+    "raw": "180 g brânză cottage slabă",
+    "qty": 180.0,
+    "unit": "g",
+    "name": "brânză cottage slabă",
+    "canon": "brânză cottage",
+    "aisle": "lactate"
+   },
+   {
+    "raw": "1 castravete",
+    "qty": 1.0,
+    "unit": "",
+    "name": "castravete",
+    "canon": "castraveți",
+    "aisle": "legume"
+   },
+   {
+    "raw": "6 roșii cherry",
+    "qty": 6.0,
+    "unit": "",
+    "name": "roșii cherry",
+    "canon": "roșii cherry",
+    "aisle": "legume"
+   },
+   {
+    "raw": "40 g crackers integrali",
+    "qty": 40.0,
+    "unit": "g",
+    "name": "crackers integrali",
+    "canon": "crackers integrali",
+    "aisle": "cereale"
+   },
+   {
+    "raw": "mărar",
+    "qty": null,
+    "unit": "",
+    "name": "mărar",
+    "canon": "mărar",
+    "aisle": "ierburi",
+    "optional": true
+   }
+  ],
+  "proteins": [
+   "lactate"
+  ],
+  "diet": "vegetarian",
+  "minutes": 5,
+  "nocook": true,
+  "meal": "prânz / cină",
+  "notion": "https://app.notion.com/p/3f871711010381fc938bdc7ce6252104",
+  "cooked": false,
+  "pack": null,
+  "benefit": null
+ },
+ {
+  "n": 22,
+  "id": "3f8717110103810e91f0f50d8afebe8a",
+  "title": "Overnight oats cu iaurt și fructe",
+  "icon": "🥗",
+  "img": "https://www.beleefy.com/cdn/shop/articles/Wholesome_Blueberry_Overnight_Oats_1200x.jpg?v=1696250666",
+  "imgSource": "Beleefy",
+  "time": "5 minute + refrigerare peste noapte",
+  "servings": 1,
+  "kind": "pachet sănătos pentru lucru",
+  "ingredients": [
+   "50 g ovăz",
+   "150 g iaurt natural 2%",
+   "100 ml lapte fără zahăr adăugat",
+   "80 g fructe de pădure",
+   "10 g chia"
+  ],
+  "steps": [
+   "Amestecă ovăzul cu iaurtul, laptele și chia, lasă peste noapte la frigider și adaugă fructele dimineața."
+  ],
+  "ings": [
+   {
+    "raw": "50 g ovăz",
+    "qty": 50.0,
+    "unit": "g",
+    "name": "ovăz",
+    "canon": "ovăz",
+    "aisle": "cereale"
+   },
+   {
+    "raw": "150 g iaurt natural 2%",
+    "qty": 150.0,
+    "unit": "g",
+    "name": "iaurt natural 2%",
+    "canon": "iaurt",
+    "aisle": "lactate"
+   },
+   {
+    "raw": "100 ml lapte fără zahăr adăugat",
+    "qty": 100.0,
+    "unit": "ml",
+    "name": "lapte fără zahăr adăugat",
+    "canon": "lapte",
+    "aisle": "lactate"
+   },
+   {
+    "raw": "80 g fructe de pădure",
+    "qty": 80.0,
+    "unit": "g",
+    "name": "fructe de pădure",
+    "canon": "fructe de pădure",
+    "aisle": "legume"
+   },
+   {
+    "raw": "10 g chia",
+    "qty": 10.0,
+    "unit": "g",
+    "name": "chia",
+    "canon": "chia",
+    "aisle": "cereale"
+   }
+  ],
+  "proteins": [
+   "lactate"
+  ],
+  "diet": "vegetarian",
+  "minutes": 5,
+  "nocook": true,
+  "meal": "mic dejun",
+  "notion": "https://app.notion.com/p/3f8717110103810e91f0f50d8afebe8a",
+  "cooked": false,
+  "pack": null,
+  "benefit": null
+ },
+ {
+  "n": 23,
+  "id": "3f871711010381df9344cf2a439f0fd9",
+  "title": "Salată cu edamame și quinoa",
+  "icon": "🥗",
+  "img": "https://art.whisk.com/image/upload/fl_progressive%2Ch_560%2Cw_560%2Cc_fill%2Cdpr_2/v1684068710/v3/user-recipes/9dbd0a6489d84c3e7641907e55b1b7c9.jpg",
+  "imgSource": "Samsung Food",
+  "time": "10 minute",
+  "servings": 1,
+  "kind": "pachet sănătos pentru lucru",
+  "ingredients": [
+   "150 g edamame decorticat congelat",
+   "100 g quinoa fiartă",
+   "½ castravete",
+   "1 morcov",
+   "lămâie"
+  ],
+  "steps": [
+   "Fierbe edamame conform ambalajului, de regulă 4–6 minute. Răcește-l și combină-l cu quinoa și legumele."
+  ],
+  "ings": [
+   {
+    "raw": "150 g edamame decorticat congelat",
+    "qty": 150.0,
+    "unit": "g",
+    "name": "edamame decorticat congelat",
+    "canon": "edamame",
+    "aisle": "congelate"
+   },
+   {
+    "raw": "100 g quinoa fiartă",
+    "qty": 100.0,
+    "unit": "g",
+    "name": "quinoa fiartă",
+    "canon": "quinoa",
+    "aisle": "cereale"
+   },
+   {
+    "raw": "½ castravete",
+    "qty": 0.5,
+    "unit": "",
+    "name": "castravete",
+    "canon": "castraveți",
+    "aisle": "legume"
+   },
+   {
+    "raw": "1 morcov",
+    "qty": 1.0,
+    "unit": "",
+    "name": "morcov",
+    "canon": "morcovi",
+    "aisle": "legume"
+   },
+   {
+    "raw": "lămâie",
+    "qty": null,
+    "unit": "",
+    "name": "lămâie",
+    "canon": "lămâie",
+    "aisle": "legume"
+   }
+  ],
+  "proteins": [
+   "leguminoase"
+  ],
+  "diet": "vegan",
+  "minutes": 10,
+  "nocook": false,
+  "meal": "prânz / cină",
+  "notion": "https://app.notion.com/p/3f871711010381df9344cf2a439f0fd9",
+  "cooked": false,
+  "pack": null,
+  "benefit": null
+ },
+ {
+  "n": 24,
+  "id": "3f8717110103819fbf41e017102a2400",
+  "title": "Salată de paste integrale cu ton",
+  "icon": "🥗",
+  "img": "https://images.yummy.ph/yummy/uploads/2015/09/tunaveggiepastasalad-645-1.jpg",
+  "imgSource": "Yummy.ph",
+  "time": "15 minute",
+  "servings": 1,
+  "kind": "pachet sănătos pentru lucru",
+  "ingredients": [
+   "65 g paste integrale",
+   "100 g ton în apă",
+   "50 g porumb fără zahăr adăugat",
+   "roșii cherry",
+   "lămâie"
+  ],
+  "steps": [
+   "Fierbe pastele și răcește-le rapid. Amestecă cu tonul, porumbul și roșiile, adaugă lămâie și busuioc."
+  ],
+  "ings": [
+   {
+    "raw": "65 g paste integrale",
+    "qty": 65.0,
+    "unit": "g",
+    "name": "paste integrale",
+    "canon": "paste integrale",
+    "aisle": "cereale"
+   },
+   {
+    "raw": "100 g ton în apă",
+    "qty": 100.0,
+    "unit": "g",
+    "name": "ton în apă",
+    "canon": "ton în apă",
+    "aisle": "conserve"
+   },
+   {
+    "raw": "50 g porumb fără zahăr adăugat",
+    "qty": 50.0,
+    "unit": "g",
+    "name": "porumb fără zahăr adăugat",
+    "canon": "porumb fără zahăr",
+    "aisle": "conserve"
+   },
+   {
+    "raw": "roșii cherry",
+    "qty": null,
+    "unit": "",
+    "name": "roșii cherry",
+    "canon": "roșii cherry",
+    "aisle": "legume"
+   },
+   {
+    "raw": "lămâie",
+    "qty": null,
+    "unit": "",
+    "name": "lămâie",
+    "canon": "lămâie",
+    "aisle": "legume"
+   }
+  ],
+  "proteins": [
+   "ton"
+  ],
+  "diet": "pește",
+  "minutes": 15,
+  "nocook": false,
+  "meal": "prânz / cină",
+  "notion": "https://app.notion.com/p/3f8717110103819fbf41e017102a2400",
+  "cooked": false,
+  "pack": null,
+  "benefit": null
+ },
+ {
+  "n": 25,
+  "id": "3f871711010381cdacfbee7d25548c22",
+  "title": "Sandviș integral cu sardine și avocado",
+  "icon": "🥗",
+  "img": "https://snapcalorie-webflow-website.s3.us-east-2.amazonaws.com/media/food_pics_v2/medium/sardine_sandwich.jpg",
+  "imgSource": "SnapCalorie",
+  "time": "5 minute",
+  "servings": 1,
+  "kind": "pachet sănătos pentru lucru",
+  "ingredients": [
+   "90 g sardine conservate",
+   "¼ avocado",
+   "2 felii pâine integrală",
+   "roșii",
+   "lămâie",
+   "pătrunjel"
+  ],
+  "steps": [
+   "Scurge sardinele și zdrobește-le cu avocado și lămâie. Întinde pe pâine și adaugă roșiile."
+  ],
+  "ings": [
+   {
+    "raw": "90 g sardine conservate",
+    "qty": 90.0,
+    "unit": "g",
+    "name": "sardine conservate",
+    "canon": "sardine conservate",
+    "aisle": "conserve"
+   },
+   {
+    "raw": "¼ avocado",
+    "qty": 0.25,
+    "unit": "",
+    "name": "avocado",
+    "canon": "avocado",
+    "aisle": "legume"
+   },
+   {
+    "raw": "2 felii pâine integrală",
+    "qty": 2.0,
+    "unit": "felie",
+    "name": "pâine integrală",
+    "canon": "pâine integrală",
+    "aisle": "panificatie"
+   },
+   {
+    "raw": "roșii",
+    "qty": null,
+    "unit": "",
+    "name": "roșii",
+    "canon": "roșii",
+    "aisle": "legume"
+   },
+   {
+    "raw": "lămâie",
+    "qty": null,
+    "unit": "",
+    "name": "lămâie",
+    "canon": "lămâie",
+    "aisle": "legume"
+   },
+   {
+    "raw": "pătrunjel",
+    "qty": null,
+    "unit": "",
+    "name": "pătrunjel",
+    "canon": "pătrunjel",
+    "aisle": "ierburi",
+    "optional": true
+   }
+  ],
+  "proteins": [
+   "sardine"
+  ],
+  "diet": "pește",
+  "minutes": 5,
+  "nocook": true,
+  "meal": "prânz / cină",
+  "notion": "https://app.notion.com/p/3f871711010381cdacfbee7d25548c22",
+  "cooked": false,
+  "pack": null,
+  "benefit": null
+ },
+ {
+  "n": 26,
+  "id": "3f8717110103816ab4d3eda9ae1b4855",
+  "title": "Curcan cu legume la tigaie",
+  "icon": "🥗",
+  "img": "https://www.kuechengoetter.de/uploads/media/630x630/05/42315-buntes-putengeschnetzeltes.jpg?v=1-0",
+  "imgSource": "Küchengötter",
+  "time": "15 minute",
+  "servings": 1,
+  "kind": "pachet sănătos pentru lucru",
+  "ingredients": [
+   "130 g piept de curcan",
+   "½ dovlecel",
+   "½ ardei",
+   "100 g ciuperci",
+   "1 linguriță ulei de măsline",
+   "boia"
+  ],
+  "steps": [
+   "Taie carnea și legumele fâșii. Gătește curcanul în tigaie antiaderentă, adaugă legumele și gătește până totul este pătruns."
+  ],
+  "ings": [
+   {
+    "raw": "130 g piept de curcan",
+    "qty": 130.0,
+    "unit": "g",
+    "name": "piept de curcan",
+    "canon": "curcan",
+    "aisle": "carne"
+   },
+   {
+    "raw": "½ dovlecel",
+    "qty": 0.5,
+    "unit": "",
+    "name": "dovlecel",
+    "canon": "dovlecei",
+    "aisle": "legume"
+   },
+   {
+    "raw": "½ ardei",
+    "qty": 0.5,
+    "unit": "",
+    "name": "ardei",
+    "canon": "ardei gras",
+    "aisle": "legume"
+   },
+   {
+    "raw": "100 g ciuperci",
+    "qty": 100.0,
+    "unit": "g",
+    "name": "ciuperci",
+    "canon": "ciuperci",
+    "aisle": "legume"
+   },
+   {
+    "raw": "1 linguriță ulei de măsline",
+    "qty": 1.0,
+    "unit": "linguriță",
+    "name": "ulei de măsline",
+    "canon": "ulei de măsline",
+    "aisle": "uleiuri"
+   },
+   {
+    "raw": "boia",
+    "qty": null,
+    "unit": "",
+    "name": "boia",
+    "canon": "boia",
+    "aisle": "condimente",
+    "optional": true
+   }
+  ],
+  "proteins": [
+   "curcan"
+  ],
+  "diet": "carne",
+  "minutes": 15,
+  "nocook": false,
+  "meal": "prânz / cină",
+  "notion": "https://app.notion.com/p/3f8717110103816ab4d3eda9ae1b4855",
+  "cooked": false,
+  "pack": null,
+  "benefit": null
+ },
+ {
+  "n": 27,
+  "id": "3f871711010381f1beedf84ef04783a1",
+  "title": "Pui cu cușcuș și lămâie",
+  "icon": "🥗",
+  "img": "https://lesrecettesdenorbert.com/images/posts/comment-faire-un-repas-dietetique.webp",
+  "imgSource": "Les Recettes de Norbert",
+  "time": "15 minute",
+  "servings": 1,
+  "kind": "pachet sănătos pentru lucru",
+  "ingredients": [
+   "120 g piept de pui",
+   "60 g cușcuș integral",
+   "1 morcov",
+   "100 g broccoli",
+   "lămâie",
+   "oregano"
+  ],
+  "steps": [
+   "Hidratează cușcușul. Gătește complet puiul cubulețe și legumele la aburi. Combină cu lămâie și oregano."
+  ],
+  "ings": [
+   {
+    "raw": "120 g piept de pui",
+    "qty": 120.0,
+    "unit": "g",
+    "name": "piept de pui",
+    "canon": "pui",
+    "aisle": "carne"
+   },
+   {
+    "raw": "60 g cușcuș integral",
+    "qty": 60.0,
+    "unit": "g",
+    "name": "cușcuș integral",
+    "canon": "cușcuș integral",
+    "aisle": "cereale"
+   },
+   {
+    "raw": "1 morcov",
+    "qty": 1.0,
+    "unit": "",
+    "name": "morcov",
+    "canon": "morcovi",
+    "aisle": "legume"
+   },
+   {
+    "raw": "100 g broccoli",
+    "qty": 100.0,
+    "unit": "g",
+    "name": "broccoli",
+    "canon": "broccoli",
+    "aisle": "legume"
+   },
+   {
+    "raw": "lămâie",
+    "qty": null,
+    "unit": "",
+    "name": "lămâie",
+    "canon": "lămâie",
+    "aisle": "legume"
+   },
+   {
+    "raw": "oregano",
+    "qty": null,
+    "unit": "",
+    "name": "oregano",
+    "canon": "oregano",
+    "aisle": "condimente",
+    "optional": true
+   }
+  ],
+  "proteins": [
+   "pui"
+  ],
+  "diet": "carne",
+  "minutes": 15,
+  "nocook": false,
+  "meal": "prânz / cină",
+  "notion": "https://app.notion.com/p/3f871711010381f1beedf84ef04783a1",
+  "cooked": false,
+  "pack": null,
+  "benefit": null
+ },
+ {
+  "n": 28,
+  "id": "3f871711010381a0b13bc8fb4eb9150f",
+  "title": "Shaorma sănătoasă la caserolă",
+  "icon": "🥗",
+  "img": "https://hips.hearstapps.com/hmg-prod/images/chicken-shawarma-bowls-lead-659dcc922af40.jpg?crop=0.6666666666666666xw%3A1xh%3Bcenter",
+  "imgSource": "Delish",
+  "time": "20 minute",
+  "servings": 1,
+  "kind": "pachet sănătos pentru lucru",
+  "ingredients": [
+   "130 g pui",
+   "50 g orez integral cu fierbere rapidă",
+   "100 g varză",
+   "½ castravete",
+   "1 roșie",
+   "2 linguri iaurt 2%",
+   "usturoi"
+  ],
+  "steps": [
+   "Gătește puiul cu boia, fierbe orezul, taie legumele. Prepară sosul din iaurt și usturoi și păstrează-l separat."
+  ],
+  "ings": [
+   {
+    "raw": "130 g pui",
+    "qty": 130.0,
+    "unit": "g",
+    "name": "pui",
+    "canon": "pui",
+    "aisle": "carne"
+   },
+   {
+    "raw": "50 g orez integral cu fierbere rapidă",
+    "qty": 50.0,
+    "unit": "g",
+    "name": "orez integral cu fierbere rapidă",
+    "canon": "orez",
+    "aisle": "cereale"
+   },
+   {
+    "raw": "100 g varză",
+    "qty": 100.0,
+    "unit": "g",
+    "name": "varză",
+    "canon": "varză",
+    "aisle": "legume"
+   },
+   {
+    "raw": "½ castravete",
+    "qty": 0.5,
+    "unit": "",
+    "name": "castravete",
+    "canon": "castraveți",
+    "aisle": "legume"
+   },
+   {
+    "raw": "1 roșie",
+    "qty": 1.0,
+    "unit": "",
+    "name": "roșie",
+    "canon": "roșii",
+    "aisle": "legume"
+   },
+   {
+    "raw": "2 linguri iaurt 2%",
+    "qty": 2.0,
+    "unit": "lingură",
+    "name": "iaurt 2%",
+    "canon": "iaurt",
+    "aisle": "lactate"
+   },
+   {
+    "raw": "usturoi",
+    "qty": null,
+    "unit": "",
+    "name": "usturoi",
+    "canon": "usturoi",
+    "aisle": "legume"
+   }
+  ],
+  "proteins": [
+   "pui"
+  ],
+  "diet": "carne",
+  "minutes": 20,
+  "nocook": false,
+  "meal": "prânz / cină",
+  "notion": "https://app.notion.com/p/3f871711010381a0b13bc8fb4eb9150f",
+  "cooked": false,
+  "pack": null,
+  "benefit": null
+ },
+ {
+  "n": 29,
+  "id": "3f8717110103819cb2d1d0d11b83df97",
+  "title": "Chili cu curcan și fasole roșie",
+  "icon": "🥗",
+  "img": "https://freshtiwizi.com/assets/images/1768344234091-pj1rh6hv.webp",
+  "imgSource": "Fresh Tiwizi",
+  "time": "25 minute",
+  "servings": 1,
+  "kind": "pachet sănătos pentru lucru",
+  "ingredients": [
+   "120 g carne tocată slabă de curcan",
+   "130 g fasole roșie fiartă",
+   "150 g roșii pasate",
+   "½ ardei",
+   "chili",
+   "chimen"
+  ],
+  "steps": [
+   "Rumenește carnea, adaugă ardeiul, fasolea și roșiile și fierbe 12–15 minute, până când carnea este complet gătită."
+  ],
+  "ings": [
+   {
+    "raw": "120 g carne tocată slabă de curcan",
+    "qty": 120.0,
+    "unit": "g",
+    "name": "carne tocată slabă de curcan",
+    "canon": "curcan",
+    "aisle": "carne"
+   },
+   {
+    "raw": "130 g fasole roșie fiartă",
+    "qty": 130.0,
+    "unit": "g",
+    "name": "fasole roșie fiartă",
+    "canon": "fasole roșie",
+    "aisle": "leguminoase"
+   },
+   {
+    "raw": "150 g roșii pasate",
+    "qty": 150.0,
+    "unit": "g",
+    "name": "roșii pasate",
+    "canon": "roșii pasate",
+    "aisle": "conserve"
+   },
+   {
+    "raw": "½ ardei",
+    "qty": 0.5,
+    "unit": "",
+    "name": "ardei",
+    "canon": "ardei gras",
+    "aisle": "legume"
+   },
+   {
+    "raw": "chili",
+    "qty": null,
+    "unit": "",
+    "name": "chili",
+    "canon": "chili",
+    "aisle": "condimente",
+    "optional": true
+   },
+   {
+    "raw": "chimen",
+    "qty": null,
+    "unit": "",
+    "name": "chimen",
+    "canon": "chimen",
+    "aisle": "condimente",
+    "optional": true
+   }
+  ],
+  "proteins": [
+   "curcan",
+   "leguminoase"
+  ],
+  "diet": "carne",
+  "minutes": 25,
+  "nocook": false,
+  "meal": "prânz / cină",
+  "notion": "https://app.notion.com/p/3f8717110103819cb2d1d0d11b83df97",
+  "cooked": false,
+  "pack": null,
+  "benefit": null
+ },
+ {
+  "n": 30,
+  "id": "3f8717110103810ab447db68c692ff19",
+  "title": "Pui cu cartof dulce și salată",
+  "icon": "🥗",
+  "img": "https://threadperformance.com/cdn/shop/articles/R_3.jpg?v=1770320840",
+  "imgSource": "Thread Performance",
+  "time": "25 minute",
+  "servings": 1,
+  "kind": "pachet sănătos pentru lucru",
+  "ingredients": [
+   "130 g piept de pui",
+   "180 g cartof dulce",
+   "100 g salată verde",
+   "1 linguriță ulei de măsline",
+   "cimbru"
+  ],
+  "steps": [
+   "Coace cartoful cuburi la air fryer 190°C 15–20 minute. Gătește complet puiul separat și adaugă salata după răcire."
+  ],
+  "ings": [
+   {
+    "raw": "130 g piept de pui",
+    "qty": 130.0,
+    "unit": "g",
+    "name": "piept de pui",
+    "canon": "pui",
+    "aisle": "carne"
+   },
+   {
+    "raw": "180 g cartof dulce",
+    "qty": 180.0,
+    "unit": "g",
+    "name": "cartof dulce",
+    "canon": "cartof dulce",
+    "aisle": "legume"
+   },
+   {
+    "raw": "100 g salată verde",
+    "qty": 100.0,
+    "unit": "g",
+    "name": "salată verde",
+    "canon": "salată verde",
+    "aisle": "legume"
+   },
+   {
+    "raw": "1 linguriță ulei de măsline",
+    "qty": 1.0,
+    "unit": "linguriță",
+    "name": "ulei de măsline",
+    "canon": "ulei de măsline",
+    "aisle": "uleiuri"
+   },
+   {
+    "raw": "cimbru",
+    "qty": null,
+    "unit": "",
+    "name": "cimbru",
+    "canon": "cimbru",
+    "aisle": "condimente",
+    "optional": true
+   }
+  ],
+  "proteins": [
+   "pui"
+  ],
+  "diet": "carne",
+  "minutes": 25,
+  "nocook": false,
+  "meal": "prânz / cină",
+  "notion": "https://app.notion.com/p/3f8717110103810ab447db68c692ff19",
+  "cooked": false,
+  "pack": null,
+  "benefit": null
+ },
+ {
+  "n": 31,
+  "id": "3f871711010381db8aebc25a28749bda",
+  "title": "Cod cu fasole verde și cartofi natur",
+  "icon": "🥗",
+  "img": "https://mealpractice.b-cdn.net/379565843979309056/lemon-herb-baked-cod-with-garlic-green-beans-and-parmesan-roasted-potatoes-p5qCSUQCLU.webp",
+  "imgSource": "MealPractice",
+  "time": "20 minute",
+  "servings": 1,
+  "kind": "pachet sănătos pentru lucru",
+  "ingredients": [
+   "150 g file de cod",
+   "150 g fasole verde",
+   "150 g cartofi",
+   "lămâie",
+   "mărar"
+  ],
+  "steps": [
+   "Fierbe cartofii 12–15 minute, coace codul la 190°C aproximativ 12–15 minute până este complet gătit și fierbe fasolea verde."
+  ],
+  "ings": [
+   {
+    "raw": "150 g file de cod",
+    "qty": 150.0,
+    "unit": "g",
+    "name": "file de cod",
+    "canon": "cod",
+    "aisle": "peste"
+   },
+   {
+    "raw": "150 g fasole verde",
+    "qty": 150.0,
+    "unit": "g",
+    "name": "fasole verde",
+    "canon": "fasole verde",
+    "aisle": "legume"
+   },
+   {
+    "raw": "150 g cartofi",
+    "qty": 150.0,
+    "unit": "g",
+    "name": "cartofi",
+    "canon": "cartofi",
+    "aisle": "legume"
+   },
+   {
+    "raw": "lămâie",
+    "qty": null,
+    "unit": "",
+    "name": "lămâie",
+    "canon": "lămâie",
+    "aisle": "legume"
+   },
+   {
+    "raw": "mărar",
+    "qty": null,
+    "unit": "",
+    "name": "mărar",
+    "canon": "mărar",
+    "aisle": "ierburi",
+    "optional": true
+   }
+  ],
+  "proteins": [
+   "cod",
+   "leguminoase"
+  ],
+  "diet": "pește",
+  "minutes": 20,
+  "nocook": false,
+  "meal": "prânz / cină",
+  "notion": "https://app.notion.com/p/3f871711010381db8aebc25a28749bda",
+  "cooked": false,
+  "pack": null,
+  "benefit": null
+ },
+ {
+  "n": 32,
+  "id": "3f87171101038171aa7bcd3546870ef2",
+  "title": "Salată de sardine cu fasole și rucola",
+  "icon": "🥗",
+  "img": "https://www.instacart.com/assets/domains/product-image/file/large_bb7a533c-2f73-41b2-80dd-e020f5b49a27.png",
+  "imgSource": "Instacart",
+  "time": "7 minute",
+  "servings": 1,
+  "kind": "pachet sănătos pentru lucru",
+  "ingredients": [
+   "90 g sardine conservate",
+   "120 g fasole albă fiartă",
+   "50 g rucola",
+   "1 roșie",
+   "lămâie"
+  ],
+  "steps": [
+   "Scurge sardinele, clătește fasolea și amestecă cu rucola și roșia. Adaugă lămâie."
+  ],
+  "ings": [
+   {
+    "raw": "90 g sardine conservate",
+    "qty": 90.0,
+    "unit": "g",
+    "name": "sardine conservate",
+    "canon": "sardine conservate",
+    "aisle": "conserve"
+   },
+   {
+    "raw": "120 g fasole albă fiartă",
+    "qty": 120.0,
+    "unit": "g",
+    "name": "fasole albă fiartă",
+    "canon": "fasole albă",
+    "aisle": "leguminoase"
+   },
+   {
+    "raw": "50 g rucola",
+    "qty": 50.0,
+    "unit": "g",
+    "name": "rucola",
+    "canon": "rucola",
+    "aisle": "legume"
+   },
+   {
+    "raw": "1 roșie",
+    "qty": 1.0,
+    "unit": "",
+    "name": "roșie",
+    "canon": "roșii",
+    "aisle": "legume"
+   },
+   {
+    "raw": "lămâie",
+    "qty": null,
+    "unit": "",
+    "name": "lămâie",
+    "canon": "lămâie",
+    "aisle": "legume"
+   }
+  ],
+  "proteins": [
+   "sardine",
+   "leguminoase"
+  ],
+  "diet": "pește",
+  "minutes": 7,
+  "nocook": true,
+  "meal": "prânz / cină",
+  "notion": "https://app.notion.com/p/3f87171101038171aa7bcd3546870ef2",
+  "cooked": false,
+  "pack": null,
+  "benefit": null
+ },
+ {
+  "n": 33,
+  "id": "3f8717110103814c8830fd99bfad2e58",
+  "title": "Wrap cu somon gătit și sos de iaurt",
+  "icon": "🥗",
+  "img": "https://us-east-1-shared-usea1-02.graphassets.com/AbltN5ThcTDi6XXh1GSBTz/cm8dg6cuu4i8v07lixlmnue3z",
+  "imgSource": "Canyon Ranch",
+  "time": "8 minute",
+  "servings": 1,
+  "kind": "pachet sănătos pentru lucru",
+  "ingredients": [
+   "1 lipie integrală",
+   "100 g somon gătit și răcit",
+   "40 g iaurt 2%",
+   "castravete",
+   "salată verde",
+   "mărar"
+  ],
+  "steps": [
+   "Desfă somonul în bucăți, combină iaurtul cu mărarul, apoi pune ingredientele în lipie și rulează."
+  ],
+  "ings": [
+   {
+    "raw": "1 lipie integrală",
+    "qty": 1.0,
+    "unit": "",
+    "name": "lipie integrală",
+    "canon": "lipie integrală",
+    "aisle": "panificatie"
+   },
+   {
+    "raw": "100 g somon gătit și răcit",
+    "qty": 100.0,
+    "unit": "g",
+    "name": "somon gătit și răcit",
+    "canon": "somon",
+    "aisle": "peste"
+   },
+   {
+    "raw": "40 g iaurt 2%",
+    "qty": 40.0,
+    "unit": "g",
+    "name": "iaurt 2%",
+    "canon": "iaurt",
+    "aisle": "lactate"
+   },
+   {
+    "raw": "castravete",
+    "qty": null,
+    "unit": "",
+    "name": "castravete",
+    "canon": "castraveți",
+    "aisle": "legume"
+   },
+   {
+    "raw": "salată verde",
+    "qty": null,
+    "unit": "",
+    "name": "salată verde",
+    "canon": "salată verde",
+    "aisle": "legume"
+   },
+   {
+    "raw": "mărar",
+    "qty": null,
+    "unit": "",
+    "name": "mărar",
+    "canon": "mărar",
+    "aisle": "ierburi",
+    "optional": true
+   }
+  ],
+  "proteins": [
+   "somon"
+  ],
+  "diet": "pește",
+  "minutes": 8,
+  "nocook": true,
+  "meal": "prânz / cină",
+  "notion": "https://app.notion.com/p/3f8717110103814c8830fd99bfad2e58",
+  "cooked": false,
+  "pack": null,
+  "benefit": null
+ },
+ {
+  "n": 34,
+  "id": "3f871711010381d5bcfec1b448614dc7",
+  "title": "Paste integrale cu ton și năut",
+  "icon": "🥗",
+  "img": "https://samirahan.com.bd/cdn/shop/files/20251130JohnWestTunawithLemon_CrackedPepper_Australia_95gPromo1_2048x2048px.png?v=1764500631&width=1946",
+  "imgSource": "Samirahan",
+  "time": "15 minute",
+  "servings": 1,
+  "kind": "pachet sănătos pentru lucru",
+  "ingredients": [
+   "50 g paste integrale",
+   "80 g ton în apă",
+   "80 g năut fiert",
+   "1 roșie",
+   "pătrunjel",
+   "lămâie"
+  ],
+  "steps": [
+   "Fierbe pastele și răcește-le rapid. Amestecă cu tonul, năutul și legumele."
+  ],
+  "ings": [
+   {
+    "raw": "50 g paste integrale",
+    "qty": 50.0,
+    "unit": "g",
+    "name": "paste integrale",
+    "canon": "paste integrale",
+    "aisle": "cereale"
+   },
+   {
+    "raw": "80 g ton în apă",
+    "qty": 80.0,
+    "unit": "g",
+    "name": "ton în apă",
+    "canon": "ton în apă",
+    "aisle": "conserve"
+   },
+   {
+    "raw": "80 g năut fiert",
+    "qty": 80.0,
+    "unit": "g",
+    "name": "năut fiert",
+    "canon": "năut",
+    "aisle": "leguminoase"
+   },
+   {
+    "raw": "1 roșie",
+    "qty": 1.0,
+    "unit": "",
+    "name": "roșie",
+    "canon": "roșii",
+    "aisle": "legume"
+   },
+   {
+    "raw": "pătrunjel",
+    "qty": null,
+    "unit": "",
+    "name": "pătrunjel",
+    "canon": "pătrunjel",
+    "aisle": "ierburi",
+    "optional": true
+   },
+   {
+    "raw": "lămâie",
+    "qty": null,
+    "unit": "",
+    "name": "lămâie",
+    "canon": "lămâie",
+    "aisle": "legume"
+   }
+  ],
+  "proteins": [
+   "ton",
+   "leguminoase"
+  ],
+  "diet": "pește",
+  "minutes": 15,
+  "nocook": false,
+  "meal": "prânz / cină",
+  "notion": "https://app.notion.com/p/3f871711010381d5bcfec1b448614dc7",
+  "cooked": false,
+  "pack": null,
+  "benefit": null
+ },
+ {
+  "n": 35,
+  "id": "3f871711010381c98876d228d0f1ebe8",
+  "title": "Păstrăv cu bulgur și dovlecel",
+  "icon": "🥗",
+  "img": "https://res.cloudinary.com/hemkop-eu/image/upload/c_limit%2Cw_1792/f_auto/q_auto/v1/recipeImages/17399115710494",
+  "imgSource": "Hemköp",
+  "time": "25 minute",
+  "servings": 1,
+  "kind": "pachet sănătos pentru lucru",
+  "ingredients": [
+   "150 g file păstrăv",
+   "55 g bulgur",
+   "½ dovlecel",
+   "1 morcov",
+   "lămâie"
+  ],
+  "steps": [
+   "Coace păstrăvul la 190°C 15–20 minute până este pătruns. Prepară bulgurul și sotează legumele cu puțină apă."
+  ],
+  "ings": [
+   {
+    "raw": "150 g file păstrăv",
+    "qty": 150.0,
+    "unit": "g",
+    "name": "file păstrăv",
+    "canon": "păstrăv",
+    "aisle": "peste"
+   },
+   {
+    "raw": "55 g bulgur",
+    "qty": 55.0,
+    "unit": "g",
+    "name": "bulgur",
+    "canon": "bulgur",
+    "aisle": "cereale"
+   },
+   {
+    "raw": "½ dovlecel",
+    "qty": 0.5,
+    "unit": "",
+    "name": "dovlecel",
+    "canon": "dovlecei",
+    "aisle": "legume"
+   },
+   {
+    "raw": "1 morcov",
+    "qty": 1.0,
+    "unit": "",
+    "name": "morcov",
+    "canon": "morcovi",
+    "aisle": "legume"
+   },
+   {
+    "raw": "lămâie",
+    "qty": null,
+    "unit": "",
+    "name": "lămâie",
+    "canon": "lămâie",
+    "aisle": "legume"
+   }
+  ],
+  "proteins": [
+   "păstrăv"
+  ],
+  "diet": "pește",
+  "minutes": 25,
+  "nocook": false,
+  "meal": "prânz / cină",
+  "notion": "https://app.notion.com/p/3f871711010381c98876d228d0f1ebe8",
+  "cooked": false,
+  "pack": null,
+  "benefit": null
+ },
+ {
+  "n": 36,
+  "id": "3f8717110103810a94a6ec035d35b448",
+  "title": "Falafel la cuptor cu salată",
+  "icon": "🥗",
+  "img": "https://todaysparent.mblycdn.com/tp/resized/2015/02/900x900/TodaysParent_falafel_thumb.jpg",
+  "imgSource": "Today's Parent",
+  "time": "25 minute",
+  "servings": 1,
+  "kind": "pachet sănătos pentru lucru",
+  "ingredients": [
+   "160 g năut fiert",
+   "1 lingură făină de ovăz",
+   "usturoi",
+   "pătrunjel",
+   "chimen",
+   "roșii",
+   "castravete"
+  ],
+  "steps": [
+   "Zdrobește năutul și amestecă cu făina și condimentele. Formează bile mici și coace la 200°C timp de 18–22 minute. Servește cu legume."
+  ],
+  "ings": [
+   {
+    "raw": "160 g năut fiert",
+    "qty": 160.0,
+    "unit": "g",
+    "name": "năut fiert",
+    "canon": "năut",
+    "aisle": "leguminoase"
+   },
+   {
+    "raw": "1 lingură făină de ovăz",
+    "qty": 1.0,
+    "unit": "lingură",
+    "name": "făină de ovăz",
+    "canon": "ovăz",
+    "aisle": "cereale"
+   },
+   {
+    "raw": "usturoi",
+    "qty": null,
+    "unit": "",
+    "name": "usturoi",
+    "canon": "usturoi",
+    "aisle": "legume"
+   },
+   {
+    "raw": "pătrunjel",
+    "qty": null,
+    "unit": "",
+    "name": "pătrunjel",
+    "canon": "pătrunjel",
+    "aisle": "ierburi",
+    "optional": true
+   },
+   {
+    "raw": "chimen",
+    "qty": null,
+    "unit": "",
+    "name": "chimen",
+    "canon": "chimen",
+    "aisle": "condimente",
+    "optional": true
+   },
+   {
+    "raw": "roșii",
+    "qty": null,
+    "unit": "",
+    "name": "roșii",
+    "canon": "roșii",
+    "aisle": "legume"
+   },
+   {
+    "raw": "castravete",
+    "qty": null,
+    "unit": "",
+    "name": "castravete",
+    "canon": "castraveți",
+    "aisle": "legume"
+   }
+  ],
+  "proteins": [
+   "leguminoase"
+  ],
+  "diet": "vegan",
+  "minutes": 25,
+  "nocook": false,
+  "meal": "prânz / cină",
+  "notion": "https://app.notion.com/p/3f8717110103810a94a6ec035d35b448",
+  "cooked": false,
+  "pack": null,
+  "benefit": null
+ },
+ {
+  "n": 37,
+  "id": "3f8717110103813e9efafa7724305276",
+  "title": "Bowl mexican cu fasole neagră",
+  "icon": "🥗",
+  "img": "https://cookaifood.com/bundles/project/images/recipes/4723_1_1722558927.png",
+  "imgSource": "CookAIfood",
+  "time": "10 minute",
+  "servings": 1,
+  "kind": "pachet sănătos pentru lucru",
+  "ingredients": [
+   "150 g fasole neagră fiartă",
+   "100 g quinoa fiartă",
+   "½ ardei",
+   "1 roșie",
+   "30 g avocado",
+   "lime"
+  ],
+  "steps": [
+   "Combină fasolea și quinoa, încălzite sau reci dacă au fost păstrate corect. Adaugă legumele, avocado și lime."
+  ],
+  "ings": [
+   {
+    "raw": "150 g fasole neagră fiartă",
+    "qty": 150.0,
+    "unit": "g",
+    "name": "fasole neagră fiartă",
+    "canon": "fasole neagră",
+    "aisle": "leguminoase"
+   },
+   {
+    "raw": "100 g quinoa fiartă",
+    "qty": 100.0,
+    "unit": "g",
+    "name": "quinoa fiartă",
+    "canon": "quinoa",
+    "aisle": "cereale"
+   },
+   {
+    "raw": "½ ardei",
+    "qty": 0.5,
+    "unit": "",
+    "name": "ardei",
+    "canon": "ardei gras",
+    "aisle": "legume"
+   },
+   {
+    "raw": "1 roșie",
+    "qty": 1.0,
+    "unit": "",
+    "name": "roșie",
+    "canon": "roșii",
+    "aisle": "legume"
+   },
+   {
+    "raw": "30 g avocado",
+    "qty": 30.0,
+    "unit": "g",
+    "name": "avocado",
+    "canon": "avocado",
+    "aisle": "legume"
+   },
+   {
+    "raw": "lime",
+    "qty": null,
+    "unit": "",
+    "name": "lime",
+    "canon": "lime",
+    "aisle": "legume"
+   }
+  ],
+  "proteins": [
+   "leguminoase"
+  ],
+  "diet": "vegan",
+  "minutes": 10,
+  "nocook": true,
+  "meal": "prânz / cină",
+  "notion": "https://app.notion.com/p/3f8717110103813e9efafa7724305276",
+  "cooked": false,
+  "pack": null,
+  "benefit": null
+ },
+ {
+  "n": 38,
+  "id": "3f87171101038199a378c24eed7f4e0d",
+  "title": "Fasole albă cu spanac și roșii",
+  "icon": "🥗",
+  "img": "https://maggielowecooks.com/assets/recipes/tuscan-white-bean-spinach-stew2.png",
+  "imgSource": "Maggie Lowe Cooks",
+  "time": "15 minute",
+  "servings": 1,
+  "kind": "pachet sănătos pentru lucru",
+  "ingredients": [
+   "180 g fasole albă fiartă",
+   "100 g spanac",
+   "150 g roșii pasate",
+   "1 cățel usturoi",
+   "oregano"
+  ],
+  "steps": [
+   "Încălzește roșiile cu usturoi, adaugă fasolea și fierbe 5–7 minute. Pune spanacul și mai gătește 2 minute."
+  ],
+  "ings": [
+   {
+    "raw": "180 g fasole albă fiartă",
+    "qty": 180.0,
+    "unit": "g",
+    "name": "fasole albă fiartă",
+    "canon": "fasole albă",
+    "aisle": "leguminoase"
+   },
+   {
+    "raw": "100 g spanac",
+    "qty": 100.0,
+    "unit": "g",
+    "name": "spanac",
+    "canon": "spanac",
+    "aisle": "legume"
+   },
+   {
+    "raw": "150 g roșii pasate",
+    "qty": 150.0,
+    "unit": "g",
+    "name": "roșii pasate",
+    "canon": "roșii pasate",
+    "aisle": "conserve"
+   },
+   {
+    "raw": "1 cățel usturoi",
+    "qty": 1.0,
+    "unit": "cățel",
+    "name": "usturoi",
+    "canon": "usturoi",
+    "aisle": "legume"
+   },
+   {
+    "raw": "oregano",
+    "qty": null,
+    "unit": "",
+    "name": "oregano",
+    "canon": "oregano",
+    "aisle": "condimente",
+    "optional": true
+   }
+  ],
+  "proteins": [
+   "leguminoase"
+  ],
+  "diet": "vegan",
+  "minutes": 15,
+  "nocook": false,
+  "meal": "prânz / cină",
+  "notion": "https://app.notion.com/p/3f87171101038199a378c24eed7f4e0d",
+  "cooked": false,
+  "pack": null,
+  "benefit": null
+ },
+ {
+  "n": 39,
+  "id": "3f871711010381c48f77ca98a2814242",
+  "title": "Ardei umplut cu linte și quinoa",
+  "icon": "🥗",
+  "img": "https://i0.wp.com/s.lightorangebean.com/media/20240914151713/Quinoa-and-Lentil-Stuffed-Peppers_-done.png?fit=1376%2C864&quality=80&ssl=1",
+  "imgSource": "Light Orange Bean",
+  "time": "25 minute",
+  "servings": 1,
+  "kind": "pachet sănătos pentru lucru",
+  "ingredients": [
+   "1 ardei mare",
+   "100 g linte fiartă",
+   "100 g quinoa fiartă",
+   "70 g roșii pasate",
+   "pătrunjel"
+  ],
+  "steps": [
+   "Amestecă lintea, quinoa, roșiile și pătrunjelul. Umple jumătățile de ardei și coace la 200°C 20–25 minute."
+  ],
+  "ings": [
+   {
+    "raw": "1 ardei mare",
+    "qty": 1.0,
+    "unit": "",
+    "name": "ardei mare",
+    "canon": "ardei gras",
+    "aisle": "legume"
+   },
+   {
+    "raw": "100 g linte fiartă",
+    "qty": 100.0,
+    "unit": "g",
+    "name": "linte fiartă",
+    "canon": "linte",
+    "aisle": "leguminoase"
+   },
+   {
+    "raw": "100 g quinoa fiartă",
+    "qty": 100.0,
+    "unit": "g",
+    "name": "quinoa fiartă",
+    "canon": "quinoa",
+    "aisle": "cereale"
+   },
+   {
+    "raw": "70 g roșii pasate",
+    "qty": 70.0,
+    "unit": "g",
+    "name": "roșii pasate",
+    "canon": "roșii pasate",
+    "aisle": "conserve"
+   },
+   {
+    "raw": "pătrunjel",
+    "qty": null,
+    "unit": "",
+    "name": "pătrunjel",
+    "canon": "pătrunjel",
+    "aisle": "ierburi",
+    "optional": true
+   }
+  ],
+  "proteins": [
+   "leguminoase"
+  ],
+  "diet": "vegan",
+  "minutes": 25,
+  "nocook": false,
+  "meal": "prânz / cină",
+  "notion": "https://app.notion.com/p/3f871711010381c48f77ca98a2814242",
+  "cooked": false,
+  "pack": null,
+  "benefit": null
+ },
+ {
+  "n": 40,
+  "id": "3f87171101038146ba57ebfa229e7f32",
+  "title": "Salată asiatică cu tofu și varză",
+  "icon": "🥗",
+  "img": "https://images.squarespace-cdn.com/content/v1/628340695eb0bf7547dd84f6/df47b712-972c-49e7-ba0e-57c1ac983ba1/DSC00252%2B%281%29.JPG",
+  "imgSource": "The Charlotte Mei",
+  "time": "15 minute",
+  "servings": 1,
+  "kind": "pachet sănătos pentru lucru",
+  "ingredients": [
+   "160 g tofu ferm",
+   "150 g varză",
+   "1 morcov",
+   "40 g tăiței integrali",
+   "1 linguriță susan",
+   "lime"
+  ],
+  "steps": [
+   "Fierbe tăițeii, rumenește tofu cubulețe și taie legumele fin. Amestecă cu lime și susan."
+  ],
+  "ings": [
+   {
+    "raw": "160 g tofu ferm",
+    "qty": 160.0,
+    "unit": "g",
+    "name": "tofu ferm",
+    "canon": "tofu",
+    "aisle": "lactate"
+   },
+   {
+    "raw": "150 g varză",
+    "qty": 150.0,
+    "unit": "g",
+    "name": "varză",
+    "canon": "varză",
+    "aisle": "legume"
+   },
+   {
+    "raw": "1 morcov",
+    "qty": 1.0,
+    "unit": "",
+    "name": "morcov",
+    "canon": "morcovi",
+    "aisle": "legume"
+   },
+   {
+    "raw": "40 g tăiței integrali",
+    "qty": 40.0,
+    "unit": "g",
+    "name": "tăiței integrali",
+    "canon": "tăiței integrali",
+    "aisle": "cereale"
+   },
+   {
+    "raw": "1 linguriță susan",
+    "qty": 1.0,
+    "unit": "linguriță",
+    "name": "susan",
+    "canon": "susan",
+    "aisle": "condimente"
+   },
+   {
+    "raw": "lime",
+    "qty": null,
+    "unit": "",
+    "name": "lime",
+    "canon": "lime",
+    "aisle": "legume"
+   }
+  ],
+  "proteins": [
+   "tofu"
+  ],
+  "diet": "vegan",
+  "minutes": 15,
+  "nocook": false,
+  "meal": "prânz / cină",
+  "notion": "https://app.notion.com/p/3f87171101038146ba57ebfa229e7f32",
+  "cooked": false,
+  "pack": null,
+  "benefit": null
+ },
+ {
+  "n": 41,
+  "id": "3f871711010381299c4bd622745f623d",
+  "title": "Mâncare de mazăre cu pui",
+  "icon": "🥗",
+  "img": "https://elabistro.ro/cdn/shop/products/Mancare-de-mazare-cu-carne-de-pui_1200x1200.jpg?v=1616704293",
+  "imgSource": "Ela Bistro",
+  "time": "20 minute",
+  "servings": 1,
+  "kind": "pachet sănătos pentru lucru",
+  "ingredients": [
+   "120 g piept de pui",
+   "180 g mazăre congelată",
+   "1 morcov mic",
+   "100 g roșii pasate",
+   "mărar"
+  ],
+  "steps": [
+   "Gătește puiul cuburi, adaugă morcovul, mazărea, roșiile și apă. Fierbe 12–15 minute până totul este gătit."
+  ],
+  "ings": [
+   {
+    "raw": "120 g piept de pui",
+    "qty": 120.0,
+    "unit": "g",
+    "name": "piept de pui",
+    "canon": "pui",
+    "aisle": "carne"
+   },
+   {
+    "raw": "180 g mazăre congelată",
+    "qty": 180.0,
+    "unit": "g",
+    "name": "mazăre congelată",
+    "canon": "mazăre congelată",
+    "aisle": "congelate"
+   },
+   {
+    "raw": "1 morcov mic",
+    "qty": 1.0,
+    "unit": "",
+    "name": "morcov mic",
+    "canon": "morcovi",
+    "aisle": "legume"
+   },
+   {
+    "raw": "100 g roșii pasate",
+    "qty": 100.0,
+    "unit": "g",
+    "name": "roșii pasate",
+    "canon": "roșii pasate",
+    "aisle": "conserve"
+   },
+   {
+    "raw": "mărar",
+    "qty": null,
+    "unit": "",
+    "name": "mărar",
+    "canon": "mărar",
+    "aisle": "ierburi",
+    "optional": true
+   }
+  ],
+  "proteins": [
+   "pui",
+   "leguminoase"
+  ],
+  "diet": "carne",
+  "minutes": 20,
+  "nocook": false,
+  "meal": "prânz / cină",
+  "notion": "https://app.notion.com/p/3f871711010381299c4bd622745f623d",
+  "cooked": false,
+  "pack": null,
+  "benefit": null
+ },
+ {
+  "n": 42,
+  "id": "3f871711010381578f4dd1c8d27649b4",
+  "title": "Tocăniță de fasole verde cu pui",
+  "icon": "🥗",
+  "img": "https://www.gastrolabweb.com/u/fotografias/m/2023/11/9/f960x540-54463_128538_5944.jpg",
+  "imgSource": "Gastrolab",
+  "time": "20 minute",
+  "servings": 1,
+  "kind": "pachet sănătos pentru lucru",
+  "ingredients": [
+   "120 g piept de pui",
+   "200 g fasole verde",
+   "150 g roșii pasate",
+   "usturoi",
+   "mărar"
+  ],
+  "steps": [
+   "Gătește puiul, adaugă fasolea verde și sosul de roșii. Fierbe acoperit până fasolea este moale și puiul pătruns."
+  ],
+  "ings": [
+   {
+    "raw": "120 g piept de pui",
+    "qty": 120.0,
+    "unit": "g",
+    "name": "piept de pui",
+    "canon": "pui",
+    "aisle": "carne"
+   },
+   {
+    "raw": "200 g fasole verde",
+    "qty": 200.0,
+    "unit": "g",
+    "name": "fasole verde",
+    "canon": "fasole verde",
+    "aisle": "legume"
+   },
+   {
+    "raw": "150 g roșii pasate",
+    "qty": 150.0,
+    "unit": "g",
+    "name": "roșii pasate",
+    "canon": "roșii pasate",
+    "aisle": "conserve"
+   },
+   {
+    "raw": "usturoi",
+    "qty": null,
+    "unit": "",
+    "name": "usturoi",
+    "canon": "usturoi",
+    "aisle": "legume"
+   },
+   {
+    "raw": "mărar",
+    "qty": null,
+    "unit": "",
+    "name": "mărar",
+    "canon": "mărar",
+    "aisle": "ierburi",
+    "optional": true
+   }
+  ],
+  "proteins": [
+   "pui",
+   "leguminoase"
+  ],
+  "diet": "carne",
+  "minutes": 20,
+  "nocook": false,
+  "meal": "prânz / cină",
+  "notion": "https://app.notion.com/p/3f871711010381578f4dd1c8d27649b4",
+  "cooked": false,
+  "pack": null,
+  "benefit": null
+ },
+ {
+  "n": 43,
+  "id": "3f871711010381c49cdbf425f1c99912",
+  "title": "Varză dulce cu curcan",
+  "icon": "🥗",
+  "img": "https://avatars.mds.yandex.net/get-vertis-journal/4465444/6c57ece6-ac0c-4848-805f-8bb511433fff.jpg/1600x1600",
+  "imgSource": "Yandex Open Kitchen",
+  "time": "25 minute",
+  "servings": 1,
+  "kind": "pachet sănătos pentru lucru",
+  "ingredients": [
+   "130 g carne tocată slabă de curcan",
+   "250 g varză",
+   "120 g roșii pasate",
+   "cimbru",
+   "mărar"
+  ],
+  "steps": [
+   "Gătește curcanul, adaugă varza, roșiile și 100 ml apă. Fierbe acoperit 15–20 minute până sunt pătrunse."
+  ],
+  "ings": [
+   {
+    "raw": "130 g carne tocată slabă de curcan",
+    "qty": 130.0,
+    "unit": "g",
+    "name": "carne tocată slabă de curcan",
+    "canon": "curcan",
+    "aisle": "carne"
+   },
+   {
+    "raw": "250 g varză",
+    "qty": 250.0,
+    "unit": "g",
+    "name": "varză",
+    "canon": "varză",
+    "aisle": "legume"
+   },
+   {
+    "raw": "120 g roșii pasate",
+    "qty": 120.0,
+    "unit": "g",
+    "name": "roșii pasate",
+    "canon": "roșii pasate",
+    "aisle": "conserve"
+   },
+   {
+    "raw": "cimbru",
+    "qty": null,
+    "unit": "",
+    "name": "cimbru",
+    "canon": "cimbru",
+    "aisle": "condimente",
+    "optional": true
+   },
+   {
+    "raw": "mărar",
+    "qty": null,
+    "unit": "",
+    "name": "mărar",
+    "canon": "mărar",
+    "aisle": "ierburi",
+    "optional": true
+   }
+  ],
+  "proteins": [
+   "curcan"
+  ],
+  "diet": "carne",
+  "minutes": 25,
+  "nocook": false,
+  "meal": "prânz / cină",
+  "notion": "https://app.notion.com/p/3f871711010381c49cdbf425f1c99912",
+  "cooked": false,
+  "pack": null,
+  "benefit": null
+ },
+ {
+  "n": 44,
+  "id": "3f8717110103819ab8afd2ff475ccf61",
+  "title": "Tocăniță de ciuperci cu mămăligă",
+  "icon": "🥗",
+  "img": "https://static.ah.nl/static/recepten/img_RAM_PRD197189_1920x1080_JPG.jpg",
+  "imgSource": "Albert Heijn",
+  "time": "20 minute",
+  "servings": 1,
+  "kind": "pachet sănătos pentru lucru",
+  "ingredients": [
+   "250 g ciuperci",
+   "1 ceapă mică",
+   "100 g roșii pasate",
+   "50 g mălai",
+   "usturoi",
+   "pătrunjel"
+  ],
+  "steps": [
+   "Sotează ciupercile și ceapa, adaugă roșiile și lasă să scadă. Fierbe mălaiul conform ambalajului. Opțional 100 g tofu."
+  ],
+  "ings": [
+   {
+    "raw": "250 g ciuperci",
+    "qty": 250.0,
+    "unit": "g",
+    "name": "ciuperci",
+    "canon": "ciuperci",
+    "aisle": "legume"
+   },
+   {
+    "raw": "1 ceapă mică",
+    "qty": 1.0,
+    "unit": "",
+    "name": "ceapă mică",
+    "canon": "ceapă",
+    "aisle": "legume"
+   },
+   {
+    "raw": "100 g roșii pasate",
+    "qty": 100.0,
+    "unit": "g",
+    "name": "roșii pasate",
+    "canon": "roșii pasate",
+    "aisle": "conserve"
+   },
+   {
+    "raw": "50 g mălai",
+    "qty": 50.0,
+    "unit": "g",
+    "name": "mălai",
+    "canon": "mălai",
+    "aisle": "cereale"
+   },
+   {
+    "raw": "usturoi",
+    "qty": null,
+    "unit": "",
+    "name": "usturoi",
+    "canon": "usturoi",
+    "aisle": "legume"
+   },
+   {
+    "raw": "pătrunjel",
+    "qty": null,
+    "unit": "",
+    "name": "pătrunjel",
+    "canon": "pătrunjel",
+    "aisle": "ierburi",
+    "optional": true
+   }
+  ],
+  "proteins": [],
+  "diet": "vegan",
+  "minutes": 20,
+  "nocook": false,
+  "meal": "prânz / cină",
+  "notion": "https://app.notion.com/p/3f8717110103819ab8afd2ff475ccf61",
+  "cooked": false,
+  "pack": null,
+  "benefit": null
+ },
+ {
+  "n": 45,
+  "id": "3f871711010381cc92e6eaa3d5048180",
+  "title": "Salată de vinete fără maioneză",
+  "icon": "🥗",
+  "img": "https://drivemagazine.ro/site/assets/files/109186/vinete_pe_paine.jpg",
+  "imgSource": "Drive Magazine",
+  "time": "10 minute",
+  "servings": 1,
+  "kind": "pachet sănătos pentru lucru",
+  "ingredients": [
+   "180 g vinete coapte",
+   "¼ ceapă",
+   "1 linguriță ulei de măsline",
+   "2 felii pâine integrală",
+   "1 roșie"
+  ],
+  "steps": [
+   "Toacă vinetele coapte și răcite, amestecă cu ceapa și uleiul. Servește cu pâine și roșii. Opțional, 100 g cottage."
+  ],
+  "ings": [
+   {
+    "raw": "180 g vinete coapte",
+    "qty": 180.0,
+    "unit": "g",
+    "name": "vinete coapte",
+    "canon": "vinete coapte",
+    "aisle": "legume"
+   },
+   {
+    "raw": "¼ ceapă",
+    "qty": 0.25,
+    "unit": "",
+    "name": "ceapă",
+    "canon": "ceapă",
+    "aisle": "legume"
+   },
+   {
+    "raw": "1 linguriță ulei de măsline",
+    "qty": 1.0,
+    "unit": "linguriță",
+    "name": "ulei de măsline",
+    "canon": "ulei de măsline",
+    "aisle": "uleiuri"
+   },
+   {
+    "raw": "2 felii pâine integrală",
+    "qty": 2.0,
+    "unit": "felie",
+    "name": "pâine integrală",
+    "canon": "pâine integrală",
+    "aisle": "panificatie"
+   },
+   {
+    "raw": "1 roșie",
+    "qty": 1.0,
+    "unit": "",
+    "name": "roșie",
+    "canon": "roșii",
+    "aisle": "legume"
+   }
+  ],
+  "proteins": [],
+  "diet": "vegan",
+  "minutes": 10,
+  "nocook": true,
+  "meal": "prânz / cină",
+  "notion": "https://app.notion.com/p/3f871711010381cc92e6eaa3d5048180",
+  "cooked": false,
+  "pack": null,
+  "benefit": null
+ },
+ {
+  "n": 46,
+  "id": "3f8717110103819289b0e8810e1b44a9",
+  "title": "Iaurt grecesc cu năut și castravete",
+  "icon": "🥗",
+  "img": "https://media.self.com/photos/6893993ecdcfeb472d42aacb/1%3A1/w_3648%2Ch_3648%2Cc_limit/_MG_5454.jpg",
+  "imgSource": "SELF",
+  "time": "5 minute",
+  "servings": 1,
+  "kind": "pachet sănătos pentru lucru",
+  "ingredients": [
+   "170 g iaurt grecesc 2%",
+   "120 g năut fiert",
+   "½ castravete",
+   "mărar",
+   "lămâie",
+   "piper"
+  ],
+  "steps": [
+   "Amestecă iaurtul cu mărar și lămâie. Adaugă deasupra năutul și castravetele cubulețe."
+  ],
+  "ings": [
+   {
+    "raw": "170 g iaurt grecesc 2%",
+    "qty": 170.0,
+    "unit": "g",
+    "name": "iaurt grecesc 2%",
+    "canon": "iaurt grecesc",
+    "aisle": "lactate"
+   },
+   {
+    "raw": "120 g năut fiert",
+    "qty": 120.0,
+    "unit": "g",
+    "name": "năut fiert",
+    "canon": "năut",
+    "aisle": "leguminoase"
+   },
+   {
+    "raw": "½ castravete",
+    "qty": 0.5,
+    "unit": "",
+    "name": "castravete",
+    "canon": "castraveți",
+    "aisle": "legume"
+   },
+   {
+    "raw": "mărar",
+    "qty": null,
+    "unit": "",
+    "name": "mărar",
+    "canon": "mărar",
+    "aisle": "ierburi",
+    "optional": true
+   },
+   {
+    "raw": "lămâie",
+    "qty": null,
+    "unit": "",
+    "name": "lămâie",
+    "canon": "lămâie",
+    "aisle": "legume"
+   },
+   {
+    "raw": "piper",
+    "qty": null,
+    "unit": "",
+    "name": "piper",
+    "canon": "piper",
+    "aisle": "condimente",
+    "optional": true
+   }
+  ],
+  "proteins": [
+   "leguminoase"
+  ],
+  "diet": "vegetarian",
+  "minutes": 5,
+  "nocook": true,
+  "meal": "prânz / cină",
+  "notion": "https://app.notion.com/p/3f8717110103819289b0e8810e1b44a9",
+  "cooked": false,
+  "pack": null,
+  "benefit": null
+ },
+ {
+  "n": 47,
+  "id": "3f871711010381fdb570e69fb4484619",
+  "title": "Lipie cu brânză cottage și spanac",
+  "icon": "🥗",
+  "img": "https://snapcalorie-webflow-website.s3.us-east-2.amazonaws.com/media/recipe_pics/cottage_cheese_veggie_wrap.jpg",
+  "imgSource": "SnapCalorie",
+  "time": "5 minute",
+  "servings": 1,
+  "kind": "pachet sănătos pentru lucru",
+  "ingredients": [
+   "1 lipie integrală",
+   "130 g cottage slabă",
+   "50 g spanac baby",
+   "1 roșie",
+   "oregano"
+  ],
+  "steps": [
+   "Întinde brânza pe lipie, adaugă spanacul și roșia, presară oregano și rulează."
+  ],
+  "ings": [
+   {
+    "raw": "1 lipie integrală",
+    "qty": 1.0,
+    "unit": "",
+    "name": "lipie integrală",
+    "canon": "lipie integrală",
+    "aisle": "panificatie"
+   },
+   {
+    "raw": "130 g cottage slabă",
+    "qty": 130.0,
+    "unit": "g",
+    "name": "cottage slabă",
+    "canon": "brânză cottage",
+    "aisle": "lactate"
+   },
+   {
+    "raw": "50 g spanac baby",
+    "qty": 50.0,
+    "unit": "g",
+    "name": "spanac baby",
+    "canon": "spanac",
+    "aisle": "legume"
+   },
+   {
+    "raw": "1 roșie",
+    "qty": 1.0,
+    "unit": "",
+    "name": "roșie",
+    "canon": "roșii",
+    "aisle": "legume"
+   },
+   {
+    "raw": "oregano",
+    "qty": null,
+    "unit": "",
+    "name": "oregano",
+    "canon": "oregano",
+    "aisle": "condimente",
+    "optional": true
+   }
+  ],
+  "proteins": [
+   "lactate"
+  ],
+  "diet": "vegetarian",
+  "minutes": 5,
+  "nocook": true,
+  "meal": "prânz / cină",
+  "notion": "https://app.notion.com/p/3f871711010381fdb570e69fb4484619",
+  "cooked": false,
+  "pack": null,
+  "benefit": null
+ },
+ {
+  "n": 48,
+  "id": "3f87171101038140a971d9c439b71d3a",
+  "title": "Skyr cu mere, ovăz și nuci",
+  "icon": "🥗",
+  "img": "https://nourishedby-caroline.com/images/recipes/apple-cinnamon-overnight-oats.jpg",
+  "imgSource": "Nourished by Caroline",
+  "time": "5 minute",
+  "servings": 1,
+  "kind": "pachet sănătos pentru lucru",
+  "ingredients": [
+   "170 g skyr simplu",
+   "1 măr mic",
+   "30 g ovăz",
+   "10 g nuci",
+   "scorțișoară"
+  ],
+  "steps": [
+   "Taie mărul cubulețe și amestecă-l cu skyrul, ovăzul, nucile și scorțișoara."
+  ],
+  "ings": [
+   {
+    "raw": "170 g skyr simplu",
+    "qty": 170.0,
+    "unit": "g",
+    "name": "skyr simplu",
+    "canon": "skyr",
+    "aisle": "lactate"
+   },
+   {
+    "raw": "1 măr mic",
+    "qty": 1.0,
+    "unit": "",
+    "name": "măr mic",
+    "canon": "mere",
+    "aisle": "legume"
+   },
+   {
+    "raw": "30 g ovăz",
+    "qty": 30.0,
+    "unit": "g",
+    "name": "ovăz",
+    "canon": "ovăz",
+    "aisle": "cereale"
+   },
+   {
+    "raw": "10 g nuci",
+    "qty": 10.0,
+    "unit": "g",
+    "name": "nuci",
+    "canon": "nuci",
+    "aisle": "cereale"
+   },
+   {
+    "raw": "scorțișoară",
+    "qty": null,
+    "unit": "",
+    "name": "scorțișoară",
+    "canon": "scorțișoară",
+    "aisle": "condimente",
+    "optional": true
+   }
+  ],
+  "proteins": [
+   "lactate"
+  ],
+  "diet": "vegetarian",
+  "minutes": 5,
+  "nocook": true,
+  "meal": "mic dejun",
+  "notion": "https://app.notion.com/p/3f87171101038140a971d9c439b71d3a",
+  "cooked": false,
+  "pack": null,
+  "benefit": null
+ },
+ {
+  "n": 49,
+  "id": "3f87171101038162b773d1403982019b",
+  "title": "Sandviș cu pastă de fasole albă",
+  "icon": "🥗",
+  "img": "https://assets.icanet.se/t_ICAseAbsoluteUrl/imagevaultfiles/id_88727/cf_259/lunchmacka_med_bonspread.jpg",
+  "imgSource": "ICA",
+  "time": "7 minute",
+  "servings": 1,
+  "kind": "pachet sănătos pentru lucru",
+  "ingredients": [
+   "150 g fasole albă fiartă",
+   "2 felii pâine integrală",
+   "½ ardei",
+   "usturoi",
+   "lămâie",
+   "rucola"
+  ],
+  "steps": [
+   "Pasează fasolea cu usturoi, lămâie și puțină apă. Întinde pe pâine, adaugă ardeiul și rucola."
+  ],
+  "ings": [
+   {
+    "raw": "150 g fasole albă fiartă",
+    "qty": 150.0,
+    "unit": "g",
+    "name": "fasole albă fiartă",
+    "canon": "fasole albă",
+    "aisle": "leguminoase"
+   },
+   {
+    "raw": "2 felii pâine integrală",
+    "qty": 2.0,
+    "unit": "felie",
+    "name": "pâine integrală",
+    "canon": "pâine integrală",
+    "aisle": "panificatie"
+   },
+   {
+    "raw": "½ ardei",
+    "qty": 0.5,
+    "unit": "",
+    "name": "ardei",
+    "canon": "ardei gras",
+    "aisle": "legume"
+   },
+   {
+    "raw": "usturoi",
+    "qty": null,
+    "unit": "",
+    "name": "usturoi",
+    "canon": "usturoi",
+    "aisle": "legume"
+   },
+   {
+    "raw": "lămâie",
+    "qty": null,
+    "unit": "",
+    "name": "lămâie",
+    "canon": "lămâie",
+    "aisle": "legume"
+   },
+   {
+    "raw": "rucola",
+    "qty": null,
+    "unit": "",
+    "name": "rucola",
+    "canon": "rucola",
+    "aisle": "legume"
+   }
+  ],
+  "proteins": [
+   "leguminoase"
+  ],
+  "diet": "vegan",
+  "minutes": 7,
+  "nocook": true,
+  "meal": "prânz / cină",
+  "notion": "https://app.notion.com/p/3f87171101038162b773d1403982019b",
+  "cooked": false,
+  "pack": null,
+  "benefit": null
+ },
+ {
+  "n": 50,
+  "id": "3f871711010381d5a377ea4994f87695",
+  "title": "Salată de orez integral cu linte",
+  "icon": "🥗",
+  "img": "https://images.mrcook.app/recipe-image/0193d284-ac90-7f52-8c40-10f230b5394a?cacheKey=VHVlLCAxNyBEZWMgMjAyNCAwMjo0ODo1MyBHTVQ%3D",
+  "imgSource": "Mr. Cook",
+  "time": "7 minute",
+  "servings": 1,
+  "kind": "pachet sănătos pentru lucru",
+  "ingredients": [
+   "100 g orez integral fiert",
+   "150 g linte fiartă",
+   "1 roșie",
+   "½ castravete",
+   "pătrunjel",
+   "lămâie"
+  ],
+  "steps": [
+   "Amestecă orezul și lintea răcite cu legumele tăiate. Condimentează cu pătrunjel și lămâie."
+  ],
+  "ings": [
+   {
+    "raw": "100 g orez integral fiert",
+    "qty": 100.0,
+    "unit": "g",
+    "name": "orez integral fiert",
+    "canon": "orez",
+    "aisle": "cereale"
+   },
+   {
+    "raw": "150 g linte fiartă",
+    "qty": 150.0,
+    "unit": "g",
+    "name": "linte fiartă",
+    "canon": "linte",
+    "aisle": "leguminoase"
+   },
+   {
+    "raw": "1 roșie",
+    "qty": 1.0,
+    "unit": "",
+    "name": "roșie",
+    "canon": "roșii",
+    "aisle": "legume"
+   },
+   {
+    "raw": "½ castravete",
+    "qty": 0.5,
+    "unit": "",
+    "name": "castravete",
+    "canon": "castraveți",
+    "aisle": "legume"
+   },
+   {
+    "raw": "pătrunjel",
+    "qty": null,
+    "unit": "",
+    "name": "pătrunjel",
+    "canon": "pătrunjel",
+    "aisle": "ierburi",
+    "optional": true
+   },
+   {
+    "raw": "lămâie",
+    "qty": null,
+    "unit": "",
+    "name": "lămâie",
+    "canon": "lămâie",
+    "aisle": "legume"
+   }
+  ],
+  "proteins": [
+   "leguminoase"
+  ],
+  "diet": "vegan",
+  "minutes": 7,
+  "nocook": true,
+  "meal": "prânz / cină",
+  "notion": "https://app.notion.com/p/3f871711010381d5a377ea4994f87695",
+  "cooked": false,
+  "pack": null,
+  "benefit": null
+ },
+ {
+  "n": 51,
+  "id": "40771711010381078017fd136765402a",
+  "title": "Tocană de cartofi cu afumătură by Cătălin Hădean",
+  "icon": "🍲",
+  "img": null,
+  "imgSource": null,
+  "time": null,
+  "servings": 5,
+  "kind": "preparată de mine (deja gătită)",
+  "cooked": true,
+  "ingredients": [
+   "cartofi",
+   "costiță afumată",
+   "morcovi",
+   "ardei",
+   "ceapă albă și verde",
+   "usturoi",
+   "untură",
+   "pastă de roșii",
+   "boia",
+   "sare",
+   "piper",
+   "pătrunjel",
+   "puțină apă"
+  ],
+  "steps": [
+   "Taie legumele și cartofii. Călește-le câteva minute în untură, sub capac.",
+   "Adaugă costița și puțină apă. Fierbe la foc mic aproximativ 45 de minute.",
+   "Adaugă pasta de roșii, boiaua, sarea și piperul. La final, presară pătrunjel."
+  ],
+  "source": {
+   "title": "Adi Hădean",
+   "url": "https://adihadean.ro/06/16/tocana-de-cartofi-cu-afumatura-o-mancare-simpla/"
+  },
+  "costs": {
+   "portions": 5,
+   "rows": [
+    [
+     "Coaste de porc, 300 g",
+     16,
+     16
+    ],
+    [
+     "Cartofi, 600 g",
+     7,
+     0
+    ],
+    [
+     "Bulion, 1 borcan",
+     12,
+     0
+    ],
+    [
+     "Ceapă, 1 bucată",
+     1.5,
+     0
+    ],
+    [
+     "Morcovi, 6 bucăți",
+     4,
+     4
+    ],
+    [
+     "Ardei, 2 bucăți",
+     6,
+     6
+    ],
+    [
+     "Untură, 4 linguri",
+     2,
+     0
+    ]
+   ],
+   "totalGross": 48.5,
+   "totalPersonal": 26,
+   "perPortionGross": 9.7,
+   "perPortionPersonal": 5.2
+  },
+  "ings": [
+   {
+    "raw": "cartofi",
+    "qty": null,
+    "unit": "",
+    "name": "cartofi",
+    "canon": "cartofi",
+    "aisle": "legume"
+   },
+   {
+    "raw": "costiță afumată",
+    "qty": null,
+    "unit": "",
+    "name": "costiță afumată",
+    "canon": "costiță afumată",
+    "aisle": "carne"
+   },
+   {
+    "raw": "morcovi",
+    "qty": null,
+    "unit": "",
+    "name": "morcovi",
+    "canon": "morcovi",
+    "aisle": "legume"
+   },
+   {
+    "raw": "ardei",
+    "qty": null,
+    "unit": "",
+    "name": "ardei",
+    "canon": "ardei gras",
+    "aisle": "legume"
+   },
+   {
+    "raw": "ceapă albă și verde",
+    "qty": null,
+    "unit": "",
+    "name": "ceapă albă și verde",
+    "canon": "ceapă",
+    "aisle": "legume"
+   },
+   {
+    "raw": "usturoi",
+    "qty": null,
+    "unit": "",
+    "name": "usturoi",
+    "canon": "usturoi",
+    "aisle": "legume"
+   },
+   {
+    "raw": "untură",
+    "qty": null,
+    "unit": "",
+    "name": "untură",
+    "canon": "untură",
+    "aisle": "uleiuri"
+   },
+   {
+    "raw": "pastă de roșii",
+    "qty": null,
+    "unit": "",
+    "name": "pastă de roșii",
+    "canon": "pastă de roșii",
+    "aisle": "conserve"
+   },
+   {
+    "raw": "boia",
+    "qty": null,
+    "unit": "",
+    "name": "boia",
+    "canon": "boia",
+    "aisle": "condimente",
+    "optional": true
+   },
+   {
+    "raw": "sare",
+    "qty": null,
+    "unit": "",
+    "name": "sare",
+    "canon": "sare",
+    "aisle": "condimente",
+    "optional": true
+   },
+   {
+    "raw": "piper",
+    "qty": null,
+    "unit": "",
+    "name": "piper",
+    "canon": "piper",
+    "aisle": "condimente",
+    "optional": true
+   },
+   {
+    "raw": "pătrunjel",
+    "qty": null,
+    "unit": "",
+    "name": "pătrunjel",
+    "canon": "pătrunjel",
+    "aisle": "ierburi",
+    "optional": true
+   },
+   {
+    "raw": "puțină apă",
+    "qty": null,
+    "unit": "",
+    "name": "puțină apă",
+    "canon": "apă",
+    "aisle": "apa"
+   }
+  ],
+  "proteins": [
+   "porc"
+  ],
+  "diet": "carne",
+  "minutes": null,
+  "nocook": false,
+  "meal": "prânz / cină",
+  "notion": "https://app.notion.com/p/40771711010381078017fd136765402a",
+  "pack": null,
+  "benefit": null
+ }
+]

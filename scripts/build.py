@@ -1,0 +1,35 @@
+#!/usr/bin/env python3
+"""Construiește index.html (self-contained) din src/ + data/. Rulează: python3 scripts/build.py"""
+import json, base64, pathlib, datetime
+R = pathlib.Path(__file__).resolve().parent.parent
+rd = lambda p: (R / p).read_text(encoding='utf-8')
+recipes = json.load(open(R/'data/recipes.json', encoding='utf-8'))
+aisles = json.load(open(R/'data/aisles.json', encoding='utf-8'))
+meta = {'count': len(recipes), 'synced': '07.12.2026', 'notion': 'https://app.notion.com/p/3f871711010381689698e2b4519869c0'}
+css = '\n'.join(rd(f'src/{f}') for f in ['fonts.css', 'dashivo/styles.css', 'dashivo/themes.css', 'dashivo/shell.css', 'app.css'])
+js = '\n'.join(rd(f'src/js/{f}') for f in sorted(p.name for p in (R/'src/js').glob('*.js')))
+logo = 'data:image/png;base64,' + base64.b64encode((R/'src/dashivo/assets/logo.png').read_bytes()).decode()
+dj = lambda o: json.dumps(o, ensure_ascii=False).replace('</', '<\\/')
+html = f'''<!DOCTYPE html>
+<html lang="ro" data-theme="dashivo"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Dashivo Rețete</title><meta name="theme-color" content="#c8000a">
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icons/icon-192.png"><link rel="apple-touch-icon" href="icons/icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes">
+<style>{css}</style></head><body>
+<div class="app"><div class="back" id="back" onclick="closeSide()"></div><aside class="side" id="side" aria-label="Navigare principală"></aside>
+<div class="main"><header class="top" id="top"></header><main id="view" tabindex="-1"></main></div></div>
+<script>window.__RECIPES__={dj(recipes)};window.__AISLES__={dj(aisles)};window.__META__={dj(meta)};window.__LOGO__={dj(logo)};</script>
+<script>{js}</script></body></html>'''
+(R/'index.html').write_text(html, encoding='utf-8')
+(R/'.nojekyll').write_text('')
+(R/'manifest.webmanifest').write_text(json.dumps({'name': 'Dashivo Rețete', 'short_name': 'Rețete', 'start_url': './', 'display': 'standalone', 'background_color': '#f6f4f2', 'theme_color': '#c8000a', 'lang': 'ro',
+  'icons': [{'src': 'icons/icon-192.png', 'sizes': '192x192', 'type': 'image/png'}, {'src': 'icons/icon-512.png', 'sizes': '512x512', 'type': 'image/png', 'purpose': 'any maskable'}]}, ensure_ascii=False, indent=1))
+ver = datetime.datetime.utcnow().strftime('%Y%m%d%H%M')
+(R/'sw.js').write_text(f"""const C='dashivo-retete-{ver}';
+self.addEventListener('install',e=>{{e.waitUntil(caches.open(C).then(c=>c.addAll(['./','index.html','manifest.webmanifest','icons/icon-192.png','icons/icon-512.png'])));self.skipWaiting()}});
+self.addEventListener('activate',e=>{{e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x!==C).map(x=>caches.delete(x)))));self.clients.claim()}});
+self.addEventListener('fetch',e=>{{if(e.request.method!=='GET'||new URL(e.request.url).origin!==location.origin)return;
+e.respondWith(fetch(e.request).then(r=>{{const c=r.clone();caches.open(C).then(x=>x.put(e.request,c));return r}}).catch(()=>caches.match(e.request).then(m=>m||caches.match('index.html'))))}});
+""")
+print('index.html', round(len(html)/1024), 'KB')
