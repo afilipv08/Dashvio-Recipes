@@ -16,6 +16,18 @@ const cap = s => s.charAt(0).toUpperCase() + s.slice(1);
 /* ---- DOM helper ---- */
 
 ['append','replaceChildren','prepend'].forEach(m => { const o = Element.prototype[m]; Element.prototype[m] = function (...a) { return o.apply(this, a.flat(Infinity).filter(x => x != null && x !== false)); }; });
+
+const CATS = [
+  { id: 'mic-dejun', em: '🍳', l: 'Mic dejun', d: 'Ovăz, iaurt, ouă: începutul zilei' },
+  { id: 'supe', em: '🍲', l: 'Supe & ciorbe', d: 'Ciorbe, supe și creme' },
+  { id: 'mancare-gatita', em: '🥘', l: 'Mâncare gătită', d: 'Tocănițe, chili, curry, mâncăruri cu sos' },
+  { id: 'carne-peste', em: '🍗', l: 'Carne, pește & paste', d: 'Pui, curcan, pește la tigaie sau cuptor, paste cu proteine' },
+  { id: 'cereale-vegetal', em: '🥦', l: 'Cereale & vegetal', d: 'Quinoa, bulgur, tofu, falafel, legume umplute' },
+  { id: 'salate', em: '🥗', l: 'Salate & bowl-uri', d: 'Preparate reci, gata în câteva minute' },
+  { id: 'sandvisuri', em: '🥪', l: 'Sandvișuri & wrap-uri', d: 'Rapide, fără foc, ușor de luat la serviciu' },
+  { id: 'gustari', em: '🧀', l: 'Gustări reci', d: 'Iaurt, brânză, lipii: fără gătit' }
+];
+const CAT_BY = Object.fromEntries(CATS.map(c => [c.id, c]));
 function h(tag, attrs, ...kids) {
   const e = document.createElement(tag);
   if (attrs) for (const k in attrs) {

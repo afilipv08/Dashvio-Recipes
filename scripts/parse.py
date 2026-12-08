@@ -2,6 +2,7 @@
 """Merge data/raw_*.json (exported from Notion) into data/recipes.json:
 parse ingredient quantities, derive tags (protein, diet, speed, meal) and shopping aisles.
 Everything derived is computed from the recipe text; nothing is invented."""
+import re
 import json, glob, re, unicodedata, sys, os
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
@@ -115,6 +116,18 @@ def derive(r):
     return dict(proteins=prot, diet=diet, minutes=mins, nocook=not re.search(COOK, steps))
 
 BREAKFAST = {16, 22, 48}
+
+def categorize(r):
+    t = r['title'].lower()
+    if r['meal'] == 'mic dejun': return 'mic-dejun'
+    if re.search(r'\b(supă|supa|ciorbă|ciorba|borș|bors|cremă de)\b', t): return 'supe'
+    if re.match(r'(sandviș|sandvis|wrap|pita|lipie)', t): return 'sandvisuri'
+    if re.match(r'(salată|salata|bowl)', t) or ' bowl ' in t or t.startswith('bowl'): return 'salate'
+    if re.search(r'(tocăniț|tocană|tocan|curry|chili|mâncare de|varză|fasole albă cu)', t): return 'mancare-gatita'
+    if r.get('nocook'): return 'gustari'
+    if r['diet'] in ('carne', 'pește'): return 'carne-peste'
+    return 'cereale-vegetal'
+
 def main():
     recs = []
     for f in sorted(glob.glob(os.path.join(ROOT, 'data', 'raw_*.json'))):
@@ -127,6 +140,7 @@ def main():
         r['ings'] = ings
         r.update(derive(r))
         r['meal'] = 'mic dejun' if r['n'] in BREAKFAST else ('desert/gustare' if False else 'prânz / cină')
+        r['cat'] = categorize(r)
         r['notion'] = 'https://app.notion.com/p/' + r['id']
         r.setdefault('cooked', False)
         r.setdefault('pack', None); r.setdefault('benefit', None)
