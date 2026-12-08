@@ -62,7 +62,7 @@ function pageHome() {
 const F = { cat: '', q: '', diet: '', prot: new Set(), time: 0, meal: '', nocook: false, fav: false, cooked: '', };
 function applyHashFilters() {
   const q = location.hash.split('?')[1]; if (!q) return;
-  const p = new URLSearchParams(q); if (p.get('t')) F.time = +p.get('t'); if (p.get('f')) F.fav = true; if (p.get('q')) F.q = p.get('q'); if (p.get('s')) F.cat = p.get('s');
+  const p = new URLSearchParams(q); if (p.get('t')) F.time = +p.get('t'); if (p.get('f')) F.fav = true; if (p.get('q')) F.q = p.get('q'); if (p.has('s')) F.cat = p.get('s');
   history.replaceState(null, '', '#/retete');
 }
 function filtered() {

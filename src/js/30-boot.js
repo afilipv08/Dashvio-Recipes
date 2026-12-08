@@ -19,6 +19,8 @@ function buildShell() {
   ROUTES.forEach(([k, icn, lab]) => {
     if (k in NAV_GROUPS) nav.append(h('div', { class: 'nav-g' }, NAV_GROUPS[k]));
     nav.append(h('a', { href: '#/' + k, 'data-r': k, onclick: () => closeSide() }, ic(icn), h('span', {}, lab), h('span', { class: 'cnt', 'data-badge': k, style: { display: 'none' } })));
+    if (k === 'retete') nav.append(h('div', { class: 'subnav', id: 'subnav' }, h('a', { href: '#/retete?s=', 'data-s': '', onclick: () => closeSide() }, h('span', {}, 'Toate')),
+      CATS.map(c => h('a', { href: '#/retete?s=' + c.id, 'data-s': c.id, onclick: () => closeSide() }, h('span', { class: 'sn-em' }, c.em), h('span', {}, c.l), h('span', { class: 'cnt' }, DATA.filter(r => r.cat === c.id).length || '')))));
   });
   side.replaceChildren(h('button', { class: 'ico-btn side-close', 'aria-label': 'Închide meniul', onclick: closeSide }, ic('x')),
     h('div', { class: 'brand' }, h('div', { class: 'brand-logo' }, h('img', { src: window.__LOGO__, alt: 'Dashivo' })), h('div', { class: 'brand-app' }, 'REȚETE')), nav,
@@ -50,6 +52,7 @@ function render() {
   $$('.nav a').forEach(a => { const on = a.dataset.r === k; a.classList.toggle('on', on); if (on) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
   let res; try { res = route[3](arg); } catch (e) { console.error(e); res = { title: 'Eroare', sub: '', el: h('div', { class: 'page' }, h('div', { class: 'card empty' }, 'A apărut o eroare: ' + e.message)) }; }
   mount(res); closeSide();
+  const sub = $('#subnav'); if (sub) { sub.classList.toggle('open', k === 'retete'); $$('a', sub).forEach(a => a.classList.toggle('on', name === 'retete' && a.dataset.s === F.cat)); }
 }
 let lastHash = null;
 addEventListener('hashchange', () => { const n = location.hash.split('?')[0] !== lastHash; lastHash = location.hash.split('?')[0]; render(); if (n) scrollTo(0, 0); });
