@@ -36,6 +36,10 @@ CANON = [
  (r'porumb', 'porumb fără zahăr', 'conserve'), (r'^apa$|puțină apă|putina apa|^apa', 'apă', 'apa'), (r'susan', 'susan', 'condimente'), (r'ulei', 'ulei de măsline', 'uleiuri'), (r'sos de soia', 'sos de soia redus în sare', 'uleiuri'), (r'mustar', 'muștar', 'uleiuri'),
  (r'untura', 'untură', 'uleiuri'), (r'pasta de rosii', 'pastă de roșii', 'conserve'), (r'ghimbir', 'ghimbir', 'condimente'),
  (r'patrunjel', 'pătrunjel', 'ierburi'), (r'marar', 'mărar', 'ierburi'), (r'menta', 'mentă', 'ierburi'), (r'busuioc', 'busuioc', 'ierburi'),
+ (r'feta|telemea|branza', 'brânză', 'lactate'), (r'mozzarella|ricotta|parmezan', 'brânză', 'lactate'), (r'smantana', 'smântână', 'lactate'),
+ (r'creveti', 'creveți', 'peste'), (r'file de ton|^ton proaspat', 'ton proaspăt', 'peste'), (r'somon afumat', 'somon afumat', 'peste'),
+ (r'sfecla', 'sfeclă roșie fiartă', 'legume'), (r'banan', 'banane', 'legume'), (r'^para|para mica', 'pere', 'legume'), (r'pepene', 'pepene verde', 'legume'),
+ (r'seminte de dovleac', 'semințe de dovleac', 'cereale'), (r'^ghimbir', 'ghimbir', 'condimente'), (r'sos de soia', 'sos de soia', 'uleiuri'),
  (r'oregano|cimbru|curry|turmeric|boia|chimen|chili|piper|sare|scortisoara|usturoi', None, 'condimente'),
 ]
 AISLES = {'legume': 'Legume și fructe', 'ierburi': 'Ierburi proaspete', 'carne': 'Carne', 'peste': 'Pește', 'lactate': 'Lactate, ouă, tofu', 'cereale': 'Cereale, paste, semințe',
@@ -95,12 +99,12 @@ def one(raw, optional=False):
     return d
 
 PROT = [('pui', r'\bpui\b|piept de pui'), ('curcan', r'curcan'), ('somon', r'somon'), ('păstrăv', r'pastrav'), ('cod', r'\bcod\b'), ('ton', r'\bton\b'),
-        ('sardine', r'sardine'), ('ou', r'\bou\b|\balbus'), ('tofu', r'tofu'), ('porc', r'costita|coaste|untura')]
+        ('sardine', r'sardine'), ('ou', r'\bou\b|\boua\b|\balbus'), ('tofu', r'tofu'), ('porc', r'costita|coaste|untura')]
 LEG = r'naut|linte|fasole|edamame|mazare'
 MEAT = r'pui|curcan|costita|coaste|untura|porc'
-FISH = r'somon|pastrav|\bcod\b|\bton\b|sardine'
-DAIRY = r'iaurt|skyr|cottage|lapte|\bou\b|albus'
-COOK = r'fierbe|coace|gateste|soteaz|rumene|calest|incalzeste|microunde|rumenest|conform ambalajului|hidrateaz|prepara bulgur|prepara orez'
+FISH = r'somon|pastrav|\bcod\b|\bton\b|sardine|creveti'
+DAIRY = r'iaurt|skyr|cottage|lapte|\bou\b|\boua\b|albus|branza|feta|smantana|mozzarella'
+COOK = r'fierb|cuptor|tigaie|prajest|incing|sotez|toast|coace|gateste|soteaz|rumene|calest|incalzeste|microunde|rumenest|conform ambalajului|hidrateaz|prepara bulgur|prepara orez'
 
 def derive(r):
     text = fold(' '.join(r['ingredients']))
@@ -132,6 +136,8 @@ def main():
     recs = []
     for f in sorted(glob.glob(os.path.join(ROOT, 'data', 'raw_*.json'))):
         recs += json.load(open(f))
+    ex = os.path.join(ROOT, 'data', 'extra.json')
+    if os.path.exists(ex): recs += json.load(open(ex))
     recs.sort(key=lambda r: r['n'])
     for r in recs:
         ings = []
@@ -139,9 +145,9 @@ def main():
             ings += parse_ing(line)
         r['ings'] = ings
         r.update(derive(r))
-        r['meal'] = 'mic dejun' if r['n'] in BREAKFAST else ('desert/gustare' if False else 'prânz / cină')
-        r['cat'] = categorize(r)
-        r['notion'] = 'https://app.notion.com/p/' + r['id']
+        r['meal'] = 'mic dejun' if (r['n'] in BREAKFAST or r.get('cat') == 'mic-dejun') else ('desert/gustare' if False else 'prânz / cină')
+        r['cat'] = r.get('cat') or categorize(r)
+        r['notion'] = ('https://app.notion.com/p/' + r['id']) if r.get('id') else None
         r.setdefault('cooked', False)
         r.setdefault('pack', None); r.setdefault('benefit', None)
     json.dump(recs, open(os.path.join(ROOT, 'data', 'recipes.json'), 'w'), ensure_ascii=False, indent=1)

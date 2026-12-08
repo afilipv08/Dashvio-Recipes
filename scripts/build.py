@@ -5,7 +5,7 @@ R = pathlib.Path(__file__).resolve().parent.parent
 rd = lambda p: (R / p).read_text(encoding='utf-8')
 recipes = json.load(open(R/'data/recipes.json', encoding='utf-8'))
 aisles = json.load(open(R/'data/aisles.json', encoding='utf-8'))
-meta = {'count': len(recipes), 'synced': '07.12.2026', 'notion': 'https://app.notion.com/p/3f871711010381689698e2b4519869c0'}
+meta = {'count': len(recipes), 'notion_count': sum(1 for r in recipes if not r.get('suggested')), 'sug_count': sum(1 for r in recipes if r.get('suggested')), 'synced': '07.12.2026', 'notion': 'https://app.notion.com/p/3f871711010381689698e2b4519869c0'}
 css = '\n'.join(rd(f'src/{f}') for f in ['fonts.css', 'dashivo/styles.css', 'dashivo/themes.css', 'dashivo/shell.css', 'app.css'])
 js = '\n'.join(rd(f'src/js/{f}') for f in sorted(p.name for p in (R/'src/js').glob('*.js')))
 logo = 'data:image/png;base64,' + base64.b64encode((R/'src/dashivo/assets/logo.png').read_bytes()).decode()
