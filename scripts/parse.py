@@ -11,9 +11,50 @@ def fold(s):
 
 FR = {'½': .5, '¼': .25, '¾': .75}
 UNITS = {'g': 'g', 'kg': 'kg', 'ml': 'ml', 'l': 'l', 'linguriță': 'linguriță', 'lingurițe': 'linguriță', 'lingură': 'lingură', 'linguri': 'lingură',
-         'felii': 'felie', 'felie': 'felie', 'cățel': 'cățel', 'căței': 'cățel', 'mână': 'mână'}
+         'felii': 'felie', 'felie': 'felie', 'litru': 'l', 'litri': 'l', 'cățel': 'cățel', 'căței': 'cățel', 'mână': 'mână'}
 
 # canonical shopping names: (regex on folded text) -> (canonical name, aisle)
+NEW_CANON = [
+ (r'ardei iute|chili proaspat|jalapeno', 'ardei iute', 'legume'),
+ (r'muschi de vita', 'mușchi de vită', 'carne'), (r'vita|rasol|antricot', 'carne de vită', 'carne'), (r'miel', 'carne de miel', 'carne'),
+ (r'cotlet de pui|pulpe|pulpa|bucati de pui', 'pulpe de pui', 'carne'), (r'aripioare', 'aripioare de pui', 'carne'),
+ (r'porc|ceafa', 'carne de porc', 'carne'), (r'bacon|slanina', 'bacon', 'carne'), (r'pancetta|guanciale', 'pancetta', 'carne'), (r'sunca|prosciutto', 'șuncă', 'carne'),
+ (r'carnati|chorizo|pepperoni', 'cârnați', 'carne'), (r'carne tocata', 'carne tocată', 'carne'), (r'rata\b', 'rață', 'carne'),
+ (r'calamar|sepie', 'calmar', 'peste'), (r'midii|scoici', 'midii', 'peste'), (r'anchois|ansoa', 'anșoa', 'conserve'), (r'file de peste|merluciu|dorada|biban|bacalau', 'file de pește alb', 'peste'),
+ (r'somon pentru sushi|somon proaspat', 'somon', 'peste'), (r'nori|alge', 'alge nori', 'conserve'),
+ (r'lapte de cocos', 'lapte de cocos', 'conserve'), (r'^unt\b|^unt de vaci', 'unt', 'lactate'), (r'unt de arahide', 'unt de arahide', 'bacanie'), (r'mascarpone', 'mascarpone', 'lactate'),
+ (r'frisca|smantana pentru frisca', 'frișcă', 'lactate'), (r'parmezan|pecorino|grana', 'parmezan / pecorino', 'lactate'), (r'mozzarella', 'mozzarella', 'lactate'), (r'ricotta', 'ricotta', 'lactate'),
+ (r'gorgonzola|branza albastra', 'gorgonzola', 'lactate'), (r'cheddar|gouda|emmental|gruyere|cascaval', 'cașcaval', 'lactate'), (r'halloumi', 'halloumi', 'lactate'), (r'paneer', 'paneer', 'lactate'),
+ (r'cream cheese|branza crema|philadelphia', 'cremă de brânză', 'lactate'), (r'^feta', 'feta', 'lactate'), (r'^ghee', 'ghee', 'lactate'), (r'galbenus', 'ou (gălbenușuri)', 'lactate'),
+ (r'ceapa verde|ceapa de apa|ceapa primavara', 'ceapă verde', 'legume'), (r'praz', 'praz', 'legume'), (r'telina', 'țelină', 'legume'), (r'shiitake', 'ciuperci shiitake', 'legume'),
+ (r'hribi', 'hribi uscați', 'conserve'), (r'conopida', 'conopidă', 'legume'), (r'sparanghel', 'sparanghel', 'legume'), (r'pastarnac', 'păstârnac', 'legume'), (r'dovleac', 'dovleac', 'legume'),
+ (r'pak choi|varza chinezeasca', 'pak choi', 'legume'), (r'germeni', 'germeni de fasole', 'legume'), (r'mango|ananas|capsuni|zmeura|afine|visine|piersic|struguri|portocal|rodie|para\b|mere\b|mar\b|pere\b|banane?\b', None, 'legume'),
+ (r'coriandru proaspat|^coriandru$|frunze de coriandru', 'coriandru proaspăt', 'ierburi'), (r'rozmarin proaspat|salvie proaspata|cimbru proaspat|tarhon', None, 'ierburi'), (r'rozmarin|salvie', None, 'ierburi'),
+ (r'faina', 'făină', 'bacanie'), (r'zahar pudra', 'zahăr pudră', 'bacanie'), (r'zahar brun', 'zahăr brun', 'bacanie'), (r'zahar', 'zahăr', 'bacanie'), (r'drojdie', 'drojdie', 'bacanie'),
+ (r'praf de copt', 'praf de copt', 'bacanie'), (r'bicarbonat', 'bicarbonat', 'bacanie'), (r'ciocolata', 'ciocolată neagră', 'bacanie'), (r'cacao', 'cacao', 'bacanie'),
+ (r'vanilie', 'extract de vanilie', 'bacanie'), (r'amidon', 'amidon de porumb', 'bacanie'), (r'pesmet', 'pesmet', 'bacanie'), (r'miere', 'miere', 'bacanie'), (r'sirop', 'sirop de arțar', 'bacanie'),
+ (r'gelatina', 'gelatină', 'bacanie'), (r'piscoturi|savoiardi|biscuiti', 'piscoturi / biscuiți', 'bacanie'), (r'migdale', 'migdale', 'cereale'), (r'fistic', 'fistic', 'cereale'),
+ (r'stafide', 'stafide', 'bacanie'), (r'nuca de cocos|cocos ras', 'cocos ras', 'bacanie'), (r'cafea|espresso', 'cafea', 'bacanie'), (r'tahini', 'tahini', 'conserve'),
+ (r'masline', 'măsline', 'conserve'), (r'capere', 'capere', 'conserve'), (r'rosii in conserva|rosii cubulete|rosii decojite|rosii la conserva', 'roșii la conservă', 'conserve'), (r'bulion|passata|sos de rosii', 'roșii pasate', 'conserve'),
+ (r'otet', 'oțet', 'uleiuri'), (r'worcestershire', 'sos Worcestershire', 'uleiuri'), (r'sos de peste', 'sos de pește', 'uleiuri'), (r'sos de stridii', 'sos de stridii', 'uleiuri'), (r'teriyaki', 'sos teriyaki', 'uleiuri'),
+ (r'gochujang', 'gochujang', 'uleiuri'), (r'pasta de curry|pasta de ardei|harissa', None, 'conserve'), (r'ketchup|maioneza|sriracha|tabasco|sos picant|sos bbq|sos barbecue|sos de soia', None, 'uleiuri'),
+ (r'mustar', 'muștar', 'uleiuri'), (r'ulei de susan', 'ulei de susan', 'uleiuri'), (r'ulei de floarea|ulei vegetal|ulei de rapita|ulei de arahide|ulei pentru prajit', 'ulei vegetal', 'uleiuri'),
+ (r'foi de lasagna|foi de lasagne', 'foi de lasagna', 'cereale'), (r'spaghete|penne|rigatoni|fusilli|tagliatelle|fettuccine|farfalle|linguine|macaroane|gnocchi', 'paste făinoase', 'cereale'),
+ (r'orez arborio|orez pentru risotto', 'orez arborio', 'cereale'), (r'orez basmati', 'orez basmati', 'cereale'), (r'orez pentru sushi|orez sushi', 'orez pentru sushi', 'cereale'), (r'orez jasmine', 'orez jasmine', 'cereale'),
+ (r'orez pentru paella|orez bomba|orez cu bob rotund', 'orez pentru paella', 'cereale'), (r'taitei de orez|taitei soba|taitei ramen|taitei udon|taitei chinezesti|taitei de ou|vermicelli', 'tăiței asiatici', 'cereale'),
+ (r'foi de orez', 'foi de orez', 'cereale'), (r'tortilla', 'tortilla', 'panificatie'), (r'naan', 'pâine naan', 'panificatie'), (r'chifle|chifla|bun pentru', 'chifle pentru burger', 'panificatie'),
+ (r'paine alba|paine de tip toast|paine toast|baghet|ciabatta', 'pâine albă', 'panificatie'), (r'foietaj', 'aluat foietaj', 'congelate'), (r'aluat de tarta|aluat pentru tarta', 'aluat pentru tartă', 'congelate'),
+ (r'vin rosu|vin alb|^vin\b|vin sec', 'vin', 'bauturi'), (r'bere', 'bere', 'bauturi'), (r'vodca|rom\b|amaretto|lichior|coniac|brandy', None, 'bauturi'),
+ (r'chimion|cimbru uscat', None, 'condimente'),
+ (r'nucsoara|garam masala|dafin|paprika|sofran|cuisoare|sumac|cayenne|ras el hanout|anason|wasabi|cardamom|scortisoara', None, 'condimente'),
+ (r'^supa|supa de|bulion', 'supă / bulion', 'conserve'), (r'\bcepe\b|cepe mari|cepe mici', 'ceapă', 'legume'), (r'vanata|vinete|vanete', 'vinete', 'legume'),
+ (r'^alune|arahide', 'alune / arahide', 'cereale'), (r'^pin\b|pini\b', 'semințe de pin', 'cereale'), (r'muraturi|castraveti murati', 'murături', 'conserve'),
+ (r'salsa|vinaigreta|sos dulce|dulceata|nutella|^gem\b|sos bbq', None, 'conserve'), (r'miso', 'pastă miso', 'conserve'), (r'^fructe', 'fructe de sezon', 'legume'),
+ (r'foi de aluat|foi de filo|aluaturi pentru tarta', 'foi de aluat / filo', 'congelate'), (r'legume mixte', 'legume mixte', 'legume'), (r'lipii|lipie|\bpita\b', 'lipii / pita', 'panificatie'),
+ (r'ridich', 'ridichi', 'legume'), (r'piepti de pui', 'piept de pui', 'carne'), (r'salata romana', 'salată verde', 'legume'), (r'orzo', 'orzo', 'cereale'),
+ (r'tandoori|coriandru macinat', None, 'condimente'),
+ (r'vitel|snitel', 'carne de vițel', 'carne'), (r'fasole la cuptor', 'fasole la cuptor (conservă)', 'conserve'), (r'arpagic', 'arpagic', 'ierburi'), (r'mirin', 'mirin', 'uleiuri'),
+]
 CANON = [
  (r'ton in apa', 'ton în apă', 'conserve'), (r'^ton', 'ton în apă', 'conserve'), (r'sardine', 'sardine conservate', 'conserve'),
  (r'fasole alba', 'fasole albă', 'leguminoase'), (r'fasole neagra', 'fasole neagră', 'leguminoase'), (r'fasole rosie', 'fasole roșie', 'leguminoase'),
@@ -42,18 +83,18 @@ CANON = [
  (r'seminte de dovleac', 'semințe de dovleac', 'cereale'), (r'^ghimbir', 'ghimbir', 'condimente'), (r'sos de soia', 'sos de soia', 'uleiuri'),
  (r'oregano|cimbru|curry|turmeric|boia|chimen|chili|piper|sare|scortisoara|usturoi', None, 'condimente'),
 ]
-AISLES = {'legume': 'Legume și fructe', 'ierburi': 'Ierburi proaspete', 'carne': 'Carne', 'peste': 'Pește', 'lactate': 'Lactate, ouă, tofu', 'cereale': 'Cereale, paste, semințe',
-          'panificatie': 'Panificație', 'leguminoase': 'Leguminoase (fierte / conserve)', 'conserve': 'Conserve și sosuri', 'congelate': 'Congelate', 'uleiuri': 'Uleiuri și sosuri',
-          'condimente': 'Condimente', 'apa': 'Apă', 'altele': 'Altele'}
+AISLES = {'legume': 'Legume și fructe', 'ierburi': 'Ierburi proaspete', 'carne': 'Carne', 'peste': 'Pește și fructe de mare', 'lactate': 'Lactate, ouă, tofu', 'cereale': 'Cereale, paste, semințe',
+          'panificatie': 'Panificație', 'leguminoase': 'Leguminoase (fierte / conserve)', 'conserve': 'Conserve și sosuri', 'congelate': 'Congelate', 'uleiuri': 'Uleiuri, oțet și sosuri',
+          'bacanie': 'Bacanie și coacere', 'condimente': 'Condimente', 'bauturi': 'Băuturi', 'apa': 'Apă', 'altele': 'Altele'}
 SPICE = {'oregano': 'oregano', 'cimbru': 'cimbru', 'curry': 'curry', 'turmeric': 'turmeric', 'boia': 'boia', 'chimen': 'chimen', 'chili': 'chili', 'piper': 'piper', 'sare': 'sare',
-         'scortisoara': 'scorțișoară', 'usturoi': 'usturoi'}
+         'scortisoara': 'scorțișoară', 'usturoi': 'usturoi', 'garam masala': 'garam masala', 'cardamom': 'cardamom', 'cuisoare': 'cuișoare', 'nucsoara': 'nucșoară', 'sumac': 'sumac', 'paprika': 'boia', 'sofran': 'șofran', 'dafin': 'dafin', 'cayenne': 'cayenne', 'ras el hanout': 'ras el hanout', 'five spice': 'cinci condimente chinezești', 'coriandru macinat': 'coriandru măcinat', 'rozmarin': 'rozmarin', 'salvie': 'salvie', 'tarhon': 'tarhon', 'anason': 'anason', 'mustar': 'muștar'}
 
 def canon(name, qty):
     f = fold(name)
     f = re.sub(r'\(.*?\)', '', f).strip()
     if re.search(r'lamai|lime', f):
         return ('lămâie' if 'lamai' in f else 'lime'), 'legume'
-    for pat, c, aisle in CANON:
+    for pat, c, aisle in NEW_CANON + CANON:
         if re.search(pat, f):
             if c is None:
                 for k, v in SPICE.items():
@@ -80,13 +121,16 @@ def one(raw, optional=False):
         c, a = canon(m.group(2), q)
         return dict(raw=raw, qty=q, unit='', name='suc de ' + m.group(2), canon=c, aisle=a)
     qty = None; unit = ''; name = s
-    m2 = re.match(r'^(½|¼|¾|\d+(?:[.,]\d+)?)\s+(g|kg|ml|linguriță|lingurițe|lingură|linguri|felii|felie|cățel|căței)\s+(.+)$', s)
+    m2 = re.match(r'^(½|¼|¾|\d+(?:[.,]\d+)?)\s+(g|kg|ml|litru|litri|linguriță|lingurițe|lingură|linguri|felii|felie|cățel|căței)\s+(.+)$', s)
     m3 = re.match(r'^(½|¼|¾|\d+(?:[.,]\d+)?)\s+(.+)$', s)
     m4 = re.match(r'^o mână de (.+)$', s)
+    m5 = re.match(r'^1 vârf de (?:linguriță de )?(.+)$', s)
     if m2:
         qty = FR.get(m2.group(1)) or float(m2.group(1).replace(',', '.')); unit = UNITS[m2.group(2)]; name = m2.group(3)
     elif m4:
         qty = 1; unit = 'mână'; name = m4.group(1)
+    elif m5:
+        qty = 1; unit = 'vârf'; name = m5.group(1)
     elif m3:
         qty = FR.get(m3.group(1)) or float(m3.group(1).replace(',', '.')); name = m3.group(2)
     # "1 cartof dulce mediu (200 g)" : keep note
@@ -98,20 +142,20 @@ def one(raw, optional=False):
     if optional or qty is None and a in ('condimente', 'ierburi'): d['optional'] = True
     return d
 
-PROT = [('pui', r'\bpui\b|piept de pui'), ('curcan', r'curcan'), ('somon', r'somon'), ('păstrăv', r'pastrav'), ('cod', r'\bcod\b'), ('ton', r'\bton\b'),
-        ('sardine', r'sardine'), ('ou', r'\bou\b|\boua\b|\balbus'), ('tofu', r'tofu'), ('porc', r'costita|coaste|untura')]
+PROT = [('vită', r'\bvita\b|muschi de vita|vitel|burta'), ('miel', r'\bmiel\b'), ('creveți', r'creveti'), ('fructe de mare', r'calamar|midii|scoici|sepie'), ('pui', r'\bpui\b|piept de pui'), ('curcan', r'curcan'), ('somon', r'somon'), ('păstrăv', r'pastrav'), ('cod', r'\bcod\b'), ('ton', r'\bton\b'),
+        ('sardine', r'sardine'), ('ou', r'\bou\b|\boua\b|\balbus'), ('tofu', r'tofu'), ('porc', r'costita|coaste|untura|\bporc\b|bacon|pancetta|guanciale|sunca|prosciutto|carnati|chorizo')]
 LEG = r'naut|linte|fasole|edamame|mazare'
-MEAT = r'pui|curcan|costita|coaste|untura|porc'
-FISH = r'somon|pastrav|\bcod\b|\bton\b|sardine|creveti'
-DAIRY = r'iaurt|skyr|cottage|lapte|\bou\b|\boua\b|albus|branza|feta|smantana|mozzarella'
+MEAT = r'burta|vitel|snitel|\bpui\b|puiet|curcan|costita|coaste|untura|\bporc\b|\bvita\b|\bmiel\b|bacon|sunca|carnati|pancetta|guanciale|prosciutto|chorizo|slanina|\bcarne\b|aripioare|pulpe|pepperoni|\brata\b'
+FISH = r'somon|pastrav|\bcod\b|\bton\b|sardine|creveti|anchois|ansoa|calamar|midii|scoici|sepie|merluciu|dorada|biban|bacalau|file de peste'
+DAIRY = r'inghetata|galbenus|\bunt\b|mascarpone|parmezan|ricotta|halloumi|paneer|cascaval|cheddar|gorgonzola|frisca|ghee|pecorino|gruyere|emmental|gouda|miere|iaurt|skyr|cottage|lapte|\bou\b|\boua\b|albus|branza|feta|smantana|mozzarella'
 COOK = r'fierb|cuptor|tigaie|prajest|incing|sotez|toast|coace|gateste|soteaz|rumene|calest|incalzeste|microunde|rumenest|conform ambalajului|hidrateaz|prepara bulgur|prepara orez'
 
 def derive(r):
-    text = fold(' '.join(r['ingredients']))
+    text = fold(' '.join(r['ingredients'])).replace('germeni de fasole', 'germeni')
     steps = fold(' '.join(r['steps']))
     prot = [n for n, p in PROT if re.search(p, text)]
     if re.search(LEG, text): prot.append('leguminoase')
-    if re.search(r'cottage|skyr|iaurt', text) and not prot: prot.append('lactate')
+    if re.search(r'cottage|skyr|iaurt|mozzarella|parmezan|ricotta|halloumi|paneer|cascaval|mascarpone|feta', text) and not prot: prot.append('lactate')
     meat = bool(re.search(MEAT, text)); fish = bool(re.search(FISH, text)); dairy = bool(re.search(DAIRY, text))
     diet = 'carne' if meat else 'pește' if fish else ('vegan' if not dairy else 'vegetarian')
     mins = None
@@ -138,6 +182,7 @@ def main():
         recs += json.load(open(f))
     ex = os.path.join(ROOT, 'data', 'extra.json')
     if os.path.exists(ex): recs += json.load(open(ex))
+    for fx in sorted(glob.glob(os.path.join(ROOT, 'data', 'extra_*.json'))): recs += json.load(open(fx))
     recs.sort(key=lambda r: r['n'])
     for r in recs:
         ings = []
@@ -147,6 +192,12 @@ def main():
         r.update(derive(r))
         r['meal'] = 'mic dejun' if (r['n'] in BREAKFAST or r.get('cat') == 'mic-dejun') else ('desert/gustare' if False else 'prânz / cină')
         r['cat'] = r.get('cat') or categorize(r)
+        if r['cat'] == 'carne-peste' and re.match(r'(paste|spaghete|risotto|lasagna|pizza|gnocchi|penne)', r['title'].lower()): r['cat'] = 'paste'
+        if r['cat'] == 'desert': r['meal'] = 'desert'
+        r.setdefault('cuisine', '')
+        if not r.get('level'):
+            m = r.get('minutes') or 30; n = len(r['ings'])
+            r['level'] = 'Ușor' if (m <= 20 and n <= 8) else ('Mediu' if m <= 45 else 'Avansat')
         r['notion'] = ('https://app.notion.com/p/' + r['id']) if r.get('id') else None
         r.setdefault('cooked', False)
         r.setdefault('pack', None); r.setdefault('benefit', None)

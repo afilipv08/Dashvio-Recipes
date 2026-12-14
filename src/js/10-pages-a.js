@@ -2,7 +2,7 @@
 /* ================= Pagini: Acasă · Rețete · Detaliu ================= */
 let sugOffset = 0;
 function suggestion() {
-  const p = pool(); if (!p.length) return null;
+  const p = mealPool(); if (!p.length) return null;
   const today = todayStr(), seed = hashStr(today);
   const ranked = p.slice().sort((a, b) => (isCooked(a) - isCooked(b)) || ((hashStr(a.title + today) % 997) - (hashStr(b.title + today) % 997)));
   return ranked[(sugOffset) % Math.min(ranked.length, 12)];
@@ -61,10 +61,10 @@ function pageHome() {
 }
 
 /* ---------- Rețete ---------- */
-const F = { src: '', cat: '', q: '', diet: '', prot: new Set(), time: 0, meal: '', nocook: false, fav: false, cooked: '', };
+const F = { src: '', cat: '', q: '', diet: '', prot: new Set(), time: 0, meal: '', nocook: false, fav: false, cooked: '', cuisine: '', level: '' };
 function applyHashFilters() {
   const q = location.hash.split('?')[1]; if (!q) return;
-  const p = new URLSearchParams(q); if (p.get('t')) F.time = +p.get('t'); if (p.get('f')) F.fav = true; if (p.get('q')) F.q = p.get('q'); if (p.has('s')) F.cat = p.get('s');
+  const p = new URLSearchParams(q); if (p.get('t')) F.time = +p.get('t'); if (p.get('f')) F.fav = true; if (p.get('q')) F.q = p.get('q'); if (p.has('s')) F.cat = p.get('s'); if (p.get('c')) F.cuisine = p.get('c'); if (p.get('l')) F.level = p.get('l');
   history.replaceState(null, '', '#/retete');
 }
 function filtered() {
@@ -82,7 +82,9 @@ function filtered() {
     if (F.fav && !S.fav[r.n]) return false;
     if (F.cooked === 'da' && !isCooked(r)) return false;
     if (F.cooked === 'nu' && isCooked(r)) return false;
-    if (words.length) { const hay = fold(r.title + ' ' + r.ingredients.join(' ') + ' ' + (S.notes[r.n] || '') + ' ' + r.n); if (!words.every(w => hay.includes(w))) return false; }
+    if (F.cuisine && r.cuisine !== F.cuisine) return false;
+    if (F.level && r.level !== F.level) return false;
+    if (words.length) { const hay = fold(r.title + ' ' + r.ingredients.join(' ') + ' ' + (S.notes[r.n] || '') + ' ' + (r.cuisine || '') + ' ' + r.n); if (!words.every(w => hay.includes(w))) return false; }
     return true;
   });
   const s = S.sort;
@@ -100,7 +102,7 @@ function rcard(r, listMode) {
   return h('article', { class: 'card rcard' + (listMode ? ' lst' : ''), tabindex: 0, onclick: () => go('reteta/' + r.n), onkeydown: e => { if (e.key === 'Enter') go('reteta/' + r.n); } },
     h('div', { class: 'rc-img' }, thumb(r), h('span', { class: 'rc-n' }, pad(r.n)), cooked ? h('span', { class: 'rc-ok', title: 'Gătită' }, ic('check', 14)) : null, r.minutes ? h('span', { class: 'rc-t' }, ic('clock', 11), r.minutes + ' min') : null),
     h('div', { class: 'rc-b' }, h('h3', {}, r.title),
-      h('div', { class: 'rc-tags' }, h('span', { class: 'tg d-' + r.diet.replace('ș', 's') }, DIETS[r.diet]), r.proteins.slice(0, 2).map(p => h('span', { class: 'tg' }, p)), r.nocook ? h('span', { class: 'tg' }, 'fără foc') : null, r.suggested ? h('span', { class: 'tg sug' }, 'sugestie') : null),
+      h('div', { class: 'rc-tags' }, h('span', { class: 'tg d-' + r.diet.replace('ș', 's') }, DIETS[r.diet]), r.proteins.slice(0, 2).map(p => h('span', { class: 'tg' }, p)), r.nocook ? h('span', { class: 'tg' }, 'fără foc') : null, r.cuisine ? h('span', { class: 'tg cui' }, r.cuisine) : null, r.level === 'Avansat' ? h('span', { class: 'tg lvl-a' }, 'avansat') : null, r.suggested && !r.cuisine ? h('span', { class: 'tg sug' }, 'sugestie') : null),
       listMode ? h('p', { class: 'muted rc-ing' }, r.ingredients.join(' · ')) : null,
       h('div', { class: 'rc-f' }, S.rating[r.n] ? h('span', { class: 'rc-rate' }, ic('star', 12), S.rating[r.n]) : h('span', {}), actions)));
 }
@@ -118,7 +120,9 @@ function pageRecipes() {
     if (!F.cat && S.sort === 'n') { CATS.forEach(c => { const l = list.filter(r => r.cat === c.id); if (!l.length) return; res.append(h('section', { class: 'sec', id: 'sec-' + c.id }, h('div', { class: 'sec-h' }, h('span', { class: 'sec-em' }, c.em), h('div', { class: 'grow' }, h('h2', {}, c.l), h('p', {}, c.d)), h('span', { class: 'badge' }, l.length), h('button', { class: 'btn sm ghost', onclick: () => { F.cat = c.id; rebuild(); draw(); scrollTo(0, 0); } }, 'Doar secțiunea')), grid(l))); }); return; }
     res.append(grid(list));
   };
-  const resetF = () => { Object.assign(F, { src: '', cat: '', q: '', diet: '', time: 0, meal: '', nocook: false, fav: false, cooked: '' }); F.prot = new Set(); };
+  let fltOpen = false;
+  const nAct = () => (F.diet ? 1 : 0) + F.prot.size + (F.time ? 1 : 0) + (F.meal ? 1 : 0) + (F.nocook ? 1 : 0) + (F.fav ? 1 : 0) + (F.cooked ? 1 : 0) + (F.cuisine ? 1 : 0) + (F.level ? 1 : 0) + (F.src ? 1 : 0);
+  const resetF = () => { Object.assign(F, { src: '', cat: '', q: '', diet: '', time: 0, meal: '', nocook: false, fav: false, cooked: '', cuisine: '', level: '' }); F.prot = new Set(); };
   const bar = h('div', {});
   const rebuild = () => {
     bar.replaceChildren();
@@ -129,13 +133,18 @@ function pageRecipes() {
     const cnum = id => DATA.filter(r => r.cat === id && !excluded(r)).length;
     bar.append(h('div', { class: 'sec-tabs' }, h('button', { class: 'sec-tab' + (!F.cat ? ' on' : ''), onclick: () => { F.cat = ''; rebuild(); draw(); } }, 'Toate', h('b', {}, DATA.filter(r => !excluded(r)).length)),
       CATS.map(c => h('button', { class: 'sec-tab' + (F.cat === c.id ? ' on' : '') + (cnum(c.id) ? '' : ' zero'), onclick: () => { F.cat = F.cat === c.id ? '' : c.id; rebuild(); draw(); } }, c.em + ' ' + c.l, h('b', {}, cnum(c.id))))));
-    bar.append(h('div', { class: 'card tools-r' }, h('div', { class: 'row grow' }, h('div', { class: 'srch' }, ic('search', 16), search), sort, view),
+    const fltBtn = h('button', { class: 'btn flt-btn' + (nAct() ? ' act' : ''), 'aria-expanded': String(fltOpen), onclick: e => { fltOpen = !fltOpen; $('#tools').classList.toggle('flt-open', fltOpen); e.currentTarget.setAttribute('aria-expanded', String(fltOpen)); } }, 'Filtre', h('b', { class: 'flt-n' }, nAct() || ''));
+    bar.append(h('div', { class: 'card tools-r' + (fltOpen ? ' flt-open' : ''), id: 'tools' }, h('div', { class: 'row grow' }, h('div', { class: 'srch' }, ic('search', 16), search), sort, view, fltBtn),
+      h('div', { class: 'flt-body' },
       h('div', { class: 'chip-grp' }, h('span', { class: 'cg-l' }, 'Dietă'), Object.entries(DIETS).map(([k, l]) => chip(l, F.diet === k, () => F.diet = F.diet === k ? '' : k))),
       h('div', { class: 'chip-grp' }, h('span', { class: 'cg-l' }, 'Proteine'), PROTS.filter(p => DATA.some(r => r.proteins.includes(p))).map(p => chip(p, F.prot.has(p), () => F.prot.has(p) ? F.prot.delete(p) : F.prot.add(p)))),
       h('div', { class: 'chip-grp' }, h('span', { class: 'cg-l' }, 'Timp'), [[5, '≤ 5 min'], [10, '≤ 10 min'], [15, '≤ 15 min'], [20, '≤ 20 min']].map(([m, l]) => chip(l, F.time === m, () => F.time = F.time === m ? 0 : m)),
-        h('span', { class: 'cg-l ml' }, 'Masă'), ['mic dejun', 'prânz / cină'].map(m => chip(cap(m), F.meal === m, () => F.meal = F.meal === m ? '' : m)), chip('Fără foc', F.nocook, () => F.nocook = !F.nocook)),
-      h('div', { class: 'chip-grp' }, h('span', { class: 'cg-l' }, 'Starea'), chip('♥ Favorite', F.fav, () => F.fav = !F.fav), chip('Gătite', F.cooked === 'da', () => F.cooked = F.cooked === 'da' ? '' : 'da'), chip('Negătite', F.cooked === 'nu', () => F.cooked = F.cooked === 'nu' ? '' : 'nu'), h('span', { class: 'cg-l ml' }, 'Origine'), chip('Din Notion', F.src === 'notion', () => F.src = F.src === 'notion' ? '' : 'notion'), chip('Sugestii noi', F.src === 'sug', () => F.src = F.src === 'sug' ? '' : 'sug'),
-        h('span', { class: 'sp' }), cnt, h('button', { class: 'btn sm ghost', onclick: () => { resetF(); rebuild(); draw(); } }, 'Resetează'))));
+        h('span', { class: 'cg-l ml' }, 'Masă'), ['mic dejun', 'prânz / cină', 'desert'].map(m => chip(cap(m), F.meal === m, () => F.meal = F.meal === m ? '' : m)), chip('Fără foc', F.nocook, () => F.nocook = !F.nocook)),
+      h('div', { class: 'chip-grp' }, h('span', { class: 'cg-l' }, 'Nivel'), LEVELS.map(l => chip(l, F.level === l, () => F.level = F.level === l ? '' : l)),
+        CUISINES.length ? h('span', { class: 'cg-l ml' }, 'Bucătărie') : null,
+        CUISINES.length ? h('select', { class: 'sel inl', 'aria-label': 'Bucătărie', onchange: e => { F.cuisine = e.target.value; rebuild(); draw(); } }, h('option', { value: '' }, 'Toate bucătăriile'), CUISINES.map(([k, v]) => h('option', { value: k, selected: F.cuisine === k }, k + ' (' + v + ')'))) : null),
+      h('div', { class: 'chip-grp' }, h('span', { class: 'cg-l' }, 'Starea'), chip('♥ Favorite', F.fav, () => F.fav = !F.fav), chip('Gătite', F.cooked === 'da', () => F.cooked = F.cooked === 'da' ? '' : 'da'), chip('Negătite', F.cooked === 'nu', () => F.cooked = F.cooked === 'nu' ? '' : 'nu'), h('span', { class: 'cg-l ml' }, 'Origine'), chip('Din Notion', F.src === 'notion', () => F.src = F.src === 'notion' ? '' : 'notion'), chip('Sugestii noi', F.src === 'sug', () => F.src = F.src === 'sug' ? '' : 'sug'))),
+      h('div', { class: 'chip-grp foot' }, cnt, h('span', { class: 'sp' }), h('button', { class: 'btn sm ghost', onclick: () => { resetF(); rebuild(); draw(); } }, 'Resetează'))));
   };
   rebuild(); el.append(bar, res); draw();
   return { title: 'Rețete', sub: 'Caută, filtrează și sortează cele ' + DATA.length + ' rețete', el };
@@ -177,7 +186,8 @@ function pageDetail(arg) {
   el.append(h('div', { class: 'row nav-r' }, h('a', { class: 'btn sm ghost', href: '#/retete' }, ic('left', 14), 'Toate rețetele'), h('span', { class: 'sp' }),
     nav[0] ? h('a', { class: 'btn sm ghost', href: '#/reteta/' + nav[0].n, title: nav[0].title }, ic('left', 14), pad(nav[0].n)) : null, nav[1] ? h('a', { class: 'btn sm ghost', href: '#/reteta/' + nav[1].n, title: nav[1].title }, pad(nav[1].n), ic('right', 14)) : null));
   el.append(h('div', { class: 'card det-hero' }, thumb(r, 'big'), h('div', { class: 'dh-b' }, h('div', { class: 'eyebrow' }, 'Rețeta ' + pad(r.n) + ' · ' + (CAT_BY[r.cat] ? CAT_BY[r.cat].l : cap(r.meal))), h('h2', {}, r.title),
-    h('div', { class: 'chips-r' }, r.time ? h('span', { class: 'badge', style: { '--c': 'var(--info)' } }, ic('clock', 12), r.time) : null, h('span', { class: 'badge', style: { '--c': 'var(--good)' } }, DIETS[r.diet]), r.proteins.map(p => h('span', { class: 'badge' }, p)), r.nocook ? h('span', { class: 'badge' }, 'fără foc') : null, r.kind ? h('span', { class: 'badge', style: { '--c': 'var(--violet)' } }, r.kind) : null),
+    h('div', { class: 'chips-r' }, r.time ? h('span', { class: 'badge', style: { '--c': 'var(--info)' } }, ic('clock', 12), r.time) : null, h('span', { class: 'badge', style: { '--c': 'var(--good)' } }, DIETS[r.diet]), r.proteins.map(p => h('span', { class: 'badge' }, p)), r.nocook ? h('span', { class: 'badge' }, 'fără foc') : null, r.cuisine ? h('span', { class: 'badge', style: { '--c': 'var(--violet)' } }, '🌍 ' + r.cuisine) : null, r.level ? h('span', { class: 'badge', style: { '--c': r.level === 'Avansat' ? 'var(--bad, #c8000a)' : r.level === 'Mediu' ? 'var(--warn, #b7791f)' : 'var(--good)' } }, 'Nivel: ' + r.level) : null, r.kind ? h('span', { class: 'badge', style: { '--c': 'var(--violet)' } }, r.kind) : null),
+    r.level && r.cuisine ? impact('nivelul ' + r.level.toLowerCase() + ': ' + LEVEL_HINT[r.level]) : null,
     h('div', { class: 'row' }, rateBox, cookedInfo), histBox,
     h('div', { class: 'row act-r' }, h('button', { class: 'btn pri', onclick: () => openCook(r, servings) }, ic('play'), 'Mod gătit'),
       h('button', { class: 'btn', onclick: () => { logCook(r); drawHist(); toast('Notat în jurnal: ' + r.title); } }, ic('check'), 'Am gătit-o azi'), favBtn,

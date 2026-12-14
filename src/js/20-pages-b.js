@@ -37,7 +37,7 @@ function addToPlanPrompt(r) {
 function autoPlan(wk, weekdaysOnly, overwrite) {
   const plan = S.plan[wk] = S.plan[wk] || {}; const used = new Set(); let lastProt = null;
   Object.values(plan).forEach(d => Object.values(d).forEach(id => used.add(id)));
-  const bf = pool().filter(r => r.meal === 'mic dejun'), main = pool().filter(r => r.meal !== 'mic dejun');
+  const bf = pool().filter(r => r.meal === 'mic dejun'), main = mealPool().filter(r => r.meal !== 'mic dejun');
   const pick = (arr, seed) => {
     let c = arr.filter(r => !used.has(r.n) && r.proteins[0] !== lastProt);
     if (!c.length) c = arr.filter(r => !used.has(r.n)); if (!c.length) c = arr; if (!c.length) return null;
@@ -223,11 +223,17 @@ function pageStats() {
   const mk = Object.keys(months).sort().slice(-8).map(m => ({ l: cap(RO_MONTHS[+m.slice(5) - 1]) + ' ' + m.slice(2, 4), v: months[m] }));
   const times = DATA.filter(r => r.minutes); const totalMin = times.reduce((a, r) => a + r.minutes, 0);
   const vegN = DATA.filter(r => r.diet === 'vegan' || r.diet === 'vegetarian').length, shortN = DATA.filter(r => r.ings.length <= 5).length, t3 = top.slice(0, 3).map(x => x.l.toLowerCase()).join(', '), topAisle = aisles[0] ? aisles[0].l : '';
+  const cuis = cnt(DATA.filter(r => r.cuisine), r => [r.cuisine]).map(([l, v]) => ({ l, v })), lv = LEVELS.map(l => ({ l, v: DATA.filter(r => r.level === l).length }));
+  const cuiCard = h('div', { class: 'card c6' }, h('div', { class: 'card-h' }, h('div', {}, h('h3', {}, 'Bucătării din lume'), h('p', {}, 'Rețete cu bucătărie atribuită'))), cuis.length ? bars(cuis.slice(0, 12)) : h('div', { class: 'empty' }, 'Nicio rețetă cu bucătărie.'),
+    impact(cuis.length ? cuis.length + ' bucătării diferite în meniu: poți alterna gusturile pe parcursul săptămânii fără să repeți aceeași familie de arome; cea mai bogată este ' + cuis[0].l + ' (' + cuis[0].v + ' rețete).' : 'adaugă rețete cu bucătărie atribuită ca să vezi echilibrul meniului.'));
+  const lvlCard = h('div', { class: 'card c6' }, h('div', { class: 'card-h' }, h('div', {}, h('h3', {}, 'Nivel de dificultate'), h('p', {}, 'Ușor ≤ 20 min și puține ingrediente; Avansat peste 45 min'))), donut(lv, DATA.length, 'rețete'),
+    impact(lv[0].v + ' rețete sunt ușoare, bune pentru zilele de lucru; cele ' + lv[2].v + ' avansate cer timp și tehnică, deci le planifici pentru weekend sau pentru ocazii.'));
   g.append(h('div', { class: 'card c6' }, h('div', { class: 'card-h' }, h('div', {}, h('h3', {}, 'Dietă'), h('p', {}, 'Calculat din ingrediente'))), donut(diet, DATA.length, 'rețete'), impact(Math.round(vegN / DATA.length * 100) + '% din rețete nu au carne sau pește. Poți construi o săptămână fără carne fără să repeți mâncarea, iar cele cu pește sunt ' + DATA.filter(r => r.diet === 'pește').length + ' de ținut în plan pentru varietate.')),
     h('div', { class: 'card c6' }, h('div', { class: 'card-h' }, h('div', {}, h('h3', {}, 'Fără foc vs. cu gătit'), h('p', {}, 'Estimat după pașii de preparare'))), donut([{ l: 'Fără foc / la rece', v: nc }, { l: 'Cu gătit', v: DATA.length - nc }], nc, 'fără foc'), impact(nc + ' rețete se pot face fără aragaz sau cuptor. Sunt cele mai sigure pentru pachetul de la serviciu și pentru zilele fără timp.')),
     h('div', { class: 'card c6' }, h('div', { class: 'card-h' }, h('div', {}, h('h3', {}, 'Ingredientele cele mai folosite'), h('p', {}, 'În câte rețete apar (fără condimente)'))), bars(top), impact('dacă ții în casă ' + t3 + ', poți găti aproape oricând fără drum la magazin, pentru că apar în cele mai multe rețete.')),
     h('div', { class: 'card c6' }, h('div', { class: 'card-h' }, h('div', {}, h('h3', {}, 'Ce cumperi cel mai des'), h('p', {}, 'Rețete care ating fiecare raion'))), bars(aisles), impact('raionul „' + topAisle + '” apare în cele mai multe rețete, deci acolo se duce cea mai mare parte din coș. Parcurge lista pe raioane ca să termini mai repede cumpărăturile.')),
     h('div', { class: 'card c6' }, h('div', { class: 'card-h' }, h('div', {}, h('h3', {}, 'Complexitate'), h('p', {}, 'Număr de ingrediente pe rețetă'))), bars(nIng), impact(shortN + ' rețete au cel mult 5 ingrediente: listă scurtă, cost mic și pregătire rapidă. Pentru săptămânile aglomerate, alege-le pe acestea.')),
+    cuiCard, lvlCard,
     h('div', { class: 'card c6' }, h('div', { class: 'card-h' }, h('div', {}, h('h3', {}, 'Ce ai gătit pe lună'), h('p', {}, 'Din jurnal'))), (mk.length ? bars(mk) : h('div', { class: 'empty' }, 'Încă nu ai intrări în jurnal.')), impact(mk.length ? 'arată cât de constant gătești. Dacă o lună scade, planifică din nou săptămâna ca să revii la ritm.' : 'fără intrări nu se vede ritmul tău. Apasă „Am gătit-o” pe rețete și aici apare evoluția lunară.')),
     h('div', { class: 'card c6' }, h('div', { class: 'card-h' }, h('div', {}, h('h3', {}, 'Notele tale'), h('p', {}, 'Rețete cotate cu stele'))), bars(ratings), impact(DATA.some(r => S.rating[r.n]) ? 'rețetele de 4–5 stele sunt cele de repetat în plan; cele de 1–2 stele pot fi excluse din sugestii.' : 'încă nu ai note, deci nu se poate spune care rețete merită repetate. Notează după fiecare masă gătită și vei vedea favoritele tale reale.')),
     h('div', { class: 'card c6' }, h('div', { class: 'card-h' }, h('div', {}, h('h3', {}, 'În cifre'))), h('ul', { class: 'facts' },

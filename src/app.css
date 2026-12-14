@@ -191,3 +191,11 @@ a{text-decoration:none}.src a,.si-d a,.facts a,.pack a,p a{text-decoration:under
 @media(min-width:961px){#to-top{bottom:24px}}
 @media(max-width:560px){.cr{flex-wrap:wrap;row-gap:6px}.cr .thumb{order:0}.cr a{order:1;flex:1 1 calc(100% - 100px)}.cr>.ib{order:2;margin-left:auto}.cr .stepper{order:3;margin-left:50px}}
 @media print{#to-top,#tabbar{display:none!important}}
+/* bucătărie & nivel */
+.tg.cui{background:rgba(123,82,184,.13);color:#7b52b8}.tg.lvl-a{background:rgba(200,0,10,.12);color:#c8000a}
+[data-theme=midnight] .tg.cui{color:#b07cff}[data-theme=midnight] .tg.lvl-a{color:#ff7b7b}
+.sec-tabs{scrollbar-width:thin}
+/* filtre pliabile pe mobil */
+.flt-btn{display:none;gap:6px}.flt-n{min-width:18px;height:18px;border-radius:99px;background:var(--accent);color:#fff;font-size:11px;display:inline-flex;align-items:center;justify-content:center;padding:0 5px}.flt-n:empty{display:none}
+.flt-body{display:flex;flex-direction:column;gap:12px}.chip-grp.foot{padding-top:2px}
+@media(max-width:960px){.flt-btn{display:inline-flex}.tools-r:not(.flt-open) .flt-body{display:none}.tools-r .row.grow{flex-wrap:wrap}.tools-r .row.grow .srch{flex:1 1 100%}.flt-btn.act{border-color:var(--accent);color:var(--accent)}}

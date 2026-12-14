@@ -7,7 +7,9 @@ const RO_DAYS_S = ['Lun', 'Mar', 'Mie', 'Joi', 'Vin', 'Sâm', 'Dum'];
 const RO_MONTHS = ['ianuarie', 'februarie', 'martie', 'aprilie', 'mai', 'iunie', 'iulie', 'august', 'septembrie', 'octombrie', 'noiembrie', 'decembrie'];
 const SLOTS = [['b', 'Mic dejun', '🌅'], ['l', 'Prânz', '☀️'], ['d', 'Cină', '🌙']];
 const DIETS = { carne: 'Carne', 'pește': 'Pește', vegetarian: 'Vegetarian', vegan: 'Vegetal' };
-const PROTS = ['pui', 'curcan', 'somon', 'păstrăv', 'cod', 'ton', 'sardine', 'ou', 'tofu', 'leguminoase', 'lactate', 'porc'];
+const PROTS = ['pui', 'curcan', 'vită', 'porc', 'miel', 'somon', 'păstrăv', 'cod', 'ton', 'sardine', 'creveți', 'fructe de mare', 'ou', 'tofu', 'leguminoase', 'lactate'];
+const LEVELS = ['Ușor', 'Mediu', 'Avansat'];
+const LEVEL_HINT = { 'Ușor': 'poate fi gătită și după o zi de lucru, fără tehnică specială.', 'Mediu': 'cere atenție la câțiva pași (temperatură, timpi), dar rămâne accesibilă.', 'Avansat': 'merită rezervată pentru weekend: cere timp, mai multe etape și puțină tehnică.' };
 
 const fold = s => String(s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
 const pad = n => String(n).padStart(2, '0');
@@ -18,14 +20,21 @@ const cap = s => s.charAt(0).toUpperCase() + s.slice(1);
 ['append','replaceChildren','prepend'].forEach(m => { const o = Element.prototype[m]; Element.prototype[m] = function (...a) { return o.apply(this, a.flat(Infinity).filter(x => x != null && x !== false)); }; });
 
 const CATS = [
-  { id: 'mic-dejun', em: '🍳', l: 'Mic dejun', d: 'Ovăz, iaurt, ouă: începutul zilei' },
-  { id: 'supe', em: '🍲', l: 'Supe & ciorbe', d: 'Ciorbe, supe și creme' },
-  { id: 'mancare-gatita', em: '🥘', l: 'Mâncare gătită', d: 'Tocănițe, chili, curry, mâncăruri cu sos' },
-  { id: 'carne-peste', em: '🍗', l: 'Carne, pește & paste', d: 'Pui, curcan, pește la tigaie sau cuptor, paste cu proteine' },
-  { id: 'cereale-vegetal', em: '🥦', l: 'Cereale & vegetal', d: 'Quinoa, bulgur, tofu, falafel, legume umplute' },
-  { id: 'salate', em: '🥗', l: 'Salate & bowl-uri', d: 'Preparate reci, gata în câteva minute' },
-  { id: 'sandvisuri', em: '🥪', l: 'Sandvișuri & wrap-uri', d: 'Rapide, fără foc, ușor de luat la serviciu' },
-  { id: 'gustari', em: '🧀', l: 'Gustări reci', d: 'Iaurt, brânză, lipii: fără gătit' }
+  { id: 'mic-dejun', em: '🍳', l: 'Mic dejun', d: 'Ovăz, iaurt, ouă, pancakes, omlete' },
+  { id: 'supe', em: '🍲', l: 'Supe & ciorbe', d: 'Ciorbe, supe și creme din toată lumea' },
+  { id: 'mancare-gatita', em: '🥘', l: 'Mâncare gătită', d: 'Tocănițe, chili, curry, preparate cu sos' },
+  { id: 'carne-peste', em: '🍗', l: 'Carne & pește', d: 'Pui, vită, pește la tigaie sau cuptor, clasice de restaurant' },
+  { id: 'paste', em: '🍝', l: 'Paste, risotto & pizza', d: 'Italia clasică: carbonara, lasagna, risotto, pizza' },
+  { id: 'cereale-vegetal', em: '🥦', l: 'Cereale & vegetal', d: 'Quinoa, bulgur, tofu, orez, legume umplute' },
+  { id: 'salate', em: '🥗', l: 'Salate & bowl-uri', d: 'Preparate reci, de la Caesar la poke' },
+  { id: 'sandvisuri', em: '🥪', l: 'Sandvișuri & wrap-uri', d: 'Rapide, de la wrap la croque monsieur' },
+  { id: 'gustari', em: '🧀', l: 'Gustări & aperitive', d: 'Iaurt, brânză, creme, gustări reci și calde' },
+  { id: 'asia', em: '🥢', l: 'Asia', d: 'Thailanda, Japonia, Coreea, China, Vietnam' },
+  { id: 'india', em: '🍛', l: 'India', d: 'Curry, biryani, dal, paneer, naan' },
+  { id: 'mediterana', em: '🫒', l: 'Mediterana & Orient', d: 'Grecia, Spania, Turcia, Liban, Maroc' },
+  { id: 'mexic', em: '🌮', l: 'Mexic & America Latină', d: 'Tacos, fajitas, ceviche, empanadas' },
+  { id: 'clasice', em: '🍔', l: 'Clasice americane & britanice', d: 'Burger, mac & cheese, fish & chips, BBQ' },
+  { id: 'desert', em: '🍰', l: 'Deserturi', d: 'Tiramisu, cheesecake, brownies, baklava' }
 ];
 const CAT_BY = Object.fromEntries(CATS.map(c => [c.id, c]));
 const impact = t => h('p', { class: 'impact' }, h('b', {}, 'Impact: '), t);
@@ -124,6 +133,8 @@ const cookCount = r => S.log.filter(l => l.id === r.n).length + (r.cooked && !S.
 const lastCooked = r => { const d = S.log.filter(l => l.id === r.n && l.date).map(l => l.date).sort().pop(); return d || null; };
 const excluded = r => S.excl.length && r.ings.some(i => S.excl.includes(i.canon));
 const pool = () => DATA.filter(r => !excluded(r));
+const mealPool = () => pool().filter(r => r.cat !== 'desert');
+const CUISINES = Object.entries(DATA.reduce((m, r) => { if (r.cuisine) m[r.cuisine] = (m[r.cuisine] || 0) + 1; return m; }, {})).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], 'ro'));
 function hashStr(s) { let x = 2166136261; for (const c of s) { x ^= c.charCodeAt(0); x = Math.imul(x, 16777619); } return x >>> 0; }
 function stepsMinutes(text) {
   const m = /(\d+)\s*[–-]\s*(\d+)\s*minute/.exec(text) || /(\d+)\s*minute/.exec(text);
