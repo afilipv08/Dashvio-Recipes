@@ -23,7 +23,7 @@ function buildShell() {
       CATS.map(c => h('a', { href: '#/retete?s=' + c.id, 'data-s': c.id, onclick: () => closeSide() }, h('span', { class: 'sn-em' }, c.em), h('span', {}, c.l), h('span', { class: 'cnt' }, DATA.filter(r => r.cat === c.id).length || '')))));
   });
   side.replaceChildren(h('button', { class: 'ico-btn side-close', 'aria-label': 'Închide meniul', onclick: closeSide }, ic('x')),
-    h('div', { class: 'brand' }, h('div', { class: 'brand-logo' }, h('img', { src: window.__LOGO__, alt: 'Dashivo' })), h('div', { class: 'brand-app' }, 'REȚETE')), nav,
+    h('div', { class: 'brand' }, h('div', { class: 'brand-logo' }, h('img', { class: 'logo-red', src: window.__LOGO__, alt: 'Dashivo' }), h('img', { class: 'logo-white', src: window.__LOGOW__, alt: '' })), h('div', { class: 'brand-app' }, 'REȚETE')), nav,
     h('div', { class: 'side-foot' }, 'DASHIVO', h('br'), 'REȚETE · din Notion · v1.0'));
   const pop = h('div', { class: 'pop', id: 'theme-pop' });
   const drawPop = () => pop.replaceChildren(h('div', { class: 'pop-t' }, 'Alege designul'), THEMES.map(t => h('button', { class: 'ti' + (S.theme === t.id ? ' on' : ''), onclick: () => { applyTheme(t.id); drawPop(); pop.classList.remove('on'); render(); } }, h('b', {}, t.name), h('small', {}, t.desc))));
@@ -34,6 +34,10 @@ function buildShell() {
     h('a', { class: 'ico-btn', href: '#/cumparaturi', 'aria-label': 'Cumpărături', title: 'Lista de cumpărături' }, ic('cart'), h('span', { class: 'dot', 'data-badge': 'cumparaturi', style: { display: 'none' } })),
     h('div', { class: 'theme-wrap' }, h('button', { class: 'ico-btn', 'aria-label': 'Alege designul', title: 'Design', onclick: e => { e.stopPropagation(); drawPop(); pop.classList.toggle('on'); } }, ic('palette')), pop));
   document.addEventListener('click', e => { if (!e.target.closest('.theme-wrap')) pop.classList.remove('on'); });
+  document.body.append(h('button', { id: 'to-top', 'aria-label': 'Sus', onclick: () => scrollTo({ top: 0, behavior: 'smooth' }) }, ic('up', 20)));
+  const tabs = [['', 'home', 'Acasă'], ['retete', 'book', 'Rețete'], ['saptamana', 'cal', 'Plan'], ['cumparaturi', 'cart', 'Cumpărături']];
+  document.body.append(h('nav', { id: 'tabbar', 'aria-label': 'Navigare rapidă' }, tabs.map(([k, icn, lab]) => h('a', { href: '#/' + k, 'data-t': k }, ic(icn, 22), h('span', {}, lab), k === 'cumparaturi' ? h('i', { class: 'tb-dot', 'data-badge': 'cumparaturi', style: { display: 'none' } }) : null)),
+    h('button', { 'aria-label': 'Meniu complet', onclick: toggleSide }, ic('menu', 22), h('span', {}, 'Meniu'))));
 }
 const isMobile = () => innerWidth <= 960;
 function closeSide() { $('#side').classList.remove('on'); $('#back').classList.remove('on'); }
@@ -52,10 +56,19 @@ function render() {
   $$('.nav a').forEach(a => { const on = a.dataset.r === k; a.classList.toggle('on', on); if (on) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
   let res; try { res = route[3](arg); } catch (e) { console.error(e); res = { title: 'Eroare', sub: '', el: h('div', { class: 'page' }, h('div', { class: 'card empty' }, 'A apărut o eroare: ' + e.message)) }; }
   mount(res); closeSide();
+  $$('#tabbar a').forEach(a => a.classList.toggle('on', a.dataset.t === k));
   const sub = $('#subnav'); if (sub) { sub.classList.toggle('open', k === 'retete'); $$('a', sub).forEach(a => a.classList.toggle('on', name === 'retete' && a.dataset.s === F.cat)); }
 }
-let lastHash = null;
-addEventListener('hashchange', () => { const n = location.hash.split('?')[0] !== lastHash; lastHash = location.hash.split('?')[0]; render(); if (n) scrollTo(0, 0); });
+let lastHash = null, clickNav = false;
+const scrollPos = {};
+document.addEventListener('click', e => { if (e.target.closest('a[href^="#/"]')) clickNav = true; }, true);
+addEventListener('scroll', () => { if (lastHash != null) scrollPos[lastHash] = scrollY; const t = $('#to-top'); if (t) t.classList.toggle('on', scrollY > 900); }, { passive: true });
+addEventListener('hashchange', () => {
+  const k = location.hash.split('?')[0], fresh = k !== lastHash, back = !clickNav && scrollPos[k] != null;
+  lastHash = k; clickNav = false; render();
+  if (back) { document.documentElement.style.scrollBehavior = 'auto'; scrollTo(0, scrollPos[k]); document.documentElement.style.scrollBehavior = ''; }
+  else if (fresh) { document.documentElement.style.scrollBehavior = 'auto'; scrollTo(0, 0); document.documentElement.style.scrollBehavior = ''; }
+});
 
 /* ---------- paletă de comenzi / căutare rapidă ---------- */
 function openPalette() {

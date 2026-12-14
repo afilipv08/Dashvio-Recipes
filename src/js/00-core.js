@@ -28,6 +28,7 @@ const CATS = [
   { id: 'gustari', em: '🧀', l: 'Gustări reci', d: 'Iaurt, brânză, lipii: fără gătit' }
 ];
 const CAT_BY = Object.fromEntries(CATS.map(c => [c.id, c]));
+const impact = t => h('p', { class: 'impact' }, h('b', {}, 'Impact: '), t);
 function h(tag, attrs, ...kids) {
   const e = document.createElement(tag);
   if (attrs) for (const k in attrs) {

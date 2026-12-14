@@ -17,10 +17,12 @@ function pageHome() {
   const total = DATA.length, cooked = DATA.filter(isCooked).length, favs = DATA.filter(r => S.fav[r.n]).length;
   const mins = DATA.filter(r => r.minutes).map(r => r.minutes), avg = Math.round(mins.reduce((a, b) => a + b, 0) / mins.length);
   const cartN = Object.keys(S.cart).length;
+  const quickN = DATA.filter(r => r.minutes && r.minutes <= 10).length, nc = DATA.filter(r => r.nocook).length, nCooked = cooked;
   el.append(h('div', { class: 'kpis' },
-    kpi('Rețete', total, 'din Notion'), kpi('Gătite', cooked + '/' + total, h('div', { class: 'pbar g grow' }, h('i', { style: { width: (cooked / total * 100) + '%' } }))),
-    kpi('Favorite', favs, 'marcate cu ♥'), kpi('Timp mediu', avg + ' min', DATA.filter(r => r.minutes && r.minutes <= 10).length + ' rețete ≤ 10 min'),
+    kpi('Rețete', total, META.notion_count + ' din Notion + ' + META.sug_count + ' sugestii'), kpi('Gătite', cooked + '/' + total, h('div', { class: 'pbar g grow' }, h('i', { style: { width: (cooked / total * 100) + '%' } }))),
+    kpi('Favorite', favs, 'marcate cu ♥'), kpi('Timp mediu', avg + ' min', quickN + ' rețete ≤ 10 min'),
     kpi('Lista de cumpărături', cartN, cartN ? h('a', { href: '#/cumparaturi' }, 'deschide lista →') : 'goală', cartN > 0)));
+  el.append(impact(quickN + ' din ' + total + ' rețete se fac în cel mult 10 minute și ' + nc + ' nu cer deloc foc: ai mereu o variantă pentru zilele fără timp. Doar ' + nCooked + ' au fost gătite până acum, deci majoritatea meniului încă nu e testată; notează ce gătești ca să vezi ce merită repetat.'));
 
   const sug = suggestion();
   const box = h('div', { class: 'card hero-c mt' });

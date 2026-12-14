@@ -9,6 +9,7 @@ meta = {'count': len(recipes), 'notion_count': sum(1 for r in recipes if not r.g
 css = '\n'.join(rd(f'src/{f}') for f in ['fonts.css', 'dashivo/styles.css', 'dashivo/themes.css', 'dashivo/shell.css', 'app.css'])
 js = '\n'.join(rd(f'src/js/{f}') for f in sorted(p.name for p in (R/'src/js').glob('*.js')))
 logo = 'data:image/png;base64,' + base64.b64encode((R/'src/dashivo/assets/logo.png').read_bytes()).decode()
+logow = 'data:image/png;base64,' + base64.b64encode((R/'src/dashivo/assets/logo-white.png').read_bytes()).decode()
 dj = lambda o: json.dumps(o, ensure_ascii=False).replace('</', '<\\/')
 html = f'''<!DOCTYPE html>
 <html lang="ro" data-theme="dashivo"><head><meta charset="utf-8">
@@ -19,7 +20,7 @@ html = f'''<!DOCTYPE html>
 <style>{css}</style></head><body>
 <div class="app"><div class="back" id="back" onclick="closeSide()"></div><aside class="side" id="side" aria-label="Navigare principală"></aside>
 <div class="main"><header class="top" id="top"></header><main id="view" tabindex="-1"></main></div></div>
-<script>window.__RECIPES__={dj(recipes)};window.__AISLES__={dj(aisles)};window.__META__={dj(meta)};window.__LOGO__={dj(logo)};</script>
+<script>window.__RECIPES__={dj(recipes)};window.__AISLES__={dj(aisles)};window.__META__={dj(meta)};window.__LOGO__={dj(logo)};window.__LOGOW__={dj(logow)};</script>
 <script>{js}</script></body></html>'''
 (R/'index.html').write_text(html, encoding='utf-8')
 (R/'.nojekyll').write_text('')
