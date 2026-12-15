@@ -15,11 +15,12 @@ UNITS = {'g': 'g', 'kg': 'kg', 'ml': 'ml', 'l': 'l', 'linguriță': 'linguriță
 
 # canonical shopping names: (regex on folded text) -> (canonical name, aisle)
 NEW_CANON = [
+ (r'foi de vita|frunze de vita', 'foi de viță murate', 'conserve'),
  (r'ardei iute|chili proaspat|jalapeno', 'ardei iute', 'legume'),
  (r'muschi de vita', 'mușchi de vită', 'carne'), (r'vita|rasol|antricot', 'carne de vită', 'carne'), (r'miel', 'carne de miel', 'carne'),
  (r'cotlet de pui|pulpe|pulpa|bucati de pui', 'pulpe de pui', 'carne'), (r'aripioare', 'aripioare de pui', 'carne'),
  (r'porc|ceafa', 'carne de porc', 'carne'), (r'bacon|slanina', 'bacon', 'carne'), (r'pancetta|guanciale', 'pancetta', 'carne'), (r'sunca|prosciutto', 'șuncă', 'carne'),
- (r'carnati|chorizo|pepperoni', 'cârnați', 'carne'), (r'carne tocata', 'carne tocată', 'carne'), (r'rata\b', 'rață', 'carne'),
+ (r'carnati|chorizo|pepperoni', 'cârnați', 'carne'), (r'carne tocata', 'carne tocată', 'carne'), (r'\brata\b', 'rață', 'carne'),
  (r'calamar|sepie', 'calmar', 'peste'), (r'midii|scoici', 'midii', 'peste'), (r'anchois|ansoa', 'anșoa', 'conserve'), (r'file de peste|merluciu|dorada|biban|bacalau', 'file de pește alb', 'peste'),
  (r'somon pentru sushi|somon proaspat', 'somon', 'peste'), (r'nori|alge', 'alge nori', 'conserve'),
  (r'lapte de cocos', 'lapte de cocos', 'conserve'), (r'^unt\b|^unt de vaci', 'unt', 'lactate'), (r'unt de arahide', 'unt de arahide', 'bacanie'), (r'mascarpone', 'mascarpone', 'lactate'),
@@ -52,6 +53,13 @@ NEW_CANON = [
  (r'salsa|vinaigreta|sos dulce|dulceata|nutella|^gem\b|sos bbq', None, 'conserve'), (r'miso', 'pastă miso', 'conserve'), (r'^fructe', 'fructe de sezon', 'legume'),
  (r'foi de aluat|foi de filo|aluaturi pentru tarta', 'foi de aluat / filo', 'congelate'), (r'legume mixte', 'legume mixte', 'legume'), (r'lipii|lipie|\bpita\b', 'lipii / pita', 'panificatie'),
  (r'ridich', 'ridichi', 'legume'), (r'piepti de pui', 'piept de pui', 'carne'), (r'salata romana', 'salată verde', 'legume'), (r'orzo', 'orzo', 'cereale'),
+ (r'bezele|curmale|^gris|nuca macinata|acid citric|matcha|kataifi|maia activa|^maia|aluat de choux', None, 'bacanie'), (r'chipsuri|crutoane|granola', None, 'bacanie'),
+ (r'hoisin|worcestershire', None, 'uleiuri'), (r'sos burger|thousand island|dressing|sos verde|sos de carne|tzatziki|guacamole|cornison|hrean|kimchi|pasta laksa|pasta massaman|^bors|prajitura de peste|conserve de ton', None, 'conserve'),
+ (r'fasole pinto|fasole', 'fasole fiartă', 'leguminoase'), (r'urad dal', 'urad dal', 'leguminoase'), (r'lesuntean|leustean', 'leuștean', 'ierburi'), (r'flori de soc', 'flori de soc', 'ierburi'),
+ (r'prosecco|aperol|sidru|suc de merisoare|suc de fructul pasiunii|vodca|rom alb', None, 'bauturi'), (r'^zara', 'zară', 'lactate'), (r'five spice|cajun|pudra de sambar|pudra pav bhaji|pudra de tandoori', None, 'condimente'),
+ (r'pastrama|crenvurst|afumatura', None, 'carne'), (r'tortellini', 'tortellini', 'cereale'), (r'tostadas|waffles|bagels', None, 'panificatie'), (r'mamaliga', 'mămăligă', 'cereale'),
+ (r'ciresi|gutui|prune|fructul pasiunii', None, 'legume'), (r'castraveti', 'castraveți', 'legume'), (r'dovlecei', 'dovlecei', 'legume'), (r'fenicul|napi|salote|gogosari', None, 'legume'),
+ (r'peste alb', 'file de pește alb', 'peste'), (r'cires', 'cireșe', 'legume'), (r'acai', 'acai congelat', 'congelate'), (r'^gheata', 'gheață', 'apa'),
  (r'tandoori|coriandru macinat', None, 'condimente'),
  (r'vitel|snitel', 'carne de vițel', 'carne'), (r'fasole la cuptor', 'fasole la cuptor (conservă)', 'conserve'), (r'arpagic', 'arpagic', 'ierburi'), (r'mirin', 'mirin', 'uleiuri'),
 ]
@@ -133,6 +141,7 @@ def one(raw, optional=False):
         qty = 1; unit = 'vârf'; name = m5.group(1)
     elif m3:
         qty = FR.get(m3.group(1)) or float(m3.group(1).replace(',', '.')); name = m3.group(2)
+    if re.match(r'^de ', name): name = name[3:]
     # "1 cartof dulce mediu (200 g)" : keep note
     pm = re.search(r'\((.*?)\)', name)
     if pm: note = pm.group(1); name = re.sub(r'\s*\(.*?\)', '', name).strip()
@@ -142,16 +151,16 @@ def one(raw, optional=False):
     if optional or qty is None and a in ('condimente', 'ierburi'): d['optional'] = True
     return d
 
-PROT = [('vită', r'\bvita\b|muschi de vita|vitel|burta'), ('miel', r'\bmiel\b'), ('creveți', r'creveti'), ('fructe de mare', r'calamar|midii|scoici|sepie'), ('pui', r'\bpui\b|piept de pui'), ('curcan', r'curcan'), ('somon', r'somon'), ('păstrăv', r'pastrav'), ('cod', r'\bcod\b'), ('ton', r'\bton\b'),
-        ('sardine', r'sardine'), ('ou', r'\bou\b|\boua\b|\balbus'), ('tofu', r'tofu'), ('porc', r'costita|coaste|untura|\bporc\b|bacon|pancetta|guanciale|sunca|prosciutto|carnati|chorizo')]
+PROT = [('vită', r'\bvita\b|muschi de vita|vitel|burta|antricot|pastrama'), ('miel', r'\bmiel\b'), ('creveți', r'creveti'), ('fructe de mare', r'calamar|midii|scoici|sepie'), ('pui', r'\bpui\b|piept de pui'), ('curcan', r'curcan'), ('somon', r'somon'), ('păstrăv', r'pastrav'), ('cod', r'\bcod\b'), ('ton', r'\bton\b'),
+        ('sardine', r'sardine'), ('ou', r'\bou\b|\boua\b|\balbus'), ('tofu', r'tofu'), ('porc', r'crenvurst|afumatura|costita|coaste|untura|\bporc\b|bacon|pancetta|guanciale|sunca|prosciutto|carnati|chorizo')]
 LEG = r'naut|linte|fasole|edamame|mazare'
-MEAT = r'burta|vitel|snitel|\bpui\b|puiet|curcan|costita|coaste|untura|\bporc\b|\bvita\b|\bmiel\b|bacon|sunca|carnati|pancetta|guanciale|prosciutto|chorizo|slanina|\bcarne\b|aripioare|pulpe|pepperoni|\brata\b'
-FISH = r'somon|pastrav|\bcod\b|\bton\b|sardine|creveti|anchois|ansoa|calamar|midii|scoici|sepie|merluciu|dorada|biban|bacalau|file de peste'
-DAIRY = r'inghetata|galbenus|\bunt\b|mascarpone|parmezan|ricotta|halloumi|paneer|cascaval|cheddar|gorgonzola|frisca|ghee|pecorino|gruyere|emmental|gouda|miere|iaurt|skyr|cottage|lapte|\bou\b|\boua\b|albus|branza|feta|smantana|mozzarella'
+MEAT = r'antricot|crenvurst|pastrama|afumatura|burta|vitel|snitel|\bpui\b|puiet|curcan|costita|coaste|untura|\bporc\b|\bvita\b|\bmiel\b|bacon|sunca|carnati|pancetta|guanciale|prosciutto|chorizo|slanina|\bcarne\b|aripioare|pulpe|pepperoni|\brata\b'
+FISH = r'sos de peste|prajitura de peste|somon|pastrav|\bcod\b|\bton\b|sardine|creveti|anchois|ansoa|calamar|midii|scoici|sepie|merluciu|dorada|biban|bacalau|file de peste'
+DAIRY = r'maioneza|inghetata|galbenus|\bunt\b|mascarpone|parmezan|ricotta|halloumi|paneer|cascaval|cheddar|gorgonzola|frisca|ghee|pecorino|gruyere|emmental|gouda|miere|iaurt|skyr|cottage|lapte|\bou\b|\boua\b|albus|branza|feta|smantana|mozzarella'
 COOK = r'fierb|cuptor|tigaie|prajest|incing|sotez|toast|coace|gateste|soteaz|rumene|calest|incalzeste|microunde|rumenest|conform ambalajului|hidrateaz|prepara bulgur|prepara orez'
 
 def derive(r):
-    text = fold(' '.join(r['ingredients'])).replace('germeni de fasole', 'germeni')
+    text = fold(' '.join(r['ingredients'])).replace('germeni de fasole', 'germeni').replace('foi de vita', 'foi de vie').replace('frunze de vita', 'frunze de vie')
     steps = fold(' '.join(r['steps']))
     prot = [n for n, p in PROT if re.search(p, text)]
     if re.search(LEG, text): prot.append('leguminoase')
@@ -164,6 +173,34 @@ def derive(r):
     return dict(proteins=prot, diet=diet, minutes=mins, nocook=not re.search(COOK, steps))
 
 BREAKFAST = {16, 22, 48}
+
+# ---- advanced-filter attributes (orientative, derived from text) ----
+GLUTEN = r'faina|paste|spaghete|penne|fusilli|linguine|tagliatelle|macaroane|lasagna|gnocchi|orzo|taitei|fidea|noodles|ramen|udon|cuscus|couscous|bulgur|orz\b|gris\b|seitan|paine|lipii|lipie|tortilla|pita|bagel|chifle|focaccia|aluat|foi de|crutoane|pesmet|panko|biscuiti|piscoturi|fursec|sos de soia|tamari|ovaz|fulgi de ovaz|tortellini|ravioli|naan|chapati|grisine|waffles|tostadas|bere|malț|malt|croissant|brioșă|briosa|clatite|pancake|wafe|cozonac|covrig|pizza|burger|bun\b|brioche|seitan|hoisin|worcestershire|kataifi|filo'
+LACTOSE = r'\blapte\b|iaurt|branza|unt\b|\bunt |smantana|frisca|parmezan|mozzarella|mascarpone|ricotta|cascaval|ghee|zara|inghetata|paneer|feta|halloumi|cottage|skyr|kefir|crema de branza|cheddar|gorgonzola|pecorino|brie|camembert|telemea|urda|lapte condensat|caramel|ciocolata cu lapte|mascarpone|sos alb|bechamel|queso|cream cheese|labneh|burrata|unt de'
+EGGS = r'\bou\b|\boua\b|\bouă\b|galbenus|albus|maioneza|aioli|bezele|merengue|carbonara|tempura'
+NUTS = r'\bnuci\b|\bnuca\b(?! de cocos)|migdale|alune|arahide|fistic|caju|pecan|macadamia|\bpini\b|nutella|praline|marzipan|tahini(?!x)|unt de arahide|unt de migdale|baklava|pesto'
+SUGAR = r'zahar|miere|sirop|dulceata|\bgem\b|ciocolat|nutella|caramel|melasa|ketchup|sos bbq|sos dulce|piscoturi|biscuiti|fursec|inghetata|\bsuc de\b|cola\b|prosecco|aperol|\bvin\b|vin fiert|bere|lichior|vodca|rom alb|curmale|bezele|magiun|compot|sos hoisin|mirin|granola|sirop'
+SPICY = r'iute|chili|harissa|cayenne|jalapeno|sriracha|gochujang|gochugaru|wasabi|pasta de curry|curry|tabasco|peperoncino|piper cayenne|chipotle|sambal|laksa|massaman|kimchi|ras el hanout|garam masala|paprika iute|hrean|cajun|five spice|tandoori|arrabbiata|diavola|ardei iute'
+METHODS = [('cuptor', r'cuptor|coace|\bcopt|gratinat|la cuptor|airfryer|air fryer'), ('tigaie', r'tigaie|wok|sote|calit|rumeni|prajit|prajeste|rumenesti|griddle|plita'),
+           ('fierbere', r'fierbe|fierb|fiert|oala|supa|tuci|inabus|tocana|la foc mic|aburi|abur|blanșează|blanseaza|infierb'), ('grătar', r'gratar|grill|barbecue|bbq|la gratar'),
+           ('friteuză', r'friteuza|ulei incins|prajire in ulei|in ulei adanc|pane si prajit|prajiti in ulei|deep'), ('blender', r'blender|mixer|robot|procesor|piure cu blender|bate cu mixerul|mixeaza'),
+           ('fără foc', r'^$')]
+
+def attrs(r):
+    text = fold(' '.join(r['ingredients']) + ' ' + r['title'])
+    text_n = re.sub(r'lapte de (cocos|migdale|soia|ovaz|orez|caju)|unt de (arahide|migdale|cacao|shea|caju)|lapte praf de cocos|smantana de cocos|frisca de cocos|iaurt de (cocos|soia)|branza vegana|crema de cocos|unt de cocos', ' ', text)
+    steps = fold(' '.join(r['steps']))
+    fl = []
+    if not re.search(GLUTEN, text): fl.append('fără gluten')
+    if not re.search(LACTOSE, text_n): fl.append('fără lactoză')
+    if not re.search(EGGS, text): fl.append('fără ouă')
+    if not re.search(NUTS, text): fl.append('fără nuci')
+    if not re.search(SUGAR, text): fl.append('fără zahăr adăugat')
+    if re.search(SPICY, text): fl.append('picant')
+    me = [m for m, pat in METHODS[:-1] if re.search(pat, steps)]
+    if r.get('nocook'): me = ['fără foc']
+    elif not me: me = ['tigaie'] if re.search(r'incinge|incalz|amesteca', steps) else ['fierbere']
+    return dict(flags=fl, methods=me)
 
 def categorize(r):
     t = r['title'].lower()
@@ -190,10 +227,11 @@ def main():
             ings += parse_ing(line)
         r['ings'] = ings
         r.update(derive(r))
+        r.update(attrs(r))
         r['meal'] = 'mic dejun' if (r['n'] in BREAKFAST or r.get('cat') == 'mic-dejun') else ('desert/gustare' if False else 'prânz / cină')
         r['cat'] = r.get('cat') or categorize(r)
         if r['cat'] == 'carne-peste' and re.match(r'(paste|spaghete|risotto|lasagna|pizza|gnocchi|penne)', r['title'].lower()): r['cat'] = 'paste'
-        if r['cat'] == 'desert': r['meal'] = 'desert'
+        r['meal'] = {'desert': 'desert', 'bauturi': 'băutură', 'panificatie': 'patiserie', 'conserve': 'conserve'}.get(r['cat'], r['meal'])
         r.setdefault('cuisine', '')
         if not r.get('level'):
             m = r.get('minutes') or 30; n = len(r['ings'])

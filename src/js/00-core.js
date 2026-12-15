@@ -32,9 +32,14 @@ const CATS = [
   { id: 'asia', em: '🥢', l: 'Asia', d: 'Thailanda, Japonia, Coreea, China, Vietnam' },
   { id: 'india', em: '🍛', l: 'India', d: 'Curry, biryani, dal, paneer, naan' },
   { id: 'mediterana', em: '🫒', l: 'Mediterana & Orient', d: 'Grecia, Spania, Turcia, Liban, Maroc' },
+  { id: 'romania', em: '🇷🇴', l: 'România & Europa de Est', d: 'Sarmale, mici, zacuscă, cozonac, papanași, ciorbe, plăcinte' },
+  { id: 'europa', em: '🥨', l: 'Europa de Vest & Nord', d: 'Franța, Germania, Spania, Portugalia, Scandinavia, Anglia' },
   { id: 'mexic', em: '🌮', l: 'Mexic & America Latină', d: 'Tacos, fajitas, ceviche, empanadas' },
   { id: 'clasice', em: '🍔', l: 'Clasice americane & britanice', d: 'Burger, mac & cheese, fish & chips, BBQ' },
-  { id: 'desert', em: '🍰', l: 'Deserturi', d: 'Tiramisu, cheesecake, brownies, baklava' }
+  { id: 'panificatie', em: '🥖', l: 'Pâine & patiserie', d: 'Pâine, focaccia, chifle, bagels, lipii, grisine' },
+  { id: 'conserve', em: '🫙', l: 'Conserve, dulcețuri & murături', d: 'Zacuscă, gemuri, compoturi, murături, sosuri de casă' },
+  { id: 'bauturi', em: '🥤', l: 'Băuturi & smoothie', d: 'Limonade, socată, cocktailuri clasice, vin fiert' },
+  { id: 'desert', em: '🍰', l: 'Deserturi', d: 'Tiramisu, cheesecake, brownies, baklava, cozonac, papanași' }
 ];
 const CAT_BY = Object.fromEntries(CATS.map(c => [c.id, c]));
 const impact = t => h('p', { class: 'impact' }, h('b', {}, 'Impact: '), t);
@@ -104,7 +109,7 @@ function ic(name, size) {
 
 /* ---- state (localStorage with in-memory fallback) ---- */
 const KEY = 'dashivo-recipes-v1';
-const DEF = () => ({ v: 1, fav: {}, rating: {}, notes: {}, log: [], plan: {}, cart: {}, checked: {}, extra: [], prices: {}, pantry: {}, staples: true, hideHave: false, showPrices: false, theme: 'dashivo', scale: 1, view: 'grid', sort: 'n', excl: [], chk: {}, widePlan: false });
+const DEF = () => ({ v: 1, presets: [], fav: {}, rating: {}, notes: {}, log: [], plan: {}, cart: {}, checked: {}, extra: [], prices: {}, pantry: {}, staples: true, hideHave: false, showPrices: false, theme: 'dashivo', scale: 1, view: 'grid', sort: 'n', excl: [], chk: {}, widePlan: false });
 let memStore = null, S = DEF();
 function loadState() {
   let raw = null;
@@ -133,7 +138,8 @@ const cookCount = r => S.log.filter(l => l.id === r.n).length + (r.cooked && !S.
 const lastCooked = r => { const d = S.log.filter(l => l.id === r.n && l.date).map(l => l.date).sort().pop(); return d || null; };
 const excluded = r => S.excl.length && r.ings.some(i => S.excl.includes(i.canon));
 const pool = () => DATA.filter(r => !excluded(r));
-const mealPool = () => pool().filter(r => r.cat !== 'desert');
+const SIDE_CATS = new Set(['desert', 'bauturi', 'panificatie', 'conserve']);
+const mealPool = () => pool().filter(r => !SIDE_CATS.has(r.cat));
 const CUISINES = Object.entries(DATA.reduce((m, r) => { if (r.cuisine) m[r.cuisine] = (m[r.cuisine] || 0) + 1; return m; }, {})).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], 'ro'));
 function hashStr(s) { let x = 2166136261; for (const c of s) { x ^= c.charCodeAt(0); x = Math.imul(x, 16777619); } return x >>> 0; }
 function stepsMinutes(text) {
