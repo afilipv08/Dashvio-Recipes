@@ -239,6 +239,18 @@ def main():
         r['notion'] = ('https://app.notion.com/p/' + r['id']) if r.get('id') else None
         r.setdefault('cooked', False)
         r.setdefault('pack', None); r.setdefault('benefit', None)
+    # fotografii reale (Wikimedia Commons): doar rețetele cu poză verificată rămân vizibile; restul se păstrează în recipes_all.json
+    pf = os.path.join(ROOT, 'data', 'photos.json'); photos = json.load(open(pf, encoding='utf-8')) if os.path.exists(pf) else {}
+    for r in recs:
+        ph = photos.get(str(r['n']))
+        if ph:
+            r['img'] = ph['img']; r['imgSource'] = None
+            r['photo'] = {k: ph[k] for k in ('file', 'page', 'author', 'license', 'licenseUrl', 'item')}
+        else:
+            r.setdefault('photo', None)
+    json.dump(recs, open(os.path.join(ROOT, 'data', 'recipes_all.json'), 'w'), ensure_ascii=False, indent=1)
+    allr = len(recs); recs = [r for r in recs if r.get('img')]
+    print(allr - len(recs), 'rețete fără fotografie, ascunse în site')
     json.dump(recs, open(os.path.join(ROOT, 'data', 'recipes.json'), 'w'), ensure_ascii=False, indent=1)
     json.dump(AISLES, open(os.path.join(ROOT, 'data', 'aisles.json'), 'w'), ensure_ascii=False, indent=1)
     print(len(recs), 'recipes')

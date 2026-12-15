@@ -1,11 +1,18 @@
 # Dashivo Rețete
 
-Dashboard de rețete în stil Dashivo: **573 de rețete** în 20 de secțiuni.
+Dashboard de rețete în stil Dashivo: **361 de rețete cu fotografie**, în 20 de secțiuni. Se afișează doar rețetele care au o fotografie reală; celelalte 212 sunt păstrate în `data/recipes_all.json`, dar ascunse în site.
 
-- 51 rețete vin din Notion („Retete de mancare”)
-- 73 sugestii sănătoase (porții de 1 persoană, pachet pentru lucru)
-- 168 rețete clasice internaționale, mai avansate (bucătărie și nivel de dificultate: Ușor / Mediu / Avansat)
-- 281 rețete foarte căutate, alese după tendințele Google, topul Semrush și căutările din România (zacuscă, cozonac, papanași, gumbo, birria, banana bread, Dubai chocolate, cocktailuri clasice etc.)
+## De unde vine fiecare rețetă
+- **50 din Notion** („Retete de mancare”). Au fotografiile salvate acolo, preluate de pe alte site-uri (Rawpixel, WeightWatchers, Instacart etc.). Nu avem licența lor și nu putem verifica dacă poza arată exact preparatul, de aceea pagina rețetei spune de pe ce site vine poza.
+- **311 compuse de Claude** după varianta clasică a preparatului (nu sunt copiate de pe o pagină anume). Fiecare are o fotografie reală de pe Wikimedia Commons, cu autor, licență (CC BY, CC BY-SA, CC0 sau domeniu public) și link către pagina fișierului, afișate sub poză.
+- Rețeta 51 din Notion („Tocană de cartofi cu afumătură”) nu are poză, deci e ascunsă.
+
+## Politica de fotografii
+- Nu se generează și nu se desenează imagini. Fiecare poză e un fișier existent, legat de un element Wikidata al preparatului.
+- Poza apare în capul paginii rețetei și într-un card „Așa arată preparatul”, imediat după ingrediente și pași.
+- Fotografia arată varianta clasică a preparatului, nu neapărat exact varianta din rețetă (garnitura sau porționarea pot diferi).
+- Dacă o poză nu se potrivește, butonul „Ascunde rețeta” o scoate din listă; o poți readuce din Setări.
+- `data/photos.json` leagă numărul rețetei de fotografie (fișier, pagină, autor, licență, element Wikidata). `scripts/parse.py` îl aplică și scrie `data/recipes.json` (doar rețetele cu poză) și `data/recipes_all.json` (toate).
 
 Site static, fără backend: `index.html` conține totul.
 

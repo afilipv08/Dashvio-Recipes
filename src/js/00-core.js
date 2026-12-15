@@ -41,6 +41,8 @@ const CATS = [
   { id: 'bauturi', em: '🥤', l: 'Băuturi & smoothie', d: 'Limonade, socată, cocktailuri clasice, vin fiert' },
   { id: 'desert', em: '🍰', l: 'Deserturi', d: 'Tiramisu, cheesecake, brownies, baklava, cozonac, papanași' }
 ];
+/* secțiunile fără nicio rețetă cu fotografie nu se afișează */
+CATS.splice(0, CATS.length, ...CATS.filter(c => DATA.some(r => r.cat === c.id)));
 const CAT_BY = Object.fromEntries(CATS.map(c => [c.id, c]));
 const impact = t => h('p', { class: 'impact' }, h('b', {}, 'Impact: '), t);
 function h(tag, attrs, ...kids) {
@@ -109,7 +111,7 @@ function ic(name, size) {
 
 /* ---- state (localStorage with in-memory fallback) ---- */
 const KEY = 'dashivo-recipes-v1';
-const DEF = () => ({ v: 1, presets: [], fav: {}, rating: {}, notes: {}, log: [], plan: {}, cart: {}, checked: {}, extra: [], prices: {}, pantry: {}, staples: true, hideHave: false, showPrices: false, theme: 'dashivo', scale: 1, view: 'grid', sort: 'n', excl: [], chk: {}, widePlan: false });
+const DEF = () => ({ v: 1, presets: [], hideR: {}, fav: {}, rating: {}, notes: {}, log: [], plan: {}, cart: {}, checked: {}, extra: [], prices: {}, pantry: {}, staples: true, hideHave: false, showPrices: false, theme: 'dashivo', scale: 1, view: 'grid', sort: 'n', excl: [], chk: {}, widePlan: false });
 let memStore = null, S = DEF();
 function loadState() {
   let raw = null;
@@ -136,7 +138,7 @@ const fmtLong = s => { const d = parseYmd(s); return RO_DAYS[(d.getDay() + 6) % 
 const isCooked = r => !!r.cooked || S.log.some(l => l.id === r.n);
 const cookCount = r => S.log.filter(l => l.id === r.n).length + (r.cooked && !S.log.some(l => l.id === r.n) ? 1 : 0);
 const lastCooked = r => { const d = S.log.filter(l => l.id === r.n && l.date).map(l => l.date).sort().pop(); return d || null; };
-const excluded = r => S.excl.length && r.ings.some(i => S.excl.includes(i.canon));
+const excluded = r => (S.hideR && S.hideR[r.n]) || (S.excl.length && r.ings.some(i => S.excl.includes(i.canon)));
 const pool = () => DATA.filter(r => !excluded(r));
 const SIDE_CATS = new Set(['desert', 'bauturi', 'panificatie', 'conserve']);
 const mealPool = () => pool().filter(r => !SIDE_CATS.has(r.cat));
