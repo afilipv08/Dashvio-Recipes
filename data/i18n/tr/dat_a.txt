@@ -1,0 +1,114 @@
+buc|pcs|Stk.|pièce(s)|ud.|pz
+căței|cloves|Zehen|gousses|dientes|spicchi
+cățel|clove|Zehe|gousse|diente|spicchio
+felie|slice|Scheibe|tranche|rebanada|fetta
+felii|slices|Scheiben|tranches|rebanadas|fette
+g|g|g|g|g|g
+kg|kg|kg|kg|kg|kg
+l|l|l|l|l|l
+linguri|tbsp|EL|c. à s.|cdas.|cucchiai
+lingurițe|tsp|TL|c. à c.|cdtas.|cucchiaini
+linguriță|tsp|TL|c. à c.|cdta.|cucchiaino
+lingură|tbsp|EL|c. à s.|cda.|cucchiaio
+ml|ml|ml|ml|ml|ml
+mâini|handfuls of|Handvoll|poignées de|puñados de|manciate di
+mână|handful of|Handvoll|poignée de|puñado de|manciata di
+vârf|pinch of|Prise|pincée de|pizca de|pizzico di
+Avansat|Advanced|Fortgeschritten|Avancé|Avanzado|Avanzato
+Mediu|Medium|Mittel|Moyen|Medio|Medio
+Ușor|Easy|Einfach|Facile|Fácil|Facile
+carne|meat|Fleisch|viande|carne|carne
+pește|fish|Fisch|poisson|pescado|pesce
+vegan|vegan|vegan|végane|vegano|vegano
+vegetarian|vegetarian|vegetarisch|végétarien|vegetariano|vegetariano
+băutură|drink|Getränk|boisson|bebida|bevanda
+conserve|preserves|Eingemachtes|conserves|conservas|conserve
+desert|dessert|Dessert|dessert|postre|dolce
+mic dejun|breakfast|Frühstück|petit-déjeuner|desayuno|colazione
+patiserie|pastry|Gebäck|pâtisserie|repostería|pasticceria
+prânz / cină|lunch / dinner|Mittag- / Abendessen|déjeuner / dîner|almuerzo / cena|pranzo / cena
+pachet sănătos pentru lucru|healthy work-lunch pack|gesundes Lunchpaket für die Arbeit|panier-repas sain pour le travail|almuerzo saludable para el trabajo|pranzo sano da portare al lavoro
+prânz sănătos pentru pachet, servit rece|healthy packed lunch, served cold|gesundes Lunchpaket, kalt serviert|déjeuner sain à emporter, servi froid|almuerzo saludable para llevar, servido frío|pranzo sano da portare, servito freddo
+rețetă clasică internațională|international classic recipe|internationales Klassikerrezept|recette classique internationale|receta clásica internacional|ricetta classica internazionale
+rețetă populară|popular recipe|beliebtes Rezept|recette populaire|receta popular|ricetta popolare
+curcan|turkey|Pute|dinde|pavo|tacchino
+fructe de mare|seafood|Meeresfrüchte|fruits de mer|marisco|frutti di mare
+lactate|dairy|Milchprodukte|produits laitiers|lácteos|latticini
+leguminoase|legumes|Hülsenfrüchte|légumineuses|legumbres|legumi
+miel|lamb|Lamm|agneau|cordero|agnello
+porc|pork|Schwein|porc|cerdo|maiale
+sardine|sardines|Sardinen|sardines|sardinas|sardine
+ton|tuna|Thunfisch|thon|atún|tonno
+vită|beef|Rind|bœuf|ternera|manzo
+blender|blender|Mixer|mixeur|batidora|frullatore
+cuptor|oven|Ofen|four|horno|forno
+fierbere|boiling|Kochen|ébullition|hervir|bollitura
+friteuză|deep fryer|Fritteuse|friteuse|freidora|friggitrice
+fără foc|no cooking|ohne Kochen|sans cuisson|sin cocción|senza cottura
+grătar|grill|Grill|grill|parrilla|griglia
+tigaie|skillet|Pfanne|poêle|sartén|padella
+fără gluten|gluten-free|glutenfrei|sans gluten|sin gluten|senza glutine
+fără lactoză|lactose-free|laktosefrei|sans lactose|sin lactosa|senza lattosio
+fără nuci|nut-free|nussfrei|sans noix|sin frutos secos|senza frutta a guscio
+fără ouă|egg-free|eifrei|sans œufs|sin huevo|senza uova
+fără zahăr adăugat|no added sugar|ohne Zuckerzusatz|sans sucre ajouté|sin azúcar añadido|senza zuccheri aggiunti
+picant|spicy|scharf|épicé|picante|piccante
+Altele|Other|Sonstiges|Autres|Otros|Altro
+Apă|Water|Wasser|Eau|Agua|Acqua
+Bacanie și coacere|Pantry & baking|Vorrat & Backen|Épicerie & pâtisserie|Despensa y repostería|Dispensa e pasticceria
+Băuturi|Drinks|Getränke|Boissons|Bebidas|Bevande
+Carne|Meat|Fleisch|Viande|Carne|Carne
+Cereale, paste, semințe|Grains, pasta & seeds|Getreide, Nudeln & Samen|Céréales, pâtes & graines|Cereales, pasta y semillas|Cereali, pasta e semi
+Condimente|Spices|Gewürze|Épices|Especias|Spezie
+Congelate|Frozen|Tiefkühlware|Surgelés|Congelados|Surgelati
+Conserve și sosuri|Canned goods & sauces|Konserven & Soßen|Conserves & sauces|Conservas y salsas|Conserve e salse
+Ierburi proaspete|Fresh herbs|Frische Kräuter|Herbes fraîches|Hierbas frescas|Erbe fresche
+Lactate, ouă, tofu|Dairy, eggs & tofu|Milchprodukte, Eier & Tofu|Produits laitiers, œufs & tofu|Lácteos, huevos y tofu|Latticini, uova e tofu
+Legume și fructe|Fruit & vegetables|Obst & Gemüse|Fruits & légumes|Frutas y verduras|Frutta e verdura
+Leguminoase (fierte / conserve)|Legumes (cooked / canned)|Hülsenfrüchte (gekocht / Konserve)|Légumineuses (cuites / en conserve)|Legumbres (cocidas / en conserva)|Legumi (cotti / in scatola)
+Panificație|Bakery|Backwaren|Boulangerie|Panadería|Panetteria
+Pește și fructe de mare|Fish & seafood|Fisch & Meeresfrüchte|Poisson & fruits de mer|Pescado y marisco|Pesce e frutti di mare
+Uleiuri, oțet și sosuri|Oils, vinegar & sauces|Öle, Essig & Soßen|Huiles, vinaigres & sauces|Aceites, vinagres y salsas|Oli, aceti e salse
+{0} minute|{0} min|{0} Min.|{0} min|{0} min|{0} min
+{0} minute + refrigerare peste noapte|{0} min + chilling overnight|{0} Min. + über Nacht kühlen|{0} min + repos au frais une nuit|{0} min + reposo en nevera toda la noche|{0} min + riposo in frigo per tutta la notte
+dulce de leche|dulce de leche|Dulce de Leche|dulce de leche|dulce de leche|dulce de leche
+proteine din ton, fibre din fasole și grăsimi nesaturate din uleiul de măsline.|protein from tuna, fiber from beans and unsaturated fats from olive oil.|Eiweiß aus Thunfisch, Ballaststoffe aus Bohnen und ungesättigte Fette aus Olivenöl.|protéines du thon, fibres des haricots et graisses insaturées de l'huile d'olive.|proteínas del atún, fibra de las alubias y grasas insaturadas del aceite de oliva.|proteine dal tonno, fibre dai fagioli e grassi insaturi dall'olio d'oliva.
+Transportă salata la rece, într-o geantă termoizolantă cu acumulator rece dacă nu ai acces imediat la frigider. Nu o lăsa la temperatura camerei mai mult de 2 ore.|Carry the salad cold, in an insulated bag with an ice pack if you cannot refrigerate it right away. Do not leave it at room temperature for more than 2 hours.|Transportiere den Salat gekühlt in einer Kühltasche mit Kühlakku, falls du ihn nicht sofort in den Kühlschrank stellen kannst. Lass ihn nicht länger als 2 Stunden bei Raumtemperatur stehen.|Transportez la salade au frais, dans un sac isotherme avec un pain de glace si vous ne pouvez pas la mettre tout de suite au réfrigérateur. Ne la laissez pas plus de 2 heures à température ambiante.|Transporta la ensalada fría, en una bolsa térmica con un acumulador de frío si no puedes guardarla enseguida en la nevera. No la dejes a temperatura ambiente más de 2 horas.|Trasporta l'insalata al fresco, in una borsa termica con un panetto refrigerante se non puoi metterla subito in frigorifero. Non lasciarla a temperatura ambiente per più di 2 ore.
+Australia|Australia|Australien|Australie|Australia|Australia
+Austria|Austria|Österreich|Autriche|Austria|Austria
+Belgia|Belgium|Belgien|Belgique|Bélgica|Belgio
+Brazilia|Brazil|Brasilien|Brésil|Brasil|Brasile
+China|China|China|Chine|China|Cina
+Coreea|Korea|Korea|Corée|Corea|Corea
+Cuba|Cuba|Kuba|Cuba|Cuba|Cuba
+Elveția|Switzerland|Schweiz|Suisse|Suiza|Svizzera
+Franța|France|Frankreich|France|Francia|Francia
+Georgia|Georgia|Georgien|Géorgie|Georgia|Georgia
+Germania|Germany|Deutschland|Allemagne|Alemania|Germania
+Grecia|Greece|Griechenland|Grèce|Grecia|Grecia
+India|India|Indien|Inde|India|India
+Indonezia|Indonesia|Indonesien|Indonésie|Indonesia|Indonesia
+Israel|Israel|Israel|Israël|Israel|Israele
+Italia|Italy|Italien|Italie|Italia|Italia
+Jamaica|Jamaica|Jamaika|Jamaïque|Jamaica|Giamaica
+Japonia|Japan|Japan|Japon|Japón|Giappone
+Liban|Lebanon|Libanon|Liban|Líbano|Libano
+Malaezia|Malaysia|Malaysia|Malaisie|Malasia|Malesia
+Marea Britanie|United Kingdom|Vereinigtes Königreich|Royaume-Uni|Reino Unido|Regno Unito
+Maroc|Morocco|Marokko|Maroc|Marruecos|Marocco
+Mexic|Mexico|Mexiko|Mexique|México|Messico
+Orientul Mijlociu|Middle East|Naher Osten|Moyen-Orient|Oriente Medio|Medio Oriente
+Peru|Peru|Peru|Pérou|Perú|Perù
+Polonia|Poland|Polen|Pologne|Polonia|Polonia
+Portugalia|Portugal|Portugal|Portugal|Portugal|Portogallo
+România|Romania|Rumänien|Roumanie|Rumanía|Romania
+Rusia|Russia|Russland|Russie|Rusia|Russia
+Siria|Syria|Syrien|Syrie|Siria|Siria
+Spania|Spain|Spanien|Espagne|España|Spagna
+SUA|USA|USA|États-Unis|EE. UU.|USA
+Suedia|Sweden|Schweden|Suède|Suecia|Svezia
+Thailanda|Thailand|Thailand|Thaïlande|Tailandia|Thailandia
+Turcia|Turkey|Türkei|Turquie|Turquía|Turchia
+Ungaria|Hungary|Ungarn|Hongrie|Hungría|Ungheria
+Venezuela|Venezuela|Venezuela|Venezuela|Venezuela|Venezuela
+Vietnam|Vietnam|Vietnam|Viêt Nam|Vietnam|Vietnam

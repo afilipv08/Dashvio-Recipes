@@ -1,0 +1,71 @@
+443|Rajma masala (kidney beans in sauce)|Rajma Masala (rote Bohnen in Soße)|Rajma masala (haricots rouges en sauce)|Rajma masala (alubias rojas en salsa)|Rajma masala (fagioli rossi in salsa)
+444|Aloo paratha (potato-stuffed flatbreads)|Aloo Paratha (mit Kartoffeln gefüllte Fladenbrote)|Aloo paratha (galettes farcies aux pommes de terre)|Aloo paratha (panes planos rellenos de patata)|Aloo paratha (piadine ripiene di patate)
+445|Oven-baked paneer tikka|Paneer Tikka aus dem Ofen|Paneer tikka au four|Paneer tikka al horno|Paneer tikka al forno
+446|Dal makhani (black lentils with butter)|Dal Makhani (schwarze Linsen mit Butter)|Dal makhani (lentilles noires au beurre)|Dal makhani (lentejas negras con mantequilla)|Dal makhani (lenticchie nere al burro)
+447|Khichdi (rice with lentils)|Khichdi (Reis mit Linsen)|Khichdi (riz aux lentilles)|Khichdi (arroz con lentejas)|Khichdi (riso con lenticchie)
+448|Pav bhaji (vegetables with bread rolls)|Pav Bhaji (Gemüse mit Brötchen)|Pav bhaji (légumes avec petits pains)|Pav bhaji (verduras con panecillos)|Pav bhaji (verdure con panini)
+453|Poha (flattened rice with vegetables)|Poha (Reisflocken mit Gemüse)|Poha (riz battu aux légumes)|Poha (arroz aplastado con verduras)|Poha (riso schiacciato con verdure)
+455|Cucumber raita|Gurken-Raita|Raïta de concombre|Raita de pepino|Raita di cetrioli
+456|Chicken gyros with tzatziki|Hähnchen-Gyros mit Tzatziki|Gyros de poulet avec tzatziki|Gyros de pollo con tzatziki|Gyros di pollo con tzatziki
+457|Homemade doner kebab|Döner Kebab selbstgemacht|Döner kebab maison|Döner kebab casero|Döner kebab fatto in casa
+458|Lahmacun (Turkish pizza)|Lahmacun (türkische Pizza)|Lahmacun (pizza turque)|Lahmacun (pizza turca)|Lahmacun (pizza turca)
+459|Mujaddara (lentils with rice and onions)|Mujaddara (Linsen mit Reis und Zwiebeln)|Moujaddara (lentilles au riz et aux oignons)|Mujaddara (lentejas con arroz y cebolla)|Mujaddara (lenticchie con riso e cipolle)
+462|Fasolada (Greek bean soup)|Fasolada (griechische Bohnensuppe)|Fasolada (soupe de haricots grecque)|Fasolada (sopa de alubias griega)|Fasolada (zuppa di fagioli greca)
+463|Spanakorizo (rice with spinach)|Spanakorizo (Reis mit Spinat)|Spanakorizo (riz aux épinards)|Spanakorizo (arroz con espinacas)|Spanakorizo (riso con spinaci)
+464|Córdoba-style salmorejo|Salmorejo nach Córdoba-Art|Salmorejo de Cordoue|Salmorejo cordobés|Salmorejo cordovese
+465|Croquetas de jamón (ham croquettes)|Croquetas de jamón (Schinkenkroketten)|Croquetas de jamón (croquettes au jambon)|Croquetas de jamón|Croquetas de jamón (crocchette di prosciutto)
+467|Pisto manchego (stewed vegetables)|Pisto manchego (geschmortes Gemüse)|Pisto manchego (légumes mijotés)|Pisto manchego (verduras estofadas)|Pisto manchego (verdure stufate)
+469|Shish tawook (Lebanese chicken skewers)|Shish Tawook (libanesische Hähnchenspieße)|Shish tawook (brochettes de poulet libanaises)|Shish tawook (brochetas de pollo libanesas)|Shish tawook (spiedini di pollo libanesi)
+470|Harira (Moroccan chickpea and lentil soup)|Harira (marokkanische Kichererbsen-Linsen-Suppe)|Harira (soupe marocaine aux pois chiches et lentilles)|Harira (sopa marroquí de garbanzos y lentejas)|Harira (zuppa marocchina di ceci e lenticchie)
+471|Pastitsio (baked pasta with meat)|Pastitsio (überbackene Nudeln mit Fleisch)|Pastitsio (pâtes gratinées à la viande)|Pastitsio (pasta al horno con carne)|Pastitsio (pasta al forno con carne)
+472|Kleftiko (oven-baked lamb)|Kleftiko (Lamm aus dem Ofen)|Kleftiko (agneau au four)|Kleftiko (cordero al horno)|Kleftiko (agnello al forno)
+473|Muhammara (roasted pepper and walnut spread)|Muhammara (Paprika-Walnuss-Aufstrich)|Muhammara (tartinade de poivrons rôtis et noix)|Muhammara (crema de pimientos asados y nueces)|Muhammara (crema di peperoni arrostiti e noci)
+474|Spaghetti and meatballs|Spaghetti mit Fleischbällchen (Spaghetti and Meatballs)|Spaghettis aux boulettes (spaghetti and meatballs)|Espaguetis con albóndigas (spaghetti and meatballs)|Spaghetti con le polpette (spaghetti and meatballs)
+476|Baked ziti (baked pasta with mozzarella)|Baked Ziti (überbackene Nudeln mit Mozzarella)|Baked ziti (pâtes gratinées à la mozzarella)|Baked ziti (pasta al horno con mozzarella)|Baked ziti (pasta al forno con mozzarella)
+480|Pasta primavera with vegetables|Pasta primavera mit Gemüse|Pasta primavera aux légumes|Pasta primavera con verduras|Pasta primavera con verdure
+483|Pizza quattro formaggi|Pizza Quattro Formaggi|Pizza quatre fromages|Pizza cuatro quesos|Pizza quattro formaggi
+484|Calzone with mozzarella and ham|Calzone mit Mozzarella und Schinken|Calzone à la mozzarella et au jambon|Calzone con mozzarella y jamón|Calzone con mozzarella e prosciutto
+485|Eggplant parmigiana|Auberginen-Parmigiana|Parmigiana d'aubergines|Parmigiana de berenjena|Parmigiana di melanzane
+487|Pasta e fagioli (pasta with beans)|Pasta e fagioli (Nudeln mit Bohnen)|Pasta e fagioli (pâtes aux haricots)|Pasta e fagioli (pasta con alubias)|Pasta e fagioli
+490|Avocado toast with poached egg|Avocado-Toast mit pochiertem Ei|Toast à l'avocat et à l'œuf poché|Tostada de aguacate con huevo poché|Toast all'avocado con uovo in camicia
+491|Belgian waffles|Belgische Waffeln|Gaufres belges|Gofres belgas|Waffle belgi
+494|Crispy hash browns|Knusprige Hash Browns|Hash browns croustillants|Hash browns crujientes|Hash browns croccanti
+496|Breakfast burrito with egg and beans|Frühstücks-Burrito mit Ei und Bohnen|Burrito du matin aux œufs et aux haricots|Burrito de desayuno con huevo y frijoles|Burrito da colazione con uovo e fagioli
+498|Cream of tomato soup with basil|Tomatencremesuppe mit Basilikum|Velouté de tomates au basilic|Crema de tomate con albahaca|Crema di pomodoro con basilico
+501|Cream of mushroom soup|Champignoncremesuppe|Velouté de champignons|Crema de champiñones|Crema di funghi
+502|Split pea soup with ham|Spalterbsensuppe mit Schinken|Soupe de pois cassés au jambon|Sopa de guisantes partidos con jamón|Zuppa di piselli spezzati con prosciutto
+503|Creamy coleslaw|Cremiger Krautsalat (Coleslaw)|Coleslaw crémeux|Coleslaw cremoso|Coleslaw cremoso
+504|American potato salad|Amerikanischer Kartoffelsalat|Salade de pommes de terre américaine|Ensalada de patata americana|Insalata di patate americana
+507|Egg salad|Eiersalat|Salade d'œufs|Ensalada de huevo|Insalata di uova
+513|Breaded onion rings|Panierte Zwiebelringe|Rondelles d'oignon panées|Aros de cebolla rebozados|Anelli di cipolla impanati
+514|Mozzarella sticks|Mozzarella-Sticks|Bâtonnets de mozzarella|Palitos de mozzarella|Bastoncini di mozzarella
+515|Arancini with mozzarella|Arancini mit Mozzarella|Arancini à la mozzarella|Arancini con mozzarella|Arancini con mozzarella
+519|Roasted chicken with vegetables|Ofenhähnchen mit Gemüse|Poulet rôti aux légumes|Pollo asado con verduras|Pollo arrosto con verdure
+527|Creamy mashed potatoes|Cremiges Kartoffelpüree|Purée de pommes de terre crémeuse|Puré de patata cremoso|Purè di patate cremoso
+528|Baked potatoes with cheese and sour cream|Ofenkartoffeln mit Käse und saurer Sahne|Pommes de terre au four, fromage et crème aigre|Patatas asadas con queso y nata agria|Patate al forno con formaggio e panna acida
+533|BLT sandwich|BLT-Sandwich|Sandwich BLT|Sándwich BLT|Panino BLT
+534|Tuna melt (warm tuna and cheese sandwich)|Tuna Melt (warmes Sandwich mit Thunfisch und Käse)|Tuna melt (sandwich chaud au thon et au fromage)|Tuna melt (sándwich caliente de atún y queso)|Tuna melt (panino caldo con tonno e formaggio)
+538|Carrot cake|Karottenkuchen|Gâteau aux carottes (carrot cake)|Tarta de zanahoria (carrot cake)|Torta di carote (carrot cake)
+541|Pecan pie|Pecannusskuchen (Pecan Pie)|Tarte aux noix de pécan (pecan pie)|Tarta de nueces pecanas (pecan pie)|Torta di noci pecan (pecan pie)
+542|Pumpkin pie|Kürbiskuchen (Pumpkin Pie)|Tarte à la citrouille (pumpkin pie)|Tarta de calabaza (pumpkin pie)|Torta di zucca (pumpkin pie)
+543|Key lime pie|Key Lime Pie|Key lime pie|Key lime pie|Key lime pie
+544|Lemon tart|Zitronentarte|Tarte au citron|Tarta de limón|Crostata al limone
+545|Tarte tatin with caramelized apples|Tarte Tatin mit karamellisierten Äpfeln|Tarte tatin aux pommes caramélisées|Tarta tatin con manzanas caramelizadas|Tarte tatin con mele caramellate
+546|Madeleines (French cakes)|Madeleines (französisches Gebäck)|Madeleines|Magdalenas francesas (madeleines)|Madeleine (dolcetti francesi)
+547|Éclairs with vanilla cream|Éclairs mit Vanillecreme|Éclairs à la crème vanille|Éclairs con crema de vainilla|Éclair alla crema di vaniglia
+548|Profiteroles with chocolate|Profiteroles mit Schokolade|Profiteroles au chocolat|Profiteroles con chocolate|Profiteroles al cioccolato
+549|Sicilian cannoli|Sizilianische Cannoli|Cannoli siciliens|Cannoli sicilianos|Cannoli siciliani
+550|Tres leches|Tres Leches|Tres leches|Tres leches|Tres leches
+551|Vanilla flan with caramel|Vanilleflan mit Karamell|Flan à la vanille et au caramel|Flan de vainilla con caramelo|Flan alla vaniglia con caramello
+553|Gulab jamun|Gulab Jamun|Gulab jamun|Gulab jamun|Gulab jamun
+554|Kheer (rice pudding with milk)|Kheer (Milchreispudding)|Kheer (riz au lait)|Kheer (arroz con leche)|Kheer (budino di riso al latte)
+555|Apple crumble|Apple Crumble|Crumble aux pommes|Apple crumble|Apple crumble
+557|Banoffee pie|Banoffee Pie|Banoffee pie|Banoffee pie|Banoffee pie
+558|Eton mess|Eton Mess|Eton mess|Eton mess|Eton mess
+559|Sticky toffee pudding|Sticky Toffee Pudding|Sticky toffee pudding|Sticky toffee pudding|Sticky toffee pudding
+560|Scones with jam and cream|Scones mit Marmelade und Sahne|Scones avec confiture et crème|Scones con mermelada y nata|Scones con marmellata e panna
+565|Pastel de nata|Pastel de nata|Pastel de nata|Pastel de nata|Pastel de nata
+566|Mango sticky rice|Mango Sticky Rice|Riz gluant à la mangue|Arroz glutinoso con mango|Riso glutinoso al mango
+567|Fried papanași with sour cream and jam|Gebratene Papanași mit saurer Sahne und Marmelade|Papanași frits à la crème aigre et à la confiture|Papanași fritos con nata agria y mermelada|Papanași fritti con panna acida e marmellata
+569|Biscuit salami (chocolate biscuit log)|Keks-Salami (Schokoladen-Keksrolle)|Salami de biscuits (rouleau de biscuits au chocolat)|Salami de galletas (rulo de galletas con chocolate)|Salame di biscotti (rotolo di biscotti al cioccolato)
+573|Rice pudding (sütlaç)|Milchreis (Sütlaç)|Riz au lait (sütlaç)|Arroz con leche (sütlaç)|Riso al latte (sütlaç)

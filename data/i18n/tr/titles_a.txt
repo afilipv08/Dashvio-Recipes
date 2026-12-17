@@ -1,0 +1,95 @@
+1|Mediterranean chickpea salad|Mediterraner Kichererbsensalat|Salade méditerranéenne aux pois chiches|Ensalada mediterránea de garbanzos|Insalata mediterranea di ceci
+2|Tuna and white bean salad|Thunfisch-Weiße-Bohnen-Salat|Salade de thon et haricots blancs|Ensalada de atún y alubias blancas|Insalata di tonno e fagioli bianchi
+3|Quinoa with vegetables|Quinoa mit Gemüse|Quinoa aux légumes|Quinoa con verduras|Quinoa con verdure
+4|Bulgur with chickpeas and parsley|Bulgur mit Kichererbsen und Petersilie|Boulgour aux pois chiches et persil|Bulgur con garbanzos y perejil|Bulgur con ceci e prezzemolo
+5|Lentil and carrot salad|Linsen-Karotten-Salat|Salade de lentilles et carottes|Ensalada de lentejas y zanahoria|Insalata di lenticchie e carote
+6|Whole-wheat wrap with chicken and hummus|Vollkorn-Wrap mit Hähnchen und Hummus|Wrap complet au poulet et houmous|Wrap integral con pollo y hummus|Wrap integrale con pollo e hummus
+7|Whole-wheat sandwich with avocado and egg|Vollkornsandwich mit Avocado und Ei|Sandwich complet à l'avocat et à l'œuf|Sándwich integral con aguacate y huevo|Panino integrale con avocado e uovo
+8|Vegetarian wrap with hummus|Vegetarischer Wrap mit Hummus|Wrap végétarien au houmous|Wrap vegetariano con hummus|Wrap vegetariano con hummus
+9|Whole-wheat pita with tuna and yogurt|Vollkorn-Pita mit Thunfisch und Joghurt|Pita complet au thon et au yaourt|Pan de pita integral con atún y yogur|Pita integrale con tonno e yogurt
+10|Chicken and roasted pepper sandwich|Sandwich mit Hähnchen und gerösteter Paprika|Sandwich au poulet et poivron rôti|Sándwich de pollo y pimiento asado|Panino con pollo e peperone arrosto
+11|Chicken with brown rice and broccoli|Hähnchen mit braunem Reis und Brokkoli|Poulet au riz brun et brocoli|Pollo con arroz integral y brócoli|Pollo con riso integrale e broccoli
+12|Whole-wheat pasta with chicken and tomatoes|Vollkornnudeln mit Hähnchen und Tomaten|Pâtes complètes au poulet et aux tomates|Pasta integral con pollo y tomates|Pasta integrale con pollo e pomodori
+13|Salmon with quinoa and green beans|Lachs mit Quinoa und grünen Bohnen|Saumon au quinoa et haricots verts|Salmón con quinoa y judías verdes|Salmone con quinoa e fagiolini
+14|Turkey meatballs with whole-wheat couscous|Putenfrikadellen mit Vollkorn-Couscous|Boulettes de dinde au couscous complet|Albóndigas de pavo con cuscús integral|Polpette di tacchino con couscous integrale
+15|Tofu with Asian vegetables|Tofu mit asiatischem Gemüse|Tofu aux légumes asiatiques|Tofu con verduras asiáticas|Tofu con verdure asiatiche
+16|Frittata with spinach and mushrooms|Frittata mit Spinat und Champignons|Frittata aux épinards et champignons|Frittata de espinacas y champiñones|Frittata con spinaci e funghi
+17|Red lentil curry|Rotes Linsencurry|Curry de lentilles corail|Curry de lentejas rojas|Curry di lenticchie rosse
+18|Chickpea and chicken stew|Kichererbsen-Hähnchen-Eintopf|Ragoût de pois chiches et poulet|Guiso de garbanzos con pollo|Stufato di ceci e pollo
+19|Sweet potato with black beans|Süßkartoffel mit schwarzen Bohnen|Patate douce aux haricots noirs|Boniato con frijoles negros|Patata dolce con fagioli neri
+20|Chicken meatballs with zucchini|Hähnchenfrikadellen mit Zucchini|Boulettes de poulet aux courgettes|Albóndigas de pollo con calabacín|Polpette di pollo con zucchine
+21|Cottage cheese with vegetables and whole-grain crackers|Hüttenkäse mit Gemüse und Vollkorncrackern|Fromage blanc aux légumes et crackers complets|Requesón con verduras y crackers integrales|Fiocchi di latte con verdure e cracker integrali
+22|Overnight oats with yogurt and fruit|Overnight Oats mit Joghurt und Früchten|Overnight oats au yaourt et aux fruits|Overnight oats con yogur y fruta|Overnight oats con yogurt e frutta
+23|Edamame and quinoa salad|Edamame-Quinoa-Salat|Salade d'edamame et quinoa|Ensalada de edamame y quinoa|Insalata di edamame e quinoa
+24|Whole-wheat pasta salad with tuna|Vollkornnudelsalat mit Thunfisch|Salade de pâtes complètes au thon|Ensalada de pasta integral con atún|Insalata di pasta integrale con tonno
+25|Whole-wheat sandwich with sardines and avocado|Vollkornsandwich mit Sardinen und Avocado|Sandwich complet aux sardines et à l'avocat|Sándwich integral con sardinas y aguacate|Panino integrale con sardine e avocado
+26|Turkey with vegetables in a skillet|Pute mit Gemüse aus der Pfanne|Dinde aux légumes à la poêle|Pavo con verduras a la sartén|Tacchino con verdure in padella
+27|Chicken with couscous and lemon|Hähnchen mit Couscous und Zitrone|Poulet au couscous et au citron|Pollo con cuscús y limón|Pollo con couscous e limone
+28|Healthy shawarma meal-prep box|Gesunde Shawarma-Box zum Vorkochen|Shawarma sain en boîte repas|Shawarma saludable en tupper|Shawarma sano in contenitore
+29|Turkey chili with kidney beans|Chili mit Pute und Kidneybohnen|Chili de dinde aux haricots rouges|Chili de pavo con alubias rojas|Chili di tacchino con fagioli rossi
+30|Chicken with sweet potato and salad|Hähnchen mit Süßkartoffel und Salat|Poulet à la patate douce et salade|Pollo con boniato y ensalada|Pollo con patata dolce e insalata
+31|Cod with green beans and plain potatoes|Kabeljau mit grünen Bohnen und Salzkartoffeln|Cabillaud aux haricots verts et pommes de terre nature|Bacalao con judías verdes y patatas cocidas|Merluzzo con fagiolini e patate lesse
+32|Sardine salad with beans and arugula|Sardinensalat mit Bohnen und Rucola|Salade de sardines aux haricots et à la roquette|Ensalada de sardinas con alubias y rúcula|Insalata di sardine con fagioli e rucola
+33|Wrap with cooked salmon and yogurt sauce|Wrap mit gegartem Lachs und Joghurtsoße|Wrap au saumon cuit et sauce au yaourt|Wrap con salmón cocinado y salsa de yogur|Wrap con salmone cotto e salsa allo yogurt
+34|Whole-wheat pasta with tuna and chickpeas|Vollkornnudeln mit Thunfisch und Kichererbsen|Pâtes complètes au thon et pois chiches|Pasta integral con atún y garbanzos|Pasta integrale con tonno e ceci
+35|Trout with bulgur and zucchini|Forelle mit Bulgur und Zucchini|Truite au boulgour et courgettes|Trucha con bulgur y calabacín|Trota con bulgur e zucchine
+36|Baked falafel with salad|Falafel aus dem Ofen mit Salat|Falafels au four avec salade|Falafel al horno con ensalada|Falafel al forno con insalata
+37|Mexican bowl with black beans|Mexikanische Bowl mit schwarzen Bohnen|Bowl mexicain aux haricots noirs|Bowl mexicano con frijoles negros|Bowl messicano con fagioli neri
+38|White beans with spinach and tomatoes|Weiße Bohnen mit Spinat und Tomaten|Haricots blancs aux épinards et tomates|Alubias blancas con espinacas y tomates|Fagioli bianchi con spinaci e pomodori
+39|Stuffed pepper with lentils and quinoa|Gefüllte Paprika mit Linsen und Quinoa|Poivron farci aux lentilles et quinoa|Pimiento relleno de lentejas y quinoa|Peperone ripieno di lenticchie e quinoa
+40|Asian salad with tofu and cabbage|Asiatischer Salat mit Tofu und Kohl|Salade asiatique au tofu et au chou|Ensalada asiática con tofu y repollo|Insalata asiatica con tofu e cavolo
+41|Pea stew with chicken|Erbseneintopf mit Hähnchen|Ragoût de petits pois au poulet|Guiso de guisantes con pollo|Stufato di piselli con pollo
+42|Green bean stew with chicken|Grüne-Bohnen-Eintopf mit Hähnchen|Ragoût de haricots verts au poulet|Guiso de judías verdes con pollo|Stufato di fagiolini con pollo
+43|Sweet cabbage with turkey|Süßer Kohl mit Pute|Chou doux à la dinde|Repollo dulce con pavo|Cavolo dolce con tacchino
+44|Mushroom stew with polenta|Pilzragout mit Polenta|Ragoût de champignons avec polenta|Guiso de setas con polenta|Stufato di funghi con polenta
+45|Eggplant salad without mayonnaise|Auberginensalat ohne Mayonnaise|Salade d'aubergines sans mayonnaise|Ensalada de berenjena sin mayonesa|Insalata di melanzane senza maionese
+46|Greek yogurt with chickpeas and cucumber|Griechischer Joghurt mit Kichererbsen und Gurke|Yaourt grec aux pois chiches et concombre|Yogur griego con garbanzos y pepino|Yogurt greco con ceci e cetriolo
+47|Flatbread with cottage cheese and spinach|Fladenbrot mit Hüttenkäse und Spinat|Galette au fromage blanc et aux épinards|Pan plano con requesón y espinacas|Piadina con fiocchi di latte e spinaci
+48|Skyr with apples, oats and walnuts|Skyr mit Äpfeln, Haferflocken und Walnüssen|Skyr aux pommes, flocons d'avoine et noix|Skyr con manzana, avena y nueces|Skyr con mele, avena e noci
+49|Sandwich with white bean spread|Sandwich mit Weiße-Bohnen-Aufstrich|Sandwich à la tartinade de haricots blancs|Sándwich con pasta de alubias blancas|Panino con crema di fagioli bianchi
+50|Brown rice salad with lentils|Vollkornreissalat mit Linsen|Salade de riz complet aux lentilles|Ensalada de arroz integral con lentejas|Insalata di riso integrale con lenticchie
+53|Oatmeal porridge with apples and cinnamon|Haferbrei mit Äpfeln und Zimt|Porridge de flocons d'avoine aux pommes et à la cannelle|Gachas de avena con manzana y canela|Porridge d'avena con mele e cannella
+54|Chia pudding with berries|Chia-Pudding mit Beeren|Pudding de chia aux fruits rouges|Pudin de chía con frutos rojos|Budino di chia con frutti di bosco
+55|Whole-wheat toast with avocado and boiled egg|Vollkorntoast mit Avocado und gekochtem Ei|Toast complet à l'avocat et à l'œuf dur|Tostada integral con aguacate y huevo cocido|Toast integrale con avocado e uovo sodo
+60|Warm oat granola with yogurt|Warmes Hafer-Granola mit Joghurt|Granola d'avoine tiède au yaourt|Granola de avena templada con yogur|Granola d'avena calda con yogurt
+69|Tomato soup with basil and chickpeas|Tomatensuppe mit Basilikum und Kichererbsen|Soupe de tomates au basilic et pois chiches|Sopa de tomate con albahaca y garbanzos|Zuppa di pomodoro con basilico e ceci
+70|Mushroom soup with oats|Pilzsuppe mit Haferflocken|Soupe de champignons à l'avoine|Sopa de champiñones con avena|Zuppa di funghi con avena
+77|Vegetarian chili with beans and corn|Vegetarisches Chili mit Bohnen und Mais|Chili végétarien aux haricots et au maïs|Chili vegetariano con alubias y maíz|Chili vegetariano con fagioli e mais
+125|Spaghetti carbonara|Spaghetti Carbonara|Spaghetti carbonara|Espaguetis a la carbonara|Spaghetti alla carbonara
+126|Spaghetti aglio e olio|Spaghetti aglio e olio|Spaghetti aglio e olio|Espaguetis aglio e olio|Spaghetti aglio e olio
+127|Penne all'arrabbiata|Penne all'arrabbiata|Penne all'arrabbiata|Penne all'arrabbiata|Penne all'arrabbiata
+128|Spaghetti cacio e pepe|Spaghetti cacio e pepe|Spaghetti cacio e pepe|Espaguetis cacio e pepe|Spaghetti cacio e pepe
+129|Ragù alla bolognese with tagliatelle|Ragù alla bolognese mit Tagliatelle|Ragù alla bolognese avec tagliatelles|Ragù alla bolognese con tagliatelle|Ragù alla bolognese con tagliatelle
+130|Lasagna|Lasagne|Lasagnes|Lasaña|Lasagna
+132|Pasta alla puttanesca|Pasta alla puttanesca|Pâtes alla puttanesca|Pasta alla puttanesca|Pasta alla puttanesca
+133|Fettuccine Alfredo|Fettuccine Alfredo|Fettuccine Alfredo|Fettuccine Alfredo|Fettuccine Alfredo
+138|Pasta alla Norma (with eggplant)|Pasta alla Norma (mit Aubergine)|Pasta alla Norma (aux aubergines)|Pasta alla Norma (con berenjena)|Pasta alla Norma (con melanzane)
+139|Penne alla vodka|Penne alla vodka|Penne alla vodka|Penne alla vodka|Penne alla vodka
+140|Pizza Margherita|Pizza Margherita|Pizza Margherita|Pizza Margarita|Pizza Margherita
+141|Focaccia with rosemary and coarse salt|Focaccia mit Rosmarin und grobem Salz|Focaccia au romarin et au gros sel|Focaccia con romero y sal gruesa|Focaccia al rosmarino e sale grosso
+142|Quiche Lorraine|Quiche Lorraine|Quiche lorraine|Quiche Lorraine|Quiche Lorraine
+143|Bruschetta with tomatoes and basil|Bruschetta mit Tomaten und Basilikum|Bruschetta aux tomates et au basilic|Bruschetta con tomate y albahaca|Bruschetta con pomodori e basilico
+145|Pad Thai with shrimp|Pad Thai mit Garnelen|Pad thaï aux crevettes|Pad thai con gambas|Pad Thai con gamberi
+146|Bibimbap with beef and vegetables|Bibimbap mit Rindfleisch und Gemüse|Bibimbap au bœuf et aux légumes|Bibimbap con ternera y verduras|Bibimbap con manzo e verdure
+148|Gyoza (Japanese pan-fried dumplings)|Gyoza (japanische gebratene Teigtaschen)|Gyoza (raviolis japonais poêlés)|Gyoza (empanadillas japonesas a la plancha)|Gyoza (ravioli giapponesi in padella)
+149|Chicken teriyaki with rice|Hähnchen Teriyaki mit Reis|Poulet teriyaki avec du riz|Pollo teriyaki con arroz|Pollo teriyaki con riso
+150|Yangzhou-style fried rice|Gebratener Reis nach Yangzhou-Art|Riz sauté façon Yangzhou|Arroz frito al estilo Yangzhou|Riso fritto alla Yangzhou
+151|Mapo tofu|Mapo-Tofu|Mapo tofu|Mapo tofu|Mapo tofu
+152|Gỏi cuốn (Vietnamese shrimp rolls)|Gỏi cuốn (vietnamesische Garnelenrollen)|Gỏi cuốn (rouleaux vietnamiens aux crevettes)|Gỏi cuốn (rollitos vietnamitas de gambas)|Gỏi cuốn (involtini vietnamiti di gamberi)
+153|Thai green curry with chicken|Thailändisches grünes Curry mit Hähnchen|Curry vert thaï au poulet|Curry verde tailandés con pollo|Curry verde thailandese con pollo
+155|Beef with broccoli|Rindfleisch mit Brokkoli|Bœuf au brocoli|Ternera con brócoli|Manzo con broccoli
+156|Katsu curry (breaded cutlet with Japanese curry)|Katsu-Curry (paniertes Schnitzel mit japanischem Curry)|Katsu curry (escalope panée au curry japonais)|Katsu curry (chuleta empanada con curry japonés)|Katsu curry (cotoletta impanata con curry giapponese)
+157|Chicken satay with peanut sauce|Hähnchen-Satay mit Erdnusssoße|Poulet satay à la sauce cacahuète|Pollo satay con salsa de cacahuete|Pollo satay con salsa di arachidi
+158|Beef bulgogi|Rindfleisch-Bulgogi|Bulgogi de bœuf|Bulgogi de ternera|Bulgogi di manzo
+159|Lo mein with vegetables and egg|Lo Mein mit Gemüse und Ei|Lo mein aux légumes et à l'œuf|Lo mein con verduras y huevo|Lo mein con verdure e uovo
+160|Maki with salmon and cucumber|Maki mit Lachs und Gurke|Maki au saumon et au concombre|Maki de salmón y pepino|Maki con salmone e cetriolo
+161|Okonomiyaki (Japanese cabbage pancake)|Okonomiyaki (japanischer Kohlpfannkuchen)|Okonomiyaki (crêpe japonaise au chou)|Okonomiyaki (tortita japonesa de repollo)|Okonomiyaki (frittella giapponese al cavolo)
+162|Japchae (sweet potato noodles)|Japchae (Süßkartoffel-Glasnudeln)|Japchae (nouilles de patate douce)|Japchae (fideos de boniato)|Japchae (spaghetti di patata dolce)
+163|Butter chicken (murgh makhani)|Butter Chicken (Murgh Makhani)|Poulet au beurre (murgh makhani)|Pollo con mantequilla (murgh makhani)|Pollo al burro (murgh makhani)
+164|Chicken tikka masala|Chicken Tikka Masala|Poulet tikka masala|Pollo tikka masala|Pollo tikka masala
+165|Palak paneer|Palak Paneer|Palak paneer|Palak paneer|Palak paneer
+166|Chana masala (spiced chickpeas)|Chana Masala (gewürzte Kichererbsen)|Chana masala (pois chiches épicés)|Chana masala (garbanzos especiados)|Chana masala (ceci speziati)
+167|Dal tadka (spiced yellow lentils)|Dal Tadka (gewürzte gelbe Linsen)|Dal tadka (lentilles jaunes épicées)|Dal tadka (lentejas amarillas especiadas)|Dal tadka (lenticchie gialle speziate)
+168|Chicken biryani|Hähnchen-Biryani|Biryani au poulet|Biryani de pollo|Biryani di pollo
+169|Aloo gobi (potatoes with cauliflower)|Aloo Gobi (Kartoffeln mit Blumenkohl)|Aloo gobi (pommes de terre au chou-fleur)|Aloo gobi (patatas con coliflor)|Aloo gobi (patate con cavolfiore)
+170|Tandoori chicken from the oven|Tandoori-Hähnchen aus dem Ofen|Poulet tandoori au four|Pollo tandoori al horno|Pollo tandoori al forno

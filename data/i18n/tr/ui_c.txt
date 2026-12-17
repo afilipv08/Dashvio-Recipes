@@ -1,0 +1,58 @@
+360|easy level|einfaches Niveau|niveau facile|nivel fácil|livello facile
+361|can also be cooked after a workday, no special technique.|lässt sich auch nach einem Arbeitstag kochen, ohne besondere Technik.|peut aussi se cuisiner après une journée de travail, sans technique particulière.|se puede cocinar también después de un día de trabajo, sin técnica especial.|si può cucinare anche dopo una giornata di lavoro, senza tecniche particolari.
+362|This week|Diese Woche|Cette semaine|Esta semana|Questa settimana
+363|fish × {0}|Fisch × {0}|poisson × {0}|pescado × {0}|pesce × {0}
+364|meat × {0}|Fleisch × {0}|viande × {0}|carne × {0}|carne × {0}
+365|plant-based × {0}|pflanzlich × {0}|végétal × {0}|vegetal × {0}|vegetale × {0}
+366|the plan has {0} meals and {1} min of cooking in total (≈ {2} min/day). If a day gets heavy, swap a meal for a no-cook one from the Salads or Sandwiches section.|der Plan umfasst {0} Mahlzeiten und insgesamt {1} Min. Kochzeit (≈ {2} Min./Tag). Wenn ein Tag zu voll wird, tausche eine Mahlzeit gegen eine ohne Kochen aus der Rubrik Salate oder Sandwiches.|le plan compte {0} repas et {1} min de cuisson au total (≈ {2} min/jour). Si une journée est chargée, remplacez un repas par un autre sans cuisson de la rubrique Salades ou Sandwichs.|el plan tiene {0} comidas y {1} min de cocina en total (≈ {2} min/día). Si un día se carga, cambia una comida por otra sin cocción de la sección Ensaladas o Sándwiches.|il piano ha {0} pasti e {1} min di cottura in totale (≈ {2} min/giorno). Se una giornata si fa pesante, sostituisci un pasto con uno senza cottura della sezione Insalate o Panini.
+367|Plan filled in for the working days|Plan für die Werktage ausgefüllt|Plan complété pour les jours ouvrables|Plan completado para los días laborables|Piano compilato per i giorni lavorativi
+368|Swap|Tauschen|Changer|Cambiar|Cambia
+369|Cooked|Gekocht|Cuisinée|Cocinada|Cucinata
+370|Mark as cooked|Als gekocht markieren|Marquer comme cuisinée|Marcar como cocinada|Segna come cucinata
+371|Remove|Entfernen|Retirer|Quitar|Rimuovi
+372|Delete the whole plan for this week?|Den gesamten Plan dieser Woche löschen?|Supprimer tout le plan de cette semaine ?|¿Borrar todo el plan de esta semana?|Eliminare tutto il piano di questa settimana?
+373|Delete|Löschen|Supprimer|Borrar|Elimina
+374|The plan was added to the shopping list|Der Plan wurde zur Einkaufsliste hinzugefügt|Le plan a été ajouté à la liste de courses|El plan se ha añadido a la lista de la compra|Il piano è stato aggiunto alla lista della spesa
+375|Open|Öffnen|Ouvrir|Abrir|Apri
+376|{0} items|{0} Artikel|{0} articles|{0} artículos|{0} articoli
+377|Hide what I already have at home|Ausblenden, was ich schon zu Hause habe|Masquer ce que j'ai déjà à la maison|Ocultar lo que ya tengo en casa|Nascondi ciò che ho già in casa
+378|Prices (lei)|Preise (Lei)|Prix (lei)|Precios (lei)|Prezzi (lei)
+379|Untick all|Alle abwählen|Tout décocher|Desmarcar todo|Deseleziona tutto
+380|{0}/{1} ticked|{0}/{1} abgehakt|{0}/{1} cochés|{0}/{1} marcados|{0}/{1} spuntati
+381|{0} kg + {1} pcs|{0} kg + {1} Stk.|{0} kg + {1} pièce(s)|{0} kg + {1} ud.|{0} kg + {1} pz
+382|to taste|nach Geschmack|selon le goût|al gusto|q.b.
+383|{0} ml + {1} tbsp|{0} ml + {1} EL|{0} ml + {1} c. à s.|{0} ml + {1} cdas.|{0} ml + {1} cucchiai
+384|{0} tbsp + {1} tsp|{0} EL + {1} TL|{0} c. à s. + {1} c. à c.|{0} cda. + {1} cdta.|{0} cucchiaio + {1} cucchiaino
+385|Other items|Weitere Artikel|Autres articles|Otros artículos|Altri articoli
+386|Add another item (e.g. bread, milk)…|Weiteren Artikel hinzufügen (z. B. Brot, Milch) …|Ajouter un autre article (ex. pain, lait)…|Añadir otro artículo (p. ej. pan, leche)…|Aggiungi un altro articolo (es. pane, latte)…
+387|Extra item|Zusätzlicher Artikel|Article supplémentaire|Artículo extra|Articolo extra
+388|Search for a recipe…|Rezept suchen …|Rechercher une recette…|Buscar una receta…|Cerca una ricetta…
+389|Added to the journal|Zum Tagebuch hinzugefügt|Ajouté au journal|Anotado en el diario|Aggiunto al diario
+390|cooked|gekocht|cuisinée|cocinada|cucinata
+391|open the list →|Liste öffnen →|ouvrir la liste →|abrir la lista →|apri l'elenco →
+394|shows how consistently you cook. If a month drops, plan the week again to get back into rhythm.|zeigt, wie regelmäßig du kochst. Wenn ein Monat abfällt, plane die Woche erneut, um wieder in den Rhythmus zu kommen.|montre la régularité avec laquelle vous cuisinez. Si un mois baisse, planifiez de nouveau la semaine pour retrouver le rythme.|muestra lo constante que eres cocinando. Si un mes baja, planifica de nuevo la semana para recuperar el ritmo.|mostra quanto sei costante nel cucinare. Se un mese cala, pianifica di nuovo la settimana per riprendere il ritmo.
+395|Add to the shopping list|Zur Einkaufsliste hinzufügen|Ajouter à la liste de courses|Añadir a la lista de la compra|Aggiungi alla lista della spesa
+396|Cooked {0} time|{0} Mal gekocht|Cuisinée {0} fois|Cocinada {0} vez|Cucinata {0} volta
+397|last|zuletzt|dernière fois|última|ultima
+398|The list was copied|Die Liste wurde kopiert|La liste a été copiée|La lista se ha copiado|L'elenco è stato copiato
+399|Copied to the clipboard|In die Zwischenablage kopiert|Copié dans le presse-papiers|Copiado al portapapeles|Copiato negli appunti
+400|Clear the shopping list (recipes and extra items)?|Einkaufsliste leeren (Rezepte und zusätzliche Artikel)?|Vider la liste de courses (recettes et articles supplémentaires) ?|¿Vaciar la lista de la compra (recetas y artículos extra)?|Svuotare la lista della spesa (ricette e articoli extra)?
+401|Almost|Fast|Presque|Casi|Quasi
+402|you're missing {0}–{1} ({2})|dir fehlen {0}–{1} ({2})|il vous manque {0}–{1} ({2})|te faltan {0}–{1} ({2})|ti mancano {0}–{1} ({2})
+403|A short trip to the store|Ein kurzer Gang zum Laden|Un petit tour au magasin|Un paseo corto a la tienda|Una breve passeggiata al negozio
+404|You're missing|Dir fehlt|Il vous manque|Te falta|Ti manca
+409|Add the recipe to the list|Rezept zur Liste hinzufügen|Ajouter la recette à la liste|Añadir la receta a la lista|Aggiungi la ricetta all'elenco
+410|With the most matching ingredients ({0})|Mit den meisten passenden Zutaten ({0})|Avec le plus d'ingrédients correspondants ({0})|Con más ingredientes coincidentes ({0})|Con più ingredienti corrispondenti ({0})
+411|At least {0}% match|Mindestens {0} % Übereinstimmung|Au moins {0} % de correspondance|Coincidencia de al menos {0} %|Corrispondenza di almeno {0}%
+416|You can cook now ({0})|Du kannst jetzt kochen ({0})|Vous pouvez cuisiner maintenant ({0})|Puedes cocinar ahora ({0})|Puoi cucinare ora ({0})
+417|You have all the main ingredients|Du hast alle Hauptzutaten|Vous avez tous les ingrédients principaux|Tienes todos los ingredientes principales|Hai tutti gli ingredienti principali
+418|You have everything you need|Du hast alles, was du brauchst|Vous avez tout ce qu'il faut|Tienes todo lo que necesitas|Hai tutto il necessario
+419|Cook|Kochen|Cuisiner|Cocinar|Cucina
+528|days in a row|Tage in Folge|jours de suite|días seguidos|giorni di fila
+530|Added to the journal|Zum Tagebuch hinzugefügt|Ajouté au journal|Añadido al diario|Aggiunto al diario
+531|advanced level|fortgeschrittenes Niveau|niveau avancé|nivel avanzado|livello avanzato
+532|worth saving for the weekend|lohnt sich fürs Wochenende|à réserver pour le week-end|merece reservarse para el fin de semana|vale la pena riservarla al fine settimana
+533|needs time, several stages and a bit of technique.|erfordert Zeit, mehrere Arbeitsschritte und etwas Technik.|demande du temps, plusieurs étapes et un peu de technique.|requiere tiempo, varias etapas y algo de técnica.|richiede tempo, più fasi e un po' di tecnica.
+534|Delete all local data|Alle lokalen Daten löschen|Supprimer toutes les données locales|Borrar todos los datos locales|Elimina tutti i dati locali
+535|favorites, notes, journal, plan, list?|Favoriten, Notizen, Tagebuch, Plan, Liste?|favoris, notes, journal, plan, liste ?|¿favoritas, notas, diario, plan, lista?|preferiti, note, diario, piano, lista?
+536|Delete everything|Alles löschen|Tout supprimer|Borrar todo|Elimina tutto

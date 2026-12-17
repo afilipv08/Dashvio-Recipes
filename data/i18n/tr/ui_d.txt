@@ -1,0 +1,81 @@
+586|Confirm|Bestätigen|Confirmer|Confirmar|Conferma
+592|Could not copy|Kopieren nicht möglich|Impossible de copier|No se pudo copiar|Impossibile copiare
+609|Good morning|Guten Morgen|Bonjour|Buenos días|Buongiorno
+610|Hello|Guten Tag|Bonjour|Buenas tardes|Buon pomeriggio
+611|Good evening|Guten Abend|Bonsoir|Buenas noches|Buonasera
+620|All recipes are excluded by your ingredient filters.|Alle Rezepte sind durch deine Zutatenfilter ausgeschlossen.|Toutes les recettes sont exclues par vos filtres d'ingrédients.|Todas las recetas están excluidas por tus filtros de ingredientes.|Tutte le ricette sono escluse dai tuoi filtri sugli ingredienti.
+628|coming soon|demnächst|bientôt|próximamente|in arrivo
+627|recipe|Rezept|recette|receta|ricetta
+637|protein|Protein|protéine|proteína|proteina
+638|method|Methode|méthode|método|metodo
+640|rating ≥|Bewertung ≥|note ≥|nota ≥|voto ≥
+647|in the section “{0}”|in der Rubrik „{0}“|dans la rubrique « {0} »|en la sección «{0}»|nella sezione «{0}»
+648|across the whole menu|im gesamten Angebot|dans tout le menu|en todo el menú|in tutto il menu
+649|you have no active filter, so you see all {0} recipes {1}. Each new filter narrows the list; see here how much it cuts.|du hast keinen aktiven Filter und siehst daher alle {0} Rezepte {1}. Jeder neue Filter grenzt die Liste ein; hier siehst du, wie viel er ausschließt.|vous n'avez aucun filtre actif, donc vous voyez toutes les {0} recettes {1}. Chaque nouveau filtre restreint la liste ; voyez ici combien il retire.|no tienes ningún filtro activo, así que ves las {0} recetas {1}. Cada filtro nuevo reduce la lista; aquí ves cuánto recorta.|non hai alcun filtro attivo, quindi vedi tutte le {0} ricette {1}. Ogni nuovo filtro restringe l'elenco; qui vedi quanto taglia.
+650|no results {0}. Remove “{1}” and you get {2} recipes|keine Ergebnisse {0}. Entferne „{1}“ und du erhältst {2} Rezepte|aucun résultat {0}. Retirez « {1} » et vous avez {2} recettes|ningún resultado {0}. Quita «{1}» y tendrás {2} recetas|nessun risultato {0}. Rimuovi «{1}» e avrai {2} ricette
+651|; or “{0}” ({1}).|; oder „{0}“ ({1}).|; ou « {0} » ({1}).|; o «{0}» ({1}).|; oppure «{0}» ({1}).
+652|{0} recipe|{0} Rezept|{0} recette|{0} receta|{0} ricetta
+653|{0} ({1}% of {2}) {3}. The filters don't overlap in any way: whichever you remove, the list stays the same, so you can keep them all.|{0} ({1} % von {2}) {3}. Die Filter überschneiden sich nicht: Egal welchen du entfernst, die Liste bleibt gleich, du kannst also alle behalten.|{0} ({1} % sur {2}) {3}. Les filtres ne se recoupent pas : quel que soit celui que vous retirez, la liste reste la même, vous pouvez donc tous les garder.|{0} ({1} % de {2}) {3}. Los filtros no se solapan en absoluto: quites el que quites, la lista queda igual, así que puedes mantenerlos todos.|{0} ({1}% su {2}) {3}. I filtri non si sovrappongono in alcun modo: qualunque tu rimuova, l'elenco resta uguale, quindi puoi tenerli tutti.
+654|{0} ({1}% of {2}) {3}. The strictest filter is “{4}”: without it you'd have {5} (+{6}).|{0} ({1} % von {2}) {3}. Der strengste Filter ist „{4}“: ohne ihn hättest du {5} (+{6}).|{0} ({1} % sur {2}) {3}. Le filtre le plus strict est « {4} » : sans lui vous auriez {5} (+{6}).|{0} ({1} % de {2}) {3}. El filtro más estricto es «{4}»: sin él tendrías {5} (+{6}).|{0} ({1}% su {2}) {3}. Il filtro più restrittivo è «{4}»: senza di esso ne avresti {5} (+{6}).
+655|The list is very short; relax it to have more to choose from.|Die Liste ist sehr kurz; lockere den Filter, um mehr Auswahl zu haben.|La liste est très courte ; assouplissez-le pour avoir plus de choix.|La lista es muy corta; relájalo para tener más donde elegir.|L'elenco è molto corto; allenta il filtro per avere più scelta.
+664|Removed from the shopping list|Von der Einkaufsliste entfernt|Retiré de la liste de courses|Quitada de la lista de la compra|Rimossa dalla lista della spesa
+665|Added to the shopping list|Zur Einkaufsliste hinzugefügt|Ajouté à la liste de courses|Añadida a la lista de la compra|Aggiunta alla lista della spesa
+667|hidden (excluded ingredients)|ausgeblendet (ausgeschlossene Zutaten)|masquées (ingrédients exclus)|ocultas (ingredientes excluidos)|nascoste (ingredienti esclusi)
+671|No recipe matches the filters in “{0}”. Remove a pill above or reset.|Kein Rezept passt zu den Filtern in „{0}“. Entferne oben einen Filter-Chip oder setze zurück.|Aucune recette ne correspond aux filtres dans « {0} ». Retirez une pastille ci-dessus ou réinitialisez.|Ninguna receta coincide con los filtros en «{0}». Quita una etiqueta de arriba o restablece.|Nessuna ricetta corrisponde ai filtri in «{0}». Rimuovi una pillola qui sopra o reimposta.
+672|No recipe matches the filters. Remove a pill above or reset.|Kein Rezept passt zu den Filtern. Entferne oben einen Filter-Chip oder setze zurück.|Aucune recette ne correspond aux filtres. Retirez une pastille ci-dessus ou réinitialisez.|Ninguna receta coincide con los filtros. Quita una etiqueta de arriba o restablece.|Nessuna ricetta corrisponde ai filtri. Rimuovi una pillola qui sopra o reimposta.
+673|You don't have any recipes in “{0}” yet.|Du hast noch keine Rezepte in „{0}“.|Vous n'avez pas encore de recettes dans « {0} ».|Aún no tienes recetas en «{0}».|Non hai ancora ricette in «{0}».
+676|Give the filter a name so you can reuse it|Gib dem Filter einen Namen, um ihn wiederzuverwenden|Donnez un nom au filtre pour pouvoir le réutiliser|Ponle un nombre al filtro para poder reutilizarlo|Dai un nome al filtro per poterlo riutilizzare
+677|Choose at least one filter first|Wähle zuerst mindestens einen Filter|Choisissez d'abord au moins un filtre|Elige primero al menos un filtro|Scegli prima almeno un filtro
+678|Filter saved|Filter gespeichert|Filtre enregistré|Filtro guardado|Filtro salvato
+679|Tick what you have in the fridge to make it work|Hake ab, was du im Kühlschrank hast, damit es funktioniert|Cochez ce que vous avez au frigo pour que cela fonctionne|Marca lo que tienes en la nevera para que funcione|Spunta ciò che hai in frigo perché funzioni
+683|Apply your saved filter|Deinen gespeicherten Filter anwenden|Appliquer votre filtre enregistré|Aplicar tu filtro guardado|Applica il tuo filtro salvato
+684|Delete the filter|Filter löschen|Supprimer le filtre|Borrar el filtro|Elimina il filtro
+688|any of them|beliebig davon|n'importe lequel|cualquiera de ellos|uno qualsiasi
+689|all at once|alle gleichzeitig|tous à la fois|todos a la vez|tutti insieme
+690|Switch between “all” and “any”|Zwischen „alle“ und „beliebig“ wechseln|Basculer entre « tous » et « n'importe lequel »|Cambiar entre «todos» y «cualquiera»|Passa tra «tutti» e «uno qualsiasi»
+696|Recipe not found|Rezept nicht gefunden|Recette introuvable|Receta no encontrada|Ricetta non trovata
+697|The recipe does not exist.|Das Rezept existiert nicht.|La recette n'existe pas.|La receta no existe.|La ricetta non esiste.
+698|Back to recipes|Zurück zu den Rezepten|Retour aux recettes|Volver a las recetas|Torna alle ricette
+704|· marked in Notion as “Already cooked”|· in Notion als „Schon gekocht“ markiert|· marquée dans Notion comme « Déjà cuisinée »|· marcada en Notion como «Ya cocinada»|· segnata in Notion come «Già cucinata»
+713|Ingredients copied|Zutaten kopiert|Ingrédients copiés|Ingredientes copiados|Ingredienti copiati
+719|Hide the recipe? If the photo doesn't show the dish, you can bring it back anytime from Settings.|Rezept ausblenden? Wenn das Foto das Gericht nicht zeigt, kannst du es jederzeit in den Einstellungen wieder einblenden.|Masquer la recette ? Si la photo ne montre pas le plat, vous pouvez la réafficher à tout moment dans les réglages.|¿Ocultar la receta? Si la foto no muestra el plato, puedes recuperarla cuando quieras desde Ajustes.|Nascondere la ricetta? Se la foto non mostra il piatto, puoi ripristinarla in qualsiasi momento dalle impostazioni.
+720|Hide|Ausblenden|Masquer|Ocultar|Nascondi
+721|The recipe was hidden|Das Rezept wurde ausgeblendet|La recette a été masquée|La receta se ha ocultado|La ricetta è stata nascosta
+724|Costs for|Kosten für|Coûts pour|Costes para|Costi per
+725|Gross cost = all ingredients; personal cost = without what you got for free|Bruttokosten = alle Zutaten; persönliche Kosten = ohne das, was du geschenkt bekommen hast|Coût brut = tous les ingrédients ; coût personnel = hors ce que vous avez reçu gratuitement|Coste bruto = todos los ingredientes; coste personal = sin lo que te han dado gratis|Costo lordo = tutti gli ingredienti; costo personale = senza ciò che hai ricevuto gratis
+726|Ingredient|Zutat|Ingrédient|Ingrediente|Ingrediente
+727|Gross cost|Bruttokosten|Coût brut|Coste bruto|Costo lordo
+728|Personal cost|Persönliche Kosten|Coût personnel|Coste personal|Costo personale
+729|Total|Gesamt|Total|Total|Totale
+730|Per serving|Pro Portion|Par portion|Por ración|Per porzione
+732|Recipe source|Rezeptquelle|Source de la recette|Origen de la receta|Fonte della ricetta
+733|The photo comes from the site {0} and was not made for this recipe; use it as a visual reference.|Das Foto stammt von der Website {0} und wurde nicht für dieses Rezept gemacht; nutze es als visuellen Anhaltspunkt.|La photo provient du site {0} et n'a pas été faite pour cette recette ; prenez-la comme repère visuel.|La foto viene del sitio {0} y no se hizo para esta receta; úsala como referencia visual.|La foto proviene dal sito {0} e non è stata scattata per questa ricetta; usala come riferimento visivo.
+734|Nothing found|Nichts gefunden|Rien trouvé|No se ha encontrado nada|Nessun risultato
+739|Added to the plan|Zum Plan hinzugefügt|Ajouté au plan|Añadida al plan|Aggiunta al piano
+756|Estimated total|Geschätzte Summe|Total estimé|Total estimado|Totale stimato
+760|Price|Preis|Prix|Precio|Prezzo
+763|Added to the list|Zur Liste hinzugefügt|Ajouté à la liste|Añadida a la lista|Aggiunta all'elenco
+765|You can cook now|Du kannst jetzt kochen|Vous pouvez cuisiner maintenant|Puedes cocinar ahora|Puoi cucinare ora
+767|With the most matching ingredients|Mit den meisten passenden Zutaten|Avec le plus d'ingrédients correspondants|Con más ingredientes coincidentes|Con più ingredienti corrispondenti
+776|“Already cooked” (no date)|„Schon gekocht“ (ohne Datum)|« Déjà cuisinées » (sans date)|«Ya cocinadas» (sin fecha)|«Già cucinate» (senza data)
+777|No recipe with a cuisine.|Kein Rezept mit Küche.|Aucune recette avec une cuisine.|Ninguna receta con cocina.|Nessuna ricetta con cucina.
+781|add recipes with an assigned cuisine to see the balance of the menu.|füge Rezepte mit zugeordneter Küche hinzu, um die Ausgewogenheit des Angebots zu sehen.|ajoutez des recettes avec une cuisine attribuée pour voir l'équilibre du menu.|añade recetas con cocina asignada para ver el equilibrio del menú.|aggiungi ricette con una cucina assegnata per vedere l'equilibrio del menu.
+790|the aisle “{0}” appears in most recipes, so that's where most of the cart goes. Go through the list aisle by aisle to finish shopping faster.|die Abteilung „{0}“ kommt in den meisten Rezepten vor, dort landet also der größte Teil des Warenkorbs. Gehe die Liste nach Abteilungen durch, um schneller fertig zu werden.|le rayon « {0} » apparaît dans la plupart des recettes, c'est donc là que va la majeure partie du panier. Parcourez la liste rayon par rayon pour finir vos courses plus vite.|la sección «{0}» aparece en la mayoría de las recetas, así que ahí va la mayor parte de la cesta. Recorre la lista por secciones para terminar antes la compra.|il reparto «{0}» compare nella maggior parte delle ricette, quindi lì va la maggior parte del carrello. Scorri la lista per reparti per finire prima la spesa.
+804|Recipes you hid|Von dir ausgeblendete Rezepte|Recettes que vous avez masquées|Recetas que has ocultado|Ricette che hai nascosto
+805|Hidden because the photo didn't show the dish|Ausgeblendet, weil das Foto das Gericht nicht zeigte|Masquées parce que la photo ne montrait pas le plat|Ocultas porque la foto no mostraba el plato|Nascoste perché la foto non mostrava il piatto
+806|The recipes are visible again|Die Rezepte sind wieder sichtbar|Les recettes sont de nouveau visibles|Las recetas vuelven a ser visibles|Le ricette sono di nuovo visibili
+807|Show them again|Wieder anzeigen|Les réafficher|Mostrarlas de nuevo|Mostrale di nuovo
+808|Replace the current data with the file's data?|Die aktuellen Daten durch die aus der Datei ersetzen?|Remplacer les données actuelles par celles du fichier ?|¿Reemplazar los datos actuales por los del archivo?|Sostituire i dati attuali con quelli del file?
+809|Data imported|Daten importiert|Données importées|Datos importados|Dati importati
+810|Invalid file|Ungültige Datei|Fichier invalide|Archivo no válido|File non valido
+820|Error|Fehler|Erreur|Error|Errore
+821|An error occurred|Es ist ein Fehler aufgetreten|Une erreur s'est produite|Se ha producido un error|Si è verificato un errore
+828|Timer started|Timer gestartet|Minuteur lancé|Temporizador iniciado|Timer avviato
+829|Done|Fertig|Terminé|Listo|Fatto
+830|Stop|Stopp|Arrêter|Detener|Ferma
+833|Enjoy your meal!|Guten Appetit!|Bon appétit !|¡Buen provecho!|Buon appetito!
+835|I cooked it|Gekocht|Je l'ai cuisinée|La cociné|L'ho cucinata
+837|Step|Schritt|Étape|Paso|Passaggio
+839|Timer|Timer|Minuteur|Temporizador|Timer
+840|Back|Zurück|Retour|Atrás|Indietro
+841|Next|Weiter|Suivant|Siguiente|Avanti

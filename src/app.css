@@ -213,3 +213,6 @@ a{text-decoration:none}.src a,.si-d a,.facts a,.pack a,p a{text-decoration:under
 @media(max-width:600px){.in.sm{width:100%}.ing-in{width:100%;flex-wrap:nowrap}.ing-in .in{flex:1}.pre-save{width:100%;flex-wrap:nowrap}.pre-save .in{flex:1}.rg-grid{grid-template-columns:1fr}}
 
 .photo-fig img{width:100%;max-height:440px;object-fit:cover;border-radius:14px;display:block;margin:4px 0 10px;background:var(--line)}.fig-c{font-size:12px;margin:4px 0}.fig-c a{word-break:break-word}.photo-fig .impact{margin:10px 0}
+
+.pop .ti.lang-i{flex-direction:row;align-items:center;gap:12px;cursor:pointer;padding:8px 12px}.pop .ti.lang-i .nm{font-weight:700;font-size:14px;white-space:normal}.pop .ti.lang-i .sub{font-size:11.5px;color:var(--muted)}.pop .ti.lang-i.lang-on{border-color:var(--accent);background:var(--accent-soft)}.pop .ti.lang-i:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.top .lang-wrap{margin-right:2px}.ico-btn.lang-btn{width:auto;min-width:44px;display:inline-flex;align-items:center;gap:8px;padding:0 10px}

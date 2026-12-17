@@ -1,0 +1,271 @@
+oregano|oregano|Oregano|origan|orégano|origano
+orez|rice|Reis|riz|arroz|riso
+orez arborio|arborio rice|Arborio-Reis|riz arborio|arroz arborio|riso arborio
+orez arborio fiert|cooked arborio rice|gekochter Arborio-Reis|riz arborio cuit|arroz arborio cocido|riso arborio cotto
+orez basmati|basmati rice|Basmatireis|riz basmati|arroz basmati|riso basmati
+orez brun uscat cu fierbere rapidă|quick-cooking dry brown rice|Schnellkoch-Naturreis (trocken)|riz brun sec à cuisson rapide|arroz integral seco de cocción rápida|riso integrale secco a cottura rapida
+orez cu bob rotund|short-grain rice|Rundkornreis|riz à grain rond|arroz de grano redondo|riso a chicco tondo
+orez fiert|cooked rice|gekochter Reis|riz cuit|arroz cocido|riso cotto
+orez fiert rece|cold cooked rice|kalter gekochter Reis|riz cuit froid|arroz cocido frío|riso cotto freddo
+orez glutinos|glutinous rice|Klebreis|riz gluant|arroz glutinoso|riso glutinoso
+orez integral cu fierbere rapidă|quick-cooking brown rice|Schnellkoch-Naturreis|riz complet à cuisson rapide|arroz integral de cocción rápida|riso integrale a cottura rapida
+orez integral fiert|cooked brown rice|gekochter Naturreis|riz complet cuit|arroz integral cocido|riso integrale cotto
+orez jasmine|jasmine rice|Jasminreis|riz jasmin|arroz jazmín|riso jasmine
+orez parboiled|parboiled rice|Parboiled-Reis|riz étuvé|arroz vaporizado|riso parboiled
+orez pentru paella|paella rice|Paella-Reis|riz pour paella|arroz para paella|riso per paella
+orez pentru sushi|sushi rice|Sushireis|riz à sushi|arroz para sushi|riso per sushi
+orez pentru sushi fiert|cooked sushi rice|gekochter Sushireis|riz à sushi cuit|arroz para sushi cocido|riso per sushi cotto
+orzo|orzo|Orzo|orzo|orzo|orzo
+ou|egg|Ei|œuf|huevo|uovo
+ou (albușuri)|egg (whites)|Ei (Eiweiß)|œuf (blancs)|huevo (claras)|uovo (albumi)
+ou (gălbenușuri)|egg (yolks)|Ei (Eigelb)|œuf (jaunes)|huevo (yemas)|uovo (tuorli)
+ou bătut|beaten egg|verquirltes Ei|œuf battu|huevo batido|uovo sbattuto
+ou fiert|boiled egg|gekochtes Ei|œuf dur|huevo cocido|uovo sodo
+ouă|eggs|Eier|œufs|huevos|uova
+ouă fierte|boiled eggs|gekochte Eier|œufs durs|huevos cocidos|uova sode
+ovăz|oats|Hafer|avoine|avena|avena
+oțet|vinegar|Essig|vinaigre|vinagre|aceto
+oțet de orez|rice vinegar|Reisessig|vinaigre de riz|vinagre de arroz|aceto di riso
+pancetta|pancetta|Pancetta|pancetta|panceta|pancetta
+pancetta sau bacon|pancetta or bacon|Pancetta oder Speck|pancetta ou bacon|panceta o beicon|pancetta o bacon
+paneer|paneer|Paneer|paneer|paneer|paneer
+papaya verde sau morcov|green papaya or carrot|grüne Papaya oder Karotte|papaye verte ou carotte|papaya verde o zanahoria|papaya verde o carota
+paprika|paprika|Paprika|paprika|pimentón|paprica
+parmezan|Parmesan|Parmesan|parmesan|parmesano|parmigiano
+parmezan / pecorino|Parmesan / pecorino|Parmesan / Pecorino|parmesan / pecorino|parmesano / pecorino|parmigiano / pecorino
+parmezan ras|grated Parmesan|geriebener Parmesan|parmesan râpé|parmesano rallado|parmigiano grattugiato
+pară rasă|grated pear|geriebene Birne|poire râpée|pera rallada|pera grattugiata
+paste făinoase|pasta|Nudeln|pâtes|pasta|pasta
+paste integrale|whole-wheat pasta|Vollkornnudeln|pâtes complètes|pasta integral|pasta integrale
+paste mici|small pasta|kleine Nudeln|petites pâtes|pasta pequeña|pasta piccola
+paste tubulare|tubular pasta|Röhrennudeln|pâtes tubulaires|pasta tubular|pasta tubolare
+pastă de ardei iute|chili paste|Chilipaste|pâte de piment|pasta de chile|pasta di peperoncino
+pastă de curry verde|green curry paste|grüne Currypaste|pâte de curry vert|pasta de curry verde|pasta di curry verde
+pastă de roșii|tomato paste|Tomatenmark|concentré de tomate|concentrado de tomate|concentrato di pomodoro
+pastă de vanilie|vanilla paste|Vanillepaste|pâte de vanille|pasta de vainilla|pasta di vaniglia
+pastă laksa|laksa paste|Laksa-Paste|pâte laksa|pasta laksa|pasta laksa
+pastă massaman|massaman paste|Massaman-Paste|pâte massaman|pasta massaman|pasta massaman
+pastă miso|miso paste|Misopaste|pâte de miso|pasta de miso|pasta di miso
+pecorino ras fin|finely grated pecorino|fein geriebener Pecorino|pecorino finement râpé|pecorino rallado fino|pecorino grattugiato fine
+penne|penne|Penne|penne|penne|penne
+pesmet|breadcrumbs|Paniermehl|chapelure|pan rallado|pangrattato
+pesmet panko|panko breadcrumbs|Panko-Paniermehl|chapelure panko|pan rallado panko|pangrattato panko
+pește alb|white fish|Weißfisch|poisson blanc|pescado blanco|pesce bianco
+piept de curcan|turkey breast|Putenbrust|blanc de dinde|pechuga de pavo|petto di tacchino
+piept de pui|chicken breast|Hähnchenbrust|blanc de poulet|pechuga de pollo|petto di pollo
+piept de pui fiert|boiled chicken breast|gekochte Hähnchenbrust|blanc de poulet bouilli|pechuga de pollo cocida|petto di pollo lessato
+piept de pui gătit|cooked chicken breast|gegarte Hähnchenbrust|blanc de poulet cuit|pechuga de pollo cocinada|petto di pollo cotto
+piept de vită|beef brisket|Rinderbrust|poitrine de bœuf|pecho de ternera|petto di manzo
+piept sau pulpe de pui|chicken breast or thighs|Hähnchenbrust oder -keulen|blanc ou cuisses de poulet|pechuga o muslos de pollo|petto o cosce di pollo
+piepți de pui|chicken breasts|Hähnchenbrüste|blancs de poulet|pechugas de pollo|petti di pollo
+piepți de pui gătiți|cooked chicken breasts|gegarte Hähnchenbrüste|blancs de poulet cuits|pechugas de pollo cocinadas|petti di pollo cotti
+piper|pepper|Pfeffer|poivre|pimienta|pepe
+piper alb|white pepper|weißer Pfeffer|poivre blanc|pimienta blanca|pepe bianco
+piper negru|black pepper|schwarzer Pfeffer|poivre noir|pimienta negra|pepe nero
+piper negru boabe|black peppercorns|schwarze Pfefferkörner|grains de poivre noir|granos de pimienta negra|pepe nero in grani
+Piper negru proaspăt măcinat|Freshly ground black pepper|Frisch gemahlener schwarzer Pfeffer|Poivre noir fraîchement moulu|Pimienta negra recién molida|Pepe nero macinato fresco
+piscoturi|ladyfingers|Löffelbiskuits|biscuits à la cuillère|bizcochos de soletilla|savoiardi
+piscoturi / biscuiți|ladyfingers / biscuits|Löffelbiskuits / Kekse|biscuits à la cuillère / biscuits|soletillas / galletas|savoiardi / biscotti
+pita|pita|Pita|pita|pan de pita|pita
+pita integrală|whole-wheat pita|Vollkornpita|pita complet|pan de pita integral|pita integrale
+piure de dovleac|pumpkin purée|Kürbispüree|purée de citrouille|puré de calabaza|purè di zucca
+plic drojdie uscată|sachet of dry yeast|Päckchen Trockenhefe|sachet de levure sèche|sobre de levadura seca|bustina di lievito secco
+porc glazurat char siu|char siu glazed pork|Char-Siu-Schweinefleisch|porc laqué char siu|cerdo glaseado char siu|maiale glassato char siu
+portocale|oranges|Orangen|oranges|naranjas|arance
+portocală|orange|Orange|orange|naranja|arancia
+porumb|corn|Mais|maïs|maíz|mais
+porumb boabe fiert|cooked corn kernels|gekochte Maiskörner|grains de maïs cuits|granos de maíz cocidos|chicchi di mais cotti
+porumb fără zahăr|corn with no added sugar|Mais ohne Zuckerzusatz|maïs sans sucre ajouté|maíz sin azúcar añadido|mais senza zuccheri aggiunti
+porumb fără zahăr adăugat|corn with no added sugar|Mais ohne Zuckerzusatz|maïs sans sucre ajouté|maíz sin azúcar añadido|mais senza zuccheri aggiunti
+porții tăiței ramen|servings of ramen noodles|Portionen Ramen-Nudeln|portions de nouilles ramen|porciones de fideos ramen|porzioni di noodles ramen
+porții tăiței udon|servings of udon noodles|Portionen Udon-Nudeln|portions de nouilles udon|porciones de fideos udon|porzioni di noodles udon
+praf de copt|baking powder|Backpulver|levure chimique|levadura química|lievito in polvere
+praf de sare|pinch of salt|Prise Salz|pincée de sel|pizca de sal|pizzico di sale
+praf de scorțișoară|pinch of cinnamon|Prise Zimt|pincée de cannelle|pizca de canela|pizzico di cannella
+praz|leek|Lauch|poireau|puerro|porro
+prosciutto|prosciutto|Prosciutto|prosciutto|prosciutto|prosciutto
+prosecco|prosecco|Prosecco|prosecco|prosecco|prosecco
+prăjitură de pește|fish cake|Fischfrikadelle|gâteau de poisson|pastel de pescado|crocchetta di pesce
+pudră de chili|chili powder|Chilipulver|poudre de piment|chile en polvo|peperoncino in polvere
+pudră de curry|curry powder|Currypulver|poudre de curry|curry en polvo|curry in polvere
+pudră de sambar|sambar powder|Sambar-Pulver|poudre de sambar|polvo de sambar|polvere di sambar
+pudră de tandoori|tandoori powder|Tandoori-Pulver|poudre tandoori|polvo tandoori|polvere tandoori
+pudră de usturoi|garlic powder|Knoblauchpulver|poudre d'ail|ajo en polvo|aglio in polvere
+pudră pav bhaji|pav bhaji masala|Pav-Bhaji-Gewürz|masala pav bhaji|masala pav bhaji|masala pav bhaji
+pui|chicken|Hähnchen|poulet|pollo|pollo
+pui fiert|boiled chicken|gekochtes Hähnchen|poulet bouilli|pollo hervido|pollo lessato
+pui gătit|cooked chicken|gegartes Hähnchen|poulet cuit|pollo cocinado|pollo cotto
+pui sau creveți|chicken or shrimp|Hähnchen oder Garnelen|poulet ou crevettes|pollo o gambas|pollo o gamberi
+pui întreg|whole chicken|ganzes Hähnchen|poulet entier|pollo entero|pollo intero
+pulpe de pui|chicken thighs|Hähnchenkeulen|cuisses de poulet|muslos de pollo|cosce di pollo
+pulpe de pui dezosate|boneless chicken thighs|Hähnchenkeulen ohne Knochen|cuisses de poulet désossées|muslos de pollo deshuesados|cosce di pollo disossate
+pulpe de rață sau pui|duck or chicken legs|Enten- oder Hähnchenkeulen|cuisses de canard ou de poulet|muslos de pato o pollo|cosce di anatra o pollo
+pâine|bread|Brot|pain|pan|pane
+pâine albă|white bread|Weißbrot|pain blanc|pan blanco|pane bianco
+Pâine cuburi|Bread cubes|Brotwürfel|Cubes de pain|Cubos de pan|Cubetti di pane
+pâine integrală|whole-wheat bread|Vollkornbrot|pain complet|pan integral|pane integrale
+Pâine prăjită|Toast|Toast|Pain grillé|Pan tostado|Pane tostato
+pâine toast|sandwich bread|Toastbrot|pain de mie|pan de molde|pane in cassetta
+pâine veche|stale bread|altes Brot|pain rassis|pan duro|pane raffermo
+păstârnac|parsnip|Pastinake|panais|chirivía|pastinaca
+păstrăv|trout|Forelle|truite|trucha|trota
+pătrunjel|parsley|Petersilie|persil|perejil|prezzemolo
+pătrunjel proaspăt|fresh parsley|frische Petersilie|persil frais|perejil fresco|prezzemolo fresco
+Pătrunjel și coriandru proaspăt|Fresh parsley and coriander|Frische Petersilie und frischer Koriander|Persil et coriandre frais|Perejil y cilantro frescos|Prezzemolo e coriandolo freschi
+quinoa|quinoa|Quinoa|quinoa|quinoa|quinoa
+quinoa fiartă|cooked quinoa|gekochte Quinoa|quinoa cuit|quinoa cocida|quinoa cotta
+quinoa uscată|dry quinoa|trockene Quinoa|quinoa sec|quinoa seca|quinoa secca
+ricotta|ricotta|Ricotta|ricotta|ricotta|ricotta
+ricotta sărată sau feta|ricotta salata or feta|Ricotta salata oder Feta|ricotta salata ou feta|ricotta salata o feta|ricotta salata o feta
+ridichi|radishes|Radieschen|radis|rábanos|ravanelli
+rigatoni|rigatoni|Rigatoni|rigatoni|rigatoni|rigatoni
+rom alb|white rum|weißer Rum|rhum blanc|ron blanco|rum bianco
+rozmarin|rosemary|Rosmarin|romarin|romero|rosmarino
+roșie|tomato|Tomate|tomate|tomate|pomodoro
+roșii|tomatoes|Tomaten|tomates|tomates|pomodori
+roșii cherry|cherry tomatoes|Kirschtomaten|tomates cerises|tomates cherry|pomodorini
+roșii coapte|ripe tomatoes|reife Tomaten|tomates mûres|tomates maduros|pomodori maturi
+roșii la conservă|canned tomatoes|Dosentomaten|tomates en conserve|tomates en conserva|pomodori in scatola
+roșii mari|large tomatoes|große Tomaten|grosses tomates|tomates grandes|pomodori grandi
+roșii pasate|passata|passierte Tomaten|coulis de tomates|tomate triturado|passata di pomodoro
+rucola|arugula|Rucola|roquette|rúcula|rucola
+rădăcină de pătrunjel|parsley root|Petersilienwurzel|racine de persil|raíz de perejil|radice di prezzemolo
+salată|lettuce|Salat|salade|lechuga|insalata
+salată romană|romaine lettuce|Romanasalat|laitue romaine|lechuga romana|lattuga romana
+salată verde|green lettuce|grüner Salat|salade verte|lechuga|lattuga
+Salsa|Salsa|Salsa|Salsa|Salsa|Salsa
+salvie|sage|Salbei|sauge|salvia|salvia
+sardine conservate|canned sardines|Sardinen aus der Dose|sardines en conserve|sardinas en conserva|sardine in scatola
+sare|salt|Salz|sel|sal|sale
+Sare grunjoasă|Coarse salt|Grobes Salz|Gros sel|Sal gruesa|Sale grosso
+scorțișoară|cinnamon|Zimt|cannelle|canela|cannella
+semințe de muștar|mustard seeds|Senfkörner|graines de moutarde|semillas de mostaza|semi di senape
+semințe de pin|pine nuts|Pinienkerne|pignons de pin|piñones|pinoli
+sfeclă roșie|beetroot|Rote Bete|betterave rouge|remolacha|barbabietola
+sfeclă roșie fiartă|cooked beetroot|gekochte Rote Bete|betterave rouge cuite|remolacha cocida|barbabietola lessata
+sirop de arțar|maple syrup|Ahornsirup|sirop d'érable|sirope de arce|sciroppo d'acero
+skyr|skyr|Skyr|skyr|skyr|skyr
+skyr simplu|plain skyr|Skyr natur|skyr nature|skyr natural|skyr naturale
+smocuri pătrunjel|bunches of parsley|Bund Petersilie|bouquets de persil|manojos de perejil|ciuffi di prezzemolo
+smântână|sour cream|saure Sahne|crème aigre|crema agria|panna acida
+somon|salmon|Lachs|saumon|salmón|salmone
+somon gătit|cooked salmon|gegarter Lachs|saumon cuit|salmón cocinado|salmone cotto
+somon gătit și răcit|cooked and chilled salmon|gegarter, gekühlter Lachs|saumon cuit et refroidi|salmón cocinado y enfriado|salmone cotto e raffreddato
+somon proaspăt pentru sushi|fresh sushi-grade salmon|frischer Sushi-Lachs|saumon frais pour sushi|salmón fresco para sushi|salmone fresco per sushi
+sos BBQ|BBQ sauce|BBQ-Soße|sauce barbecue|salsa barbacoa|salsa barbecue
+Sos de carne|Meat sauce|Fleischsoße|Sauce à la viande|Salsa de carne|Sugo di carne
+Sos de ceapă|Onion sauce|Zwiebelsoße|Sauce à l'oignon|Salsa de cebolla|Salsa di cipolla
+sos de pește|fish sauce|Fischsoße|sauce de poisson|salsa de pescado|salsa di pesce
+sos de roșii|tomato sauce|Tomatensoße|sauce tomate|salsa de tomate|salsa di pomodoro
+sos de soia|soy sauce|Sojasoße|sauce soja|salsa de soja|salsa di soia
+sos de soia dulce|sweet soy sauce|süße Sojasoße|sauce soja sucrée|salsa de soja dulce|salsa di soia dolce
+sos de soia redus în sare|reduced-salt soy sauce|salzreduzierte Sojasoße|sauce soja allégée en sel|salsa de soja baja en sal|salsa di soia a ridotto contenuto di sale
+sos de soia închis|dark soy sauce|dunkle Sojasoße|sauce soja foncée|salsa de soja oscura|salsa di soia scura
+sos de stridii|oyster sauce|Austernsoße|sauce d'huître|salsa de ostras|salsa di ostriche
+Sos de usturoi|Garlic sauce|Knoblauchsoße|Sauce à l'ail|Salsa de ajo|Salsa all'aglio
+Sos de iaurt cu usturoi|Garlic yogurt sauce|Knoblauch-Joghurt-Soße|Sauce au yaourt et à l'ail|Salsa de yogur con ajo|Salsa allo yogurt e aglio
+Sos dulce-acrișor|Sweet and sour sauce|Süß-saure Soße|Sauce aigre-douce|Salsa agridulce|Salsa agrodolce
+sos hoisin|hoisin sauce|Hoisin-Soße|sauce hoisin|salsa hoisin|salsa hoisin
+sos picant|hot sauce|scharfe Soße|sauce piquante|salsa picante|salsa piccante
+Sos tonkatsu sau Worcestershire|Tonkatsu or Worcestershire sauce|Tonkatsu- oder Worcestershire-Soße|Sauce tonkatsu ou Worcestershire|Salsa tonkatsu o Worcestershire|Salsa tonkatsu o Worcestershire
+sos verde|green sauce|grüne Soße|sauce verte|salsa verde|salsa verde
+sos Worcestershire|Worcestershire sauce|Worcestershire-Soße|sauce Worcestershire|salsa Worcestershire|salsa Worcestershire
+spaghete|spaghetti|Spaghetti|spaghettis|espaguetis|spaghetti
+spanac|spinach|Spinat|épinards|espinacas|spinaci
+spanac baby|baby spinach|Babyspinat|jeunes pousses d'épinards|espinacas baby|spinaci baby
+stafide|raisins|Rosinen|raisins secs|pasas|uvetta
+struguri|grapes|Weintrauben|raisins|uvas|uva
+Suc de la {0} lime|Juice of {0} limes|Saft von {0} Limetten|Jus de {0} citrons verts|Zumo de {0} limas|Succo di {0} lime
+Suc de la {0} lămâi|Juice of {0} lemons|Saft von {0} Zitronen|Jus de {0} citrons|Zumo de {0} limones|Succo di {0} limoni
+Suc de la {0} portocale|Juice of {0} oranges|Saft von {0} Orangen|Jus de {0} oranges|Zumo de {0} naranjas|Succo di {0} arance
+suc de lime|lime juice|Limettensaft|jus de citron vert|zumo de lima|succo di lime
+suc de lămâie|lemon juice|Zitronensaft|jus de citron|zumo de limón|succo di limone
+suc de merișoare|cranberry juice|Cranberrysaft|jus de canneberge|zumo de arándanos rojos|succo di mirtillo rosso
+suc de portocale|orange juice|Orangensaft|jus d'orange|zumo de naranja|succo d'arancia
+Suc și coajă de la {0} lămâi|Juice and zest of {0} lemons|Saft und Schale von {0} Zitronen|Jus et zeste de {0} citrons|Zumo y ralladura de {0} limones|Succo e scorza di {0} limoni
+sumac|sumac|Sumach|sumac|zumaque|sommacco
+supă|soup|Suppe|soupe|sopa|zuppa
+supă de legume|vegetable soup|Gemüsesuppe|soupe de légumes|sopa de verduras|zuppa di verdure
+supă de pui|chicken soup|Hühnersuppe|soupe de poulet|sopa de pollo|zuppa di pollo
+supă de vită|beef soup|Rindersuppe|soupe de bœuf|sopa de ternera|zuppa di manzo
+supă de vită rece|cold beef soup|kalte Rindersuppe|soupe de bœuf froide|sopa de ternera fría|zuppa di manzo fredda
+supă fierbinte|hot soup|heiße Suppe|soupe chaude|sopa caliente|zuppa calda
+supă / bulion|soup / broth|Suppe / Brühe|soupe / bouillon|sopa / caldo|zuppa / brodo
+susan|sesame|Sesam|sésame|sésamo|sesamo
+tagliatelle|tagliatelle|Tagliatelle|tagliatelles|tagliatelle|tagliatelle
+tahini|tahini|Tahini|tahini|tahini|tahini
+tofu|tofu|Tofu|tofu|tofu|tofu
+tofu ferm|firm tofu|fester Tofu|tofu ferme|tofu firme|tofu compatto
+ton în apă|tuna in water|Thunfisch in Wasser|thon au naturel|atún al natural|tonno al naturale
+ton în apă, scurs|tuna in water, drained|Thunfisch in Wasser, abgetropft|thon au naturel, égoutté|atún al natural, escurrido|tonno al naturale, scolato
+tortilla|tortilla|Tortilla|tortilla|tortilla|tortilla
+tortilla mari|large tortillas|große Tortillas|grandes tortillas|tortillas grandes|tortillas grandi
+tulpini de lemongrass|lemongrass stalks|Zitronengrasstängel|tiges de citronnelle|tallos de citronela|gambi di citronella
+tulpini de lemongrass sau coajă de lime|lemongrass stalks or lime zest|Zitronengrasstängel oder Limettenschale|tiges de citronnelle ou zeste de citron vert|tallos de citronela o ralladura de lima|gambi di citronella o scorza di lime
+tulpini de țelină|celery stalks|Selleriestangen|branches de céleri|tallos de apio|gambi di sedano
+tulpină de țelină|celery stalk|Selleriestange|branche de céleri|tallo de apio|gambo di sedano
+turmeric|turmeric|Kurkuma|curcuma|cúrcuma|curcuma
+Tzatziki|Tzatziki|Tzatziki|Tzatziki|Tzatziki|Tzatziki
+tăiței|noodles|Nudeln|nouilles|fideos|noodles
+tăiței asiatici|Asian noodles|asiatische Nudeln|nouilles asiatiques|fideos asiáticos|noodles asiatici
+tăiței de orez|rice noodles|Reisnudeln|nouilles de riz|fideos de arroz|noodles di riso
+tăiței de orez lați|wide rice noodles|breite Reisnudeln|nouilles de riz larges|fideos de arroz anchos|noodles di riso larghi
+tăiței de ou|egg noodles|Eiernudeln|nouilles aux œufs|fideos de huevo|tagliatelle all'uovo
+tăiței integrali|whole-wheat noodles|Vollkornnudeln|nouilles complètes|fideos integrales|noodles integrali
+ulei|oil|Öl|huile|aceite|olio
+ulei de măsline|olive oil|Olivenöl|huile d'olive|aceite de oliva|olio d'oliva
+ulei de măsline extravirgin|extra virgin olive oil|natives Olivenöl extra|huile d'olive extra vierge|aceite de oliva virgen extra|olio extravergine d'oliva
+ulei de susan|sesame oil|Sesamöl|huile de sésame|aceite de sésamo|olio di sesamo
+ulei fierbinte|hot oil|heißes Öl|huile chaude|aceite caliente|olio caldo
+Ulei pentru prăjit|Oil for frying|Öl zum Braten|Huile pour la friture|Aceite para freír|Olio per friggere
+ulei vegetal|vegetable oil|Pflanzenöl|huile végétale|aceite vegetal|olio vegetale
+unt|butter|Butter|beurre|mantequilla|burro
+unt clarifiat sau ulei|ghee or oil|Ghee oder Öl|beurre clarifié ou huile|ghee o aceite|burro chiarificato o olio
+Unt sau ulei|Butter or oil|Butter oder Öl|Beurre ou huile|Mantequilla o aceite|Burro o olio
+unt de arahide|peanut butter|Erdnussbutter|beurre de cacahuète|mantequilla de cacahuete|burro di arachidi
+unt moale|soft butter|weiche Butter|beurre mou|mantequilla blanda|burro morbido
+unt rece|cold butter|kalte Butter|beurre froid|mantequilla fría|burro freddo
+unt topit|melted butter|geschmolzene Butter|beurre fondu|mantequilla derretida|burro fuso
+untură|lard|Schmalz|saindoux|manteca de cerdo|strutto
+untură sau unt|lard or butter|Schmalz oder Butter|saindoux ou beurre|manteca de cerdo o mantequilla|strutto o burro
+urad dal|urad dal|Urad Dal|urad dal|urad dal|urad dal
+usturoi|garlic|Knoblauch|ail|ajo|aglio
+vanilie|vanilla|Vanille|vanille|vainilla|vaniglia
+varză|cabbage|Kohl|chou|col|cavolo
+varză albă|white cabbage|Weißkohl|chou blanc|col blanca|cavolo bianco
+varză murată|sauerkraut|Sauerkraut|choucroute|chucrut|crauti
+Varză mărunțită|Shredded cabbage|Geraspelter Kohl|Chou émincé|Col cortada fina|Cavolo tagliato fine
+varză proaspătă|fresh cabbage|frischer Kohl|chou frais|col fresca|cavolo fresco
+vin|wine|Wein|vin|vino|vino
+vin alb|white wine|Weißwein|vin blanc|vino blanco|vino bianco
+vin roșu|red wine|Rotwein|vin rouge|vino tinto|vino rosso
+Vinaigretă|Vinaigrette|Vinaigrette|Vinaigrette|Vinagreta|Vinaigrette
+vinete|eggplants|Auberginen|aubergines|berenjenas|melanzane
+vinete coapte|roasted eggplants|gebackene Auberginen|aubergines rôties|berenjenas asadas|melanzane arrostite
+vinete mari|large eggplants|große Auberginen|grosses aubergines|berenjenas grandes|melanzane grandi
+vită feliată subțire|thinly sliced beef|dünn geschnittenes Rindfleisch|bœuf finement tranché|ternera en láminas finas|manzo a fettine sottili
+vodcă|vodka|Wodka|vodka|vodka|vodka
+vânătă|eggplant|Aubergine|aubergine|berenjena|melanzana
+vânătă mare|large eggplant|große Aubergine|grosse aubergine|berenjena grande|melanzana grande
+vânătă mică|small eggplant|kleine Aubergine|petite aubergine|berenjena pequeña|melanzana piccola
+Wasabi|Wasabi|Wasabi|Wasabi|Wasabi|Wasabi
+zahăr|sugar|Zucker|sucre|azúcar|zucchero
+zahăr brun|brown sugar|brauner Zucker|sucre brun|azúcar moreno|zucchero di canna
+zahăr brun pentru sos|brown sugar for the sauce|brauner Zucker für die Soße|sucre brun pour la sauce|azúcar moreno para la salsa|zucchero di canna per la salsa
+zahăr pentru caramel|sugar for the caramel|Zucker für das Karamell|sucre pour le caramel|azúcar para el caramelo|zucchero per il caramello
+Zahăr pentru caramelizat|Sugar for caramelizing|Zucker zum Karamellisieren|Sucre pour caraméliser|Azúcar para caramelizar|Zucchero per caramellare
+zahăr pentru umplutură|sugar for the filling|Zucker für die Füllung|sucre pour la garniture|azúcar para el relleno|zucchero per il ripieno
+zahăr pudră|powdered sugar|Puderzucker|sucre glace|azúcar glas|zucchero a velo
+Zahăr și scorțișoară|Sugar and cinnamon|Zucker und Zimt|Sucre et cannelle|Azúcar y canela|Zucchero e cannella
+zară|buttermilk|Buttermilch|babeurre|suero de mantequilla|latticello
+zară sau iaurt|buttermilk or yogurt|Buttermilch oder Joghurt|babeurre ou yaourt|suero de mantequilla o yogur|latticello o yogurt
+zeamă de lămâie|lemon juice|Zitronensaft|jus de citron|zumo de limón|succo di limone
+șalote|shallots|Schalotten|échalotes|chalotas|scalogni
+șnițele de vițel sau porc|veal or pork schnitzels|Kalbs- oder Schweineschnitzel|escalopes de veau ou de porc|escalopes de ternera o cerdo|cotolette di vitello o maiale
+șnițele mici de vițel|small veal schnitzels|kleine Kalbsschnitzel|petites escalopes de veau|escalopes pequeños de ternera|piccole cotolette di vitello
+șofran|saffron|Safran|safran|azafrán|zafferano
+știuleți de porumb|corn cobs|Maiskolben|épis de maïs|mazorcas de maíz|pannocchie di mais
+șuncă|ham|Schinken|jambon|jamón|prosciutto cotto
+șuncă afumată|smoked ham|geräucherter Schinken|jambon fumé|jamón ahumado|prosciutto affumicato
+Șuncă sau tofu|Ham or tofu|Schinken oder Tofu|Jambon ou tofu|Jamón o tofu|Prosciutto cotto o tofu
+țelină|celery|Sellerie|céleri|apio|sedano

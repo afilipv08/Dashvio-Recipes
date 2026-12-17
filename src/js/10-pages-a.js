@@ -86,10 +86,10 @@ const PRESETS = [
   { l: '🧊 Din frigider acum', f: { pantry: '0' }, why: 'ai deja tot ce trebuie' }
 ];
 const ingIndex = new Map();
-const ingOf = r => { let x = ingIndex.get(r.n); if (!x) { x = [...new Set(r.ings.map(i => fold(i.canon)))]; ingIndex.set(r.n, x); } return x; };
+const ingOf = r => { const k = r.n + I18N.lang; let x = ingIndex.get(k); if (!x) { x = [...new Set(r.ings.flatMap(i => I18N.lang === 'ro' ? [fold(i.canon)] : [fold(i.canon), fold(tr(i.canon))]))]; ingIndex.set(k, x); } return x; };
 const ING_TOP = (() => { const m = {}; DATA.forEach(r => new Set(r.ings.map(i => i.canon)).forEach(c => { m[c] = (m[c] || 0) + 1; })); return Object.entries(m).filter(([c, n]) => n >= 2 && !/^apă|^sare|^piper/.test(c)).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], 'ro')).slice(0, 320).map(x => x[0]); })();
 const hayIndex = new Map();
-const hayOf = r => { let x = hayIndex.get(r.n); if (!x) { x = fold(r.title + ' ' + r.ingredients.join(' ') + ' ' + (r.cuisine || '') + ' ' + r.n); hayIndex.set(r.n, x); } return x; };
+const hayOf = r => { const k = r.n + I18N.lang; let x = hayIndex.get(k); if (!x) { x = fold(r.title + ' ' + r.ingredients.join(' ') + ' ' + (r.cuisine || '') + ' ' + r.n + (I18N.lang === 'ro' ? '' : ' ' + tr(r.title) + ' ' + r.ings.map(i => tr(i.canon)).join(' ') + ' ' + tr(r.cuisine || ''))); hayIndex.set(k, x); } return x; };
 function pantryInfo(r) {
   const need = new Set(r.ings.filter(i => !i.optional && i.aisle !== 'apa' && !(S.staples && isStaple(i))).map(i => i.canon));
   const miss = [...need].filter(c => !S.pantry[c]);
@@ -164,14 +164,14 @@ function pillsOf(f) {
 }
 /* ce se întâmplă dacă scoți fiecare filtru pe rând: arată care taie cel mai mult */
 function impactOf(f, n, total) {
-  const P = pillsOf(f), sec = f.cat ? 'în secțiunea „' + CAT_BY[f.cat].l + '”' : 'în tot meniul';
-  if (!P.length) return 'nu ai niciun filtru activ, deci vezi toate cele ' + n + ' rețete ' + sec + '. Fiecare filtru nou îngustează lista; vezi aici cât taie.';
+  const P = pillsOf(f), sec = f.cat ? tf('în secțiunea „{0}”', CAT_BY[f.cat].l) : tr('în tot meniul');
+  if (!P.length) return tf('nu ai niciun filtru activ, deci vezi toate cele {0} rețete {1}. Fiecare filtru nou îngustează lista; vezi aici cât taie.', n, sec);
   const res = P.map(p => { const g = cloneF(f); p.clear(g); return { p, c: countF(g) }; }).sort((a, b) => b.c - a.c);
   const top = res[0], pct = total ? Math.round(n / total * 100) : 0;
-  if (!n) return 'niciun rezultat ' + sec + '. Scoate „' + top.p.label + '” și ai ' + top.c + ' rețete' + (res[1] && res[1].c > top.c / 2 ? '; sau „' + res[1].p.label + '” (' + res[1].c + ').' : '.');
-  const nr = n === 1 ? '1 rețetă' : n + ' rețete';
-  if (top.c === n) return nr + ' (' + pct + '% din ' + total + ') ' + sec + '. Filtrele nu se suprapun cu niciun efect: oricare l-ai scoate, lista rămâne la fel, deci poți sta liniștit cu toate.';
-  return nr + ' (' + pct + '% din ' + total + ') ' + sec + '. Cel mai strict filtru este „' + top.p.label + '”: fără el ai ' + top.c + ' (+' + (top.c - n) + ').' + (n <= 3 ? ' Lista e foarte scurtă; relaxează-l ca să ai de ales.' : '');
+  if (!n) return tf('niciun rezultat {0}. Scoate „{1}” și ai {2} rețete', sec, top.p.label, top.c) + (res[1] && res[1].c > top.c / 2 ? tf('; sau „{0}” ({1}).', res[1].p.label, res[1].c) : '.');
+  const nr = tf(n === 1 ? '{0} rețetă' : '{0} rețete', n);
+  if (top.c === n) return tf('{0} ({1}% din {2}) {3}. Filtrele nu se suprapun cu niciun efect: oricare l-ai scoate, lista rămâne la fel, deci poți sta liniștit cu toate.', nr, pct, total, sec);
+  return tf('{0} ({1}% din {2}) {3}. Cel mai strict filtru este „{4}”: fără el ai {5} (+{6}).', nr, pct, total, sec, String(top.p.label).replace(/^„|”$/g, ''), top.c, top.c - n) + (n <= 3 ? ' ' + tr('Lista e foarte scurtă; relaxează-l ca să ai de ales.') : '');
 }
 function rcard(r, listMode) {
   const cooked = isCooked(r);
@@ -211,7 +211,7 @@ function pageRecipes() {
     const list = filtered(); res.replaceChildren(); drawSum(list);
     if (!list.length) {
       const c = F.cat ? CAT_BY[F.cat] : null;
-      res.append(h('div', { class: 'card empty' }, h('div', { style: { fontSize: '34px' } }, c && !pillsOf(F).length ? c.em : '🔎'), h('p', {}, pillsOf(F).length ? 'Nicio rețetă nu se potrivește filtrelor' + (c ? ' în „' + c.l + '”' : '') + '. Scoate o pastilă de mai sus sau resetează.' : 'Încă nu ai rețete în „' + (c ? c.l : '') + '”.'),
+      res.append(h('div', { class: 'card empty' }, h('div', { style: { fontSize: '34px' } }, c && !pillsOf(F).length ? c.em : '🔎'), h('p', {}, pillsOf(F).length ? (c ? tf('Nicio rețetă nu se potrivește filtrelor în „{0}”. Scoate o pastilă de mai sus sau resetează.', c.l) : tr('Nicio rețetă nu se potrivește filtrelor. Scoate o pastilă de mai sus sau resetează.')) : tf('Încă nu ai rețete în „{0}”.', c ? c.l : '')),
         pillsOf(F).length ? h('button', { class: 'btn', onclick: () => { resetF(); rebuild(); draw(); } }, 'Resetează filtrele') : null)); return;
     }
     const grid = l => h('div', { class: S.view === 'list' ? 'rlist' : 'rgrid' }, l.map(r => rcard(r, S.view === 'list')));
@@ -247,7 +247,7 @@ function pageRecipes() {
       (S.presets || []).map(p => h('span', { class: 'chip pre usr' }, h('button', { class: 'pre-b', title: 'Aplică filtrul tău salvat', onclick: () => usePreset(p.f) }, '★ ' + p.name), h('button', { class: 'pre-x', 'aria-label': 'Șterge filtrul ' + p.name, onclick: () => { S.presets = S.presets.filter(x => x !== p); save(); re(); } }, ic('x', 12)))),
       h('span', { class: 'pre-save' }, nameIn, h('button', { class: 'btn sm', onclick: saveP }, 'Salvează filtrul curent')));
     /* ingrediente: conține / fără */
-    const dl = h('datalist', { id: 'ing-dl' }, ING_TOP.map(c => h('option', { value: c })));
+    const dl = h('datalist', { id: 'ing-dl' }, ING_TOP.map(c => h('option', { value: tr(c) })));
     const ingBox = (kind, ph) => {
       const inp = h('input', { class: 'in sm', type: 'text', list: 'ing-dl', placeholder: ph, autocomplete: 'off', 'aria-label': ph });
       const add = () => { const v = inp.value.trim(); if (!v) return; if (!F[kind].includes(v)) F[kind].push(v); re(); };
@@ -313,7 +313,7 @@ function pageDetail(arg) {
     nav[0] ? h('a', { class: 'btn sm ghost', href: '#/reteta/' + nav[0].n, title: nav[0].title }, ic('left', 14), pad(nav[0].n)) : null, nav[1] ? h('a', { class: 'btn sm ghost', href: '#/reteta/' + nav[1].n, title: nav[1].title }, pad(nav[1].n), ic('right', 14)) : null));
   el.append(h('div', { class: 'card det-hero' }, thumb(r, 'big'), h('div', { class: 'dh-b' }, h('div', { class: 'eyebrow' }, 'Rețeta ' + pad(r.n) + ' · ' + (CAT_BY[r.cat] ? CAT_BY[r.cat].l : cap(r.meal))), h('h2', {}, r.title),
     h('div', { class: 'chips-r' }, r.time ? h('span', { class: 'badge', style: { '--c': 'var(--info)' } }, ic('clock', 12), r.time) : null, h('span', { class: 'badge', style: { '--c': 'var(--good)' } }, DIETS[r.diet]), r.proteins.map(p => h('span', { class: 'badge' }, p)), r.nocook ? h('span', { class: 'badge' }, 'fără foc') : null, r.cuisine ? h('span', { class: 'badge', style: { '--c': 'var(--violet)' } }, '🌍 ' + r.cuisine) : null, r.level ? h('span', { class: 'badge', style: { '--c': r.level === 'Avansat' ? 'var(--bad, #c8000a)' : r.level === 'Mediu' ? 'var(--warn, #b7791f)' : 'var(--good)' } }, 'Nivel: ' + r.level) : null, r.kind ? h('span', { class: 'badge', style: { '--c': 'var(--violet)' } }, r.kind) : null),
-    r.level && r.cuisine ? impact('nivelul ' + r.level.toLowerCase() + ': ' + LEVEL_HINT[r.level]) : null,
+    r.level && r.cuisine ? impact(tf('nivelul {0}: {1}', r.level.toLowerCase(), LEVEL_HINT[r.level])) : null,
     h('div', { class: 'row' }, rateBox, cookedInfo), histBox,
     h('div', { class: 'row act-r' }, h('button', { class: 'btn pri', onclick: () => openCook(r, servings) }, ic('play'), 'Mod gătit'),
       h('button', { class: 'btn', onclick: () => { logCook(r); drawHist(); toast('Notat în jurnal: ' + r.title); } }, ic('check'), 'Am gătit-o azi'), favBtn,
@@ -329,7 +329,7 @@ function pageDetail(arg) {
     const ph = r.photo;
     g.append(h('div', { class: 'card c12 photo-fig' }, h('div', { class: 'card-h' }, h('div', {}, h('h3', {}, 'Așa arată preparatul'), h('p', {}, 'Fotografie reală, cu autor și licență'))),
       h('img', { src: r.img, alt: r.title, loading: 'lazy', decoding: 'async', referrerpolicy: 'no-referrer' }),
-      h('p', { class: 'muted fig-c' }, 'Wikimedia Commons: ', h('a', { href: ph.page, target: '_blank', rel: 'noopener' }, ph.file), ph.author ? ' · autor: ' + ph.author : '', ' · licență ', ph.licenseUrl ? h('a', { href: ph.licenseUrl, target: '_blank', rel: 'noopener' }, ph.license) : ph.license, ' · ', h('a', { href: 'https://www.wikidata.org/wiki/' + ph.item, target: '_blank', rel: 'noopener' }, 'despre preparat')),
+      h('p', { class: 'muted fig-c' }, 'Wikimedia Commons', ': ', h('a', { class: 'notr', href: ph.page, target: '_blank', rel: 'noopener' }, ph.file), ph.author ? [' · ', 'autor', ': ', h('span', { class: 'notr' }, ph.author)] : '', ' · ', 'licență', ' ', ph.licenseUrl ? h('a', { class: 'notr', href: ph.licenseUrl, target: '_blank', rel: 'noopener' }, ph.license) : h('span', { class: 'notr' }, ph.license), ' · ', h('a', { href: 'https://www.wikidata.org/wiki/' + ph.item, target: '_blank', rel: 'noopener' }, 'despre preparat')),
       h('p', { class: 'muted fig-c' }, 'Arată preparatul în varianta lui clasică; garnitura sau porționarea pot diferi de rețeta de aici.'),
       impact('ai un reper vizual pentru cum trebuie să arate farfuria, deci știi când ți-a ieșit rețeta și când mai trebuie ajustat ceva.'),
       h('button', { class: 'btn sm ghost', onclick: async () => { if (await ask('Ascunzi rețeta? Dacă fotografia nu arată preparatul, o poți readuce oricând din Setări.', 'Ascunde')) { S.hideR[r.n] = true; save(); toast('Rețeta a fost ascunsă'); go('retete'); } } }, 'Fotografia nu arată preparatul? Ascunde rețeta')));
@@ -344,11 +344,11 @@ function pageDetail(arg) {
   g.append(h('div', { class: 'card c6' }, h('div', { class: 'card-h' }, h('div', {}, h('h3', {}, 'Rețete asemănătoare'), h('p', {}, 'După ingredientele comune'))), h('div', { class: 'mini-list' }, similar(r).map(miniCard))));
   if (r.suggested) g.append(h('div', { class: 'card c12 src' }, 'Rețetă compusă de Claude după varianta clasică a preparatului, nu copiată de pe o pagină anume și nu provine din Notion. Cantitățile sunt orientative: ajustează după gust.'));
   if (r.source) g.append(h('div', { class: 'card c12 src' }, 'Sursă rețetă: ', h('a', { href: r.source.url, target: '_blank', rel: 'noopener' }, r.source.title)));
-  if (r.imgSource) g.append(h('div', { class: 'card c12 src' }, 'Fotografia vine de pe site-ul ' + r.imgSource + ' și nu a fost făcută pentru această rețetă; ia-o ca reper vizual.'));
+  if (r.imgSource) g.append(h('div', { class: 'card c12 src' }, tf('Fotografia vine de pe site-ul {0} și nu a fost făcută pentru această rețetă; ia-o ca reper vizual.', r.imgSource)));
   el.append(g); drawSteps(); drawRate(); drawHist(); upd();
   return { title: pad(r.n) + ' · ' + r.title, sub: (r.time || '') + (r.time ? ' · ' : '') + DIETS[r.diet], el };
 }
 function recipeText(r, sv) {
   const f = sv / (r.servings || 1);
-  return r.title + (r.time ? ' (' + r.time + ', ' + sv + (sv === 1 ? ' porție' : ' porții') + ')' : '') + '\n\nIngrediente:\n' + r.ings.map(i => '• ' + fmtIng(i, f)).join('\n') + '\n\nPreparare:\n' + r.steps.map((s, k) => (r.steps.length > 1 ? (k + 1) + '. ' : '') + s).join('\n') + '\n\n' + r.notion;
+  return tr(r.title) + (r.time ? ' (' + tr(r.time) + ', ' + sv + ' ' + tr(sv === 1 ? 'porție' : 'porții') + ')' : '') + '\n\n' + tr('Ingrediente') + ':\n' + r.ings.map(i => '• ' + tr(fmtIng(i, f))).join('\n') + '\n\n' + tr('Preparare') + ':\n' + r.steps.map((s, k) => (r.steps.length > 1 ? (k + 1) + '. ' : '') + tr(s)).join('\n') + '\n\n' + r.notion;
 }

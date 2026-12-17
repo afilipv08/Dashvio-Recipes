@@ -1,0 +1,15 @@
+litru|liter|Liter|litre|litro|litro
+litri|liters|Liter|litres|litros|litri
+pâine|bread|Brot|pain|pan|pane
+pâine albă|white bread|Weißbrot|pain blanc|pan blanco|pane bianco
+pâine toast|sandwich bread|Toastbrot|pain de mie|pan de molde|pane in cassetta
+portocală|orange|Orange|orange|naranja|arancia
+o mână de spanac|a handful of spinach|eine Handvoll Spinat|une poignée d'épinards|un puñado de espinacas|una manciata di spinaci
+Zeama de la ½ lămâie|Juice of ½ lemon|Saft von ½ Zitrone|Jus de ½ citron|Zumo de ½ limón|Succo di ½ limone
+poate fi gătită și după o zi de lucru, fără tehnică specială.|can be cooked even after a working day, no special technique.|lässt sich auch nach einem Arbeitstag kochen, ohne besondere Technik.|se prépare même après une journée de travail, sans technique particulière.|se puede cocinar incluso después de un día de trabajo, sin técnica especial.|si può cucinare anche dopo una giornata di lavoro, senza tecnica particolare.
+cere atenție la câțiva pași (temperatură, timpi), dar rămâne accesibilă.|needs attention at a few steps (temperature, timing) but stays accessible.|erfordert bei einigen Schritten Aufmerksamkeit (Temperatur, Zeiten), bleibt aber gut machbar.|demande de l'attention à quelques étapes (température, temps), mais reste accessible.|requiere atención en algunos pasos (temperatura, tiempos), pero sigue siendo accesible.|richiede attenzione in alcuni passaggi (temperatura, tempi), ma resta accessibile.
+merită rezervată pentru weekend: cere timp, mai multe etape și puțină tehnică.|worth saving for the weekend: it takes time, several stages and a little technique.|lohnt sich fürs Wochenende: braucht Zeit, mehrere Arbeitsschritte und etwas Technik.|à réserver pour le week-end : demande du temps, plusieurs étapes et un peu de technique.|mejor reservarla para el fin de semana: requiere tiempo, varias etapas y algo de técnica.|da riservare al weekend: richiede tempo, più fasi e un po' di tecnica.
+Notițe personale: ce ai schimbat, cât ți-a plăcut, cu ce ai servit…|Personal notes: what you changed, how much you liked it, what you served with it…|Persönliche Notizen: was du geändert hast, wie gut es dir geschmeckt hat, was du dazu serviert hast…|Notes personnelles : ce que tu as changé, à quel point tu as aimé, avec quoi tu l'as servie…|Notas personales: qué cambiaste, cuánto te gustó, con qué la serviste…|Note personali: cosa hai cambiato, quanto ti è piaciuta, con cosa l'hai servita…
+Ștergi toate datele locale: favorite, note, jurnal, plan, listă?|Delete all local data: favorites, notes, journal, plan, list?|Alle lokalen Daten löschen: Favoriten, Notizen, Tagebuch, Plan, Liste?|Supprimer toutes les données locales : favoris, notes, journal, plan, liste ?|¿Borrar todos los datos locales: favoritos, notas, diario, plan y lista?|Eliminare tutti i dati locali: preferiti, note, diario, piano, lista?
+{0} · săptămâna din {1}|{0} · week of {1}|{0} · Woche vom {1}|{0} · semaine du {1}|{0} · semana del {1}|{0} · settimana del {1}
+nivelul {0}: {1}|{0} level: {1}|Schwierigkeit {0}: {1}|niveau {0} : {1}|nivel {0}: {1}|livello {0}: {1}

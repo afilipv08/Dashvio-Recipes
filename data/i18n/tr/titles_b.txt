@@ -1,0 +1,105 @@
+173|Moussaka|Moussaka|Moussaka|Musaka|Moussaka
+174|Chicken souvlaki with tzatziki and pita|Hähnchen-Souvlaki mit Tzatziki und Pita|Souvlaki de poulet avec tzatziki et pita|Souvlaki de pollo con tzatziki y pan de pita|Souvlaki di pollo con tzatziki e pita
+175|Spanakopita (Greek spinach pie)|Spanakopita (griechische Spinattorte)|Spanakopita (tourte grecque aux épinards)|Spanakopita (pastel griego de espinacas)|Spanakopita (torta greca di spinaci)
+176|Paella with seafood and chicken|Paella mit Meeresfrüchten und Hähnchen|Paella aux fruits de mer et au poulet|Paella de mariscos y pollo|Paella di frutti di mare e pollo
+177|Tortilla española (potato omelette)|Tortilla española (Kartoffelomelett)|Tortilla española (omelette aux pommes de terre)|Tortilla española (tortilla de patatas)|Tortilla española (frittata di patate)
+178|Gambas al ajillo (garlic shrimp)|Gambas al ajillo (Knoblauchgarnelen)|Gambas al ajillo (crevettes à l'ail)|Gambas al ajillo (gambas al ajillo)|Gambas al ajillo (gamberi all'aglio)
+179|Falafel|Falafel|Falafels|Falafel|Falafel
+180|Chicken shawarma with garlic sauce|Hähnchen-Shawarma mit Knoblauchsoße|Shawarma de poulet à la sauce à l'ail|Shawarma de pollo con salsa de ajo|Shawarma di pollo con salsa all'aglio
+182|Grilled köfte with yogurt|Gegrillte Köfte mit Joghurt|Köfte grillées au yaourt|Köfte a la parrilla con yogur|Köfte alla griglia con yogurt
+183|Imam bayildi (eggplant stuffed with onions and tomatoes)|Imam Bayildi (Aubergine gefüllt mit Zwiebeln und Tomaten)|Imam bayildi (aubergines farcies aux oignons et tomates)|Imam bayildi (berenjenas rellenas de cebolla y tomate)|Imam bayildi (melanzane ripiene di cipolle e pomodori)
+184|Menemen (Turkish omelette with tomatoes and peppers)|Menemen (türkisches Omelett mit Tomaten und Paprika)|Menemen (omelette turque aux tomates et poivrons)|Menemen (tortilla turca con tomate y pimientos)|Menemen (frittata turca con pomodori e peperoni)
+185|Shakshuka|Shakshuka|Chakchouka|Shakshuka|Shakshuka
+186|Ratatouille|Ratatouille|Ratatouille|Ratatouille|Ratatouille
+187|Fattoush (Lebanese salad with crispy bread)|Fattoush (libanesischer Salat mit knusprigem Brot)|Fattouche (salade libanaise au pain croustillant)|Fattoush (ensalada libanesa con pan crujiente)|Fattoush (insalata libanese con pane croccante)
+188|Tabbouleh|Taboulé|Taboulé|Tabulé|Tabulé
+189|Greek salad (horiatiki)|Griechischer Salat (Horiatiki)|Salade grecque (horiatiki)|Ensalada griega (horiatiki)|Insalata greca (horiatiki)
+190|Caprese salad|Caprese-Salat|Salade caprese|Ensalada caprese|Insalata caprese
+191|Andalusian gazpacho|Andalusischer Gazpacho|Gaspacho andalou|Gazpacho andaluz|Gazpacho andaluso
+192|Tzatziki|Tzatziki|Tzatziki|Tzatziki|Tzatziki
+193|Classic hummus|Klassischer Hummus|Houmous classique|Hummus clásico|Hummus classico
+194|Baba ganoush (eggplant dip)|Baba Ganoush (Auberginenpaste)|Baba ganoush (purée d'aubergines)|Baba ganoush (pasta de berenjena)|Baba ganoush (crema di melanzane)
+196|Beef and pepper fajitas|Fajitas mit Rindfleisch und Paprika|Fajitas au bœuf et aux poivrons|Fajitas de ternera y pimientos|Fajitas di manzo e peperoni
+197|Quesadilla with chicken and cheese|Quesadilla mit Hähnchen und Käse|Quesadilla au poulet et au fromage|Quesadilla de pollo y queso|Quesadilla con pollo e formaggio
+199|Burrito bowl with chicken, rice and beans|Burrito-Bowl mit Hähnchen, Reis und Bohnen|Burrito bowl au poulet, riz et haricots|Burrito bowl con pollo, arroz y frijoles|Burrito bowl con pollo, riso e fagioli
+200|Chili con carne|Chili con Carne|Chili con carne|Chili con carne|Chili con carne
+201|Guacamole|Guacamole|Guacamole|Guacamole|Guacamole
+202|Pico de gallo|Pico de Gallo|Pico de gallo|Pico de gallo|Pico de gallo
+203|White fish ceviche|Ceviche mit weißem Fisch|Ceviche de poisson blanc|Ceviche de pescado blanco|Ceviche di pesce bianco
+205|Huevos rancheros|Huevos rancheros|Huevos rancheros|Huevos rancheros|Huevos rancheros
+206|Arepas with chicken and avocado|Arepas mit Hähnchen und Avocado|Arepas au poulet et à l'avocat|Arepas con pollo y aguacate|Arepas con pollo e avocado
+207|Chicken tortilla soup|Tortillasuppe mit Hähnchen|Soupe de tortilla au poulet|Sopa de tortilla con pollo|Zuppa di tortilla con pollo
+208|Homemade cheeseburger|Cheeseburger selbstgemacht|Cheeseburger maison|Cheeseburger casero|Cheeseburger fatto in casa
+209|Macaroni and cheese (mac & cheese)|Makkaroni mit Käse (Mac & Cheese)|Macaronis au fromage (mac & cheese)|Macarrones con queso (mac & cheese)|Maccheroni al formaggio (mac & cheese)
+210|Oven-baked pulled pork|Pulled Pork aus dem Ofen|Pulled pork au four|Pulled pork al horno|Pulled pork al forno
+211|Glazed BBQ pork ribs|Glasierte BBQ-Schweinerippchen|Travers de porc BBQ glacés|Costillas de cerdo BBQ glaseadas|Costine di maiale BBQ glassate
+212|Buffalo wings|Buffalo Wings|Ailes de poulet Buffalo|Alitas Buffalo|Alette Buffalo
+213|Fish and chips|Fish and Chips|Fish and chips|Fish and chips|Fish and chips
+214|Shepherd's pie|Shepherd's Pie|Shepherd's pie|Shepherd's pie|Shepherd's pie
+215|Meatloaf|Hackbraten|Pain de viande|Pastel de carne|Polpettone
+216|Crispy fried chicken|Knuspriges Brathähnchen (Fried Chicken)|Poulet frit croustillant (fried chicken)|Pollo frito crujiente (fried chicken)|Pollo fritto croccante (fried chicken)
+217|Eggs Benedict|Eggs Benedict|Œufs Bénédicte|Huevos Benedictinos|Uova alla Benedict
+218|Club sandwich with chicken and bacon|Club Sandwich mit Hähnchen und Speck|Club sandwich au poulet et au bacon|Club sándwich con pollo y beicon|Club sandwich con pollo e pancetta
+219|Philly cheesesteak|Philly Cheesesteak|Philly cheesesteak|Philly cheesesteak|Philly cheesesteak
+223|Chicken parmigiana|Hähnchen Parmigiana|Poulet à la parmigiana|Pollo a la parmigiana|Pollo alla parmigiana
+224|Tiramisu|Tiramisu|Tiramisu|Tiramisú|Tiramisù
+225|Panna cotta with berries|Panna cotta mit Beeren|Panna cotta aux fruits rouges|Panna cotta con frutos rojos|Panna cotta ai frutti di bosco
+226|New York cheesecake|New-York-Käsekuchen|Cheesecake new-yorkais|Tarta de queso estilo Nueva York|Cheesecake di New York
+227|Crème brûlée|Crème brûlée|Crème brûlée|Crème brûlée|Crème brûlée
+228|Chocolate brownies|Schokoladen-Brownies|Brownies au chocolat|Brownies de chocolate|Brownies al cioccolato
+229|Apple pie|Apfelkuchen (Apple Pie)|Tarte aux pommes (apple pie)|Tarta de manzana (apple pie)|Torta di mele (apple pie)
+230|Pavlova with fruit|Pavlova mit Früchten|Pavlova aux fruits|Pavlova con fruta|Pavlova con frutta
+233|Crêpes|Crêpes|Crêpes|Crepes|Crêpes
+234|Churros with chocolate sauce|Churros mit Schokoladensoße|Churros avec sauce au chocolat|Churros con salsa de chocolate|Churros con salsa al cioccolato
+235|Baklava|Baklava|Baklava|Baklava|Baklava
+237|Chocolate fondant (lava cake)|Schokoladenfondant (Lava Cake)|Fondant au chocolat (lava cake)|Fondant de chocolate (lava cake)|Tortino al cioccolato (lava cake)
+239|French onion soup|Französische Zwiebelsuppe|Soupe à l'oignon française|Sopa de cebolla francesa|Zuppa di cipolle alla francese
+240|Miso soup with tofu|Miso-Suppe mit Tofu|Soupe miso au tofu|Sopa de miso con tofu|Zuppa di miso con tofu
+241|Tom yum with shrimp|Tom Yum mit Garnelen|Tom yum aux crevettes|Tom yum con gambas|Tom yum con gamberi
+243|Ramen with egg and pork|Ramen mit Ei und Schweinefleisch|Ramen à l'œuf et au porc|Ramen con huevo y cerdo|Ramen con uovo e maiale
+244|Minestrone|Minestrone|Minestrone|Minestrone|Minestrone
+246|Avgolemono soup with chicken|Avgolemono-Suppe mit Hähnchen|Soupe avgolemono au poulet|Sopa avgolemono con pollo|Zuppa avgolemono con pollo
+247|Tripe soup (ciorbă de burtă)|Kuttelsuppe (Ciorbă de burtă)|Soupe de tripes (ciorbă de burtă)|Sopa de callos (ciorbă de burtă)|Zuppa di trippa (ciorbă de burtă)
+249|Caesar salad with chicken|Caesar Salad mit Hähnchen|Salade César au poulet|Ensalada César con pollo|Insalata Caesar con pollo
+250|Niçoise salad with tuna|Salade niçoise mit Thunfisch|Salade niçoise au thon|Ensalada niçoise con atún|Insalata nizzarda con tonno
+251|Cobb salad|Cobb Salad|Salade Cobb|Ensalada Cobb|Cobb salad
+252|Waldorf salad|Waldorfsalat|Salade Waldorf|Ensalada Waldorf|Insalata Waldorf
+254|Panzanella (bread and tomato salad)|Panzanella (Brot-Tomaten-Salat)|Panzanella (salade de pain et tomates)|Panzanella (ensalada de pan y tomate)|Panzanella (insalata di pane e pomodori)
+255|Thai green papaya salad (som tam)|Thailändischer grüner Papayasalat (Som Tam)|Salade thaïe de papaye verte (som tam)|Ensalada tailandesa de papaya verde (som tam)|Insalata thailandese di papaya verde (som tam)
+256|Bruschetta with tomatoes and mozzarella|Bruschetta mit Tomaten und Mozzarella|Bruschetta aux tomates et à la mozzarella|Bruschetta con tomate y mozzarella|Bruschetta con pomodori e mozzarella
+257|Patatas bravas|Patatas bravas|Patatas bravas|Patatas bravas|Patatas bravas
+258|Vegetable spring rolls|Gemüse-Frühlingsrollen|Rouleaux de printemps aux légumes|Rollitos de primavera de verduras|Involtini primavera di verdure
+259|Samosas with potatoes and peas|Samosas mit Kartoffeln und Erbsen|Samosas aux pommes de terre et petits pois|Samosas de patata y guisantes|Samosa con patate e piselli
+261|Gougères (cheese puffs)|Gougères (Käsebrandteigbällchen)|Gougères (choux au fromage)|Gougères (bolitas de choux con queso)|Gougères (bignè al formaggio)
+262|Boeuf bourguignon|Boeuf bourguignon|Bœuf bourguignon|Boeuf bourguignon|Boeuf bourguignon
+263|Coq au vin (chicken in red wine)|Coq au vin (Hähnchen in Rotwein)|Coq au vin (poulet au vin rouge)|Coq au vin (pollo al vino tinto)|Coq au vin (pollo al vino rosso)
+264|Beef Stroganoff|Boeuf Stroganoff|Bœuf Stroganoff|Beef Stroganoff|Manzo alla Stroganoff
+265|Osso buco alla milanese|Ossobuco alla milanese|Osso buco à la milanaise|Osobuco a la milanesa|Ossobuco alla milanese
+266|Chicken cacciatore|Hähnchen Cacciatore|Poulet chasseur (cacciatore)|Pollo cacciatore|Pollo alla cacciatora
+268|Giouvetsi (beef with orzo)|Giouvetsi (Rindfleisch mit Kritharaki)|Giouvetsi (bœuf au orzo)|Giouvetsi (ternera con orzo)|Giouvetsi (manzo con orzo)
+269|Simplified feijoada|Vereinfachte Feijoada|Feijoada simplifiée|Feijoada simplificada|Feijoada semplificata
+270|Wiener Schnitzel|Wiener Schnitzel|Wiener Schnitzel|Wiener Schnitzel|Wiener Schnitzel
+271|Steak frites|Steak frites|Steak frites|Steak con patatas fritas|Steak e patatine fritte
+273|Beef Wellington|Beef Wellington|Bœuf Wellington|Beef Wellington|Beef Wellington
+274|Oven-roasted chicken with lemon and rosemary|Ofenhähnchen mit Zitrone und Rosmarin|Poulet rôti au citron et au romarin|Pollo al horno con limón y romero|Pollo al forno con limone e rosmarino
+276|Saltimbocca alla romana|Saltimbocca alla romana|Saltimbocca alla romana|Saltimbocca alla romana|Saltimbocca alla romana
+282|Gratin dauphinois|Gratin dauphinois|Gratin dauphinois|Gratin dauphinois|Gratin dauphinois
+286|Fluffy American pancakes|Fluffige amerikanische Pancakes|Pancakes américains moelleux|Pancakes americanos esponjosos|Pancake americani soffici
+287|French toast|French Toast|Pain perdu|Torrijas (French toast)|French toast
+288|Full English breakfast|Full English Breakfast|Petit-déjeuner anglais complet (full English)|Desayuno inglés completo (full English)|Colazione inglese completa (full English)
+293|Sarmale in sour cabbage leaves|Sarmale in Sauerkrautblättern|Sarmale en feuilles de chou aigre|Sarmale en hojas de col fermentada|Sarmale in foglie di cavolo acido
+294|Grilled mici (mititei)|Gegrillte Mici (Mititei)|Mici (mititei) grillés|Mici (mititei) a la parrilla|Mici (mititei) alla griglia
+295|Meatball sour soup (ciorbă de perișoare)|Sauere Suppe mit Fleischbällchen (Ciorbă de perișoare)|Soupe aigre aux boulettes (ciorbă de perișoare)|Sopa agria con albóndigas (ciorbă de perișoare)|Zuppa acida con polpettine (ciorbă de perișoare)
+297|Polenta with cheese and sour cream|Polenta mit Käse und saurer Sahne|Polenta au fromage et à la crème aigre|Polenta con queso y nata agria|Polenta con formaggio e panna acida
+298|Salade de boeuf|Salade de boeuf|Salade de bœuf|Ensaladilla de ternera (salade de boeuf)|Insalata di manzo (salade de boeuf)
+299|Chicken ostropel|Hähnchen-Ostropel|Ostropel de poulet|Ostropel de pollo|Ostropel di pollo
+300|Moldavian tochitură|Moldauische Tochitură|Tochitură moldave|Tochitură moldava|Tochitură moldava
+301|Bean stew with smoked meat (iahnie)|Bohneneintopf mit Räucherfleisch (Iahnie)|Ragoût de haricots à la viande fumée (iahnie)|Guiso de alubias con carne ahumada (iahnie)|Stufato di fagioli con carne affumicata (iahnie)
+302|Baked cheese pie|Käsekuchen aus dem Ofen (Plăcintă)|Tourte au fromage au four|Empanada de queso al horno|Torta salata al formaggio al forno
+304|Eggplant salad|Auberginensalat|Salade d'aubergines|Ensalada de berenjena|Insalata di melanzane
+306|Mashed beans (fasole bătută)|Bohnenpüree (Fasole bătută)|Purée de haricots (fasole bătută)|Puré de alubias (fasole bătută)|Purè di fagioli (fasole bătută)
+309|Peppers stuffed with meat and rice|Paprika gefüllt mit Fleisch und Reis|Poivrons farcis à la viande et au riz|Pimientos rellenos de carne y arroz|Peperoni ripieni di carne e riso
+311|Russian pelmeni with sour cream|Russische Pelmeni mit saurer Sahne|Pelmeni russes à la crème aigre|Pelmeni rusos con nata agria|Pelmeni russi con panna acida
+312|Pierogi ruskie (potato and cheese)|Pierogi ruskie (Kartoffeln und Käse)|Pierogi ruskie (pommes de terre et fromage)|Pierogi ruskie (patata y queso)|Pierogi ruskie (patate e formaggio)
+313|Bigos (cabbage stew with meat)|Bigos (Kohleintopf mit Fleisch)|Bigos (ragoût de chou à la viande)|Bigos (guiso de col con carne)|Bigos (stufato di cavolo con carne)
+314|Khachapuri adjaruli (cheese and egg bread)|Khachapuri Adjaruli (Käse-Ei-Brot)|Khatchapouri adjaruli (pain au fromage et à l'œuf)|Khachapuri adjaruli (pan con queso y huevo)|Khachapuri adjaruli (pane con formaggio e uovo)

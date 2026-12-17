@@ -11,6 +11,9 @@ js = '\n'.join(rd(f'src/js/{f}') for f in sorted(p.name for p in (R/'src/js').gl
 logo = 'data:image/png;base64,' + base64.b64encode((R/'src/dashivo/assets/logo.png').read_bytes()).decode()
 logow = 'data:image/png;base64,' + base64.b64encode((R/'src/dashivo/assets/logo-white.png').read_bytes()).decode()
 dj = lambda o: json.dumps(o, ensure_ascii=False).replace('</', '<\\/')
+i18n_dir = R/'data/i18n'
+i18n_src = json.load(open(i18n_dir/'src.json', encoding='utf-8')) if (i18n_dir/'src.json').exists() else []
+i18n_blobs = ''.join(f'<script type="application/json" id="i18n-{c}">{dj(json.load(open(i18n_dir/(c+".json"), encoding="utf-8")))}</script>\n' for c in ['en', 'de', 'fr', 'es', 'it'] if (i18n_dir/(c+'.json')).exists())
 html = f'''<!DOCTYPE html>
 <html lang="ro" data-theme="dashivo"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
@@ -20,7 +23,8 @@ html = f'''<!DOCTYPE html>
 <style>{css}</style></head><body>
 <div class="app"><div class="back" id="back" onclick="closeSide()"></div><aside class="side" id="side" aria-label="Navigare principală"></aside>
 <div class="main"><header class="top" id="top"></header><main id="view" tabindex="-1"></main></div></div>
-<script>window.__RECIPES__={dj(recipes)};window.__AISLES__={dj(aisles)};window.__META__={dj(meta)};window.__LOGO__={dj(logo)};window.__LOGOW__={dj(logow)};</script>
+<script>window.__RECIPES__={dj(recipes)};window.__AISLES__={dj(aisles)};window.__META__={dj(meta)};window.__LOGO__={dj(logo)};window.__LOGOW__={dj(logow)};window.__I18N_SRC__={dj(i18n_src)};</script>
+{i18n_blobs}
 <script>{js}</script></body></html>'''
 (R/'index.html').write_text(html, encoding='utf-8')
 (R/'.nojekyll').write_text('')

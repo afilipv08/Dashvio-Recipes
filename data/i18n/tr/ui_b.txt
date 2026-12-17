@@ -1,0 +1,153 @@
+201|Excluded ingredients|Ausgeschlossene Zutaten|Ingrédients exclus|Ingredientes excluidos|Ingredienti esclusi
+202|Allergies or things you dislike: recipes containing them disappear from lists, suggestions and the automatic plan|Allergien oder Abneigungen: Rezepte mit diesen Zutaten verschwinden aus Listen, Vorschlägen und dem automatischen Plan|Allergies ou aversions : les recettes qui les contiennent disparaissent des listes, des suggestions et du plan automatique|Alergias o lo que no te gusta: las recetas que los contienen desaparecen de las listas, las sugerencias y el plan automático|Allergie o cose che non ti piacciono: le ricette che le contengono spariscono da elenchi, suggerimenti e piano automatico
+203|+ Exclude an ingredient…|+ Zutat ausschließen …|+ Exclure un ingrédient…|+ Excluir un ingrediente…|+ Escludi un ingrediente…
+204|Filter ingredients…|Zutaten filtern …|Filtrer les ingrédients…|Filtrar ingredientes…|Filtra gli ingredienti…
+205|Exclude ingredient|Zutat ausschließen|Exclure l'ingrédient|Excluir ingrediente|Escludi ingrediente
+206|Cooking journal|Kochtagebuch|Journal de cuisine|Diario de cocina|Diario di cucina
+207|What you cooked and when|Was du wann gekocht hast|Ce que vous avez cuisiné et quand|Qué cocinaste y cuándo|Cosa hai cucinato e quando
+208|Cooked in total|Insgesamt gekocht|Cuisinées au total|Cocinadas en total|Cucinate in totale
+209|including “Already cooked” from Notion|einschließlich „Schon gekocht“ aus Notion|y compris « Déjà cuisinées » de Notion|incluyendo «Ya cocinadas» de Notion|incluse «Già cucinate» da Notion
+210|This month|Diesen Monat|Ce mois-ci|Este mes|Questo mese
+211|Day streak|Tage in Folge|Série de jours|Racha de días|Serie di giorni
+212|starts today|beginnt heute|commence aujourd'hui|empieza hoy|inizia oggi
+213|Different recipes|Verschiedene Rezepte|Recettes différentes|Recetas distintas|Ricette diverse
+214|of {0}|von {0}|sur {0}|de {0}|su {0}
+215|Favorite|Favorit|Préférée|Favorita|Preferita
+216|nothing yet|noch nichts|rien pour l'instant|nada todavía|ancora niente
+217|Last {0} weeks|Letzte {0} Wochen|{0} dernières semaines|Últimas {0} semanas|Ultime {0} settimane
+218|Each square is a day|Jedes Quadrat ist ein Tag|Chaque carré est un jour|Cada cuadrado es un día|Ogni quadrato è un giorno
+219|Add to journal|Zum Tagebuch hinzufügen|Ajouter au journal|Añadir al diario|Aggiungi al diario
+220|History|Verlauf|Historique|Historial|Cronologia
+221|Nothing yet. Tap “I cooked it today” on a recipe.|Noch nichts. Tippe bei einem Rezept auf „Heute gekocht“.|Rien pour l'instant. Appuyez sur « Je l'ai cuisinée aujourd'hui » sur une recette.|Nada todavía. Pulsa «La cociné hoy» en una receta.|Ancora niente. Tocca «L'ho cucinata oggi» su una ricetta.
+222|{0} cooked|{0} gekocht|{0} cuisinées|{0} cocinadas|{0} cucinate
+223|Note (optional)|Notiz (optional)|Note (facultatif)|Nota (opcional)|Nota (facoltativa)
+224|Numbers calculated from your recipes, no invented data|Aus deinen Rezepten berechnete Zahlen, keine erfundenen Daten|Chiffres calculés à partir de vos recettes, sans données inventées|Cifras calculadas a partir de tus recetas, sin datos inventados|Numeri calcolati dalle tue ricette, senza dati inventati
+225|Calculated from ingredients|Aus den Zutaten berechnet|Calculé à partir des ingrédients|Calculado a partir de los ingredientes|Calcolato dagli ingredienti
+226|{0}% of recipes contain no meat or fish. You can build a meat-free week without repeating meals, and the {1} fish recipes are worth keeping in the plan for variety.|{0} % der Rezepte enthalten weder Fleisch noch Fisch. Du kannst eine fleischlose Woche ohne Wiederholungen zusammenstellen, und die {1} Fischrezepte sind für Abwechslung im Plan gut.|{0} % des recettes ne contiennent ni viande ni poisson. Vous pouvez composer une semaine sans viande sans répéter les plats, et les {1} recettes de poisson sont à garder dans le plan pour la variété.|El {0} % de las recetas no lleva carne ni pescado. Puedes montar una semana sin carne sin repetir comidas, y las {1} de pescado conviene mantenerlas en el plan por variedad.|Il {0}% delle ricette non contiene carne né pesce. Puoi costruire una settimana senza carne senza ripetere i piatti, e le {1} ricette di pesce vale la pena tenerle nel piano per varietà.
+227|No cooking vs. cooking|Ohne Kochen vs. mit Kochen|Sans cuisson vs. avec cuisson|Sin cocción vs. con cocción|Senza cottura vs. con cottura
+228|Estimated from the preparation steps|Anhand der Zubereitungsschritte geschätzt|Estimé d'après les étapes de préparation|Estimado según los pasos de preparación|Stimato in base ai passaggi di preparazione
+229|No cooking / cold: {0}|Ohne Kochen / kalt: {0}|Sans cuisson / froid : {0}|Sin cocción / frío: {0}|Senza cottura / freddo: {0}
+230|With cooking|Mit Kochen|Avec cuisson|Con cocción|Con cottura
+231|No cooking / cold|Ohne Kochen / kalt|Sans cuisson / froid|Sin cocción / frío|Senza cottura / freddo
+232|{0} recipes can be made without a stove or oven. They are the safest for a packed lunch and for days with no time.|{0} Rezepte lassen sich ohne Herd oder Ofen zubereiten. Sie sind am sichersten für das Lunchpaket und für Tage ohne Zeit.|{0} recettes se font sans cuisinière ni four. Ce sont les plus sûres pour le repas à emporter et pour les jours sans temps.|{0} recetas se pueden hacer sin cocina ni horno. Son las más seguras para el táper del trabajo y para los días sin tiempo.|{0} ricette si possono fare senza fornello né forno. Sono le più sicure per il pranzo al sacco e per i giorni senza tempo.
+233|Most-used ingredients|Am häufigsten verwendete Zutaten|Ingrédients les plus utilisés|Ingredientes más usados|Ingredienti più usati
+234|In how many recipes they appear (excluding spices)|In wie vielen Rezepten sie vorkommen (ohne Gewürze)|Dans combien de recettes ils apparaissent (hors épices)|En cuántas recetas aparecen (sin especias)|In quante ricette compaiono (spezie escluse)
+235|if you keep onion, garlic and eggs at home, you can cook almost anytime without a trip to the store, because they appear in most recipes.|Wenn du Zwiebeln, Knoblauch und Eier im Haus hast, kannst du fast jederzeit ohne Gang zum Laden kochen, denn sie kommen in den meisten Rezepten vor.|si vous gardez oignons, ail et œufs à la maison, vous pouvez cuisiner presque à tout moment sans aller au magasin, car ils apparaissent dans la plupart des recettes.|si tienes cebolla, ajo y huevos en casa, puedes cocinar casi siempre sin ir a la tienda, porque aparecen en la mayoría de las recetas.|se tieni in casa cipolla, aglio e uova, puoi cucinare quasi sempre senza andare al negozio, perché compaiono nella maggior parte delle ricette.
+236|What you buy most often|Was du am häufigsten kaufst|Ce que vous achetez le plus souvent|Lo que más compras|Cosa compri più spesso
+237|Recipes that touch each aisle|Rezepte, die jede Abteilung berühren|Recettes qui touchent chaque rayon|Recetas que tocan cada sección|Ricette che toccano ogni reparto
+238|Complexity|Komplexität|Complexité|Complejidad|Complessità
+239|Number of ingredients per recipe|Anzahl der Zutaten pro Rezept|Nombre d'ingrédients par recette|Número de ingredientes por receta|Numero di ingredienti per ricetta
+240|{0} ingredients|{0} Zutaten|{0} ingrédients|{0} ingredientes|{0} ingredienti
+241|{0}+ ingredients|{0}+ Zutaten|{0}+ ingrédients|{0}+ ingredientes|{0}+ ingredienti
+242|{0} recipes have at most {1} ingredients: short list, low cost and quick prep. For busy weeks, pick these.|{0} Rezepte haben höchstens {1} Zutaten: kurze Liste, geringe Kosten und schnelle Zubereitung. Für stressige Wochen sind sie die richtige Wahl.|{0} recettes ont {1} ingrédients maximum : liste courte, petit budget et préparation rapide. Pour les semaines chargées, choisissez-les.|{0} recetas tienen como máximo {1} ingredientes: lista corta, bajo coste y preparación rápida. Para las semanas ajetreadas, elige estas.|{0} ricette hanno al massimo {1} ingredienti: lista corta, costo basso e preparazione veloce. Per le settimane frenetiche, scegli queste.
+243|World cuisines|Küchen der Welt|Cuisines du monde|Cocinas del mundo|Cucine del mondo
+244|Recipes with an assigned cuisine|Rezepte mit zugeordneter Küche|Recettes avec une cuisine attribuée|Recetas con cocina asignada|Ricette con cucina assegnata
+245|{0} different cuisines on the menu: you can alternate flavors through the week without repeating the same family of aromas; the richest is the USA ({1} recipes).|{0} verschiedene Küchen im Angebot: Du kannst die Geschmäcker über die Woche abwechseln, ohne dieselbe Aromenfamilie zu wiederholen; die reichhaltigste ist die der USA ({1} Rezepte).|{0} cuisines différentes au menu : vous pouvez alterner les saveurs au fil de la semaine sans répéter la même famille d'arômes ; la plus riche est celle des États-Unis ({1} recettes).|{0} cocinas distintas en el menú: puedes alternar sabores durante la semana sin repetir la misma familia de aromas; la más rica es la de EE. UU. ({1} recetas).|{0} cucine diverse nel menu: puoi alternare i gusti durante la settimana senza ripetere la stessa famiglia di aromi; la più ricca è quella degli USA ({1} ricette).
+246|Difficulty level|Schwierigkeitsgrad|Niveau de difficulté|Nivel de dificultad|Livello di difficoltà
+247|Easy ≤ {0} min and few ingredients; Advanced over {1} min|Einfach ≤ {0} Min. und wenige Zutaten; Fortgeschritten über {1} Min.|Facile ≤ {0} min et peu d'ingrédients ; Avancé au-delà de {1} min|Fácil ≤ {0} min y pocos ingredientes; Avanzado más de {1} min|Facile ≤ {0} min e pochi ingredienti; Avanzato oltre {1} min
+248|{0} recipes are easy, good for workdays; the {1} advanced ones need time and technique, so plan them for weekends or special occasions.|{0} Rezepte sind einfach und gut für Werktage; die {1} anspruchsvollen brauchen Zeit und Technik, plane sie also für Wochenenden oder besondere Anlässe.|{0} recettes sont faciles, idéales pour les jours de semaine ; les {1} avancées demandent du temps et de la technique, planifiez-les donc pour le week-end ou les occasions spéciales.|{0} recetas son fáciles, buenas para los días laborables; las {1} avanzadas requieren tiempo y técnica, así que planifícalas para el fin de semana o para ocasiones especiales.|{0} ricette sono facili, adatte ai giorni feriali; le {1} avanzate richiedono tempo e tecnica, quindi pianificale per il fine settimana o per le occasioni speciali.
+249|Cooking methods|Garmethoden|Méthodes de cuisson|Métodos de cocción|Metodi di cottura
+250|A recipe can use several|Ein Rezept kann mehrere verwenden|Une recette peut en utiliser plusieurs|Una receta puede usar varios|Una ricetta può usarne più di uno
+251|{0} recipes go in the oven (you put them in and leave the kitchen), and {1} need no heat at all. Filter by method when you only have one free burner or don't want to stand by the pan.|{0} Rezepte kommen in den Ofen (du schiebst sie rein und kannst die Küche verlassen), {1} brauchen gar keine Hitze. Filtere nach Methode, wenn nur eine Herdplatte frei ist oder du nicht am Herd stehen willst.|{0} recettes vont au four (vous les enfournez et quittez la cuisine), et {1} ne demandent aucune cuisson. Filtrez par méthode quand il ne vous reste qu'un feu libre ou que vous ne voulez pas rester près de la poêle.|{0} recetas van al horno (las metes y te vas de la cocina) y {1} no necesitan fuego. Filtra por método cuando solo tengas un fuego libre o no quieras quedarte junto a la sartén.|{0} ricette vanno in forno (le inforni e lasci la cucina) e {1} non richiedono alcuna cottura. Filtra per metodo quando hai un solo fornello libero o non vuoi restare accanto alla padella.
+252|Calculated from ingredients (approximate)|Aus den Zutaten berechnet (Richtwert)|Calculé à partir des ingrédients (indicatif)|Calculado a partir de los ingredientes (orientativo)|Calcolato dagli ingredienti (indicativo)
+253|if you cook for someone with intolerances, you have {0} gluten-free and {1} lactose-free recipes; {2} are spicy, so keep them apart from kids' meals. Always check product labels.|Wenn du für jemanden mit Unverträglichkeiten kochst, hast du {0} glutenfreie und {1} laktosefreie Rezepte; {2} sind scharf, trenne sie also von Kindermahlzeiten. Prüfe immer die Produktetiketten.|si vous cuisinez pour quelqu'un qui a des intolérances, vous avez {0} recettes sans gluten et {1} sans lactose ; {2} sont épicées, gardez-les donc à part des repas d'enfants. Vérifiez toujours les étiquettes des produits.|si cocinas para alguien con intolerancias, tienes {0} recetas sin gluten y {1} sin lactosa; {2} son picantes, así que mantenlas aparte de las comidas de los niños. Revisa siempre las etiquetas de los productos.|se cucini per qualcuno con intolleranze, hai {0} ricette senza glutine e {1} senza lattosio; {2} sono piccanti, quindi tienile separate dai pasti dei bambini. Controlla sempre le etichette dei prodotti.
+254|What you cooked per month|Was du pro Monat gekocht hast|Ce que vous avez cuisiné par mois|Lo que cocinaste por mes|Cosa hai cucinato al mese
+255|From the journal|Aus dem Tagebuch|Du journal|Del diario|Dal diario
+256|You have no journal entries yet.|Du hast noch keine Tagebucheinträge.|Vous n'avez pas encore d'entrées dans le journal.|Todavía no tienes entradas en el diario.|Non hai ancora voci nel diario.
+257|without entries your rhythm can't be seen. Tap “I cooked it” on recipes and the monthly trend appears here.|ohne Einträge ist dein Rhythmus nicht sichtbar. Tippe bei Rezepten auf „Gekocht“, dann erscheint hier der Monatsverlauf.|sans entrées, votre rythme ne se voit pas. Appuyez sur « Je l'ai cuisinée » sur les recettes et l'évolution mensuelle apparaîtra ici.|sin entradas no se ve tu ritmo. Pulsa «La cociné» en las recetas y aquí aparecerá la evolución mensual.|senza voci il tuo ritmo non si vede. Tocca «L'ho cucinata» sulle ricette e qui comparirà l'andamento mensile.
+258|Your ratings|Deine Bewertungen|Vos notes|Tus valoraciones|I tuoi voti
+259|Recipes rated with stars|Mit Sternen bewertete Rezepte|Recettes notées avec des étoiles|Recetas valoradas con estrellas|Ricette valutate con le stelle
+260|you have no ratings yet, so it's impossible to say which recipes are worth repeating. Rate after each meal you cook and you'll see your real favorites.|du hast noch keine Bewertungen, daher lässt sich nicht sagen, welche Rezepte sich zu wiederholen lohnen. Bewerte nach jedem gekochten Essen und du siehst deine echten Favoriten.|vous n'avez pas encore de notes, impossible donc de dire quelles recettes méritent d'être refaites. Notez après chaque repas cuisiné et vous verrez vos vrais favoris.|todavía no tienes valoraciones, así que no se puede saber qué recetas merecen repetirse. Valora después de cada comida que cocines y verás tus favoritas de verdad.|non hai ancora voti, quindi non si può dire quali ricette valga la pena ripetere. Valuta dopo ogni pasto cucinato e vedrai i tuoi veri preferiti.
+261|In numbers|In Zahlen|En chiffres|En cifras|In numeri
+262|average preparation time|durchschnittliche Zubereitungszeit|temps de préparation moyen|tiempo medio de preparación|tempo medio di preparazione
+263|{0} – {1} min|{0} – {1} Min.|{0} – {1} min|{0} – {1} min|{0} – {1} min
+264|time range|Zeitspanne|plage de durée|intervalo de tiempo|intervallo di tempo
+265|different ingredients across all recipes|verschiedene Zutaten in allen Rezepten|ingrédients différents dans toutes les recettes|ingredientes distintos en todas las recetas|ingredienti diversi in tutte le ricette
+266|recipes are made in {0} minutes or less|Rezepte sind in {0} Minuten oder weniger fertig|recettes se font en {0} minutes ou moins|recetas se hacen en {0} minutos o menos|ricette si fanno in {0} minuti o meno
+267|recipes without meat or fish|Rezepte ohne Fleisch und Fisch|recettes sans viande ni poisson|recetas sin carne ni pescado|ricette senza carne né pesce
+268|Themes, text, backup|Designs, Text, Sicherung|Thèmes, texte, sauvegarde|Temas, texto, copia de seguridad|Temi, testo, backup
+269|The same three themes as in the other Dashivo projects|Dieselben drei Designs wie in den anderen Dashivo-Projekten|Les mêmes trois thèmes que dans les autres projets Dashivo|Los mismos tres temas que en los demás proyectos Dashivo|Gli stessi tre temi degli altri progetti Dashivo
+271|Red menu|Rotes Menü|Menu rouge|Menú rojo|Menu rosso
+272|white cards|weiße Karten|cartes blanches|tarjetas blancas|schede bianche
+274|Dark blue|Dunkelblau|Bleu foncé|Azul oscuro|Blu scuro
+275|orange|orange|orange|naranja|arancione
+277|Warm cream|Warmes Creme|Crème chaud|Crema cálido|Crema caldo
+278|black menu|schwarzes Menü|menu noir|menú negro|menu nero
+279|Text size|Textgröße|Taille du texte|Tamaño del texto|Dimensione del testo
+280|Useful on the phone, in the kitchen|Praktisch am Handy, in der Küche|Pratique sur le téléphone, en cuisine|Útil en el móvil, en la cocina|Utile sul telefono, in cucina
+281|Small|Klein|Petit|Pequeño|Piccolo
+282|Normal|Normal|Normal|Normal|Normale
+283|Large|Groß|Grand|Grande|Grande
+284|Very large|Sehr groß|Très grand|Muy grande|Molto grande
+285|Data source|Datenquelle|Source des données|Origen de los datos|Fonte dei dati
+286|The recipes come from the Notion page “Retete de mancare”|Die Rezepte stammen von der Notion-Seite „Retete de mancare“|Les recettes viennent de la page Notion « Retete de mancare »|Las recetas vienen de la página de Notion «Retete de mancare»|Le ricette provengono dalla pagina Notion «Retete de mancare»
+287|{0} recipes from Notion (synced on {1}.{2}, with photos taken from other sites) + {3} recipes composed by Claude after the classic dishes, with real photos from Wikimedia Commons. {4} recipes without a real photo are hidden. The page does not update itself: for new recipes, ask for a refresh.|{0} Rezepte aus Notion (synchronisiert am {1}.{2}, mit Fotos von anderen Websites) + {3} von Claude nach den klassischen Gerichten verfasste Rezepte mit echten Fotos von Wikimedia Commons. {4} Rezepte ohne echtes Foto sind ausgeblendet. Die Seite aktualisiert sich nicht selbst: Für neue Rezepte bitte eine Aktualisierung anfordern.|{0} recettes depuis Notion (synchronisées le {1}.{2}, avec des photos prises sur d'autres sites) + {3} recettes composées par Claude d'après les plats classiques, avec de vraies photos de Wikimedia Commons. {4} recettes sans vraie photo sont masquées. La page ne se met pas à jour toute seule : pour de nouvelles recettes, demandez une actualisation.|{0} recetas de Notion (sincronizadas el {1}.{2}, con fotos tomadas de otros sitios) + {3} recetas compuestas por Claude a partir de los platos clásicos, con fotos reales de Wikimedia Commons. {4} recetas sin foto real están ocultas. La página no se actualiza sola: para recetas nuevas, pide una actualización.|{0} ricette da Notion (sincronizzate il {1}.{2}, con foto prese da altri siti) + {3} ricette composte da Claude sui piatti classici, con foto reali da Wikimedia Commons. {4} ricette senza foto reale sono nascoste. La pagina non si aggiorna da sola: per nuove ricette, chiedi un aggiornamento.
+288|Open in Notion|In Notion öffnen|Ouvrir dans Notion|Abrir en Notion|Apri in Notion
+289|Backup|Sicherung|Sauvegarde|Copia de seguridad|Backup
+290|Favorites, notes, journal, plan and list are saved only in this browser|Favoriten, Notizen, Tagebuch, Plan und Liste werden nur in diesem Browser gespeichert|Les favoris, notes, journal, plan et liste sont enregistrés uniquement dans ce navigateur|Favoritas, notas, diario, plan y lista se guardan solo en este navegador|Preferiti, note, diario, piano e lista sono salvati solo in questo browser
+291|Export|Exportieren|Exporter|Exportar|Esporta
+292|Import|Importieren|Importer|Importar|Importa
+293|Reset|Zurücksetzen|Réinitialisation|Restablecer|Reimposta
+294|Delete local data (does not touch Notion)|Lokale Daten löschen (Notion bleibt unberührt)|Supprimer les données locales (ne touche pas à Notion)|Borrar los datos locales (no afecta a Notion)|Elimina i dati locali (non tocca Notion)
+295|Delete local data|Lokale Daten löschen|Supprimer les données locales|Borrar los datos locales|Elimina i dati locali
+296|Shortcuts|Tastenkürzel|Raccourcis|Atajos|Scorciatoie
+297|/ or Ctrl+K|/ oder Strg+K|/ ou Ctrl+K|/ o Ctrl+K|/ oppure Ctrl+K
+298|quick search|Schnellsuche|recherche rapide|búsqueda rápida|ricerca rapida
+299|random recipe|zufälliges Rezept|recette au hasard|receta aleatoria|ricetta casuale
+300|home|Start|accueil|inicio|home
+301|shopping list|Einkaufsliste|liste de courses|lista de la compra|lista della spesa
+302|steps in cooking mode|Schritte im Kochmodus|étapes en mode cuisine|pasos en el modo cocinar|passaggi in modalità cucina
+304|close|schließen|fermer|cerrar|chiudi
+305|on a recipe page|auf einer Rezeptseite|sur la page d'une recette|en la página de una receta|nella pagina di una ricetta
+306|starts cooking mode|startet den Kochmodus|lance le mode cuisine|inicia el modo cocinar|avvia la modalità cucina
+307|page|Seite|page|página|pagina
+308|action|Aktion|action|acción|azione
+309|Fill in the week's plan|Wochenplan ausfüllen|Remplir le plan de la semaine|Completar el plan de la semana|Compila il piano della settimana
+310|Quick recipes (≤ {0} min)|Schnelle Rezepte (≤ {0} Min.)|Recettes rapides (≤ {0} min)|Recetas rápidas (≤ {0} min)|Ricette veloci (≤ {0} min)
+311|filter|Filter|filtre|filtro|filtro
+312|Favorites only|Nur Favoriten|Favoris uniquement|Solo favoritas|Solo preferite
+313|Search recipes, ingredients or pages…|Rezepte, Zutaten oder Seiten suchen …|Rechercher des recettes, des ingrédients ou des pages…|Busca recetas, ingredientes o páginas…|Cerca ricette, ingredienti o pagine…
+314|Search|Suche|Recherche|Búsqueda|Ricerca
+315|All recipes|Alle Rezepte|Toutes les recettes|Todas las recetas|Tutte le ricette
+316|Recipe {0}|Rezept {0}|Recette {0}|Receta {0}|Ricetta {0}
+317|medium level|mittleres Niveau|niveau moyen|nivel medio|livello medio
+318|needs attention at a few steps (temperature, timing), but stays accessible.|erfordert bei einigen Schritten Aufmerksamkeit (Temperatur, Zeiten), bleibt aber gut machbar.|demande de l'attention à quelques étapes (température, temps), mais reste accessible.|requiere atención en algunos pasos (temperatura, tiempos), pero sigue siendo accesible.|richiede attenzione in alcuni passaggi (temperatura, tempi), ma resta accessibile.
+319|Not cooked yet|Noch nicht gekocht|Pas encore cuisinée|Aún sin cocinar|Non ancora cucinata
+320|Cooking mode|Kochmodus|Mode cuisine|Modo cocinar|Modalità cucina
+321|I cooked it today|Heute gekocht|Je l'ai cuisinée aujourd'hui|La cociné hoy|L'ho cucinata oggi
+322|To the shopping list|Auf die Einkaufsliste|Aux courses|A la compra|Alla spesa
+323|In the plan|Im Plan|Au plan|En el plan|Nel piano
+324|Send|Senden|Envoyer|Enviar|Invia
+325|Print|Drucken|Imprimer|Imprimir|Stampa
+326|Tick what you already have|Hake ab, was du schon hast|Cochez ce que vous avez déjà|Marca lo que ya tienes|Spunta ciò che hai già
+327|Copy|Kopieren|Copier|Copiar|Copia
+328|servings|Portionen|portions|raciones|porzioni
+329|· to taste|· nach Geschmack|· selon le goût|· al gusto|· q.b.
+330|Preparation|Zubereitung|Préparation|Preparación|Preparazione
+331|{0} steps|{0} Schritte|{0} étapes|{0} pasos|{0} passaggi
+332|approx. {0} min|ca. {0} Min.|env. {0} min|aprox. {0} min|circa {0} min
+333|This is what the dish looks like|So sieht das Gericht aus|Voici à quoi ressemble le plat|Así es el plato|Ecco come si presenta il piatto
+334|Real photo, with author and license|Echtes Foto, mit Autor und Lizenz|Vraie photo, avec auteur et licence|Foto real, con autor y licencia|Foto reale, con autore e licenza
+336|author|Autor|auteur|autor|autore
+337|license|Lizenz|licence|licencia|licenza
+338|about the dish|zum Gericht|à propos du plat|sobre el plato|sul piatto
+339|Shows the dish in its classic version; the garnish or portioning may differ from the recipe here.|Zeigt das Gericht in seiner klassischen Variante; Beilage oder Portionierung können vom Rezept hier abweichen.|Montre le plat dans sa version classique ; l'accompagnement ou la présentation peuvent différer de la recette ici.|Muestra el plato en su versión clásica; la guarnición o las raciones pueden diferir de la receta de aquí.|Mostra il piatto nella sua versione classica; il contorno o le porzioni possono differire dalla ricetta qui.
+340|you get a visual reference for how the plate should look, so you know when the recipe has come out right and when something still needs adjusting.|du hast einen visuellen Anhaltspunkt, wie der Teller aussehen soll, und weißt so, wann das Rezept gelungen ist und wann noch etwas angepasst werden muss.|vous avez un repère visuel de l'aspect de l'assiette, donc vous savez quand la recette est réussie et quand il faut encore ajuster quelque chose.|tienes una referencia visual de cómo debe verse el plato, así sabes cuándo te ha salido la receta y cuándo falta ajustar algo.|hai un riferimento visivo di come deve apparire il piatto, così sai quando la ricetta è riuscita e quando c'è ancora qualcosa da aggiustare.
+341|Photo doesn't show the dish? Hide the recipe|Das Foto zeigt das Gericht nicht? Rezept ausblenden|La photo ne montre pas le plat ? Masquer la recette|¿La foto no muestra el plato? Ocultar la receta|La foto non mostra il piatto? Nascondi la ricetta
+342|For the work lunch pack|Für das Lunchpaket|Pour le repas à emporter|Para el almuerzo del trabajo|Per il pranzo da portare al lavoro
+343|Keep the dish in an airtight container in the fridge. Carry perishable food cold and avoid leaving it at room temperature for more than {0} hours. For hot food, cool it quickly before refrigerating and reheat it properly.|Bewahre das Gericht in einer luftdichten Dose im Kühlschrank auf. Transportiere verderbliche Lebensmittel gekühlt und lass sie nicht länger als {0} Stunden bei Raumtemperatur stehen. Warme Speisen vor dem Kühlen schnell abkühlen lassen und richtig wieder erhitzen.|Conservez le plat dans une boîte hermétique au réfrigérateur. Transportez les aliments périssables au frais et évitez de les laisser plus de {0} heures à température ambiante. Pour un plat chaud, refroidissez-le rapidement avant de le réfrigérer et réchauffez-le correctement.|Guarda el plato en un recipiente hermético en la nevera. Transporta los alimentos perecederos fríos y evita dejarlos a temperatura ambiente más de {0} horas. Si es comida caliente, enfríala rápido antes de refrigerarla y recaliéntala bien.|Conserva il piatto in un contenitore ermetico in frigorifero. Trasporta gli alimenti deperibili al fresco ed evita di lasciarli a temperatura ambiente per più di {0} ore. Per i cibi caldi, raffreddali rapidamente prima di metterli in frigo e riscaldali correttamente.
+344|My notes|Meine Notizen|Mes notes|Mis notas|Le mie note
+345|Similar recipes|Ähnliche Rezepte|Recettes similaires|Recetas parecidas|Ricette simili
+346|Based on shared ingredients|Nach gemeinsamen Zutaten|D'après les ingrédients communs|Según los ingredientes en común|In base agli ingredienti in comune
+347|Recipe composed by Claude after the classic version of the dish, not copied from any particular page and not from Notion. Quantities are approximate: adjust to taste.|Rezept von Claude nach der klassischen Variante des Gerichts verfasst, nicht von einer bestimmten Seite kopiert und nicht aus Notion. Die Mengen sind Richtwerte: nach Geschmack anpassen.|Recette composée par Claude d'après la version classique du plat, non copiée d'une page précise et ne provenant pas de Notion. Les quantités sont indicatives : ajustez selon votre goût.|Receta compuesta por Claude a partir de la versión clásica del plato, no copiada de una página concreta ni procedente de Notion. Las cantidades son orientativas: ajusta al gusto.|Ricetta composta da Claude sulla versione classica del piatto, non copiata da una pagina specifica e non proveniente da Notion. Le quantità sono indicative: regola a piacere.
+348|{0} stars|{0} Sterne|{0} étoiles|{0} estrellas|{0} stelle
+349|Fewer servings|Weniger Portionen|Moins de portions|Menos raciones|Meno porzioni
+350|More servings|Mehr Portionen|Plus de portions|Más raciones|Più porzioni
+351|Personal notes|Persönliche Notizen|Notes personnelles|Notas personales|Note personali
+352|what you changed, how much you liked it, what you served it with…|was du geändert hast, wie es dir geschmeckt hat, was du dazu serviert hast …|ce que vous avez changé, combien vous avez aimé, avec quoi vous l'avez servi…|qué cambiaste, cuánto te gustó, con qué lo serviste…|cosa hai cambiato, quanto ti è piaciuta, con cosa l'hai servita…
+354|serving|Portion|portion|ración|porzione
+355|{0} step|{0} Schritt|{0} étape|{0} paso|{0} passaggio
+356|Cancel|Abbrechen|Annuler|Cancelar|Annulla
+357|Reset|Zurücksetzen|Réinitialiser|Restablecer|Reimposta
+358|Remove filter|Filter entfernen|Retirer le filtre|Quitar el filtro|Rimuovi il filtro
+359|Reset filters|Filter zurücksetzen|Réinitialiser les filtres|Restablecer los filtros|Reimposta i filtri

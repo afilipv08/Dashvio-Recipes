@@ -1,0 +1,2774 @@
+{
+"use strict": [
+"00-core.js",
+1
+],
+"Luni": [
+"00-core.js",
+5
+],
+"Marți": [
+"00-core.js",
+5
+],
+"Miercuri": [
+"00-core.js",
+5
+],
+"Joi": [
+"00-core.js",
+5
+],
+"Vineri": [
+"00-core.js",
+5
+],
+"Sâmbătă": [
+"00-core.js",
+5
+],
+"Duminică": [
+"00-core.js",
+5
+],
+"Lun": [
+"00-core.js",
+6
+],
+"Mar": [
+"00-core.js",
+6
+],
+"Mie": [
+"00-core.js",
+6
+],
+"Vin": [
+"00-core.js",
+6
+],
+"Sâm": [
+"00-core.js",
+6
+],
+"Dum": [
+"00-core.js",
+6
+],
+"Mic dejun": [
+"00-core.js",
+8
+],
+"Prânz": [
+"00-core.js",
+8
+],
+"Cină": [
+"00-core.js",
+8
+],
+"Carne": [
+"00-core.js",
+9
+],
+"pește": [
+"00-core.js",
+9
+],
+"Pește": [
+"00-core.js",
+9
+],
+"Vegetarian": [
+"00-core.js",
+9
+],
+"Vegetal": [
+"00-core.js",
+9
+],
+"vită": [
+"00-core.js",
+10
+],
+"păstrăv": [
+"00-core.js",
+10
+],
+"creveți": [
+"00-core.js",
+10
+],
+"fructe de mare": [
+"00-core.js",
+10
+],
+"Ușor": [
+"00-core.js",
+11
+],
+"Mediu": [
+"00-core.js",
+11
+],
+"Avansat": [
+"00-core.js",
+11
+],
+"poate fi gătită și după o zi de lucru, fără tehnică specială.": [
+"00-core.js",
+12
+],
+"cere atenție la câțiva pași (temperatură, timpi), dar rămâne accesibilă.": [
+"00-core.js",
+12
+],
+"merită rezervată pentru weekend: cere timp, mai multe etape și puțină tehnică.": [
+"00-core.js",
+12
+],
+"NFD": [
+"00-core.js",
+14
+],
+"Ovăz, iaurt, ouă, pancakes, omlete": [
+"00-core.js",
+23
+],
+"Supe & ciorbe": [
+"00-core.js",
+24
+],
+"Ciorbe, supe și creme din toată lumea": [
+"00-core.js",
+24
+],
+"Mâncare gătită": [
+"00-core.js",
+25
+],
+"Tocănițe, chili, curry, preparate cu sos": [
+"00-core.js",
+25
+],
+"Carne & pește": [
+"00-core.js",
+26
+],
+"Pui, vită, pește la tigaie sau cuptor, clasice de restaurant": [
+"00-core.js",
+26
+],
+"Paste, risotto & pizza": [
+"00-core.js",
+27
+],
+"Italia clasică: carbonara, lasagna, risotto, pizza": [
+"00-core.js",
+27
+],
+"Cereale & vegetal": [
+"00-core.js",
+28
+],
+"Quinoa, bulgur, tofu, orez, legume umplute": [
+"00-core.js",
+28
+],
+"Salate & bowl-uri": [
+"00-core.js",
+29
+],
+"Preparate reci, de la Caesar la poke": [
+"00-core.js",
+29
+],
+"Sandvișuri & wrap-uri": [
+"00-core.js",
+30
+],
+"Rapide, de la wrap la croque monsieur": [
+"00-core.js",
+30
+],
+"Gustări & aperitive": [
+"00-core.js",
+31
+],
+"Iaurt, brânză, creme, gustări reci și calde": [
+"00-core.js",
+31
+],
+"Asia": [
+"00-core.js",
+32
+],
+"Thailanda, Japonia, Coreea, China, Vietnam": [
+"00-core.js",
+32
+],
+"India": [
+"00-core.js",
+33
+],
+"Curry, biryani, dal, paneer, naan": [
+"00-core.js",
+33
+],
+"Mediterana & Orient": [
+"00-core.js",
+34
+],
+"Grecia, Spania, Turcia, Liban, Maroc": [
+"00-core.js",
+34
+],
+"România & Europa de Est": [
+"00-core.js",
+35
+],
+"Sarmale, mici, zacuscă, cozonac, papanași, ciorbe, plăcinte": [
+"00-core.js",
+35
+],
+"Europa de Vest & Nord": [
+"00-core.js",
+36
+],
+"Franța, Germania, Spania, Portugalia, Scandinavia, Anglia": [
+"00-core.js",
+36
+],
+"Mexic & America Latină": [
+"00-core.js",
+37
+],
+"Tacos, fajitas, ceviche, empanadas": [
+"00-core.js",
+37
+],
+"Clasice americane & britanice": [
+"00-core.js",
+38
+],
+"Burger, mac & cheese, fish & chips, BBQ": [
+"00-core.js",
+38
+],
+"Pâine & patiserie": [
+"00-core.js",
+39
+],
+"Pâine, focaccia, chifle, bagels, lipii, grisine": [
+"00-core.js",
+39
+],
+"Conserve, dulcețuri & murături": [
+"00-core.js",
+40
+],
+"Zacuscă, gemuri, compoturi, murături, sosuri de casă": [
+"00-core.js",
+40
+],
+"Băuturi & smoothie": [
+"00-core.js",
+41
+],
+"Limonade, socată, cocktailuri clasice, vin fiert": [
+"00-core.js",
+41
+],
+"Deserturi": [
+"00-core.js",
+42
+],
+"Tiramisu, cheesecake, brownies, baklava, cozonac, papanași": [
+"00-core.js",
+42
+],
+"<path d=\"M3 11l9-8 9 8\"/><path d=\"M5 10v10h14V10\"/><path d=\"M10 20v-6h4v6\"/>": [
+"00-core.js",
+68
+],
+"<path d=\"M4 4h6a3 3 0 013 3v13a2 2 0 00-2-2H4z\"/><path d=\"M20 4h-6a3 3 0 00-1 .2V20a2 2 0 012-2h5z\"/>": [
+"00-core.js",
+69
+],
+"<rect x=\"3\" y=\"5\" width=\"18\" height=\"16\" rx=\"2\"/><path d=\"M16 3v4M8 3v4M3 10h18\"/>": [
+"00-core.js",
+70
+],
+"<circle cx=\"9\" cy=\"20\" r=\"1.5\"/><circle cx=\"18\" cy=\"20\" r=\"1.5\"/><path d=\"M2 3h3l2.4 12.2a2 2 0 002 1.6h8.2a2 2 0 002-1.5L21 8H6\"/>": [
+"00-core.js",
+71
+],
+"<rect x=\"5\" y=\"2\" width=\"14\" height=\"20\" rx=\"2\"/><path d=\"M5 10h14M9 6v1M9 13v3\"/>": [
+"00-core.js",
+72
+],
+"<path d=\"M6 3h12a1 1 0 011 1v16a1 1 0 01-1 1H6a1 1 0 01-1-1V4a1 1 0 011-1z\"/><path d=\"M9 8h6M9 12h6M9 16h3\"/>": [
+"00-core.js",
+73
+],
+"<path d=\"M4 20V10M10 20V4M16 20v-7M22 20H2\"/>": [
+"00-core.js",
+74
+],
+"<circle cx=\"12\" cy=\"12\" r=\"3\"/><path d=\"M19.4 15a1.7 1.7 0 00.3 1.8l.1.1a2 2 0 11-2.8 2.8l-.1-.1a1.7 1.7 0 00-1.8-.3 1.7 1.7 0 00-1 1.5V21a2 2 0 11-4 0v-.1a1.7 1.7 0 00-1.1-1.5 1.7 1.7 0 00-1.8.3l-.1.1a2 2 0 11-2.8-2.8l.1-.1a1.7 1.7 0 00.3-1.8 1.7 1.7 0 00-1.5-1H3a2 2 0 110-4h.1a1.7 1.7 0 001.5-1.1 1.7 1.7 0 00-.3-1.8l-.1-.1a2 2 0 112.8-2.8l.1.1a1.7 1.7 0 001.8.3H9a1.7 1.7 0 001-1.5V3a2 2 0 114 0v.1a1.7 1.7 0 001 1.5 1.7 1.7 0 001.8-.3l.1-.1a2 2 0 112.8 2.8l-.1.1a1.7 1.7 0 00-.3 1.8V9a1.7 1.7 0 001.5 1H21a2 2 0 110 4h-.1a1.7 1.7 0 00-1.5 1z\"/>": [
+"00-core.js",
+75
+],
+"<path d=\"M20.8 5.6a5.2 5.2 0 00-7.4 0L12 7l-1.4-1.4a5.2 5.2 0 00-7.4 7.4L12 21.8l8.8-8.8a5.2 5.2 0 000-7.4z\"/>": [
+"00-core.js",
+76
+],
+"<path d=\"M20 6L9 17l-5-5\"/>": [
+"00-core.js",
+77
+],
+"<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M12 7v5l3 2\"/>": [
+"00-core.js",
+77
+],
+"<circle cx=\"9\" cy=\"8\" r=\"3.5\"/><path d=\"M2 20c0-3.5 3-6 7-6s7 2.5 7 6\"/><path d=\"M17 4.5a3.5 3.5 0 010 7M22 20c0-2.6-1.7-4.6-4.5-5.5\"/>": [
+"00-core.js",
+78
+],
+"<path d=\"M12 5v14M5 12h14\"/>": [
+"00-core.js",
+79
+],
+"<path d=\"M5 12h14\"/>": [
+"00-core.js",
+79
+],
+"<path d=\"M18 6L6 18M6 6l12 12\"/>": [
+"00-core.js",
+79
+],
+"<circle cx=\"11\" cy=\"11\" r=\"7\"/><path d=\"M21 21l-4.3-4.3\"/>": [
+"00-core.js",
+80
+],
+"<path d=\"M16 3h5v5M4 20L21 3M21 16v5h-5M15 15l6 6M4 4l5 5\"/>": [
+"00-core.js",
+80
+],
+"<path d=\"M6 9V3h12v6M6 18H4a1 1 0 01-1-1v-6a1 1 0 011-1h16a1 1 0 011 1v6a1 1 0 01-1 1h-2\"/><rect x=\"6\" y=\"14\" width=\"12\" height=\"7\"/>": [
+"00-core.js",
+81
+],
+"<circle cx=\"18\" cy=\"5\" r=\"3\"/><circle cx=\"6\" cy=\"12\" r=\"3\"/><circle cx=\"18\" cy=\"19\" r=\"3\"/><path d=\"M8.6 13.5l6.8 4M15.4 6.5l-6.8 4\"/>": [
+"00-core.js",
+82
+],
+"<rect x=\"9\" y=\"9\" width=\"12\" height=\"12\" rx=\"2\"/><path d=\"M5 15H4a1 1 0 01-1-1V4a1 1 0 011-1h10a1 1 0 011 1v1\"/>": [
+"00-core.js",
+83
+],
+"<path d=\"M15 18l-6-6 6-6\"/>": [
+"00-core.js",
+84
+],
+"<path d=\"M9 18l6-6-6-6\"/>": [
+"00-core.js",
+84
+],
+"<path d=\"M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z\"/>": [
+"00-core.js",
+84
+],
+"<circle cx=\"12\" cy=\"13\" r=\"8\"/><path d=\"M12 9v4l2 2M9 2h6\"/>": [
+"00-core.js",
+85
+],
+"<path d=\"M14 3h7v7M10 14L21 3M18 14v5a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h5\"/>": [
+"00-core.js",
+85
+],
+"<path d=\"M12 3v12M7 10l5 5 5-5M4 21h16\"/>": [
+"00-core.js",
+86
+],
+"<path d=\"M12 21V9M7 14l5-5 5 5M4 3h16\"/>": [
+"00-core.js",
+86
+],
+"<path d=\"M3 6h18M8 6V4h8v2M6 6l1 15h10l1-15\"/>": [
+"00-core.js",
+86
+],
+"<path d=\"M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8zM19 16l.8 2.2L22 19l-2.2.8L19 22l-.8-2.2L16 19l2.2-.8z\"/>": [
+"00-core.js",
+87
+],
+"<path d=\"M7 4l13 8-13 8z\"/>": [
+"00-core.js",
+88
+],
+"<path d=\"M3 6h18M3 12h18M3 18h18\"/>": [
+"00-core.js",
+88
+],
+"<circle cx=\"13.5\" cy=\"6.5\" r=\"1\"/><circle cx=\"17.5\" cy=\"10.5\" r=\"1\"/><circle cx=\"8.5\" cy=\"7.5\" r=\"1\"/><circle cx=\"6.5\" cy=\"12.5\" r=\"1\"/><path d=\"M12 2a10 10 0 100 20c1.1 0 2-.9 2-2 0-.5-.2-1-.5-1.3-.3-.4-.5-.8-.5-1.3 0-1.1.9-2 2-2h2.4a4.6 4.6 0 004.6-4.6C22 6 17.5 2 12 2z\"/>": [
+"00-core.js",
+88
+],
+"<path d=\"M11 20A7 7 0 014 13C4 7 9 4 20 4c0 11-3 16-9 16zM4 21c3-5 6-8 11-11\"/>": [
+"00-core.js",
+89
+],
+"<path d=\"M12 22c4 0 7-2.7 7-7 0-3-2-5.2-3.5-7C14.3 6.6 14 4 13 2c-3 3-7 6-7 12 0 5 2.7 8 6 8z\"/>": [
+"00-core.js",
+89
+],
+"<path d=\"M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01\"/>": [
+"00-core.js",
+90
+],
+"<rect x=\"3\" y=\"3\" width=\"7\" height=\"7\" rx=\"1\"/><rect x=\"14\" y=\"3\" width=\"7\" height=\"7\" rx=\"1\"/><rect x=\"3\" y=\"14\" width=\"7\" height=\"7\" rx=\"1\"/><rect x=\"14\" y=\"14\" width=\"7\" height=\"7\" rx=\"1\"/>": [
+"00-core.js",
+90
+],
+"<path d=\"M15 4V2M15 16v-2M8 9H6M24 9h-2M17.8 6.2L19 5M17.8 11.8L19 13M3 21l9-9M12.2 6.2L11 5\"/>": [
+"00-core.js",
+91
+],
+"<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M12 8h.01M11 12h1v5h1\"/>": [
+"00-core.js",
+91
+],
+"<path d=\"M18 8a6 6 0 10-12 0c0 7-3 9-3 9h18s-3-2-3-9M13.7 21a2 2 0 01-3.4 0\"/>": [
+"00-core.js",
+92
+],
+"<path d=\"M1 12s4-7 11-7 11 7 11 7-4 7-11 7S1 12 1 12z\"/><circle cx=\"12\" cy=\"12\" r=\"3\"/>": [
+"00-core.js",
+92
+],
+"<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M5.6 5.6l12.8 12.8\"/>": [
+"00-core.js",
+92
+],
+"<path d=\"M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z\"/>": [
+"00-core.js",
+96
+],
+"<path d=\"M6 6l12 12M18 6L6 18\"/>": [
+"00-core.js",
+99
+],
+"<path d=\"M9 5l7 7-7 7\"/>": [
+"00-core.js",
+99
+],
+"<path d=\"M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 01-1 1H5a1 1 0 01-1-1V7a1 1 0 011-1h5\"/>": [
+"00-core.js",
+100
+],
+"<path d=\"M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3\"/>": [
+"00-core.js",
+101
+],
+"<path d=\"M12 16V4M6 9l6-6 6 6M4 20h16\"/>": [
+"00-core.js",
+101
+],
+"lingură": [
+"00-core.js",
+153
+],
+"linguriță": [
+"00-core.js",
+153
+],
+"lingurițe": [
+"00-core.js",
+153
+],
+"cățel": [
+"00-core.js",
+153
+],
+"căței": [
+"00-core.js",
+153
+],
+"mână": [
+"00-core.js",
+153
+],
+"mâini": [
+"00-core.js",
+153
+],
+"Confirmă": [
+"00-core.js",
+181
+],
+"back on": [
+"00-core.js",
+183
+],
+"modal on dlg": [
+"00-core.js",
+185
+],
+"btn ghost": [
+"00-core.js",
+186
+],
+"Anulează": [
+"00-core.js",
+186
+],
+"btn pri": [
+"00-core.js",
+186
+],
+"AbortError": [
+"00-core.js",
+197
+],
+"Copiat în clipboard": [
+"00-core.js",
+198
+],
+"Nu am putut copia": [
+"00-core.js",
+198
+],
+"<circle class=\"track\" cx=\"90\" cy=\"90\" r=\"": [
+"00-core.js",
+222
+],
+"English": [
+"01-i18n.js",
+8
+],
+"United States": [
+"01-i18n.js",
+8
+],
+"Deutsch": [
+"01-i18n.js",
+9
+],
+"Deutschland": [
+"01-i18n.js",
+9
+],
+"France": [
+"01-i18n.js",
+10
+],
+"Italiano": [
+"01-i18n.js",
+12
+],
+"Italia": [
+"01-i18n.js",
+12
+],
+"Română": [
+"01-i18n.js",
+13
+],
+"România": [
+"01-i18n.js",
+13
+],
+"vârf": [
+"01-i18n.js",
+16
+],
+"<span style=\"font:800 11px var(--font);letter-spacing:.08em\">": [
+"01-i18n.js",
+152
+],
+"up notr": [
+"01-i18n.js",
+157
+],
+"Choose your country": [
+"01-i18n.js",
+157
+],
+"tl notr": [
+"01-i18n.js",
+158
+],
+"ti lang-i": [
+"01-i18n.js",
+158
+],
+"Enter": [
+"01-i18n.js",
+158
+],
+"card kpi": [
+"10-pages-a.js",
+10
+],
+"min ·": [
+"10-pages-a.js",
+12
+],
+"Bună dimineața": [
+"10-pages-a.js",
+16
+],
+"Bună ziua": [
+"10-pages-a.js",
+16
+],
+"Bună seara": [
+"10-pages-a.js",
+16
+],
+"Rețete": [
+"10-pages-a.js",
+22
+],
+"din Notion +": [
+"10-pages-a.js",
+22
+],
+"Gătite": [
+"10-pages-a.js",
+22
+],
+"pbar g grow": [
+"10-pages-a.js",
+22
+],
+"Favorite": [
+"10-pages-a.js",
+23
+],
+"marcate cu ♥": [
+"10-pages-a.js",
+23
+],
+"Timp mediu": [
+"10-pages-a.js",
+23
+],
+"rețete ≤ 10 min": [
+"10-pages-a.js",
+23
+],
+"Lista de cumpărături": [
+"10-pages-a.js",
+24
+],
+"deschide lista →": [
+"10-pages-a.js",
+24
+],
+"goală": [
+"10-pages-a.js",
+24
+],
+"rețete se fac în cel mult 10 minute și": [
+"10-pages-a.js",
+25
+],
+"nu cer deloc foc: ai mereu o variantă pentru zilele fără timp. Doar": [
+"10-pages-a.js",
+25
+],
+"au fost gătite până acum, deci majoritatea meniului încă nu e testată; notează ce gătești ca să vezi ce merită repetat.": [
+"10-pages-a.js",
+25
+],
+"card hero-c mt": [
+"10-pages-a.js",
+28
+],
+"Toate rețetele sunt excluse de filtrele tale de ingrediente.": [
+"10-pages-a.js",
+31
+],
+", Filip · Ce gătești azi?": [
+"10-pages-a.js",
+33
+],
+"fără foc": [
+"10-pages-a.js",
+34
+],
+"gătită": [
+"10-pages-a.js",
+34
+],
+"încă negătită": [
+"10-pages-a.js",
+34
+],
+"Deschide rețeta": [
+"10-pages-a.js",
+36
+],
+"Altă idee": [
+"10-pages-a.js",
+37
+],
+"Pune în plan": [
+"10-pages-a.js",
+38
+],
+"grid mt": [
+"10-pages-a.js",
+44
+],
+"card c6": [
+"10-pages-a.js",
+45
+],
+"Planul de azi": [
+"10-pages-a.js",
+45
+],
+"btn sm": [
+"10-pages-a.js",
+45
+],
+"Planificator": [
+"10-pages-a.js",
+45
+],
+"— nepus în plan": [
+"10-pages-a.js",
+46
+],
+"Rapide, sub 10 minute": [
+"10-pages-a.js",
+48
+],
+"Când nu ai timp": [
+"10-pages-a.js",
+48
+],
+"Vezi toate": [
+"10-pages-a.js",
+48
+],
+"card c12": [
+"10-pages-a.js",
+50
+],
+"Secțiuni": [
+"10-pages-a.js",
+50
+],
+"Răsfoiește rețetele după tipul de preparat": [
+"10-pages-a.js",
+50
+],
+"rețetă": [
+"10-pages-a.js",
+51
+],
+"rețete": [
+"10-pages-a.js",
+51
+],
+"în curând": [
+"10-pages-a.js",
+51
+],
+"alte legume": [
+"10-pages-a.js",
+52
+],
+"≤ 5 min": [
+"10-pages-a.js",
+54
+],
+"Sursa principală de proteine": [
+"10-pages-a.js",
+55
+],
+"Prima proteină din fiecare rețetă": [
+"10-pages-a.js",
+55
+],
+"Cât durează": [
+"10-pages-a.js",
+56
+],
+"Rețete pe intervale de timp": [
+"10-pages-a.js",
+56
+],
+"De încercat": [
+"10-pages-a.js",
+58
+],
+"Rețete negătite încă, alese pentru azi": [
+"10-pages-a.js",
+58
+],
+"Surprinde-mă": [
+"10-pages-a.js",
+58
+],
+"mini-list wide": [
+"10-pages-a.js",
+58
+],
+"Acasă": [
+"10-pages-a.js",
+60
+],
+"rețete ·": [
+"10-pages-a.js",
+60
+],
+"grătar": [
+"10-pages-a.js",
+71
+],
+"friteuză": [
+"10-pages-a.js",
+71
+],
+"fără gluten": [
+"10-pages-a.js",
+72
+],
+"fără lactoză": [
+"10-pages-a.js",
+72
+],
+"fără ouă": [
+"10-pages-a.js",
+72
+],
+"fără nuci": [
+"10-pages-a.js",
+72
+],
+"fără zahăr adăugat": [
+"10-pages-a.js",
+72
+],
+"mic dejun": [
+"10-pages-a.js",
+73
+],
+"prânz / cină": [
+"10-pages-a.js",
+73
+],
+"băutură": [
+"10-pages-a.js",
+73
+],
+"⚡ Rapid & ușor": [
+"10-pages-a.js",
+77
+],
+"cina de după o zi de lucru": [
+"10-pages-a.js",
+77
+],
+"🌱 Vegetal sub 30 min": [
+"10-pages-a.js",
+78
+],
+"fără carne, fără lactate, rapid": [
+"10-pages-a.js",
+78
+],
+"🥗 Fără foc sub 15 min": [
+"10-pages-a.js",
+79
+],
+"nu pornești aragazul": [
+"10-pages-a.js",
+79
+],
+"🌾 Fără gluten": [
+"10-pages-a.js",
+80
+],
+"după ingrediente, orientativ": [
+"10-pages-a.js",
+80
+],
+"🥛 Fără lactoză și ouă": [
+"10-pages-a.js",
+81
+],
+"alergii sau intoleranțe": [
+"10-pages-a.js",
+81
+],
+"🌶️ Picante la cuptor": [
+"10-pages-a.js",
+82
+],
+"gust intens, mâinile libere": [
+"10-pages-a.js",
+82
+],
+"🛒 Maxim 6 ingrediente": [
+"10-pages-a.js",
+83
+],
+"listă scurtă, cost mic": [
+"10-pages-a.js",
+83
+],
+"👨‍👩‍👧 Pentru 4+ porții": [
+"10-pages-a.js",
+84
+],
+"masă în familie sau meal prep": [
+"10-pages-a.js",
+84
+],
+"🏆 Pentru oaspeți": [
+"10-pages-a.js",
+85
+],
+"impresionează fără improvizații": [
+"10-pages-a.js",
+85
+],
+"🧊 Din frigider acum": [
+"10-pages-a.js",
+86
+],
+"ai deja tot ce trebuie": [
+"10-pages-a.js",
+86
+],
+"proteină:": [
+"10-pages-a.js",
+145
+],
+"metodă:": [
+"10-pages-a.js",
+149
+],
+"fără": [
+"10-pages-a.js",
+152
+],
+"porții": [
+"10-pages-a.js",
+155
+],
+"nota ≥": [
+"10-pages-a.js",
+156
+],
+"♥ favorite": [
+"10-pages-a.js",
+158
+],
+"gătite": [
+"10-pages-a.js",
+159
+],
+"negătite": [
+"10-pages-a.js",
+159
+],
+"sugestii noi": [
+"10-pages-a.js",
+160
+],
+"din Notion": [
+"10-pages-a.js",
+160
+],
+"am tot în frigider": [
+"10-pages-a.js",
+161
+],
+"lipsesc ≤": [
+"10-pages-a.js",
+161
+],
+"în secțiunea „{0}”": [
+"10-pages-a.js",
+167
+],
+"în tot meniul": [
+"10-pages-a.js",
+167
+],
+"nu ai niciun filtru activ, deci vezi toate cele {0} rețete {1}. Fiecare filtru nou îngustează lista; vezi aici cât taie.": [
+"10-pages-a.js",
+168
+],
+"niciun rezultat {0}. Scoate „{1}” și ai {2} rețete": [
+"10-pages-a.js",
+171
+],
+"; sau „{0}” ({1}).": [
+"10-pages-a.js",
+171
+],
+"{0} rețetă": [
+"10-pages-a.js",
+172
+],
+"{0} rețete": [
+"10-pages-a.js",
+172
+],
+"{0} ({1}% din {2}) {3}. Filtrele nu se suprapun cu niciun efect: oricare l-ai scoate, lista rămâne la fel, deci poți sta liniștit cu toate.": [
+"10-pages-a.js",
+173
+],
+"{0} ({1}% din {2}) {3}. Cel mai strict filtru este „{4}”: fără el ai {5} (+{6}).": [
+"10-pages-a.js",
+174
+],
+"Lista e foarte scurtă; relaxează-l ca să ai de ales.": [
+"10-pages-a.js",
+174
+],
+"on fav": [
+"10-pages-a.js",
+179
+],
+"Favorită": [
+"10-pages-a.js",
+179
+],
+"Listă de cumpărături": [
+"10-pages-a.js",
+180
+],
+"card rcard": [
+"10-pages-a.js",
+182
+],
+"Gătită": [
+"10-pages-a.js",
+183
+],
+"tg d-": [
+"10-pages-a.js",
+185
+],
+"tg hot": [
+"10-pages-a.js",
+185
+],
+"🌶 picant": [
+"10-pages-a.js",
+185
+],
+"tg cui": [
+"10-pages-a.js",
+185
+],
+"tg lvl-a": [
+"10-pages-a.js",
+185
+],
+"tg sug": [
+"10-pages-a.js",
+185
+],
+"muted rc-ing": [
+"10-pages-a.js",
+186
+],
+"Scoasă din lista de cumpărături": [
+"10-pages-a.js",
+190
+],
+"Adăugată în lista de cumpărături": [
+"10-pages-a.js",
+190
+],
+"Deschide": [
+"10-pages-a.js",
+190
+],
+"card sum-r": [
+"10-pages-a.js",
+194
+],
+"ascunse (ingrediente excluse)": [
+"10-pages-a.js",
+200
+],
+"btn sm ghost": [
+"10-pages-a.js",
+201
+],
+"Resetează": [
+"10-pages-a.js",
+201
+],
+"Scoate filtrul": [
+"10-pages-a.js",
+202
+],
+".flt-btn .flt-n": [
+"10-pages-a.js",
+204
+],
+"card empty": [
+"10-pages-a.js",
+214
+],
+"Nicio rețetă nu se potrivește filtrelor în „{0}”. Scoate o pastilă de mai sus sau resetează.": [
+"10-pages-a.js",
+214
+],
+"Nicio rețetă nu se potrivește filtrelor. Scoate o pastilă de mai sus sau resetează.": [
+"10-pages-a.js",
+214
+],
+"Încă nu ai rețete în „{0}”.": [
+"10-pages-a.js",
+214
+],
+"Resetează filtrele": [
+"10-pages-a.js",
+215
+],
+"Doar secțiunea": [
+"10-pages-a.js",
+218
+],
+"Caută rețete sau ingrediente (ex: năut, ton, lămâie)…": [
+"10-pages-a.js",
+234
+],
+"Caută": [
+"10-pages-a.js",
+234
+],
+"Sortare": [
+"10-pages-a.js",
+235
+],
+"După număr": [
+"10-pages-a.js",
+235
+],
+"Alfabetic": [
+"10-pages-a.js",
+235
+],
+"Cele mai rapide": [
+"10-pages-a.js",
+235
+],
+"Cele mai bine cotate": [
+"10-pages-a.js",
+235
+],
+"Gătite recent": [
+"10-pages-a.js",
+235
+],
+"Cele mai puține ingrediente": [
+"10-pages-a.js",
+235
+],
+"Grilă": [
+"10-pages-a.js",
+236
+],
+"Listă": [
+"10-pages-a.js",
+236
+],
+"Toate": [
+"10-pages-a.js",
+237
+],
+"btn flt-btn": [
+"10-pages-a.js",
+240
+],
+"Filtre": [
+"10-pages-a.js",
+240
+],
+"in sm": [
+"10-pages-a.js",
+242
+],
+"Nume filtru salvat…": [
+"10-pages-a.js",
+242
+],
+"Nume filtru salvat": [
+"10-pages-a.js",
+242
+],
+"Dă un nume filtrului ca să-l poți reutiliza": [
+"10-pages-a.js",
+243
+],
+"Alege mai întâi cel puțin un filtru": [
+"10-pages-a.js",
+243
+],
+"Filtru salvat:": [
+"10-pages-a.js",
+243
+],
+"Bifează ce ai în frigider ca să funcționeze": [
+"10-pages-a.js",
+244
+],
+"chip-grp pre": [
+"10-pages-a.js",
+245
+],
+"Filtre rapide": [
+"10-pages-a.js",
+245
+],
+"chip pre": [
+"10-pages-a.js",
+246
+],
+"chip pre usr": [
+"10-pages-a.js",
+247
+],
+"Aplică filtrul tău salvat": [
+"10-pages-a.js",
+247
+],
+"Șterge filtrul": [
+"10-pages-a.js",
+247
+],
+"Salvează filtrul curent": [
+"10-pages-a.js",
+248
+],
+"Adaugă": [
+"10-pages-a.js",
+256
+],
+"Dietă": [
+"10-pages-a.js",
+260
+],
+"Proteine": [
+"10-pages-a.js",
+261
+],
+"Masă": [
+"10-pages-a.js",
+262
+],
+"Fără foc": [
+"10-pages-a.js",
+262
+],
+"Nivel": [
+"10-pages-a.js",
+263
+],
+"cg-l ml": [
+"10-pages-a.js",
+263
+],
+"Metodă": [
+"10-pages-a.js",
+263
+],
+"Restricții & gust": [
+"10-pages-a.js",
+264
+],
+"muted fnote": [
+"10-pages-a.js",
+264
+],
+"Orientativ, după ingredientele listate; verifică etichetele produselor.": [
+"10-pages-a.js",
+264
+],
+"Bucătării din lume (": [
+"10-pages-a.js",
+265
+],
+"Conține": [
+"10-pages-a.js",
+266
+],
+"ingredient, ex: pui, lămâie": [
+"10-pages-a.js",
+266
+],
+"oricare dintre ele": [
+"10-pages-a.js",
+266
+],
+"toate deodată": [
+"10-pages-a.js",
+266
+],
+"Comută între „toate” și „oricare”": [
+"10-pages-a.js",
+266
+],
+"Fără": [
+"10-pages-a.js",
+267
+],
+"ingredient de evitat": [
+"10-pages-a.js",
+267
+],
+"pill neg": [
+"10-pages-a.js",
+267
+],
+"Timp maxim": [
+"10-pages-a.js",
+268
+],
+"Ingrediente": [
+"10-pages-a.js",
+268
+],
+"oricâte": [
+"10-pages-a.js",
+268
+],
+"Porții minime": [
+"10-pages-a.js",
+268
+],
+"Nota ta minimă": [
+"10-pages-a.js",
+268
+],
+"Starea": [
+"10-pages-a.js",
+269
+],
+"♥ Favorite": [
+"10-pages-a.js",
+269
+],
+"Negătite": [
+"10-pages-a.js",
+269
+],
+"🧊 Am tot în frigider": [
+"10-pages-a.js",
+270
+],
+"Rețete pentru care ai toate ingredientele bifate în „Ce am în frigider”": [
+"10-pages-a.js",
+270
+],
+"🧊 Lipsesc ≤ 2": [
+"10-pages-a.js",
+270
+],
+"Origine": [
+"10-pages-a.js",
+271
+],
+"Din Notion": [
+"10-pages-a.js",
+271
+],
+"Sugestii noi": [
+"10-pages-a.js",
+271
+],
+"card tools-r": [
+"10-pages-a.js",
+272
+],
+"row grow": [
+"10-pages-a.js",
+272
+],
+"Caută, filtrează și sortează cele": [
+"10-pages-a.js",
+276
+],
+"Rețetă negăsită": [
+"10-pages-a.js",
+287
+],
+"Rețeta nu există.": [
+"10-pages-a.js",
+287
+],
+"Înapoi la rețete": [
+"10-pages-a.js",
+287
+],
+"page detail": [
+"10-pages-a.js",
+289
+],
+"· după gust": [
+"10-pages-a.js",
+292
+],
+"· pasul": [
+"10-pages-a.js",
+296
+],
+"Gătită de": [
+"10-pages-a.js",
+303
+],
+"dată": [
+"10-pages-a.js",
+303
+],
+"· ultima:": [
+"10-pages-a.js",
+303
+],
+"· marcată în Notion ca „Deja gătite”": [
+"10-pages-a.js",
+303
+],
+"Încă negătită": [
+"10-pages-a.js",
+303
+],
+"ib sm": [
+"10-pages-a.js",
+304
+],
+"Șterge": [
+"10-pages-a.js",
+304
+],
+"porție": [
+"10-pages-a.js",
+307
+],
+"Mai puține porții": [
+"10-pages-a.js",
+308
+],
+"Mai multe porții": [
+"10-pages-a.js",
+308
+],
+"Notițe personale: ce ai schimbat, cât ți-a plăcut, cu ce ai servit…": [
+"10-pages-a.js",
+310
+],
+"row nav-r": [
+"10-pages-a.js",
+312
+],
+"Toate rețetele": [
+"10-pages-a.js",
+312
+],
+"card det-hero": [
+"10-pages-a.js",
+314
+],
+"Rețeta": [
+"10-pages-a.js",
+314
+],
+"var(--bad, #c8000a)": [
+"10-pages-a.js",
+315
+],
+"var(--warn, #b7791f)": [
+"10-pages-a.js",
+315
+],
+"row act-r": [
+"10-pages-a.js",
+318
+],
+"Mod gătit": [
+"10-pages-a.js",
+318
+],
+"Notat în jurnal:": [
+"10-pages-a.js",
+319
+],
+"Am gătit-o azi": [
+"10-pages-a.js",
+319
+],
+"La cumpărături": [
+"10-pages-a.js",
+320
+],
+"În plan": [
+"10-pages-a.js",
+321
+],
+"Trimite": [
+"10-pages-a.js",
+322
+],
+"Tipărește": [
+"10-pages-a.js",
+323
+],
+"Notion": [
+"10-pages-a.js",
+324
+],
+"card c5": [
+"10-pages-a.js",
+326
+],
+"Bifează ce ai deja": [
+"10-pages-a.js",
+326
+],
+"Ingrediente copiate": [
+"10-pages-a.js",
+326
+],
+"Copiază": [
+"10-pages-a.js",
+326
+],
+"card c7": [
+"10-pages-a.js",
+327
+],
+"Preparare": [
+"10-pages-a.js",
+327
+],
+"pași": [
+"10-pages-a.js",
+327
+],
+"· aprox.": [
+"10-pages-a.js",
+327
+],
+"card c12 photo-fig": [
+"10-pages-a.js",
+330
+],
+"Așa arată preparatul": [
+"10-pages-a.js",
+330
+],
+"Fotografie reală, cu autor și licență": [
+"10-pages-a.js",
+330
+],
+"muted fig-c": [
+"10-pages-a.js",
+332
+],
+"Wikimedia Commons": [
+"10-pages-a.js",
+332
+],
+"licență": [
+"10-pages-a.js",
+332
+],
+"despre preparat": [
+"10-pages-a.js",
+332
+],
+"Arată preparatul în varianta lui clasică; garnitura sau porționarea pot diferi de rețeta de aici.": [
+"10-pages-a.js",
+333
+],
+"ai un reper vizual pentru cum trebuie să arate farfuria, deci știi când ți-a ieșit rețeta și când mai trebuie ajustat ceva.": [
+"10-pages-a.js",
+334
+],
+"Ascunzi rețeta? Dacă fotografia nu arată preparatul, o poți readuce oricând din Setări.": [
+"10-pages-a.js",
+335
+],
+"Ascunde": [
+"10-pages-a.js",
+335
+],
+"Rețeta a fost ascunsă": [
+"10-pages-a.js",
+335
+],
+"Fotografia nu arată preparatul? Ascunde rețeta": [
+"10-pages-a.js",
+335
+],
+"card c12 pack": [
+"10-pages-a.js",
+337
+],
+"Pentru pachetul de lucru": [
+"10-pages-a.js",
+337
+],
+"Păstrează preparatul într-o caserolă închisă ermetic, la frigider. Transportă alimentele perisabile la rece și evită să le lași la temperatura camerei mai mult de 2 ore. Pentru mâncarea caldă, răcește rapid înainte de refrigerare și reîncălzește corespunzător.": [
+"10-pages-a.js",
+337
+],
+"Costuri pentru": [
+"10-pages-a.js",
+339
+],
+"Cost brut = toate ingredientele; cost personal = fără ce ai primit gratuit": [
+"10-pages-a.js",
+339
+],
+"Ingredient": [
+"10-pages-a.js",
+340
+],
+"Cost brut": [
+"10-pages-a.js",
+340
+],
+"Cost personal": [
+"10-pages-a.js",
+340
+],
+"Total": [
+"10-pages-a.js",
+341
+],
+"Pe porție": [
+"10-pages-a.js",
+342
+],
+"Notițele mele": [
+"10-pages-a.js",
+343
+],
+"Rețete asemănătoare": [
+"10-pages-a.js",
+344
+],
+"După ingredientele comune": [
+"10-pages-a.js",
+344
+],
+"card c12 src": [
+"10-pages-a.js",
+345
+],
+"Rețetă compusă de Claude după varianta clasică a preparatului, nu copiată de pe o pagină anume și nu provine din Notion. Cantitățile sunt orientative: ajustează după gust.": [
+"10-pages-a.js",
+345
+],
+"Sursă rețetă:": [
+"10-pages-a.js",
+346
+],
+"Fotografia vine de pe site-ul {0} și nu a fost făcută pentru această rețetă; ia-o ca reper vizual.": [
+"10-pages-a.js",
+347
+],
+"Caută o rețetă…": [
+"20-pages-b.js",
+14
+],
+"Nimic găsit": [
+"20-pages-b.js",
+18
+],
+"✓ gătită": [
+"20-pages-b.js",
+19
+],
+"modal on pal": [
+"20-pages-b.js",
+21
+],
+"Escape": [
+"20-pages-b.js",
+22
+],
+"seg wrap": [
+"20-pages-b.js",
+28
+],
+"· săptămâna din": [
+"20-pages-b.js",
+33
+],
+"Pus în plan:": [
+"20-pages-b.js",
+34
+],
+"Săptămâna anterioară": [
+"20-pages-b.js",
+59
+],
+"Săptămâna următoare": [
+"20-pages-b.js",
+59
+],
+"btn ghost sm": [
+"20-pages-b.js",
+60
+],
+"Săptămâna aceasta": [
+"20-pages-b.js",
+60
+],
+"Plan completat pentru zilele lucrătoare": [
+"20-pages-b.js",
+61
+],
+"Completează automat": [
+"20-pages-b.js",
+61
+],
+"Toată săptămâna": [
+"20-pages-b.js",
+62
+],
+"btn danger": [
+"20-pages-b.js",
+63
+],
+"Ștergi tot planul din săptămâna aceasta?": [
+"20-pages-b.js",
+63
+],
+"Golește": [
+"20-pages-b.js",
+63
+],
+"row sum-r": [
+"20-pages-b.js",
+64
+],
+"mese planificate": [
+"20-pages-b.js",
+64
+],
+"min de gătit": [
+"20-pages-b.js",
+64
+],
+"Planul a fost adăugat în lista de cumpărături": [
+"20-pages-b.js",
+66
+],
+"Planul → lista de cumpărături": [
+"20-pages-b.js",
+66
+],
+"planul are": [
+"20-pages-b.js",
+67
+],
+"mese și": [
+"20-pages-b.js",
+67
+],
+"min de gătit în total (≈": [
+"20-pages-b.js",
+67
+],
+"min/zi). Dacă o zi iese încărcată, schimbă o masă cu una fără foc din secțiunea Salate sau Sandvișuri.": [
+"20-pages-b.js",
+67
+],
+"cu un plan complet generezi dintr-un click lista de cumpărături, deci cumperi o singură dată și nu arunci mâncare.": [
+"20-pages-b.js",
+67
+],
+"plan-g mt": [
+"20-pages-b.js",
+68
+],
+"card plan-d": [
+"20-pages-b.js",
+71
+],
+"Schimbă": [
+"20-pages-b.js",
+74
+],
+"Marchează gătită": [
+"20-pages-b.js",
+74
+],
+"Notat în jurnal": [
+"20-pages-b.js",
+74
+],
+"Scoate": [
+"20-pages-b.js",
+74
+],
+"Planificator săptămânal": [
+"20-pages-b.js",
+79
+],
+"Planifică mesele, apoi generează lista de cumpărături": [
+"20-pages-b.js",
+79
+],
+"ulei de măsline": [
+"20-pages-b.js",
+83
+],
+"apă": [
+"20-pages-b.js",
+83
+],
+"după gust": [
+"20-pages-b.js",
+98
+],
+"Rețete în listă (": [
+"20-pages-b.js",
+111
+],
+"Ajustează porțiile: cantitățile se recalculează": [
+"20-pages-b.js",
+111
+],
+"Adaugă în lista de cumpărături": [
+"20-pages-b.js",
+112
+],
+"Adaugă rețetă": [
+"20-pages-b.js",
+112
+],
+"stepper sm": [
+"20-pages-b.js",
+114
+],
+"Lista e goală. Apasă coșul de pe o rețetă sau planifică săptămâna.": [
+"20-pages-b.js",
+115
+],
+"Răsfoiește rețetele": [
+"20-pages-b.js",
+115
+],
+"Cantitățile se adună automat din rețetele alese": [
+"20-pages-b.js",
+116
+],
+"card tools-r mt": [
+"20-pages-b.js",
+119
+],
+"Ascunde ce am deja în casă": [
+"20-pages-b.js",
+120
+],
+"Condimentele sunt în casă": [
+"20-pages-b.js",
+121
+],
+"Prețuri (lei)": [
+"20-pages-b.js",
+122
+],
+"Lista a fost copiată": [
+"20-pages-b.js",
+123
+],
+"btn sm danger": [
+"20-pages-b.js",
+126
+],
+"Debifează tot": [
+"20-pages-b.js",
+126
+],
+"Golești lista de cumpărături (rețetele și articolele extra)?": [
+"20-pages-b.js",
+127
+],
+"row prog-r mt": [
+"20-pages-b.js",
+130
+],
+"Total estimat:": [
+"20-pages-b.js",
+130
+],
+"card aisle": [
+"20-pages-b.js",
+132
+],
+".shop .ck": [
+"20-pages-b.js",
+134
+],
+"in price": [
+"20-pages-b.js",
+135
+],
+"Preț": [
+"20-pages-b.js",
+135
+],
+"Adaugă alt articol (ex: pâine, lapte)…": [
+"20-pages-b.js",
+138
+],
+"Articol extra": [
+"20-pages-b.js",
+138
+],
+"Alte articole": [
+"20-pages-b.js",
+140
+],
+"Bifează mai sus ce ai în frigider și în cămară. Îți arăt ce poți găti acum și ce îți lipsește.": [
+"20-pages-b.js",
+158
+],
+"card mt": [
+"20-pages-b.js",
+160
+],
+"pbar g": [
+"20-pages-b.js",
+162
+],
+"Îți lipsesc:": [
+"20-pages-b.js",
+162
+],
+"Ai tot ce trebuie": [
+"20-pages-b.js",
+162
+],
+"Adaugă rețeta în listă": [
+"20-pages-b.js",
+163
+],
+"Adăugată în listă:": [
+"20-pages-b.js",
+163
+],
+"btn sm pri": [
+"20-pages-b.js",
+163
+],
+"Gătește": [
+"20-pages-b.js",
+163
+],
+"Poți găti acum": [
+"20-pages-b.js",
+164
+],
+"Ai toate ingredientele principale": [
+"20-pages-b.js",
+164
+],
+"Aproape: îți lipsește 1–2": [
+"20-pages-b.js",
+164
+],
+"O mică plimbare până la magazin": [
+"20-pages-b.js",
+164
+],
+"Cu cele mai multe ingrediente potrivite": [
+"20-pages-b.js",
+164
+],
+"Potrivire de cel puțin 40%": [
+"20-pages-b.js",
+164
+],
+"chip-grp pan": [
+"20-pages-b.js",
+170
+],
+"ingrediente selectate": [
+"20-pages-b.js",
+173
+],
+"Ingrediente excluse": [
+"20-pages-b.js",
+176
+],
+"Alergii sau ce nu-ți place: rețetele cu ele dispar din liste, sugestii și planul automat": [
+"20-pages-b.js",
+176
+],
+"chip on": [
+"20-pages-b.js",
+177
+],
+"sel inl": [
+"20-pages-b.js",
+177
+],
+"Exclude ingredient": [
+"20-pages-b.js",
+177
+],
+"+ Exclude un ingredient…": [
+"20-pages-b.js",
+177
+],
+"Ce ai acasă?": [
+"20-pages-b.js",
+179
+],
+"Bifează ingredientele pe care le ai": [
+"20-pages-b.js",
+179
+],
+"srch grow": [
+"20-pages-b.js",
+181
+],
+"Filtrează ingredientele…": [
+"20-pages-b.js",
+181
+],
+"Ce am în frigider": [
+"20-pages-b.js",
+183
+],
+"Găsește rețete după ingredientele pe care le ai": [
+"20-pages-b.js",
+183
+],
+"Gătite în total": [
+"20-pages-b.js",
+193
+],
+"incluzând „Deja gătite” din Notion": [
+"20-pages-b.js",
+193
+],
+"Luna aceasta": [
+"20-pages-b.js",
+193
+],
+"Serie de zile": [
+"20-pages-b.js",
+193
+],
+"zile la rând": [
+"20-pages-b.js",
+193
+],
+"începe azi": [
+"20-pages-b.js",
+193
+],
+"Rețete diferite": [
+"20-pages-b.js",
+193
+],
+"Preferata": [
+"20-pages-b.js",
+193
+],
+"încă nimic": [
+"20-pages-b.js",
+193
+],
+"hc l": [
+"20-pages-b.js",
+196
+],
+"Ultimele 20 de săptămâni": [
+"20-pages-b.js",
+197
+],
+"Fiecare pătrat este o zi": [
+"20-pages-b.js",
+197
+],
+"Notă (opțional)": [
+"20-pages-b.js",
+199
+],
+"Adaugă în jurnal": [
+"20-pages-b.js",
+200
+],
+"Adăugat în jurnal": [
+"20-pages-b.js",
+200
+],
+"Istoric": [
+"20-pages-b.js",
+201
+],
+"Nimic încă. Apasă „Am gătit-o azi” pe o rețetă.": [
+"20-pages-b.js",
+203
+],
+"din Notion: „Deja gătite” (fără dată)": [
+"20-pages-b.js",
+207
+],
+"Jurnal de gătit": [
+"20-pages-b.js",
+209
+],
+"Ce ai gătit și când": [
+"20-pages-b.js",
+209
+],
+"Bucătării din lume": [
+"20-pages-b.js",
+227
+],
+"Rețete cu bucătărie atribuită": [
+"20-pages-b.js",
+227
+],
+"Nicio rețetă cu bucătărie.": [
+"20-pages-b.js",
+227
+],
+"bucătării diferite în meniu: poți alterna gusturile pe parcursul săptămânii fără să repeți aceeași familie de arome; cea mai bogată este": [
+"20-pages-b.js",
+228
+],
+"rețete).": [
+"20-pages-b.js",
+228
+],
+"adaugă rețete cu bucătărie atribuită ca să vezi echilibrul meniului.": [
+"20-pages-b.js",
+228
+],
+"Nivel de dificultate": [
+"20-pages-b.js",
+229
+],
+"Ușor ≤ 20 min și puține ingrediente; Avansat peste 45 min": [
+"20-pages-b.js",
+229
+],
+"rețete sunt ușoare, bune pentru zilele de lucru; cele": [
+"20-pages-b.js",
+230
+],
+"avansate cer timp și tehnică, deci le planifici pentru weekend sau pentru ocazii.": [
+"20-pages-b.js",
+230
+],
+"Calculat din ingrediente": [
+"20-pages-b.js",
+231
+],
+"% din rețete nu au carne sau pește. Poți construi o săptămână fără carne fără să repeți mâncarea, iar cele cu pește sunt": [
+"20-pages-b.js",
+231
+],
+"de ținut în plan pentru varietate.": [
+"20-pages-b.js",
+231
+],
+"Fără foc vs. cu gătit": [
+"20-pages-b.js",
+232
+],
+"Estimat după pașii de preparare": [
+"20-pages-b.js",
+232
+],
+"Fără foc / la rece": [
+"20-pages-b.js",
+232
+],
+"Cu gătit": [
+"20-pages-b.js",
+232
+],
+"rețete se pot face fără aragaz sau cuptor. Sunt cele mai sigure pentru pachetul de la serviciu și pentru zilele fără timp.": [
+"20-pages-b.js",
+232
+],
+"Ingredientele cele mai folosite": [
+"20-pages-b.js",
+233
+],
+"În câte rețete apar (fără condimente)": [
+"20-pages-b.js",
+233
+],
+"dacă ții în casă": [
+"20-pages-b.js",
+233
+],
+", poți găti aproape oricând fără drum la magazin, pentru că apar în cele mai multe rețete.": [
+"20-pages-b.js",
+233
+],
+"Ce cumperi cel mai des": [
+"20-pages-b.js",
+234
+],
+"Rețete care ating fiecare raion": [
+"20-pages-b.js",
+234
+],
+"raionul „{0}” apare în cele mai multe rețete, deci acolo se duce cea mai mare parte din coș. Parcurge lista pe raioane ca să termini mai repede cumpărăturile.": [
+"20-pages-b.js",
+234
+],
+"Complexitate": [
+"20-pages-b.js",
+235
+],
+"Număr de ingrediente pe rețetă": [
+"20-pages-b.js",
+235
+],
+"rețete au cel mult 5 ingrediente: listă scurtă, cost mic și pregătire rapidă. Pentru săptămânile aglomerate, alege-le pe acestea.": [
+"20-pages-b.js",
+235
+],
+"Metode de gătit": [
+"20-pages-b.js",
+237
+],
+"O rețetă poate folosi mai multe": [
+"20-pages-b.js",
+237
+],
+"rețete merg la cuptor (le pui și pleci din bucătărie), iar": [
+"20-pages-b.js",
+238
+],
+"nu cer deloc foc. Filtrează după metodă când ai doar un aragaz liber sau vrei să nu stai lângă tigaie.": [
+"20-pages-b.js",
+238
+],
+"Calculat din ingrediente (orientativ)": [
+"20-pages-b.js",
+239
+],
+"dacă gătești pentru cineva cu intoleranțe, ai": [
+"20-pages-b.js",
+240
+],
+"rețete fără gluten și": [
+"20-pages-b.js",
+240
+],
+"fără lactoză;": [
+"20-pages-b.js",
+240
+],
+"sunt picante, deci le ții separat de mesele cu copii. Verifică mereu etichetele produselor.": [
+"20-pages-b.js",
+240
+],
+"Ce ai gătit pe lună": [
+"20-pages-b.js",
+241
+],
+"Din jurnal": [
+"20-pages-b.js",
+241
+],
+"Încă nu ai intrări în jurnal.": [
+"20-pages-b.js",
+241
+],
+"arată cât de constant gătești. Dacă o lună scade, planifică din nou săptămâna ca să revii la ritm.": [
+"20-pages-b.js",
+241
+],
+"fără intrări nu se vede ritmul tău. Apasă „Am gătit-o” pe rețete și aici apare evoluția lunară.": [
+"20-pages-b.js",
+241
+],
+"Notele tale": [
+"20-pages-b.js",
+242
+],
+"Rețete cotate cu stele": [
+"20-pages-b.js",
+242
+],
+"rețetele de 4–5 stele sunt cele de repetat în plan; cele de 1–2 stele pot fi excluse din sugestii.": [
+"20-pages-b.js",
+242
+],
+"încă nu ai note, deci nu se poate spune care rețete merită repetate. Notează după fiecare masă gătită și vei vedea favoritele tale reale.": [
+"20-pages-b.js",
+242
+],
+"În cifre": [
+"20-pages-b.js",
+243
+],
+"timp mediu de pregătire": [
+"20-pages-b.js",
+244
+],
+"interval de timp": [
+"20-pages-b.js",
+244
+],
+"ingrediente diferite în toate rețetele": [
+"20-pages-b.js",
+245
+],
+"rețete se fac în 10 minute sau mai puțin": [
+"20-pages-b.js",
+245
+],
+"rețete fără carne și fără pește": [
+"20-pages-b.js",
+245
+],
+"Statistici": [
+"20-pages-b.js",
+247
+],
+"Numere calculate din rețetele tale, fără date inventate": [
+"20-pages-b.js",
+247
+],
+"Dashivo Red": [
+"20-pages-b.js",
+251
+],
+"Meniu roșu · carduri albe": [
+"20-pages-b.js",
+251
+],
+"Midnight Orange": [
+"20-pages-b.js",
+251
+],
+"Albastru închis · portocaliu": [
+"20-pages-b.js",
+251
+],
+"Cream Pastel": [
+"20-pages-b.js",
+251
+],
+"Crem cald · meniu negru": [
+"20-pages-b.js",
+251
+],
+"Design": [
+"20-pages-b.js",
+261
+],
+"Aceleași trei teme ca în celelalte proiecte Dashivo": [
+"20-pages-b.js",
+261
+],
+"Mărimea textului": [
+"20-pages-b.js",
+263
+],
+"Util pe telefon, în bucătărie": [
+"20-pages-b.js",
+263
+],
+"Mic": [
+"20-pages-b.js",
+263
+],
+"Normal": [
+"20-pages-b.js",
+263
+],
+"Mare": [
+"20-pages-b.js",
+263
+],
+"Foarte mare": [
+"20-pages-b.js",
+263
+],
+"Sursa datelor": [
+"20-pages-b.js",
+264
+],
+"Rețetele vin din pagina Notion „Retete de mancare”": [
+"20-pages-b.js",
+264
+],
+"rețete din Notion (sincronizate la": [
+"20-pages-b.js",
+264
+],
+", cu fotografii luate de pe alte site-uri) +": [
+"20-pages-b.js",
+264
+],
+"rețete compuse de Claude după preparatele clasice, cu fotografii reale de pe Wikimedia Commons.": [
+"20-pages-b.js",
+264
+],
+"rețete fără fotografie reală sunt ascunse. Pagina nu se actualizează singură: pentru rețete noi, cere o reîmprospătare.": [
+"20-pages-b.js",
+264
+],
+"Deschide în Notion": [
+"20-pages-b.js",
+264
+],
+"Rețete ascunse de tine": [
+"20-pages-b.js",
+265
+],
+"Ascunse pentru că fotografia nu arăta preparatul": [
+"20-pages-b.js",
+265
+],
+"Rețetele sunt din nou vizibile": [
+"20-pages-b.js",
+265
+],
+"Arată-le din nou": [
+"20-pages-b.js",
+265
+],
+"Copie de siguranță": [
+"20-pages-b.js",
+266
+],
+"Favorite, note, jurnal, plan și listă sunt salvate doar în acest browser": [
+"20-pages-b.js",
+266
+],
+"Exportă": [
+"20-pages-b.js",
+267
+],
+"Importă": [
+"20-pages-b.js",
+268
+],
+"Înlocuiești datele curente cu cele din fișier?": [
+"20-pages-b.js",
+268
+],
+"Date importate": [
+"20-pages-b.js",
+268
+],
+"Fișier invalid": [
+"20-pages-b.js",
+268
+],
+"Resetare": [
+"20-pages-b.js",
+269
+],
+"Șterge datele locale (nu atinge Notion)": [
+"20-pages-b.js",
+269
+],
+"Ștergi toate datele locale: favorite, note, jurnal, plan, listă?": [
+"20-pages-b.js",
+269
+],
+"Șterge tot": [
+"20-pages-b.js",
+269
+],
+"Șterge datele locale": [
+"20-pages-b.js",
+269
+],
+"Scurtături": [
+"20-pages-b.js",
+270
+],
+"facts keys": [
+"20-pages-b.js",
+270
+],
+"/ sau Ctrl+K": [
+"20-pages-b.js",
+270
+],
+"căutare rapidă": [
+"20-pages-b.js",
+270
+],
+"rețetă aleatorie": [
+"20-pages-b.js",
+270
+],
+"acasă": [
+"20-pages-b.js",
+270
+],
+"lista de cumpărături": [
+"20-pages-b.js",
+270
+],
+"pași în modul gătit": [
+"20-pages-b.js",
+270
+],
+"Esc": [
+"20-pages-b.js",
+270
+],
+"închide": [
+"20-pages-b.js",
+270
+],
+"pe pagina unei rețete: pornește modul gătit": [
+"20-pages-b.js",
+270
+],
+"Setări": [
+"20-pages-b.js",
+272
+],
+"Teme, text, copie de siguranță": [
+"20-pages-b.js",
+272
+],
+"Cumpărături": [
+"30-boot.js",
+5
+],
+"Jurnal": [
+"30-boot.js",
+6
+],
+"REȚETE": [
+"30-boot.js",
+8
+],
+"PLANIFICARE": [
+"30-boot.js",
+8
+],
+"URMĂRIRE": [
+"30-boot.js",
+8
+],
+"Navigare": [
+"30-boot.js",
+18
+],
+"ico-btn side-close": [
+"30-boot.js",
+25
+],
+"Închide meniul": [
+"30-boot.js",
+25
+],
+"Dashivo": [
+"30-boot.js",
+26
+],
+"DASHIVO": [
+"30-boot.js",
+27
+],
+"REȚETE · din Notion · v1.0": [
+"30-boot.js",
+27
+],
+"Alege designul": [
+"30-boot.js",
+29
+],
+"ico-btn burger": [
+"30-boot.js",
+30
+],
+"Meniu": [
+"30-boot.js",
+30
+],
+"Caută (/)": [
+"30-boot.js",
+32
+],
+"Căutare rapidă ( / )": [
+"30-boot.js",
+32
+],
+"Rețetă aleatorie": [
+"30-boot.js",
+33
+],
+"Rețetă aleatorie (R)": [
+"30-boot.js",
+33
+],
+"theme-wrap lang-wrap": [
+"30-boot.js",
+35
+],
+"ico-btn lang-btn notr": [
+"30-boot.js",
+35
+],
+"Language": [
+"30-boot.js",
+35
+],
+"Sus": [
+"30-boot.js",
+39
+],
+"Plan": [
+"30-boot.js",
+40
+],
+"Navigare rapidă": [
+"30-boot.js",
+41
+],
+"Meniu complet": [
+"30-boot.js",
+42
+],
+"· Dashivo": [
+"30-boot.js",
+52
+],
+".nav a": [
+"30-boot.js",
+58
+],
+"Eroare": [
+"30-boot.js",
+59
+],
+"A apărut o eroare:": [
+"30-boot.js",
+59
+],
+"#tabbar a": [
+"30-boot.js",
+61
+],
+"pagină": [
+"30-boot.js",
+80
+],
+"acțiune": [
+"30-boot.js",
+81
+],
+"Completează planul săptămânii": [
+"30-boot.js",
+81
+],
+"Rețete rapide (≤ 10 min)": [
+"30-boot.js",
+81
+],
+"Doar favorite": [
+"30-boot.js",
+81
+],
+"Caută rețete, ingrediente sau pagini…": [
+"30-boot.js",
+82
+],
+"Căutare": [
+"30-boot.js",
+82
+],
+"ArrowDown": [
+"30-boot.js",
+83
+],
+"ArrowUp": [
+"30-boot.js",
+83
+],
+"modal on pal cmd": [
+"30-boot.js",
+93
+],
+".act-r .btn.pri": [
+"30-boot.js",
+101
+],
+"Cronometru pornit:": [
+"30-boot.js",
+109
+],
+"⏰ Gata:": [
+"30-boot.js",
+114
+],
+"Oprește": [
+"30-boot.js",
+116
+],
+"ArrowRight": [
+"30-boot.js",
+126
+],
+"ArrowLeft": [
+"30-boot.js",
+126
+],
+"Poftă bună!": [
+"30-boot.js",
+130
+],
+"btn pri lg": [
+"30-boot.js",
+130
+],
+"Am gătit-o": [
+"30-boot.js",
+130
+],
+"Închide": [
+"30-boot.js",
+130
+],
+"Pasul": [
+"30-boot.js",
+131
+],
+"btn lg": [
+"30-boot.js",
+131
+],
+"Cronometru": [
+"30-boot.js",
+131
+],
+"Înapoi": [
+"30-boot.js",
+135
+],
+"Înainte": [
+"30-boot.js",
+135
+]
+}

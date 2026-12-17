@@ -1,0 +1,90 @@
+315|Russian borscht with sour cream|Russischer Borschtsch mit saurer Sahne|Bortsch russe à la crème aigre|Borscht ruso con nata agria|Borscht russo con panna acida
+316|Lángos with garlic and sour cream|Lángos mit Knoblauch und saurer Sahne|Lángos à l'ail et à la crème aigre|Lángos con ajo y nata agria|Lángos con aglio e panna acida
+317|Traditional eggplant zacuscă|Traditionelle Auberginen-Zacuscă|Zacuscă traditionnelle d'aubergines|Zacuscă tradicional de berenjena|Zacuscă tradizionale di melanzane
+325|Homemade tomato sugo|Hausgemachter Tomaten-Sugo|Sugo de tomates maison|Sugo de tomate casero|Sugo di pomodoro fatto in casa
+330|Mango lassi|Mango-Lassi|Lassi à la mangue|Lassi de mango|Lassi al mango
+333|Thick hot chocolate|Dicke heiße Schokolade|Chocolat chaud épais|Chocolate caliente espeso|Cioccolata calda densa
+335|Mulled wine (Glühwein)|Glühwein|Vin chaud (Glühwein)|Vino caliente (Glühwein)|Vin brulé (Glühwein)
+336|Aperol Spritz|Aperol Spritz|Aperol Spritz|Aperol Spritz|Aperol Spritz
+337|Mojito|Mojito|Mojito|Mojito|Mojito
+339|Sex on the beach|Sex on the Beach|Sex on the beach|Sex on the beach|Sex on the beach
+340|Cozonac with walnuts|Cozonac mit Walnüssen|Cozonac aux noix|Cozonac de nueces|Cozonac alle noci
+342|Sourdough bread|Sauerteigbrot|Pain au levain|Pan de masa madre|Pane a lievito madre
+343|Soft pretzels|Weiche Brezeln|Bretzels moelleux|Pretzels blandos|Pretzel morbidi
+344|Homemade bagels|Bagels selbstgemacht|Bagels maison|Bagels caseros|Bagel fatti in casa
+345|French brioche|Französische Brioche|Brioche française|Brioche francés|Brioche francese
+346|Cinnamon rolls with icing|Zimtschnecken mit Glasur|Brioches à la cannelle glacées|Rollos de canela con glaseado|Cinnamon roll con glassa
+347|Hot cross buns|Hot Cross Buns|Hot cross buns|Hot cross buns|Hot cross buns
+348|Garlic bread with parsley|Knoblauchbrot mit Petersilie|Pain à l'ail et au persil|Pan de ajo con perejil|Pane all'aglio e prezzemolo
+351|Chapati (Indian flatbreads)|Chapati (indische Fladenbrote)|Chapati (galettes indiennes)|Chapati (panes planos indios)|Chapati (piadine indiane)
+353|Cassoulet with beans, sausages and duck|Cassoulet mit Bohnen, Würstchen und Ente|Cassoulet aux haricots, saucisses et canard|Cassoulet con alubias, salchichas y pato|Cassoulet con fagioli, salsicce e anatra
+354|Bouillabaisse (Marseille fish soup)|Bouillabaisse (Fischsuppe aus Marseille)|Bouillabaisse (soupe de poissons marseillaise)|Bouillabaisse (sopa de pescado de Marsella)|Bouillabaisse (zuppa di pesce marsigliese)
+355|Tartiflette with potatoes and reblochon|Tartiflette mit Kartoffeln und Reblochon|Tartiflette aux pommes de terre et au reblochon|Tartiflette con patatas y reblochon|Tartiflette con patate e reblochon
+357|Pot-au-feu (beef and vegetable stew)|Pot-au-feu (Rindfleisch-Gemüse-Eintopf)|Pot-au-feu (bouilli de bœuf aux légumes)|Pot-au-feu (cocido de ternera con verduras)|Pot-au-feu (bollito di manzo con verdure)
+358|Bangers and mash (sausages with mashed potatoes)|Bangers and Mash (Würstchen mit Kartoffelpüree)|Bangers and mash (saucisses et purée)|Bangers and mash (salchichas con puré de patata)|Bangers and mash (salsicce con purè di patate)
+359|Toad in the hole|Toad in the Hole|Toad in the hole|Toad in the hole|Toad in the hole
+360|Sunday roast with Yorkshire pudding|Sonntagsbraten mit Yorkshire Pudding|Rôti du dimanche avec Yorkshire pudding|Asado dominical con Yorkshire pudding|Arrosto della domenica con Yorkshire pudding
+362|Fish pie with mashed potatoes|Fischpastete mit Kartoffelpüree|Fish pie avec purée|Pastel de pescado con puré de patata|Fish pie con purè di patate
+363|Cornish pasty|Cornish Pasty|Cornish pasty|Cornish pasty|Cornish pasty
+364|Scotch eggs|Scotch Eggs|Scotch eggs|Scotch eggs|Scotch eggs
+366|Käsespätzle (cheese dumplings)|Käsespätzle|Käsespätzle (spätzle au fromage)|Käsespätzle (spätzle con queso)|Käsespätzle (spätzle al formaggio)
+367|Gravlax (cured salmon) with mustard sauce|Gravlax (gebeizter Lachs) mit Senfsoße|Gravlax (saumon mariné) avec sauce à la moutarde|Gravlax (salmón marinado) con salsa de mostaza|Gravlax (salmone marinato) con salsa di senape
+368|Jansson's temptation (potato and anchovy gratin)|Janssons Versuchung (Kartoffel-Sardellen-Gratin)|Tentation de Jansson (gratin de pommes de terre et anchois)|Tentación de Jansson (gratinado de patata y anchoas)|Tentazione di Jansson (gratin di patate e acciughe)
+369|Caldo verde (cabbage and sausage soup)|Caldo verde (Kohl-Wurst-Suppe)|Caldo verde (soupe au chou et à la saucisse)|Caldo verde (sopa de col y chorizo)|Caldo verde (zuppa di cavolo e salsiccia)
+370|Francesinha (Portuguese sandwich with sauce)|Francesinha (portugiesisches Sandwich mit Soße)|Francesinha (sandwich portugais avec sauce)|Francesinha (sándwich portugués con salsa)|Francesinha (panino portoghese con salsa)
+371|Cheese fondue|Käsefondue|Fondue au fromage|Fondue de queso|Fonduta di formaggio
+372|Moules frites (mussels with fries)|Moules frites (Muscheln mit Pommes frites)|Moules frites|Moules frites (mejillones con patatas fritas)|Moules frites (cozze con patatine fritte)
+374|Jambalaya|Jambalaya|Jambalaya|Jambalaya|Jambalaya
+375|Green bean casserole|Grüne-Bohnen-Auflauf|Gratin de haricots verts|Cazuela de judías verdes|Casseruola di fagiolini
+378|Oven-baked beef brisket|Rinderbrust aus dem Ofen|Poitrine de bœuf au four|Falda de ternera al horno|Punta di petto di manzo al forno
+379|Cornbread|Maisbrot|Pain de maïs|Pan de maíz|Pane di mais
+380|Sloppy joes|Sloppy Joes|Sloppy joes|Sloppy joes|Sloppy joes
+381|Grilled cheese (melted cheese sandwich)|Grilled Cheese (Sandwich mit geschmolzenem Käse)|Grilled cheese (sandwich au fromage fondu)|Grilled cheese (sándwich de queso fundido)|Grilled cheese (panino al formaggio fuso)
+382|Chicken pot pie|Chicken Pot Pie (Hähnchenpastete)|Chicken pot pie (tourte au poulet)|Chicken pot pie (pastel de pollo)|Chicken pot pie (torta di pollo)
+383|Pot roast (braised roast with vegetables)|Pot Roast (Schmorbraten mit Gemüse)|Pot roast (rôti braisé aux légumes)|Pot roast (asado estofado con verduras)|Pot roast (arrosto brasato con verdure)
+384|Classic hot dog|Klassischer Hotdog|Hot-dog classique|Hot dog clásico|Hot dog classico
+385|Lobster roll with shrimp or lobster|Lobster Roll mit Garnelen oder Hummer|Lobster roll aux crevettes ou au homard|Lobster roll con gambas o bogavante|Lobster roll con gamberi o aragosta
+387|Shrimp and grits (shrimp with polenta)|Shrimp and Grits (Garnelen mit Maisgrieß)|Shrimp and grits (crevettes et polenta)|Shrimp and grits (gambas con sémola de maíz)|Shrimp and grits (gamberi con polenta)
+389|Cincinnati chili with spaghetti|Cincinnati Chili mit Spaghetti|Chili de Cincinnati avec spaghettis|Chili de Cincinnati con espaguetis|Chili di Cincinnati con spaghetti
+391|Nashville hot chicken|Nashville Hot Chicken|Nashville hot chicken|Nashville hot chicken|Nashville hot chicken
+395|Birria tacos with consommé|Birria-Tacos mit Consommé|Tacos de birria avec consommé|Tacos de birria con consomé|Tacos di birria con consommé
+396|Pork carnitas|Schweine-Carnitas|Carnitas de porc|Carnitas de cerdo|Carnitas di maiale
+397|Pozole rojo|Pozole rojo|Pozole rojo|Pozole rojo|Pozole rojo
+398|Elote (grilled corn with mayonnaise)|Elote (gegrillter Mais mit Mayonnaise)|Elote (maïs grillé à la mayonnaise)|Elote (maíz asado con mayonesa)|Elote (mais alla griglia con maionese)
+399|Nachos with cheese, beans and salsa|Nachos mit Käse, Bohnen und Salsa|Nachos au fromage, haricots et salsa|Nachos con queso, frijoles y salsa|Nachos con formaggio, fagioli e salsa
+400|Tacos al pastor|Tacos al pastor|Tacos al pastor|Tacos al pastor|Tacos al pastor
+401|Carne asada with salsa|Carne asada mit Salsa|Carne asada avec salsa|Carne asada con salsa|Carne asada con salsa
+403|Chiles rellenos|Chiles rellenos|Chiles rellenos|Chiles rellenos|Chiles rellenos
+406|Mexican rice (arroz mexicano)|Mexikanischer Reis (Arroz mexicano)|Riz mexicain (arroz mexicano)|Arroz mexicano|Riso messicano (arroz mexicano)
+407|Refried beans (frijoles refritos)|Refried Beans (Frijoles refritos)|Haricots refris (frijoles refritos)|Frijoles refritos|Fagioli rifritti (frijoles refritos)
+408|Tamales with chicken and green sauce|Tamales mit Hähnchen und grüner Soße|Tamales au poulet et à la sauce verte|Tamales de pollo con salsa verde|Tamales con pollo e salsa verde
+410|Lomo saltado|Lomo saltado|Lomo saltado|Lomo saltado|Lomo saltado
+411|Moqueca (fish stew with coconut milk)|Moqueca (Fischeintopf mit Kokosmilch)|Moqueca (ragoût de poisson au lait de coco)|Moqueca (guiso de pescado con leche de coco)|Moqueca (stufato di pesce al latte di cocco)
+412|Ropa vieja (shredded beef with peppers)|Ropa vieja (zerpflücktes Rindfleisch mit Paprika)|Ropa vieja (bœuf effiloché aux poivrons)|Ropa vieja (ternera deshilachada con pimientos)|Ropa vieja (manzo sfilacciato con peperoni)
+413|Jerk chicken|Jerk Chicken|Poulet jerk|Pollo jerk|Pollo jerk
+414|Pão de queijo (cheese bread rolls)|Pão de queijo (Käsebrötchen)|Pão de queijo (petits pains au fromage)|Pão de queijo (panecillos de queso)|Pão de queijo (panini al formaggio)
+415|Nasi goreng (Indonesian fried rice)|Nasi Goreng (indonesischer gebratener Reis)|Nasi goreng (riz sauté indonésien)|Nasi goreng (arroz frito indonesio)|Nasi goreng (riso fritto indonesiano)
+416|Tteokbokki (rice dumplings in spicy sauce)|Tteokbokki (Reisklößchen in scharfer Soße)|Tteokbokki (gâteaux de riz sauce épicée)|Tteokbokki (pasteles de arroz en salsa picante)|Tteokbokki (gnocchi di riso in salsa piccante)
+417|Kimchi fried rice|Kimchi-Reis (gebraten)|Riz sauté au kimchi|Arroz frito con kimchi|Riso fritto al kimchi
+419|Yaki udon with chicken and vegetables|Yaki Udon mit Hähnchen und Gemüse|Yaki udon au poulet et aux légumes|Yaki udon con pollo y verduras|Yaki udon con pollo e verdure
+420|Shrimp and vegetable tempura|Tempura mit Garnelen und Gemüse|Tempura de crevettes et de légumes|Tempura de gambas y verduras|Tempura di gamberi e verdure
+421|Tonkatsu (breaded pork cutlet)|Tonkatsu (paniertes Schweineschnitzel)|Tonkatsu (escalope de porc panée)|Tonkatsu (chuleta de cerdo empanada)|Tonkatsu (cotoletta di maiale impanata)
+422|Onigiri with salmon|Onigiri mit Lachs|Onigiri au saumon|Onigiri de salmón|Onigiri al salmone
+423|Bao buns with glazed pork|Bao Buns mit glasiertem Schweinefleisch|Bao buns au porc glacé|Bao buns con cerdo glaseado|Bao buns con maiale glassato
+424|Char siu (Chinese glazed pork)|Char Siu (chinesisches glasiertes Schweinefleisch)|Char siu (porc laqué chinois)|Char siu (cerdo glaseado chino)|Char siu (maiale glassato cinese)
+425|Massaman curry with beef or chicken|Massaman-Curry mit Rind oder Hähnchen|Curry massaman au bœuf ou au poulet|Curry massaman con ternera o pollo|Curry massaman con manzo o pollo
+426|Pad see ew|Pad See Ew|Pad see ew|Pad see ew|Pad see ew
+427|Beef rendang|Rindfleisch-Rendang|Rendang de bœuf|Rendang de ternera|Rendang di manzo
+428|Laksa with shrimp|Laksa mit Garnelen|Laksa aux crevettes|Laksa con gambas|Laksa con gamberi
+430|Orange chicken|Orange Chicken|Poulet à l'orange|Pollo a la naranja|Pollo all'arancia
+431|Korean fried chicken|Koreanisches Brathähnchen (Korean Fried Chicken)|Poulet frit coréen|Pollo frito coreano|Pollo fritto coreano
+432|Kimchi jjigae (kimchi stew)|Kimchi Jjigae (Kimchi-Eintopf)|Kimchi jjigae (ragoût de kimchi)|Kimchi jjigae (guiso de kimchi)|Kimchi jjigae (stufato di kimchi)
+433|Gyudon (beef and rice bowl)|Gyudon (Schüssel mit Rindfleisch und Reis)|Gyudon (bol de bœuf et riz)|Gyudon (bol de ternera y arroz)|Gyudon (ciotola di manzo e riso)
+434|Oyakodon (chicken and egg bowl)|Oyakodon (Schüssel mit Hähnchen und Ei)|Oyakodon (bol de poulet et œuf)|Oyakodon (bol de pollo y huevo)|Oyakodon (ciotola di pollo e uovo)
+435|Yakitori (Japanese chicken skewers)|Yakitori (japanische Hähnchenspieße)|Yakitori (brochettes de poulet japonaises)|Yakitori (brochetas de pollo japonesas)|Yakitori (spiedini di pollo giapponesi)
+436|Kimbap (Korean rice rolls)|Kimbap (koreanische Reisrollen)|Kimbap (rouleaux de riz coréens)|Kimbap (rollos de arroz coreanos)|Kimbap (rotoli di riso coreani)
+438|Hot and sour soup|Scharf-saure Suppe|Soupe aigre-piquante|Sopa agripicante|Zuppa agropiccante
+439|Tom kha gai (chicken and coconut milk soup)|Tom Kha Gai (Hähnchen-Kokosmilch-Suppe)|Tom kha gai (soupe au poulet et au lait de coco)|Tom kha gai (sopa de pollo y leche de coco)|Tom kha gai (zuppa di pollo e latte di cocco)
+440|Congee (rice porridge with egg)|Congee (Reisbrei mit Ei)|Congee (bouillie de riz à l'œuf)|Congee (gachas de arroz con huevo)|Congee (porridge di riso con uovo)
+441|Idli with sambar|Idli mit Sambar|Idli avec sambar|Idli con sambar|Idli con sambar
+442|Masala dosa with potatoes|Masala Dosa mit Kartoffeln|Masala dosa aux pommes de terre|Masala dosa con patatas|Masala dosa con patate

@@ -1,0 +1,199 @@
+REȚETE|RECIPES|REZEPTE|RECETTES|RECETAS|RICETTE
+Acasă|Home|Start|Accueil|Inicio|Home
+Rețete|Recipes|Rezepte|Recettes|Recetas|Ricette
+Toate|All|Alle|Toutes|Todas|Tutte
+Supe & ciorbe|Soups & broths|Suppen & Eintöpfe|Soupes & potages|Sopas y caldos|Zuppe e minestre
+Mâncare gătită|Cooked dishes|Gekochte Gerichte|Plats mijotés|Platos cocinados|Piatti cotti
+Carne & pește|Meat & fish|Fleisch & Fisch|Viande & poisson|Carne y pescado|Carne e pesce
+Paste, risotto & pizza|Pasta, risotto & pizza|Pasta, Risotto & Pizza|Pâtes, risotto & pizza|Pasta, risotto y pizza|Pasta, risotto e pizza
+Cereale & vegetal|Grains & vegetarian|Getreide & vegetarisch|Céréales & végétarien|Cereales y vegetal|Cereali e vegetale
+Salate & bowl-uri|Salads & bowls|Salate & Bowls|Salades & bowls|Ensaladas y bowls|Insalate e bowl
+Sandvișuri & wrap-uri|Sandwiches & wraps|Sandwiches & Wraps|Sandwichs & wraps|Sándwiches y wraps|Panini e wrap
+Gustări & aperitive|Snacks & appetizers|Snacks & Vorspeisen|Snacks & apéritifs|Tentempiés y aperitivos|Snack e antipasti
+Asia|Asia|Asien|Asie|Asia|Asia
+Mediterana & Orient|Mediterranean & Middle East|Mittelmeer & Orient|Méditerranée & Orient|Mediterráneo y Oriente|Mediterraneo e Oriente
+România & Europa de Est|Romania & Eastern Europe|Rumänien & Osteuropa|Roumanie & Europe de l'Est|Rumanía y Europa del Este|Romania ed Europa orientale
+Europa de Vest & Nord|Western & Northern Europe|West- & Nordeuropa|Europe de l'Ouest & du Nord|Europa occidental y del norte|Europa occidentale e settentrionale
+Mexic & America Latină|Mexico & Latin America|Mexiko & Lateinamerika|Mexique & Amérique latine|México y América Latina|Messico e America Latina
+Clasice americane & britanice|American & British classics|Amerikanische & britische Klassiker|Classiques américains & britanniques|Clásicos americanos y británicos|Classici americani e britannici
+Pâine & patiserie|Bread & pastry|Brot & Gebäck|Pain & pâtisserie|Pan y repostería|Pane e pasticceria
+Conserve, dulcețuri & murături|Preserves, jams & pickles|Eingemachtes, Marmeladen & Pickles|Conserves, confitures & pickles|Conservas, mermeladas y encurtidos|Conserve, marmellate e sottaceti
+Băuturi & smoothie|Drinks & smoothies|Getränke & Smoothies|Boissons & smoothies|Bebidas y batidos|Bevande e frullati
+Deserturi|Desserts|Desserts|Desserts|Postres|Dolci
+PLANIFICARE|PLANNING|PLANUNG|PLANIFICATION|PLANIFICACIÓN|PIANIFICAZIONE
+Planificator|Planner|Planer|Planificateur|Planificador|Pianificatore
+Cumpărături|Shopping|Einkaufen|Courses|Compras|Spesa
+Ce am în frigider|What's in my fridge|Was ist im Kühlschrank|Dans mon frigo|Qué hay en mi nevera|Cosa c'è in frigo
+URMĂRIRE|TRACKING|VERFOLGUNG|SUIVI|SEGUIMIENTO|MONITORAGGIO
+Jurnal|Journal|Tagebuch|Journal|Diario|Diario
+Statistici|Statistics|Statistik|Statistiques|Estadísticas|Statistiche
+Setări|Settings|Einstellungen|Réglages|Ajustes|Impostazioni
+din Notion|from Notion|aus Notion|depuis Notion|de Notion|da Notion
+{0} rețete|{0} recipes|{0} Rezepte|{0} recettes|{0} recetas|{0} ricette
+{0} din Notion + {1} sugestii|{0} from Notion + {1} suggestions|{0} aus Notion + {1} Vorschläge|{0} depuis Notion + {1} suggestions|{0} de Notion + {1} sugerencias|{0} da Notion + {1} suggerimenti
+Gătite|Cooked|Gekocht|Cuisinées|Cocinadas|Cucinate
+Favorite|Favorites|Favoriten|Favoris|Favoritas|Preferite
+marcate cu ♥|marked with ♥|mit ♥ markiert|marquées d'un ♥|marcadas con ♥|segnate con ♥
+Timp mediu|Average time|Durchschnittliche Zeit|Temps moyen|Tiempo medio|Tempo medio
+{0} min|{0} min|{0} Min.|{0} min|{0} min|{0} min
+{0} rețete ≤ {1} min|{0} recipes ≤ {1} min|{0} Rezepte ≤ {1} Min.|{0} recettes ≤ {1} min|{0} recetas ≤ {1} min|{0} ricette ≤ {1} min
+Lista de cumpărături|Shopping list|Einkaufsliste|Liste de courses|Lista de la compra|Lista della spesa
+goală|empty|leer|vide|vacía|vuota
+Impact|Impact|Auswirkung|Impact|Impacto|Impatto
+{0} din {1} rețete se fac în cel mult {2} minute și {3} nu cer deloc foc: ai mereu o variantă pentru zilele fără timp. Doar {4} au fost gătite până acum, deci majoritatea meniului încă nu e testată; notează ce gătești ca să vezi ce merită repetat.|{0} of {1} recipes take {2} minutes or less and {3} need no heat at all: you always have an option for days without time. Only {4} have been cooked so far, so most of the menu is still untested; note what you cook to see what is worth repeating.|{0} von {1} Rezepten sind in höchstens {2} Minuten fertig und {3} brauchen gar keine Hitze: Für Tage ohne Zeit hast du immer eine Option. Erst {4} wurden bisher gekocht, der Großteil der Auswahl ist also noch ungetestet; notiere, was du kochst, um zu sehen, was sich zu wiederholen lohnt.|{0} recettes sur {1} se préparent en {2} minutes maximum et {3} ne demandent aucune cuisson : vous avez toujours une option pour les jours sans temps. Seules {4} ont été cuisinées jusqu'ici, donc la majorité du menu reste à tester ; notez ce que vous cuisinez pour voir ce qui mérite d'être refait.|{0} de {1} recetas se hacen en {2} minutos como máximo y {3} no necesitan fuego: siempre tienes una opción para los días sin tiempo. Solo {4} se han cocinado hasta ahora, así que la mayor parte del menú sigue sin probar; anota lo que cocines para ver qué merece repetirse.|{0} ricette su {1} si fanno in al massimo {2} minuti e {3} non richiedono alcuna cottura: hai sempre un'opzione per i giorni senza tempo. Finora ne sono state cucinate solo {4}, quindi la maggior parte del menu non è ancora provata; annota ciò che cucini per vedere cosa vale la pena ripetere.
+Bună ziua, Filip|Hello, Filip|Hallo, Filip|Bonjour, Filip|Hola, Filip|Ciao, Filip
+Ce gătești azi?|What are you cooking today?|Was kochst du heute?|Que cuisinez-vous aujourd'hui ?|¿Qué cocinas hoy?|Cosa cucini oggi?
+Vegetal|Plant-based|Pflanzlich|Végétal|Vegetal|Vegetale
+încă negătită|not cooked yet|noch nicht gekocht|pas encore cuisinée|aún sin cocinar|non ancora cucinata
+Deschide rețeta|Open recipe|Rezept öffnen|Ouvrir la recette|Abrir la receta|Apri la ricetta
+Altă idee|Another idea|Andere Idee|Une autre idée|Otra idea|Un'altra idea
+Pune în plan|Add to plan|In den Plan|Ajouter au plan|Añadir al plan|Aggiungi al piano
+Planul de azi|Today's plan|Heutiger Plan|Plan du jour|Plan de hoy|Piano di oggi
+— nepus în plan|— not in the plan|— nicht im Plan|— pas au plan|— no está en el plan|— non nel piano
+Prânz|Lunch|Mittagessen|Déjeuner|Almuerzo|Pranzo
+Cină|Dinner|Abendessen|Dîner|Cena|Cena
+Rapide, sub {0} minute|Quick, under {0} minutes|Schnell, unter {0} Minuten|Rapides, moins de {0} minutes|Rápidas, menos de {0} minutos|Veloci, sotto i {0} minuti
+Când nu ai timp|When you're short on time|Wenn die Zeit knapp ist|Quand vous manquez de temps|Cuando no tienes tiempo|Quando non hai tempo
+Vezi toate|See all|Alle ansehen|Tout voir|Ver todas|Vedi tutte
+Secțiuni|Sections|Rubriken|Rubriques|Secciones|Sezioni
+Răsfoiește rețetele după tipul de preparat|Browse recipes by type of dish|Rezepte nach Gerichtart durchstöbern|Parcourir les recettes par type de plat|Explora las recetas por tipo de plato|Sfoglia le ricette per tipo di piatto
+Sursa principală de proteine|Main protein source|Hauptproteinquelle|Source principale de protéines|Fuente principal de proteínas|Principale fonte di proteine
+Prima proteină din fiecare rețetă|The first protein in each recipe|Das erste Protein in jedem Rezept|La première protéine de chaque recette|La primera proteína de cada receta|La prima proteina di ogni ricetta
+Alte legume|Other vegetables|Anderes Gemüse|Autres légumes|Otras verduras|Altre verdure
+rețete|recipes|Rezepte|recettes|recetas|ricette
+Cât durează|How long it takes|Wie lange es dauert|Durée de préparation|Cuánto tarda|Quanto ci vuole
+Rețete pe intervale de timp|Recipes by time range|Rezepte nach Zeitspanne|Recettes par durée|Recetas por tramo de tiempo|Ricette per fascia di tempo
+≤ {0} min|≤ {0} min|≤ {0} Min.|≤ {0} min|≤ {0} min|≤ {0} min
+De încercat|To try|Zum Ausprobieren|À essayer|Para probar|Da provare
+Rețete negătite încă, alese pentru azi|Recipes you haven't cooked yet, picked for today|Noch nicht gekochte Rezepte, für heute ausgewählt|Recettes pas encore cuisinées, choisies pour aujourd'hui|Recetas que aún no has cocinado, elegidas para hoy|Ricette non ancora cucinate, scelte per oggi
+Surprinde-mă|Surprise me|Überrasch mich|Surprenez-moi|Sorpréndeme|Sorprendimi
+Plan|Plan|Plan|Plan|Plan|Piano
+Meniu|Menu|Menü|Menu|Menú|Menu
+Navigare principală|Main navigation|Hauptnavigation|Navigation principale|Navegación principal|Navigazione principale
+Închide meniul|Close menu|Menü schließen|Fermer le menu|Cerrar menú|Chiudi il menu
+Navigare|Navigation|Navigation|Navigation|Navegación|Navigazione
+Căutare rapidă ( / )|Quick search ( / )|Schnellsuche ( / )|Recherche rapide ( / )|Búsqueda rápida ( / )|Ricerca rapida ( / )
+Caută (/)|Search (/)|Suchen (/)|Rechercher (/)|Buscar (/)|Cerca (/)
+Rețetă aleatorie (R)|Random recipe (R)|Zufälliges Rezept (R)|Recette au hasard (R)|Receta aleatoria (R)|Ricetta casuale (R)
+Rețetă aleatorie|Random recipe|Zufälliges Rezept|Recette au hasard|Receta aleatoria|Ricetta casuale
+Design|Design|Design|Design|Diseño|Design
+Alege designul|Choose the design|Design wählen|Choisir le design|Elegir el diseño|Scegli il design
+Sus|Top|Nach oben|Haut|Arriba|Su
+Navigare rapidă|Quick navigation|Schnellnavigation|Navigation rapide|Navegación rápida|Navigazione rapida
+Meniu complet|Full menu|Gesamtmenü|Menu complet|Menú completo|Menu completo
+Caută, filtrează și sortează cele {0} rețete|Search, filter and sort all {0} recipes|Alle {0} Rezepte durchsuchen, filtern und sortieren|Rechercher, filtrer et trier les {0} recettes|Busca, filtra y ordena las {0} recetas|Cerca, filtra e ordina le {0} ricette
+După număr|By number|Nach Nummer|Par numéro|Por número|Per numero
+Alfabetic|Alphabetical|Alphabetisch|Alphabétique|Alfabético|Alfabetico
+Cele mai rapide|Fastest|Schnellste|Les plus rapides|Más rápidas|Più veloci
+Cele mai bine cotate|Best rated|Am besten bewertet|Les mieux notées|Mejor valoradas|Più votate
+Gătite recent|Recently cooked|Zuletzt gekocht|Cuisinées récemment|Cocinadas recientemente|Cucinate di recente
+Cele mai puține ingrediente|Fewest ingredients|Wenigste Zutaten|Moins d'ingrédients|Menos ingredientes|Meno ingredienti
+Filtre|Filters|Filter|Filtres|Filtros|Filtri
+Filtre rapide|Quick filters|Schnellfilter|Filtres rapides|Filtros rápidos|Filtri rapidi
+Rapid & ușor|Quick & easy|Schnell & einfach|Rapide & facile|Rápido y fácil|Veloce e facile
+Vegetal sub {0} min|Plant-based under {0} min|Pflanzlich unter {0} Min.|Végétal en moins de {0} min|Vegetal en menos de {0} min|Vegetale sotto i {0} min
+Fără foc sub {0} min|No cooking under {0} min|Ohne Kochen unter {0} Min.|Sans cuisson en moins de {0} min|Sin cocción en menos de {0} min|Senza cottura sotto i {0} min
+Fără lactoză și ouă|Lactose- and egg-free|Laktose- und eifrei|Sans lactose ni œufs|Sin lactosa ni huevo|Senza lattosio e uova
+Picante la cuptor|Spicy oven dishes|Scharfe Ofengerichte|Plats épicés au four|Platos picantes al horno|Piatti piccanti al forno
+Maxim {0} ingrediente|At most {0} ingredients|Höchstens {0} Zutaten|{0} ingrédients maximum|Máximo {0} ingredientes|Al massimo {0} ingredienti
+Pentru {0}+ porții|For {0}+ servings|Für {0}+ Portionen|Pour {0}+ portions|Para {0}+ raciones|Per {0}+ porzioni
+Pentru oaspeți|For guests|Für Gäste|Pour les invités|Para invitados|Per gli ospiti
+Din frigider acum|From the fridge right now|Jetzt aus dem Kühlschrank|Avec ce qu'il y a au frigo|Con lo que hay en la nevera|Da ciò che c'è in frigo
+Salvează filtrul curent|Save current filter|Aktuellen Filter speichern|Enregistrer le filtre actuel|Guardar el filtro actual|Salva il filtro attuale
+Dietă|Diet|Ernährung|Régime|Dieta|Dieta
+Proteine|Proteins|Proteine|Protéines|Proteínas|Proteine
+Masă|Meal|Mahlzeit|Repas|Comida|Pasto
+Nivel|Level|Niveau|Niveau|Nivel|Livello
+Metodă|Method|Methode|Méthode|Método|Metodo
+Restricții & gust|Restrictions & taste|Einschränkungen & Geschmack|Restrictions & goût|Restricciones y sabor|Restrizioni e gusto
+Orientativ, după ingredientele listate; verifică etichetele produselor.|Approximate, based on the listed ingredients; check product labels.|Richtwert anhand der aufgeführten Zutaten; prüfe die Produktetiketten.|Indicatif, d'après les ingrédients listés ; vérifiez les étiquettes des produits.|Orientativo, según los ingredientes indicados; revisa las etiquetas de los productos.|Indicativo, in base agli ingredienti elencati; controlla le etichette dei prodotti.
+Bucătării din lume ({0})|World cuisines ({0})|Küchen der Welt ({0})|Cuisines du monde ({0})|Cocinas del mundo ({0})|Cucine del mondo ({0})
+Conține|Contains|Enthält|Contient|Contiene|Contiene
+Fără|Without|Ohne|Sans|Sin|Senza
+Timp maxim|Max time|Maximale Zeit|Durée maximale|Tiempo máximo|Tempo massimo
+orice|any|beliebig|peu importe|cualquiera|qualsiasi
+Ingrediente|Ingredients|Zutaten|Ingrédients|Ingredientes|Ingredienti
+oricâte|any number|beliebig viele|peu importe|cualquier número|qualsiasi numero
+Porții minime|Minimum servings|Mindestportionen|Portions minimum|Raciones mínimas|Porzioni minime
+Nota ta minimă|Your minimum rating|Deine Mindestbewertung|Votre note minimale|Tu nota mínima|Il tuo voto minimo
+oricare|either|beliebig|au choix|cualquiera|qualsiasi
+Starea|Status|Status|Statut|Estado|Stato
+Negătite|Not cooked yet|Noch nicht gekocht|Pas encore cuisinées|Sin cocinar|Non ancora cucinate
+Am tot în frigider|I have everything in the fridge|Ich habe alles im Kühlschrank|J'ai tout au frigo|Lo tengo todo en la nevera|Ho tutto in frigo
+Lipsesc ≤ {0}|Missing ≤ {0}|Es fehlen ≤ {0}|Il manque ≤ {0}|Faltan ≤ {0}|Mancano ≤ {0}
+Origine|Origin|Herkunft|Origine|Origen|Origine
+Din Notion|From Notion|Aus Notion|Depuis Notion|De Notion|Da Notion
+Sugestii noi|New suggestions|Neue Vorschläge|Nouvelles suggestions|Nuevas sugerencias|Nuovi suggerimenti
+din {0} rețete|of {0} recipes|von {0} Rezepten|sur {0} recettes|de {0} recetas|su {0} ricette
+Ovăz, iaurt, ouă, pancakes, omlete|Oats, yogurt, eggs, pancakes, omelets|Haferflocken, Joghurt, Eier, Pancakes, Omeletts|Avoine, yaourt, œufs, pancakes, omelettes|Avena, yogur, huevos, tortitas, tortillas|Avena, yogurt, uova, pancake, frittate
+Doar secțiunea|Only the section|Nur die Rubrik|Uniquement la rubrique|Solo la sección|Solo la sezione
+sugestie|suggestion|Vorschlag|suggestion|sugerencia|suggerimento
+Ciorbe, supe și creme din toată lumea|Soups, broths and creams from around the world|Suppen, Brühen und Cremes aus aller Welt|Soupes, bouillons et veloutés du monde entier|Sopas, caldos y cremas de todo el mundo|Zuppe, brodi e vellutate da tutto il mondo
+avansat|advanced|fortgeschritten|avancé|avanzado|avanzato
+Tocănițe, chili, curry, preparate cu sos|Stews, chili, curries, dishes with sauce|Eintöpfe, Chili, Currys, Gerichte mit Soße|Ragoûts, chili, currys, plats en sauce|Guisos, chili, currys, platos con salsa|Stufati, chili, curry, piatti con sugo
+Pui, vită, pește la tigaie sau cuptor, clasice de restaurant|Chicken, beef, fish in a pan or oven, restaurant classics|Hähnchen, Rind, Fisch aus Pfanne oder Ofen, Restaurantklassiker|Poulet, bœuf, poisson à la poêle ou au four, classiques de restaurant|Pollo, ternera, pescado a la sartén o al horno, clásicos de restaurante|Pollo, manzo, pesce in padella o al forno, classici da ristorante
+Italia clasică|Classic Italy|Klassisches Italien|L'Italie classique|La Italia clásica|L'Italia classica
+carbonara, lasagna, risotto, pizza|carbonara, lasagna, risotto, pizza|Carbonara, Lasagne, Risotto, Pizza|carbonara, lasagnes, risotto, pizza|carbonara, lasaña, risotto, pizza|carbonara, lasagna, risotto, pizza
+Quinoa, bulgur, tofu, orez, legume umplute|Quinoa, bulgur, tofu, rice, stuffed vegetables|Quinoa, Bulgur, Tofu, Reis, gefülltes Gemüse|Quinoa, boulgour, tofu, riz, légumes farcis|Quinoa, bulgur, tofu, arroz, verduras rellenas|Quinoa, bulgur, tofu, riso, verdure ripiene
+Preparate reci, de la Caesar la poke|Cold dishes, from Caesar to poke|Kalte Gerichte, von Caesar bis Poke|Plats froids, de la César au poke|Platos fríos, de la César al poke|Piatti freddi, dalla Caesar al poke
+Rapide, de la wrap la croque monsieur|Quick, from wraps to croque monsieur|Schnell, vom Wrap bis zum Croque Monsieur|Rapides, du wrap au croque-monsieur|Rápidos, del wrap al croque monsieur|Veloci, dal wrap al croque monsieur
+Iaurt, brânză, creme, gustări reci și calde|Yogurt, cheese, creams, cold and hot snacks|Joghurt, Käse, Cremes, kalte und warme Snacks|Yaourt, fromage, crèmes, en-cas froids et chauds|Yogur, queso, cremas, tentempiés fríos y calientes|Yogurt, formaggio, creme, snack freddi e caldi
+Thailanda, Japonia, Coreea, China, Vietnam|Thailand, Japan, Korea, China, Vietnam|Thailand, Japan, Korea, China, Vietnam|Thaïlande, Japon, Corée, Chine, Viêt Nam|Tailandia, Japón, Corea, China, Vietnam|Thailandia, Giappone, Corea, Cina, Vietnam
+Curry, biryani, dal, paneer, naan|Curry, biryani, dal, paneer, naan|Curry, Biryani, Dal, Paneer, Naan|Curry, biryani, dal, paneer, naan|Curry, biryani, dal, paneer, naan|Curry, biryani, dal, paneer, naan
+Grecia, Spania, Turcia, Liban, Maroc|Greece, Spain, Turkey, Lebanon, Morocco|Griechenland, Spanien, Türkei, Libanon, Marokko|Grèce, Espagne, Turquie, Liban, Maroc|Grecia, España, Turquía, Líbano, Marruecos|Grecia, Spagna, Turchia, Libano, Marocco
+Sarmale, mici, zacuscă, cozonac, papanași, ciorbe, plăcinte|Sarmale, mici, zacuscă, cozonac, papanași, soups, pies|Sarmale, Mici, Zacuscă, Cozonac, Papanași, Suppen, Pasteten|Sarmale, mici, zacuscă, cozonac, papanași, soupes, tourtes|Sarmale, mici, zacuscă, cozonac, papanași, sopas, empanadas|Sarmale, mici, zacuscă, cozonac, papanași, zuppe, torte salate
+Franța, Germania, Spania, Portugalia, Scandinavia, Anglia|France, Germany, Spain, Portugal, Scandinavia, England|Frankreich, Deutschland, Spanien, Portugal, Skandinavien, England|France, Allemagne, Espagne, Portugal, Scandinavie, Angleterre|Francia, Alemania, España, Portugal, Escandinavia, Inglaterra|Francia, Germania, Spagna, Portogallo, Scandinavia, Inghilterra
+Tacos, fajitas, ceviche, empanadas|Tacos, fajitas, ceviche, empanadas|Tacos, Fajitas, Ceviche, Empanadas|Tacos, fajitas, ceviche, empanadas|Tacos, fajitas, ceviche, empanadas|Tacos, fajitas, ceviche, empanadas
+Burger, mac & cheese, fish & chips, BBQ|Burger, mac & cheese, fish & chips, BBQ|Burger, Mac & Cheese, Fish & Chips, BBQ|Burger, mac & cheese, fish & chips, barbecue|Hamburguesa, mac & cheese, fish & chips, barbacoa|Hamburger, mac & cheese, fish & chips, barbecue
+Pâine, focaccia, chifle, bagels, lipii, grisine|Bread, focaccia, rolls, bagels, flatbreads, breadsticks|Brot, Focaccia, Brötchen, Bagels, Fladenbrot, Grissini|Pain, focaccia, petits pains, bagels, galettes, gressins|Pan, focaccia, panecillos, bagels, panes planos, picos|Pane, focaccia, panini, bagel, piadine, grissini
+Zacuscă, gemuri, compoturi, murături, sosuri de casă|Zacuscă, jams, compotes, pickles, homemade sauces|Zacuscă, Marmeladen, Kompotte, Eingelegtes, hausgemachte Soßen|Zacuscă, confitures, compotes, pickles, sauces maison|Zacuscă, mermeladas, compotas, encurtidos, salsas caseras|Zacuscă, marmellate, composte, sottaceti, salse fatte in casa
+Limonade, socată, cocktailuri clasice, vin fiert|Lemonades, socată, classic cocktails, mulled wine|Limonaden, Socată, klassische Cocktails, Glühwein|Limonades, socată, cocktails classiques, vin chaud|Limonadas, socată, cócteles clásicos, vino caliente|Limonate, socată, cocktail classici, vin brulé
+Tiramisu, cheesecake, brownies, baklava, cozonac, papanași|Tiramisu, cheesecake, brownies, baklava, cozonac, papanași|Tiramisu, Cheesecake, Brownies, Baklava, Cozonac, Papanași|Tiramisu, cheesecake, brownies, baklava, cozonac, papanași|Tiramisú, tarta de queso, brownies, baklava, cozonac, papanași|Tiramisù, cheesecake, brownie, baklava, cozonac, papanași
+Caută rețete sau ingrediente (ex: năut, ton, lămâie)…|Search recipes or ingredients (e.g. chickpeas, tuna, lemon)…|Rezepte oder Zutaten suchen (z. B. Kichererbsen, Thunfisch, Zitrone) …|Rechercher des recettes ou des ingrédients (ex. pois chiches, thon, citron)…|Busca recetas o ingredientes (p. ej. garbanzos, atún, limón)…|Cerca ricette o ingredienti (es. ceci, tonno, limone)…
+Caută|Search|Suchen|Rechercher|Buscar|Cerca
+Sortare|Sort|Sortieren|Trier|Ordenar|Ordina
+Grilă|Grid|Raster|Grille|Cuadrícula|Griglia
+Listă|List|Liste|Liste|Lista|Elenco
+cina de după o zi de lucru|dinner after a workday|Abendessen nach einem Arbeitstag|dîner après une journée de travail|cena después de un día de trabajo|cena dopo una giornata di lavoro
+fără carne, fără lactate, rapid|no meat, no dairy, quick|ohne Fleisch, ohne Milchprodukte, schnell|sans viande, sans produits laitiers, rapide|sin carne, sin lácteos, rápido|senza carne, senza latticini, veloce
+nu pornești aragazul|you don't turn on the stove|der Herd bleibt aus|vous n'allumez pas la cuisinière|no enciendes la cocina|non accendi i fornelli
+după ingrediente, orientativ|based on ingredients, approximate|nach Zutaten, Richtwert|d'après les ingrédients, indicatif|según los ingredientes, orientativo|in base agli ingredienti, indicativo
+alergii sau intoleranțe|allergies or intolerances|Allergien oder Unverträglichkeiten|allergies ou intolérances|alergias o intolerancias|allergie o intolleranze
+gust intens, mâinile libere|bold flavor, hands free|kräftiger Geschmack, Hände frei|goût intense, mains libres|sabor intenso, manos libres|gusto intenso, mani libere
+listă scurtă, cost mic|short list, low cost|kurze Liste, geringe Kosten|liste courte, petit budget|lista corta, bajo coste|lista corta, costo basso
+masă în familie sau meal prep|family meal or meal prep|Familienessen oder Meal Prep|repas en famille ou meal prep|comida familiar o meal prep|pasto in famiglia o meal prep
+impresionează fără improvizații|impress without improvising|beeindrucken ohne Improvisation|impressionnez sans improviser|impresiona sin improvisar|fai colpo senza improvvisare
+ai deja tot ce trebuie|you already have everything you need|du hast schon alles, was du brauchst|vous avez déjà tout ce qu'il faut|ya tienes todo lo que necesitas|hai già tutto il necessario
+Nume filtru salvat…|Saved filter name…|Name des gespeicherten Filters …|Nom du filtre enregistré…|Nombre del filtro guardado…|Nome del filtro salvato…
+Nume filtru salvat|Saved filter name|Name des gespeicherten Filters|Nom du filtre enregistré|Nombre del filtro guardado|Nome del filtro salvato
+ingredient, ex|ingredient, e.g.|Zutat, z. B.|ingrédient, ex.|ingrediente, p. ej.|ingrediente, es.
+pui, lămâie|chicken, lemon|Hähnchen, Zitrone|poulet, citron|pollo, limón|pollo, limone
+Adaugă|Add|Hinzufügen|Ajouter|Añadir|Aggiungi
+ingredient de evitat|ingredient to avoid|Zutat, die vermieden werden soll|ingrédient à éviter|ingrediente que evitar|ingrediente da evitare
+Rețete pentru care ai toate ingredientele bifate în „Ce am în frigider”|Recipes for which you have all the ingredients ticked in “What's in my fridge”|Rezepte, für die du alle Zutaten unter „Was ist im Kühlschrank“ abgehakt hast|Recettes pour lesquelles vous avez coché tous les ingrédients dans « Dans mon frigo »|Recetas para las que tienes marcados todos los ingredientes en «Qué hay en mi nevera»|Ricette per cui hai spuntato tutti gli ingredienti in «Cosa c'è in frigo»
+Favorită|Favorite|Favorit|Favori|Favorita|Preferita
+Listă de cumpărături|Shopping list|Einkaufsliste|Liste de courses|Lista de la compra|Lista della spesa
+Planificator săptămânal|Weekly planner|Wochenplaner|Planificateur hebdomadaire|Planificador semanal|Pianificatore settimanale
+Planifică mesele, apoi generează lista de cumpărături|Plan your meals, then generate the shopping list|Plane deine Mahlzeiten und erstelle dann die Einkaufsliste|Planifiez vos repas, puis générez la liste de courses|Planifica tus comidas y luego genera la lista de la compra|Pianifica i pasti, poi genera la lista della spesa
+Completează automat|Fill in automatically|Automatisch ausfüllen|Remplir automatiquement|Completar automáticamente|Compila automaticamente
+Toată săptămâna|Whole week|Ganze Woche|Toute la semaine|Toda la semana|Tutta la settimana
+Golește|Clear|Leeren|Vider|Vaciar|Svuota
+{0} mese planificate|{0} meals planned|{0} Mahlzeiten geplant|{0} repas planifiés|{0} comidas planificadas|{0} pasti pianificati
+{0} min de gătit|{0} min of cooking|{0} Min. Kochzeit|{0} min de cuisson|{0} min de cocina|{0} min di cottura
+Planul → lista de cumpărături|Plan → shopping list|Plan → Einkaufsliste|Plan → liste de courses|Plan → lista de la compra|Piano → lista della spesa
+cu un plan complet generezi dintr-un click lista de cumpărături, deci cumperi o singură dată și nu arunci mâncare.|with a full plan you generate the shopping list in one click, so you shop once and don't throw food away.|Mit einem vollständigen Plan erstellst du die Einkaufsliste mit einem Klick, kaufst also nur einmal ein und wirfst kein Essen weg.|avec un plan complet, vous générez la liste de courses en un clic : vous faites vos achats une seule fois et ne gaspillez pas de nourriture.|con un plan completo generas la lista de la compra con un clic, así compras una sola vez y no tiras comida.|con un piano completo generi la lista della spesa con un clic, così fai la spesa una volta sola e non sprechi cibo.
+Săptămâna anterioară|Previous week|Vorherige Woche|Semaine précédente|Semana anterior|Settimana precedente
+Săptămâna următoare|Next week|Nächste Woche|Semaine suivante|Semana siguiente|Settimana successiva
+Cantitățile se adună automat din rețetele alese|Quantities are added up automatically from the chosen recipes|Die Mengen werden automatisch aus den gewählten Rezepten summiert|Les quantités sont additionnées automatiquement à partir des recettes choisies|Las cantidades se suman automáticamente a partir de las recetas elegidas|Le quantità vengono sommate automaticamente dalle ricette scelte
+Rețete în listă ({0})|Recipes in the list ({0})|Rezepte in der Liste ({0})|Recettes dans la liste ({0})|Recetas en la lista ({0})|Ricette nell'elenco ({0})
+Ajustează porțiile|Adjust servings|Portionen anpassen|Ajuster les portions|Ajustar las raciones|Regola le porzioni
+cantitățile se recalculează|quantities are recalculated|die Mengen werden neu berechnet|les quantités sont recalculées|las cantidades se recalculan|le quantità vengono ricalcolate
+Adaugă rețetă|Add recipe|Rezept hinzufügen|Ajouter une recette|Añadir receta|Aggiungi ricetta
+Lista e goală. Apasă coșul de pe o rețetă sau planifică săptămâna.|The list is empty. Tap the cart on a recipe or plan the week.|Die Liste ist leer. Tippe bei einem Rezept auf den Warenkorb oder plane die Woche.|La liste est vide. Appuyez sur le panier d'une recette ou planifiez la semaine.|La lista está vacía. Pulsa el carrito de una receta o planifica la semana.|L'elenco è vuoto. Tocca il carrello di una ricetta o pianifica la settimana.
+Răsfoiește rețetele|Browse recipes|Rezepte durchstöbern|Parcourir les recettes|Explorar recetas|Sfoglia le ricette
+Găsește rețete după ingredientele pe care le ai|Find recipes based on the ingredients you have|Rezepte nach den Zutaten finden, die du hast|Trouvez des recettes selon les ingrédients que vous avez|Encuentra recetas según los ingredientes que tienes|Trova ricette in base agli ingredienti che hai
+Ce ai acasă?|What do you have at home?|Was hast du zu Hause?|Qu'avez-vous à la maison ?|¿Qué tienes en casa?|Cosa hai in casa?
+Bifează ingredientele pe care le ai|Tick the ingredients you have|Hake die Zutaten ab, die du hast|Cochez les ingrédients que vous avez|Marca los ingredientes que tienes|Spunta gli ingredienti che hai
+{0} ingrediente selectate|{0} ingredients selected|{0} Zutaten ausgewählt|{0} ingrédients sélectionnés|{0} ingredientes seleccionados|{0} ingredienti selezionati
+Condimentele sunt în casă|Spices are in the house|Gewürze sind im Haus|Les épices sont à la maison|Las especias están en casa|Le spezie sono in casa
+Bifează mai sus ce ai în frigider și în cămară. Îți arăt ce poți găti acum și ce îți lipsește.|Tick above what you have in the fridge and pantry. I'll show you what you can cook now and what you're missing.|Hake oben ab, was du im Kühlschrank und in der Speisekammer hast. Ich zeige dir, was du jetzt kochen kannst und was dir fehlt.|Cochez ci-dessus ce que vous avez au frigo et dans le garde-manger. Je vous montre ce que vous pouvez cuisiner maintenant et ce qu'il vous manque.|Marca arriba lo que tienes en la nevera y en la despensa. Te muestro qué puedes cocinar ahora y qué te falta.|Spunta qui sopra ciò che hai in frigo e in dispensa. Ti mostro cosa puoi cucinare ora e cosa ti manca.

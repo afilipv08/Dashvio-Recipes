@@ -1,0 +1,5 @@
+rețetele de {0}–{1} stele sunt cele de repetat în plan; cele de {2}–{3} stele pot fi excluse din sugestii.|recipes rated {0}–{1} stars are the ones to repeat in the plan; those rated {2}–{3} stars can be excluded from suggestions.|Rezepte mit {0}–{1} Sternen solltest du im Plan wiederholen; die mit {2}–{3} Sternen kannst du aus den Vorschlägen ausschließen.|les recettes de {0}–{1} étoiles sont celles à refaire dans le plan ; celles de {2}–{3} étoiles peuvent être exclues des suggestions.|las recetas de {0}–{1} estrellas son las que conviene repetir en el plan; las de {2}–{3} estrellas se pueden excluir de las sugerencias.|le ricette da {0}–{1} stelle sono quelle da ripetere nel piano; quelle da {2}–{3} stelle si possono escludere dai suggerimenti.
+Gătită de {0} ori|Cooked {0} times|{0} Mal gekocht|Cuisinée {0} fois|Cocinada {0} veces|Cucinata {0} volte
+Bună dimineața|Good morning|Guten Morgen|Bonjour|Buenos días|Buongiorno
+Bună ziua|Hello|Guten Tag|Bonjour|Buenas tardes|Buon pomeriggio
+Bună seara|Good evening|Guten Abend|Bonsoir|Buenas noches|Buonasera

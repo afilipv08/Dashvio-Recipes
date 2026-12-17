@@ -1,0 +1,7630 @@
+{
+"REȚETE": [
+"REȚETE"
+],
+"Acasă": [
+"Acasă"
+],
+"Rețete": [
+"Rețete"
+],
+"Toate": [
+"Toate"
+],
+"Mic dejun": [
+"Mic dejun"
+],
+"Supe & ciorbe": [
+"Supe & ciorbe"
+],
+"Mâncare gătită": [
+"Mâncare gătită"
+],
+"Carne & pește": [
+"Carne & pește"
+],
+"Paste, risotto & pizza": [
+"Paste, risotto & pizza"
+],
+"Cereale & vegetal": [
+"Cereale & vegetal"
+],
+"Salate & bowl-uri": [
+"Salate & bowl-uri"
+],
+"Sandvișuri & wrap-uri": [
+"Sandvișuri & wrap-uri"
+],
+"Gustări & aperitive": [
+"Gustări & aperitive"
+],
+"Asia": [
+"Asia"
+],
+"India": [
+"India"
+],
+"Mediterana & Orient": [
+"Mediterana & Orient"
+],
+"România & Europa de Est": [
+"România & Europa de Est"
+],
+"Europa de Vest & Nord": [
+"Europa de Vest & Nord"
+],
+"Mexic & America Latină": [
+"Mexic & America Latină"
+],
+"Clasice americane & britanice": [
+"Clasice americane & britanice"
+],
+"Pâine & patiserie": [
+"Pâine & patiserie"
+],
+"Conserve, dulcețuri & murături": [
+"Conserve, dulcețuri & murături"
+],
+"Băuturi & smoothie": [
+"Băuturi & smoothie"
+],
+"Deserturi": [
+"Deserturi"
+],
+"PLANIFICARE": [
+"PLANIFICARE"
+],
+"Planificator": [
+"Planificator"
+],
+"Cumpărături": [
+"Cumpărături"
+],
+"Ce am în frigider": [
+"Ce am în frigider"
+],
+"URMĂRIRE": [
+"URMĂRIRE"
+],
+"Jurnal": [
+"Jurnal"
+],
+"Statistici": [
+"Statistici"
+],
+"Setări": [
+"Setări"
+],
+"DASHIVO": [
+"DASHIVO"
+],
+"REȚETE · din Notion · v{0}": [
+"REȚETE · din Notion · v1.0"
+],
+"{0} rețete · Joi, {1} decembrie {2}": [
+"361 rețete · Joi, 17 decembrie 2026"
+],
+"{0} din Notion + {1} sugestii": [
+"50 din Notion + 311 sugestii"
+],
+"Gătite": [
+"Gătite"
+],
+"Favorite": [
+"Favorite"
+],
+"marcate cu ♥": [
+"marcate cu ♥"
+],
+"Timp mediu": [
+"Timp mediu"
+],
+"{0} min": [
+"65 min",
+"25 min",
+"15 min"
+],
+"{0} rețete ≤ {1} min": [
+"36 rețete ≤ 10 min"
+],
+"Lista de cumpărături": [
+"Lista de cumpărături"
+],
+"goală": [
+"goală"
+],
+"Impact:": [
+"Impact:"
+],
+"{0} din {1} rețete se fac în cel mult {2} minute și {3} nu cer deloc foc: ai mereu o variantă pentru zilele fără timp. Doar {4} au fost gătite până acum, deci majoritatea meniului încă nu e testată; notează ce gătești ca să vezi ce merită repetat.": [
+"36 din 361 rețete se fac în cel mult 10 minute și 50 nu cer deloc foc: ai mereu o variantă pentru zilele fără timp. Doar 0 au fost gătite până acum, deci majoritatea meniului încă nu e testată; notează ce gătești ca să vezi ce merită repetat.",
+"36 din 361 rețete se fac în cel mult 10 minute și 50 nu cer deloc foc: ai mereu o variantă pentru zilele fără timp. Doar 1 au fost gătite până acum, deci majoritatea meniului încă nu e testată; notează ce gătești ca să vezi ce merită repetat."
+],
+"Bună ziua, Filip · Ce gătești azi?": [
+"Bună ziua, Filip · Ce gătești azi?"
+],
+"Ardei umplut cu linte și quinoa": [
+"Ardei umplut cu linte și quinoa"
+],
+"Vegetal": [
+"Vegetal"
+],
+"încă negătită": [
+"încă negătită"
+],
+"{0} ardei mare · {1} g linte fiartă · {2} g quinoa fiartă · {3} g roșii pasate · pătrunjel": [
+"1 ardei mare · 100 g linte fiartă · 100 g quinoa fiartă · 70 g roșii pasate · pătrunjel"
+],
+"Deschide rețeta": [
+"Deschide rețeta"
+],
+"Altă idee": [
+"Altă idee"
+],
+"Pune în plan": [
+"Pune în plan"
+],
+"Planul de azi": [
+"Planul de azi"
+],
+"Joi, {0} decembrie {1}": [
+"Joi, 17 decembrie 2026"
+],
+"— nepus în plan": [
+"— nepus în plan"
+],
+"Prânz": [
+"Prânz"
+],
+"Cină": [
+"Cină"
+],
+"Rapide, sub {0} minute": [
+"Rapide, sub 10 minute"
+],
+"Când nu ai timp": [
+"Când nu ai timp"
+],
+"Vezi toate": [
+"Vezi toate"
+],
+"Wrap vegetarian cu hummus": [
+"Wrap vegetarian cu hummus"
+],
+"{0} min · Vegetal": [
+"5 min · Vegetal",
+"10 min · Vegetal",
+"20 min · Vegetal"
+],
+"Brânză cottage cu legume și crackers integrali": [
+"Brânză cottage cu legume și crackers integrali"
+],
+"{0} min · Vegetarian": [
+"5 min · Vegetarian",
+"50 min · Vegetarian",
+"45 min · Vegetarian"
+],
+"Overnight oats cu iaurt și fructe": [
+"Overnight oats cu iaurt și fructe"
+],
+"Sandviș integral cu sardine și avocado": [
+"Sandviș integral cu sardine și avocado"
+],
+"{0} min · Pește": [
+"5 min · Pește",
+"20 min · Pește",
+"7 min · Pește"
+],
+"Iaurt grecesc cu năut și castravete": [
+"Iaurt grecesc cu năut și castravete"
+],
+"Lipie cu brânză cottage și spanac": [
+"Lipie cu brânză cottage și spanac"
+],
+"Secțiuni": [
+"Secțiuni"
+],
+"Răsfoiește rețetele după tipul de preparat": [
+"Răsfoiește rețetele după tipul de preparat"
+],
+"{0} rețete": [
+"16 rețete",
+"17 rețete",
+"23 rețete"
+],
+"Sursa principală de proteine": [
+"Sursa principală de proteine"
+],
+"Prima proteină din fiecare rețetă": [
+"Prima proteină din fiecare rețetă"
+],
+"Alte legume: {0}": [
+"Alte legume: 74"
+],
+"Ou: {0}": [
+"Ou: 69"
+],
+"Pui: {0}": [
+"Pui: 51"
+],
+"Vită: {0}": [
+"Vită: 46"
+],
+"Leguminoase: {0}": [
+"Leguminoase: 35"
+],
+"Lactate: {0}": [
+"Lactate: 26"
+],
+"Porc: {0}": [
+"Porc: 18"
+],
+"Creveți: {0}": [
+"Creveți: 13"
+],
+"Ton: {0}": [
+"Ton: 6"
+],
+"Somon: {0}": [
+"Somon: 5"
+],
+"Tofu: {0}": [
+"Tofu: 5"
+],
+"Curcan: {0}": [
+"Curcan: 4"
+],
+"Miel: {0}": [
+"Miel: 4"
+],
+"Sardine: {0}": [
+"Sardine: 2"
+],
+"Cod: {0}": [
+"Cod: 1"
+],
+"Păstrăv: {0}": [
+"Păstrăv: 1"
+],
+"Fructe de mare: {0}": [
+"Fructe de mare: 1"
+],
+"rețete": [
+"rețete"
+],
+"Alte legume": [
+"Alte legume"
+],
+"Ou": [
+"Ou"
+],
+"Pui": [
+"Pui"
+],
+"Vită": [
+"Vită"
+],
+"Leguminoase": [
+"Leguminoase"
+],
+"Lactate": [
+"Lactate"
+],
+"Porc": [
+"Porc"
+],
+"Creveți": [
+"Creveți"
+],
+"Ton": [
+"Ton"
+],
+"Somon": [
+"Somon"
+],
+"Tofu": [
+"Tofu"
+],
+"Curcan": [
+"Curcan"
+],
+"Miel": [
+"Miel"
+],
+"Sardine": [
+"Sardine"
+],
+"Cod": [
+"Cod"
+],
+"Păstrăv": [
+"Păstrăv"
+],
+"Fructe de mare": [
+"Fructe de mare"
+],
+"Cât durează": [
+"Cât durează"
+],
+"Rețete pe intervale de timp": [
+"Rețete pe intervale de timp"
+],
+"≤ {0} min": [
+"≤ 5 min",
+"≤ 10 min",
+"≤ 20 min"
+],
+"De încercat": [
+"De încercat"
+],
+"Rețete negătite încă, alese pentru azi": [
+"Rețete negătite încă, alese pentru azi"
+],
+"Surprinde-mă": [
+"Surprinde-mă"
+],
+"Salată de boeuf": [
+"Salată de boeuf"
+],
+"{0} min · Carne": [
+"70 min · Carne",
+"30 min · Carne",
+"150 min · Carne"
+],
+"Cod cu fasole verde și cartofi natur": [
+"Cod cu fasole verde și cartofi natur"
+],
+"Mic dejun englezesc (full English)": [
+"Mic dejun englezesc (full English)"
+],
+"Ciorbă de burtă": [
+"Ciorbă de burtă"
+],
+"Käsespätzle (găluște cu brânză)": [
+"Käsespätzle (găluște cu brânză)"
+],
+"Salată cu edamame și quinoa": [
+"Salată cu edamame și quinoa"
+],
+"Plan": [
+"Plan"
+],
+"Meniu": [
+"Meniu"
+],
+"Navigare principală": [
+"Navigare principală"
+],
+"Închide meniul": [
+"Închide meniul"
+],
+"Navigare": [
+"Navigare"
+],
+"Căutare rapidă ( / )": [
+"Căutare rapidă ( / )"
+],
+"Caută (/)": [
+"Caută (/)"
+],
+"Rețetă aleatorie (R)": [
+"Rețetă aleatorie (R)"
+],
+"Rețetă aleatorie": [
+"Rețetă aleatorie"
+],
+"Design": [
+"Design"
+],
+"Alege designul": [
+"Alege designul"
+],
+"Sus": [
+"Sus"
+],
+"Navigare rapidă": [
+"Navigare rapidă"
+],
+"Meniu complet": [
+"Meniu complet"
+],
+"Caută, filtrează și sortează cele {0} rețete": [
+"Caută, filtrează și sortează cele 361 rețete"
+],
+"🍳 Mic dejun": [
+"🍳 Mic dejun"
+],
+"🍲 Supe & ciorbe": [
+"🍲 Supe & ciorbe"
+],
+"🥘 Mâncare gătită": [
+"🥘 Mâncare gătită"
+],
+"🍗 Carne & pește": [
+"🍗 Carne & pește"
+],
+"🍝 Paste, risotto & pizza": [
+"🍝 Paste, risotto & pizza"
+],
+"🥦 Cereale & vegetal": [
+"🥦 Cereale & vegetal"
+],
+"🥗 Salate & bowl-uri": [
+"🥗 Salate & bowl-uri"
+],
+"🥪 Sandvișuri & wrap-uri": [
+"🥪 Sandvișuri & wrap-uri"
+],
+"🧀 Gustări & aperitive": [
+"🧀 Gustări & aperitive"
+],
+"🥢 Asia": [
+"🥢 Asia"
+],
+"🍛 India": [
+"🍛 India"
+],
+"🫒 Mediterana & Orient": [
+"🫒 Mediterana & Orient"
+],
+"🇷🇴 România & Europa de Est": [
+"🇷🇴 România & Europa de Est"
+],
+"🥨 Europa de Vest & Nord": [
+"🥨 Europa de Vest & Nord"
+],
+"🌮 Mexic & America Latină": [
+"🌮 Mexic & America Latină"
+],
+"🍔 Clasice americane & britanice": [
+"🍔 Clasice americane & britanice"
+],
+"🥖 Pâine & patiserie": [
+"🥖 Pâine & patiserie"
+],
+"🫙 Conserve, dulcețuri & murături": [
+"🫙 Conserve, dulcețuri & murături"
+],
+"🥤 Băuturi & smoothie": [
+"🥤 Băuturi & smoothie"
+],
+"🍰 Deserturi": [
+"🍰 Deserturi"
+],
+"După număr": [
+"După număr"
+],
+"Alfabetic": [
+"Alfabetic"
+],
+"Cele mai rapide": [
+"Cele mai rapide"
+],
+"Cele mai bine cotate": [
+"Cele mai bine cotate"
+],
+"Gătite recent": [
+"Gătite recent"
+],
+"Cele mai puține ingrediente": [
+"Cele mai puține ingrediente"
+],
+"Filtre": [
+"Filtre"
+],
+"Filtre rapide": [
+"Filtre rapide"
+],
+"⚡ Rapid & ușor": [
+"⚡ Rapid & ușor"
+],
+"🌱 Vegetal sub {0} min": [
+"🌱 Vegetal sub 30 min"
+],
+"🥗 Fără foc sub {0} min": [
+"🥗 Fără foc sub 15 min"
+],
+"🌾 Fără gluten": [
+"🌾 Fără gluten"
+],
+"🥛 Fără lactoză și ouă": [
+"🥛 Fără lactoză și ouă"
+],
+"🌶️ Picante la cuptor": [
+"🌶️ Picante la cuptor"
+],
+"🛒 Maxim {0} ingrediente": [
+"🛒 Maxim 6 ingrediente"
+],
+"👨‍👩‍👧 Pentru {0}+ porții": [
+"👨‍👩‍👧 Pentru 4+ porții"
+],
+"🏆 Pentru oaspeți": [
+"🏆 Pentru oaspeți"
+],
+"🧊 Din frigider acum": [
+"🧊 Din frigider acum"
+],
+"Salvează filtrul curent": [
+"Salvează filtrul curent"
+],
+"Dietă": [
+"Dietă"
+],
+"Carne": [
+"Carne"
+],
+"Pește": [
+"Pește"
+],
+"Vegetarian": [
+"Vegetarian"
+],
+"Proteine": [
+"Proteine"
+],
+"Masă": [
+"Masă"
+],
+"Prânz / cină": [
+"Prânz / cină"
+],
+"Desert": [
+"Desert"
+],
+"Băutură": [
+"Băutură"
+],
+"Patiserie": [
+"Patiserie"
+],
+"Conserve": [
+"Conserve"
+],
+"Fără foc": [
+"Fără foc"
+],
+"Nivel": [
+"Nivel"
+],
+"Ușor": [
+"Ușor"
+],
+"Mediu": [
+"Mediu"
+],
+"Avansat": [
+"Avansat"
+],
+"Metodă": [
+"Metodă"
+],
+"Cuptor": [
+"Cuptor"
+],
+"Tigaie": [
+"Tigaie"
+],
+"Fierbere": [
+"Fierbere"
+],
+"Grătar": [
+"Grătar"
+],
+"Friteuză": [
+"Friteuză"
+],
+"Blender": [
+"Blender"
+],
+"Restricții & gust": [
+"Restricții & gust"
+],
+"Fără gluten": [
+"Fără gluten"
+],
+"Fără lactoză": [
+"Fără lactoză"
+],
+"Fără ouă": [
+"Fără ouă"
+],
+"Fără nuci": [
+"Fără nuci"
+],
+"Fără zahăr adăugat": [
+"Fără zahăr adăugat"
+],
+"Picant": [
+"Picant"
+],
+"Orientativ, după ingredientele listate; verifică etichetele produselor.": [
+"Orientativ, după ingredientele listate; verifică etichetele produselor."
+],
+"Bucătării din lume ({0})": [
+"Bucătării din lume (38)"
+],
+"SUA": [
+"SUA"
+],
+"Italia": [
+"Italia"
+],
+"Franța": [
+"Franța"
+],
+"Mexic": [
+"Mexic"
+],
+"România": [
+"România"
+],
+"Marea Britanie": [
+"Marea Britanie"
+],
+"Japonia": [
+"Japonia"
+],
+"Grecia": [
+"Grecia"
+],
+"Spania": [
+"Spania"
+],
+"China": [
+"China"
+],
+"Coreea": [
+"Coreea"
+],
+"Thailanda": [
+"Thailanda"
+],
+"Turcia": [
+"Turcia"
+],
+"Liban": [
+"Liban"
+],
+"Brazilia": [
+"Brazilia"
+],
+"Indonezia": [
+"Indonezia"
+],
+"Portugalia": [
+"Portugalia"
+],
+"Rusia": [
+"Rusia"
+],
+"Belgia": [
+"Belgia"
+],
+"Cuba": [
+"Cuba"
+],
+"Germania": [
+"Germania"
+],
+"Peru": [
+"Peru"
+],
+"Polonia": [
+"Polonia"
+],
+"Suedia": [
+"Suedia"
+],
+"Vietnam": [
+"Vietnam"
+],
+"Australia": [
+"Australia"
+],
+"Austria": [
+"Austria"
+],
+"Elveția": [
+"Elveția"
+],
+"Georgia": [
+"Georgia"
+],
+"Israel": [
+"Israel"
+],
+"Jamaica": [
+"Jamaica"
+],
+"Malaezia": [
+"Malaezia"
+],
+"Maroc": [
+"Maroc"
+],
+"Orientul Mijlociu": [
+"Orientul Mijlociu"
+],
+"Siria": [
+"Siria"
+],
+"Ungaria": [
+"Ungaria"
+],
+"Venezuela": [
+"Venezuela"
+],
+"Conține": [
+"Conține"
+],
+"Fără": [
+"Fără"
+],
+"Timp maxim": [
+"Timp maxim"
+],
+"orice": [
+"orice"
+],
+"Ingrediente": [
+"Ingrediente"
+],
+"oricâte": [
+"oricâte"
+],
+"Porții minime": [
+"Porții minime"
+],
+"Nota ta minimă": [
+"Nota ta minimă"
+],
+"oricare": [
+"oricare"
+],
+"Starea": [
+"Starea"
+],
+"♥ Favorite": [
+"♥ Favorite"
+],
+"Negătite": [
+"Negătite"
+],
+"🧊 Am tot în frigider": [
+"🧊 Am tot în frigider"
+],
+"🧊 Lipsesc ≤ {0}": [
+"🧊 Lipsesc ≤ 2"
+],
+"Origine": [
+"Origine"
+],
+"Din Notion": [
+"Din Notion"
+],
+"Sugestii noi": [
+"Sugestii noi"
+],
+"din {0} rețete": [
+"din 361 rețete"
+],
+"nu ai niciun filtru activ, deci vezi toate cele {0} rețete în tot meniul. Fiecare filtru nou îngustează lista; vezi aici cât taie.": [
+"nu ai niciun filtru activ, deci vezi toate cele 361 rețete în tot meniul. Fiecare filtru nou îngustează lista; vezi aici cât taie."
+],
+"Ovăz, iaurt, ouă, pancakes, omlete": [
+"Ovăz, iaurt, ouă, pancakes, omlete"
+],
+"Doar secțiunea": [
+"Doar secțiunea"
+],
+"Frittata cu spanac și ciuperci": [
+"Frittata cu spanac și ciuperci"
+],
+"ou": [
+"ou"
+],
+"lactate": [
+"lactate"
+],
+"fără foc": [
+"fără foc"
+],
+"Skyr cu mere, ovăz și nuci": [
+"Skyr cu mere, ovăz și nuci"
+],
+"Terci de ovăz cu mere și scorțișoară": [
+"Terci de ovăz cu mere și scorțișoară"
+],
+"sugestie": [
+"sugestie"
+],
+"Chia pudding cu fructe de pădure": [
+"Chia pudding cu fructe de pădure"
+],
+"Toast integral cu avocado și ou fiert": [
+"Toast integral cu avocado și ou fiert"
+],
+"Granola caldă de ovăz cu iaurt": [
+"Granola caldă de ovăz cu iaurt"
+],
+"Pancakes pufoase americane": [
+"Pancakes pufoase americane"
+],
+"French toast (pâine prăjită în ou)": [
+"French toast (pâine prăjită în ou)"
+],
+"porc": [
+"porc"
+],
+"Congee (terci de orez cu ou)": [
+"Congee (terci de orez cu ou)"
+],
+"Poha (fulgi de orez cu legume)": [
+"Poha (fulgi de orez cu legume)"
+],
+"🌶 picant": [
+"🌶 picant"
+],
+"Avocado toast cu ou poșat": [
+"Avocado toast cu ou poșat"
+],
+"Waffles belgiene": [
+"Waffles belgiene"
+],
+"Hash browns crocante": [
+"Hash browns crocante"
+],
+"Burrito de dimineață cu ou și fasole": [
+"Burrito de dimineață cu ou și fasole"
+],
+"leguminoase": [
+"leguminoase"
+],
+"Ciorbe, supe și creme din toată lumea": [
+"Ciorbe, supe și creme din toată lumea"
+],
+"Supă de roșii cu busuioc și năut": [
+"Supă de roșii cu busuioc și năut"
+],
+"Supă de ciuperci cu ovăz": [
+"Supă de ciuperci cu ovăz"
+],
+"Supă franțuzească de ceapă": [
+"Supă franțuzească de ceapă"
+],
+"vită": [
+"vită"
+],
+"Supă miso cu tofu": [
+"Supă miso cu tofu"
+],
+"tofu": [
+"tofu"
+],
+"Tom yum cu creveți": [
+"Tom yum cu creveți"
+],
+"creveți": [
+"creveți"
+],
+"Ramen cu ou și carne de porc": [
+"Ramen cu ou și carne de porc"
+],
+"avansat": [
+"avansat"
+],
+"Minestrone": [
+"Minestrone"
+],
+"Supă avgolemono cu pui": [
+"Supă avgolemono cu pui"
+],
+"pui": [
+"pui"
+],
+"Supă iute-acrișoară (hot and sour)": [
+"Supă iute-acrișoară (hot and sour)"
+],
+"Tom kha gai (supă cu pui și lapte de cocos)": [
+"Tom kha gai (supă cu pui și lapte de cocos)"
+],
+"Fasolada (supă de fasole grecească)": [
+"Fasolada (supă de fasole grecească)"
+],
+"Salmorejo cordobez": [
+"Salmorejo cordobez"
+],
+"Harira (supă marocană cu năut și linte)": [
+"Harira (supă marocană cu năut și linte)"
+],
+"miel": [
+"miel"
+],
+"Supă cremă de roșii cu busuioc": [
+"Supă cremă de roșii cu busuioc"
+],
+"Supă cremă de ciuperci": [
+"Supă cremă de ciuperci"
+],
+"Supă de mazăre despicată cu șuncă": [
+"Supă de mazăre despicată cu șuncă"
+],
+"Tocănițe, chili, curry, preparate cu sos": [
+"Tocănițe, chili, curry, preparate cu sos"
+],
+"Curry de linte roșie": [
+"Curry de linte roșie"
+],
+"Tocăniță de năut cu pui": [
+"Tocăniță de năut cu pui"
+],
+"Chili cu curcan și fasole roșie": [
+"Chili cu curcan și fasole roșie"
+],
+"curcan": [
+"curcan"
+],
+"Fasole albă cu spanac și roșii": [
+"Fasole albă cu spanac și roșii"
+],
+"Mâncare de mazăre cu pui": [
+"Mâncare de mazăre cu pui"
+],
+"Tocăniță de fasole verde cu pui": [
+"Tocăniță de fasole verde cu pui"
+],
+"Varză dulce cu curcan": [
+"Varză dulce cu curcan"
+],
+"Tocăniță de ciuperci cu mămăligă": [
+"Tocăniță de ciuperci cu mămăligă"
+],
+"Chili vegetarian cu fasole și porumb": [
+"Chili vegetarian cu fasole și porumb"
+],
+"Boeuf bourguignon": [
+"Boeuf bourguignon"
+],
+"Coq au vin (pui în vin roșu)": [
+"Coq au vin (pui în vin roșu)"
+],
+"Beef Stroganoff": [
+"Beef Stroganoff"
+],
+"Osso buco alla milanese": [
+"Osso buco alla milanese"
+],
+"Pui cacciatore": [
+"Pui cacciatore"
+],
+"Giouvetsi (carne de vită cu orzo)": [
+"Giouvetsi (carne de vită cu orzo)"
+],
+"Feijoada simplificată": [
+"Feijoada simplificată"
+],
+"Pui, vită, pește la tigaie sau cuptor, clasice de restaurant": [
+"Pui, vită, pește la tigaie sau cuptor, clasice de restaurant"
+],
+"Pui cu orez brun și broccoli": [
+"Pui cu orez brun și broccoli"
+],
+"Somon cu quinoa și fasole verde": [
+"Somon cu quinoa și fasole verde"
+],
+"somon": [
+"somon"
+],
+"Chifteluțe de curcan cu cușcuș integral": [
+"Chifteluțe de curcan cu cușcuș integral"
+],
+"Chifteluțe de pui cu dovlecel": [
+"Chifteluțe de pui cu dovlecel"
+],
+"Curcan cu legume la tigaie": [
+"Curcan cu legume la tigaie"
+],
+"Pui cu cușcuș și lămâie": [
+"Pui cu cușcuș și lămâie"
+],
+"Shaorma sănătoasă la caserolă": [
+"Shaorma sănătoasă la caserolă"
+],
+"Pui cu cartof dulce și salată": [
+"Pui cu cartof dulce și salată"
+],
+"cod": [
+"cod"
+],
+"Păstrăv cu bulgur și dovlecel": [
+"Păstrăv cu bulgur și dovlecel"
+],
+"păstrăv": [
+"păstrăv"
+],
+"Wiener Schnitzel": [
+"Wiener Schnitzel"
+],
+"Steak frites": [
+"Steak frites"
+],
+"Beef Wellington": [
+"Beef Wellington"
+],
+"Pui la cuptor cu lămâie și rozmarin": [
+"Pui la cuptor cu lămâie și rozmarin"
+],
+"Saltimbocca alla romana": [
+"Saltimbocca alla romana"
+],
+"Pui la cuptor cu legume (roasted chicken)": [
+"Pui la cuptor cu legume (roasted chicken)"
+],
+"Italia clasică: carbonara, lasagna, risotto, pizza": [
+"Italia clasică: carbonara, lasagna, risotto, pizza"
+],
+"Paste integrale cu pui și roșii": [
+"Paste integrale cu pui și roșii"
+],
+"Paste integrale cu ton și năut": [
+"Paste integrale cu ton și năut"
+],
+"ton": [
+"ton"
+],
+"Spaghete carbonara": [
+"Spaghete carbonara"
+],
+"Spaghete aglio e olio": [
+"Spaghete aglio e olio"
+],
+"Penne all'arrabbiata": [
+"Penne all'arrabbiata"
+],
+"Spaghete cacio e pepe": [
+"Spaghete cacio e pepe"
+],
+"Ragù alla bolognese cu tagliatelle": [
+"Ragù alla bolognese cu tagliatelle"
+],
+"Lasagna": [
+"Lasagna"
+],
+"Paste alla puttanesca": [
+"Paste alla puttanesca"
+],
+"Fettuccine Alfredo": [
+"Fettuccine Alfredo"
+],
+"Pasta alla Norma (cu vinete)": [
+"Pasta alla Norma (cu vinete)"
+],
+"Penne alla vodka": [
+"Penne alla vodka"
+],
+"Pizza Margherita": [
+"Pizza Margherita"
+],
+"Focaccia cu rozmarin și sare grunjoasă": [
+"Focaccia cu rozmarin și sare grunjoasă"
+],
+"Quiche Lorraine": [
+"Quiche Lorraine"
+],
+"Bruschette cu roșii și busuioc": [
+"Bruschette cu roșii și busuioc"
+],
+"Spaghete cu chiftele (spaghetti and meatballs)": [
+"Spaghete cu chiftele (spaghetti and meatballs)"
+],
+"Baked ziti (paste coapte cu mozzarella)": [
+"Baked ziti (paste coapte cu mozzarella)"
+],
+"Pasta primavera cu legume": [
+"Pasta primavera cu legume"
+],
+"Pizza quattro formaggi": [
+"Pizza quattro formaggi"
+],
+"Calzone cu mozzarella și șuncă": [
+"Calzone cu mozzarella și șuncă"
+],
+"Parmigiana de vinete": [
+"Parmigiana de vinete"
+],
+"Pasta e fagioli (paste cu fasole)": [
+"Pasta e fagioli (paste cu fasole)"
+],
+"Quinoa, bulgur, tofu, orez, legume umplute": [
+"Quinoa, bulgur, tofu, orez, legume umplute"
+],
+"Quinoa cu legume": [
+"Quinoa cu legume"
+],
+"Bulgur cu năut și pătrunjel": [
+"Bulgur cu năut și pătrunjel"
+],
+"Tofu cu legume asiatice": [
+"Tofu cu legume asiatice"
+],
+"Cartof dulce cu fasole neagră": [
+"Cartof dulce cu fasole neagră"
+],
+"Falafel la cuptor cu salată": [
+"Falafel la cuptor cu salată"
+],
+"Gratin dauphinois": [
+"Gratin dauphinois"
+],
+"Piure de cartofi cremos": [
+"Piure de cartofi cremos"
+],
+"Cartofi copți cu cașcaval și smântână": [
+"Cartofi copți cu cașcaval și smântână"
+],
+"Preparate reci, de la Caesar la poke": [
+"Preparate reci, de la Caesar la poke"
+],
+"Salată mediteraneeană cu năut": [
+"Salată mediteraneeană cu năut"
+],
+"Salată de ton cu fasole albă": [
+"Salată de ton cu fasole albă"
+],
+"Salată de linte cu morcov": [
+"Salată de linte cu morcov"
+],
+"Salată de paste integrale cu ton": [
+"Salată de paste integrale cu ton"
+],
+"Salată de sardine cu fasole și rucola": [
+"Salată de sardine cu fasole și rucola"
+],
+"sardine": [
+"sardine"
+],
+"Bowl mexican cu fasole neagră": [
+"Bowl mexican cu fasole neagră"
+],
+"Salată asiatică cu tofu și varză": [
+"Salată asiatică cu tofu și varză"
+],
+"Salată de vinete fără maioneză": [
+"Salată de vinete fără maioneză"
+],
+"Salată de orez integral cu linte": [
+"Salată de orez integral cu linte"
+],
+"Salată Caesar cu pui": [
+"Salată Caesar cu pui"
+],
+"Salată Niçoise cu ton": [
+"Salată Niçoise cu ton"
+],
+"Salată Cobb": [
+"Salată Cobb"
+],
+"Salată Waldorf": [
+"Salată Waldorf"
+],
+"Panzanella (salată de pâine și roșii)": [
+"Panzanella (salată de pâine și roșii)"
+],
+"Salată thailandeză de papaya verde (som tam)": [
+"Salată thailandeză de papaya verde (som tam)"
+],
+"Coleslaw cremos": [
+"Coleslaw cremos"
+],
+"Salată de cartofi americană": [
+"Salată de cartofi americană"
+],
+"Salată de ouă": [
+"Salată de ouă"
+],
+"Rapide, de la wrap la croque monsieur": [
+"Rapide, de la wrap la croque monsieur"
+],
+"Wrap integral cu pui și hummus": [
+"Wrap integral cu pui și hummus"
+],
+"Sandviș integral cu avocado și ou": [
+"Sandviș integral cu avocado și ou"
+],
+"Pita integrală cu ton și iaurt": [
+"Pita integrală cu ton și iaurt"
+],
+"Sandviș cu pui și ardei copt": [
+"Sandviș cu pui și ardei copt"
+],
+"Wrap cu somon gătit și sos de iaurt": [
+"Wrap cu somon gătit și sos de iaurt"
+],
+"Sandviș cu pastă de fasole albă": [
+"Sandviș cu pastă de fasole albă"
+],
+"Sandviș BLT": [
+"Sandviș BLT"
+],
+"Tuna melt (sandviș cald cu ton și cașcaval)": [
+"Tuna melt (sandviș cald cu ton și cașcaval)"
+],
+"Iaurt, brânză, creme, gustări reci și calde": [
+"Iaurt, brânză, creme, gustări reci și calde"
+],
+"Bruschetta cu roșii și mozzarella": [
+"Bruschetta cu roșii și mozzarella"
+],
+"Patatas bravas": [
+"Patatas bravas"
+],
+"Rulouri de primăvară vegetale": [
+"Rulouri de primăvară vegetale"
+],
+"Samosa cu cartofi și mazăre": [
+"Samosa cu cartofi și mazăre"
+],
+"Gougères (bile de aluat cu brânză)": [
+"Gougères (bile de aluat cu brânză)"
+],
+"Raita de castraveți": [
+"Raita de castraveți"
+],
+"Muhammara (pastă de ardei copți și nuci)": [
+"Muhammara (pastă de ardei copți și nuci)"
+],
+"Inele de ceapă pane": [
+"Inele de ceapă pane"
+],
+"Mozzarella sticks": [
+"Mozzarella sticks"
+],
+"Arancini cu mozzarella": [
+"Arancini cu mozzarella"
+],
+"Thailanda, Japonia, Coreea, China, Vietnam": [
+"Thailanda, Japonia, Coreea, China, Vietnam"
+],
+"Pad Thai cu creveți": [
+"Pad Thai cu creveți"
+],
+"Bibimbap cu vită și legume": [
+"Bibimbap cu vită și legume"
+],
+"Gyoza (găluște japoneze la tigaie)": [
+"Gyoza (găluște japoneze la tigaie)"
+],
+"Pui teriyaki cu orez": [
+"Pui teriyaki cu orez"
+],
+"Orez prăjit stil Yangzhou": [
+"Orez prăjit stil Yangzhou"
+],
+"Mapo tofu": [
+"Mapo tofu"
+],
+"Gỏi cuốn (rulouri vietnameze cu creveți)": [
+"Gỏi cuốn (rulouri vietnameze cu creveți)"
+],
+"Curry verde thailandez cu pui": [
+"Curry verde thailandez cu pui"
+],
+"Vită cu broccoli": [
+"Vită cu broccoli"
+],
+"Katsu curry (cotlet pane cu curry japonez)": [
+"Katsu curry (cotlet pane cu curry japonez)"
+],
+"Pui satay cu sos de arahide": [
+"Pui satay cu sos de arahide"
+],
+"Bulgogi de vită": [
+"Bulgogi de vită"
+],
+"Lo mein cu legume și ou": [
+"Lo mein cu legume și ou"
+],
+"Maki cu somon și castravete": [
+"Maki cu somon și castravete"
+],
+"Okonomiyaki (clătită japoneză cu varză)": [
+"Okonomiyaki (clătită japoneză cu varză)"
+],
+"Japchae (tăiței din cartof dulce)": [
+"Japchae (tăiței din cartof dulce)"
+],
+"Nasi goreng (orez prăjit indonezian)": [
+"Nasi goreng (orez prăjit indonezian)"
+],
+"Tteokbokki (găluște de orez în sos picant)": [
+"Tteokbokki (găluște de orez în sos picant)"
+],
+"Kimchi fried rice": [
+"Kimchi fried rice"
+],
+"Yaki udon cu pui și legume": [
+"Yaki udon cu pui și legume"
+],
+"Tempura de creveți și legume": [
+"Tempura de creveți și legume"
+],
+"Tonkatsu (cotlet de porc pane)": [
+"Tonkatsu (cotlet de porc pane)"
+],
+"Onigiri cu somon": [
+"Onigiri cu somon"
+],
+"Bao buns cu porc glazurat": [
+"Bao buns cu porc glazurat"
+],
+"Char siu (porc glazurat chinezesc)": [
+"Char siu (porc glazurat chinezesc)"
+],
+"Massaman curry cu vită sau pui": [
+"Massaman curry cu vită sau pui"
+],
+"Pad see ew": [
+"Pad see ew"
+],
+"Rendang de vită": [
+"Rendang de vită"
+],
+"Laksa cu creveți": [
+"Laksa cu creveți"
+],
+"Pui portocaliu (orange chicken)": [
+"Pui portocaliu (orange chicken)"
+],
+"Pui prăjit coreean (Korean fried chicken)": [
+"Pui prăjit coreean (Korean fried chicken)"
+],
+"Kimchi jjigae (tocană de kimchi)": [
+"Kimchi jjigae (tocană de kimchi)"
+],
+"Gyudon (bol cu vită și orez)": [
+"Gyudon (bol cu vită și orez)"
+],
+"Oyakodon (bol cu pui și ou)": [
+"Oyakodon (bol cu pui și ou)"
+],
+"Yakitori (frigărui de pui japoneze)": [
+"Yakitori (frigărui de pui japoneze)"
+],
+"Kimbap (rulade coreene cu orez)": [
+"Kimbap (rulade coreene cu orez)"
+],
+"Curry, biryani, dal, paneer, naan": [
+"Curry, biryani, dal, paneer, naan"
+],
+"Butter chicken (murgh makhani)": [
+"Butter chicken (murgh makhani)"
+],
+"Chicken tikka masala": [
+"Chicken tikka masala"
+],
+"Palak paneer": [
+"Palak paneer"
+],
+"Chana masala (năut cu condimente)": [
+"Chana masala (năut cu condimente)"
+],
+"Dal tadka (linte galbenă cu condimente)": [
+"Dal tadka (linte galbenă cu condimente)"
+],
+"Chicken biryani": [
+"Chicken biryani"
+],
+"Aloo gobi (cartofi cu conopidă)": [
+"Aloo gobi (cartofi cu conopidă)"
+],
+"Pui tandoori la cuptor": [
+"Pui tandoori la cuptor"
+],
+"Idli cu sambar": [
+"Idli cu sambar"
+],
+"Masala dosa cu cartofi": [
+"Masala dosa cu cartofi"
+],
+"Rajma masala (fasole roșie în sos)": [
+"Rajma masala (fasole roșie în sos)"
+],
+"Aloo paratha (lipii umplute cu cartofi)": [
+"Aloo paratha (lipii umplute cu cartofi)"
+],
+"Paneer tikka la cuptor": [
+"Paneer tikka la cuptor"
+],
+"Dal makhani (linte neagră cu unt)": [
+"Dal makhani (linte neagră cu unt)"
+],
+"Khichdi (orez cu linte)": [
+"Khichdi (orez cu linte)"
+],
+"Pav bhaji (legume cu chifle)": [
+"Pav bhaji (legume cu chifle)"
+],
+"Grecia, Spania, Turcia, Liban, Maroc": [
+"Grecia, Spania, Turcia, Liban, Maroc"
+],
+"Moussaka": [
+"Moussaka"
+],
+"Souvlaki de pui cu tzatziki și pita": [
+"Souvlaki de pui cu tzatziki și pita"
+],
+"Spanakopita (plăcintă grecească cu spanac)": [
+"Spanakopita (plăcintă grecească cu spanac)"
+],
+"Paella cu fructe de mare și pui": [
+"Paella cu fructe de mare și pui"
+],
+"fructe de mare": [
+"fructe de mare"
+],
+"Tortilla española (omletă cu cartofi)": [
+"Tortilla española (omletă cu cartofi)"
+],
+"Gambas al ajillo (creveți cu usturoi)": [
+"Gambas al ajillo (creveți cu usturoi)"
+],
+"Falafel": [
+"Falafel"
+],
+"Shawarma de pui cu sos de usturoi": [
+"Shawarma de pui cu sos de usturoi"
+],
+"Köfte la grătar cu iaurt": [
+"Köfte la grătar cu iaurt"
+],
+"Imam bayildi (vinete umplute cu ceapă și roșii)": [
+"Imam bayildi (vinete umplute cu ceapă și roșii)"
+],
+"Menemen (omletă turcească cu roșii și ardei)": [
+"Menemen (omletă turcească cu roșii și ardei)"
+],
+"Shakshuka": [
+"Shakshuka"
+],
+"Ratatouille": [
+"Ratatouille"
+],
+"Fattoush (salată libaneză cu pâine crocantă)": [
+"Fattoush (salată libaneză cu pâine crocantă)"
+],
+"Tabbouleh": [
+"Tabbouleh"
+],
+"Salată grecească (horiatiki)": [
+"Salată grecească (horiatiki)"
+],
+"Salată caprese": [
+"Salată caprese"
+],
+"Gazpacho andaluz": [
+"Gazpacho andaluz"
+],
+"Tzatziki": [
+"Tzatziki"
+],
+"Hummus clasic": [
+"Hummus clasic"
+],
+"Baba ganoush (pastă de vinete)": [
+"Baba ganoush (pastă de vinete)"
+],
+"Gyros de pui cu tzatziki": [
+"Gyros de pui cu tzatziki"
+],
+"Doner kebab de casă": [
+"Doner kebab de casă"
+],
+"Lahmacun (pizza turcească)": [
+"Lahmacun (pizza turcească)"
+],
+"Mujaddara (linte cu orez și ceapă)": [
+"Mujaddara (linte cu orez și ceapă)"
+],
+"Spanakorizo (orez cu spanac)": [
+"Spanakorizo (orez cu spanac)"
+],
+"Croquetas de jamón": [
+"Croquetas de jamón"
+],
+"Pisto manchego (legume înăbușite)": [
+"Pisto manchego (legume înăbușite)"
+],
+"Shish tawook (frigărui de pui libaneze)": [
+"Shish tawook (frigărui de pui libaneze)"
+],
+"Pastitsio (paste coapte cu carne)": [
+"Pastitsio (paste coapte cu carne)"
+],
+"Kleftiko (miel la cuptor)": [
+"Kleftiko (miel la cuptor)"
+],
+"Sarmale, mici, zacuscă, cozonac, papanași, ciorbe, plăcinte": [
+"Sarmale, mici, zacuscă, cozonac, papanași, ciorbe, plăcinte"
+],
+"Sarmale în foi de varză murată": [
+"Sarmale în foi de varză murată"
+],
+"Mici (mititei) la grătar": [
+"Mici (mititei) la grătar"
+],
+"Ciorbă de perișoare": [
+"Ciorbă de perișoare"
+],
+"Mămăligă cu brânză și smântână": [
+"Mămăligă cu brânză și smântână"
+],
+"Ostropel de pui": [
+"Ostropel de pui"
+],
+"Tochitură moldovenească": [
+"Tochitură moldovenească"
+],
+"Iahnie de fasole cu afumătură": [
+"Iahnie de fasole cu afumătură"
+],
+"Plăcintă cu brânză la cuptor": [
+"Plăcintă cu brânză la cuptor"
+],
+"Salată de vinete": [
+"Salată de vinete"
+],
+"Fasole bătută": [
+"Fasole bătută"
+],
+"Ardei umpluți cu carne și orez": [
+"Ardei umpluți cu carne și orez"
+],
+"Pelmeni rusești cu smântână": [
+"Pelmeni rusești cu smântână"
+],
+"Pierogi ruskie (cartofi și brânză)": [
+"Pierogi ruskie (cartofi și brânză)"
+],
+"Bigos (tocană de varză cu carne)": [
+"Bigos (tocană de varză cu carne)"
+],
+"Khachapuri adjaruli (pâine cu brânză și ou)": [
+"Khachapuri adjaruli (pâine cu brânză și ou)"
+],
+"Borș rusesc (borscht) cu smântână": [
+"Borș rusesc (borscht) cu smântână"
+],
+"Lángos cu usturoi și smântână": [
+"Lángos cu usturoi și smântână"
+],
+"Franța, Germania, Spania, Portugalia, Scandinavia, Anglia": [
+"Franța, Germania, Spania, Portugalia, Scandinavia, Anglia"
+],
+"Cassoulet cu fasole, cârnați și rață": [
+"Cassoulet cu fasole, cârnați și rață"
+],
+"Bouillabaisse (supă de pește marsiliană)": [
+"Bouillabaisse (supă de pește marsiliană)"
+],
+"Tartiflette cu cartofi și reblochon": [
+"Tartiflette cu cartofi și reblochon"
+],
+"Pot-au-feu (fiertură de vită cu legume)": [
+"Pot-au-feu (fiertură de vită cu legume)"
+],
+"Bangers and mash (cârnați cu piure)": [
+"Bangers and mash (cârnați cu piure)"
+],
+"Toad in the hole": [
+"Toad in the hole"
+],
+"Friptură de duminică cu Yorkshire pudding": [
+"Friptură de duminică cu Yorkshire pudding"
+],
+"Fish pie cu piure": [
+"Fish pie cu piure"
+],
+"Cornish pasty": [
+"Cornish pasty"
+],
+"Scotch eggs": [
+"Scotch eggs"
+],
+"Gravlax (somon marinat) cu sos de muștar": [
+"Gravlax (somon marinat) cu sos de muștar"
+],
+"Jansson's frestelse (gratin cu cartofi și anșoa)": [
+"Jansson's frestelse (gratin cu cartofi și anșoa)"
+],
+"Caldo verde (supă cu varză și cârnați)": [
+"Caldo verde (supă cu varză și cârnați)"
+],
+"Francesinha (sandviș portughez cu sos)": [
+"Francesinha (sandviș portughez cu sos)"
+],
+"Fondue de brânză": [
+"Fondue de brânză"
+],
+"Moules frites (midii cu cartofi prăjiți)": [
+"Moules frites (midii cu cartofi prăjiți)"
+],
+"Tacos, fajitas, ceviche, empanadas": [
+"Tacos, fajitas, ceviche, empanadas"
+],
+"Fajitas cu vită și ardei": [
+"Fajitas cu vită și ardei"
+],
+"Quesadilla cu pui și cașcaval": [
+"Quesadilla cu pui și cașcaval"
+],
+"Burrito bowl cu pui, orez și fasole": [
+"Burrito bowl cu pui, orez și fasole"
+],
+"Chili con carne": [
+"Chili con carne"
+],
+"Guacamole": [
+"Guacamole"
+],
+"Pico de gallo": [
+"Pico de gallo"
+],
+"Ceviche de pește alb": [
+"Ceviche de pește alb"
+],
+"Huevos rancheros": [
+"Huevos rancheros"
+],
+"Arepas cu pui și avocado": [
+"Arepas cu pui și avocado"
+],
+"Supă de tortilla cu pui": [
+"Supă de tortilla cu pui"
+],
+"Birria tacos cu consommé": [
+"Birria tacos cu consommé"
+],
+"Carnitas de porc": [
+"Carnitas de porc"
+],
+"Pozole rojo": [
+"Pozole rojo"
+],
+"Elote (porumb la grătar cu maioneză)": [
+"Elote (porumb la grătar cu maioneză)"
+],
+"Nachos cu cașcaval, fasole și salsa": [
+"Nachos cu cașcaval, fasole și salsa"
+],
+"Tacos al pastor": [
+"Tacos al pastor"
+],
+"Carne asada cu salsa": [
+"Carne asada cu salsa"
+],
+"Chiles rellenos": [
+"Chiles rellenos"
+],
+"Arroz mexicano (orez mexican)": [
+"Arroz mexicano (orez mexican)"
+],
+"Frijoles refritos (fasole prăjită)": [
+"Frijoles refritos (fasole prăjită)"
+],
+"Tamales cu pui și sos verde": [
+"Tamales cu pui și sos verde"
+],
+"Lomo saltado": [
+"Lomo saltado"
+],
+"Moqueca (tocană de pește cu lapte de cocos)": [
+"Moqueca (tocană de pește cu lapte de cocos)"
+],
+"Ropa vieja (carne de vită destrămată cu ardei)": [
+"Ropa vieja (carne de vită destrămată cu ardei)"
+],
+"Jerk chicken": [
+"Jerk chicken"
+],
+"Pão de queijo (chifle cu brânză)": [
+"Pão de queijo (chifle cu brânză)"
+],
+"Burger, mac & cheese, fish & chips, BBQ": [
+"Burger, mac & cheese, fish & chips, BBQ"
+],
+"Cheeseburger acasă": [
+"Cheeseburger acasă"
+],
+"Macaroane cu brânză (mac & cheese)": [
+"Macaroane cu brânză (mac & cheese)"
+],
+"Pulled pork la cuptor": [
+"Pulled pork la cuptor"
+],
+"Coaste de porc BBQ glazurate": [
+"Coaste de porc BBQ glazurate"
+],
+"Aripioare Buffalo": [
+"Aripioare Buffalo"
+],
+"Fish and chips": [
+"Fish and chips"
+],
+"Shepherd's pie": [
+"Shepherd's pie"
+],
+"Meatloaf (pâine de carne)": [
+"Meatloaf (pâine de carne)"
+],
+"Pui prăjit crocant (fried chicken)": [
+"Pui prăjit crocant (fried chicken)"
+],
+"Eggs Benedict": [
+"Eggs Benedict"
+],
+"Sandviș Club cu pui și bacon": [
+"Sandviș Club cu pui și bacon"
+],
+"Philly cheesesteak": [
+"Philly cheesesteak"
+],
+"Chicken parmigiana": [
+"Chicken parmigiana"
+],
+"Jambalaya": [
+"Jambalaya"
+],
+"Green bean casserole": [
+"Green bean casserole"
+],
+"Brisket de vită la cuptor": [
+"Brisket de vită la cuptor"
+],
+"Pâine de porumb (cornbread)": [
+"Pâine de porumb (cornbread)"
+],
+"Sloppy joes": [
+"Sloppy joes"
+],
+"Grilled cheese (sandviș cu cașcaval topit)": [
+"Grilled cheese (sandviș cu cașcaval topit)"
+],
+"Chicken pot pie (plăcintă cu pui)": [
+"Chicken pot pie (plăcintă cu pui)"
+],
+"Pot roast (friptură înăbușită cu legume)": [
+"Pot roast (friptură înăbușită cu legume)"
+],
+"Hot dog clasic": [
+"Hot dog clasic"
+],
+"Lobster roll cu creveți sau homar": [
+"Lobster roll cu creveți sau homar"
+],
+"Shrimp and grits (creveți cu mămăligă)": [
+"Shrimp and grits (creveți cu mămăligă)"
+],
+"Cincinnati chili cu spaghete": [
+"Cincinnati chili cu spaghete"
+],
+"Nashville hot chicken": [
+"Nashville hot chicken"
+],
+"Pâine, focaccia, chifle, bagels, lipii, grisine": [
+"Pâine, focaccia, chifle, bagels, lipii, grisine"
+],
+"Cozonac cu nucă": [
+"Cozonac cu nucă"
+],
+"Pâine cu maia (sourdough)": [
+"Pâine cu maia (sourdough)"
+],
+"Covrigi moi (pretzels)": [
+"Covrigi moi (pretzels)"
+],
+"Bagels acasă": [
+"Bagels acasă"
+],
+"Brioșe franțuzești (brioche)": [
+"Brioșe franțuzești (brioche)"
+],
+"Cinnamon rolls cu glazură": [
+"Cinnamon rolls cu glazură"
+],
+"Hot cross buns": [
+"Hot cross buns"
+],
+"Pâine cu usturoi și pătrunjel": [
+"Pâine cu usturoi și pătrunjel"
+],
+"Chapati (lipii indiene)": [
+"Chapati (lipii indiene)"
+],
+"Zacuscă, gemuri, compoturi, murături, sosuri de casă": [
+"Zacuscă, gemuri, compoturi, murături, sosuri de casă"
+],
+"Zacuscă de vinete tradițională": [
+"Zacuscă de vinete tradițională"
+],
+"Sugo de roșii de casă": [
+"Sugo de roșii de casă"
+],
+"Limonade, socată, cocktailuri clasice, vin fiert": [
+"Limonade, socată, cocktailuri clasice, vin fiert"
+],
+"Mango lassi": [
+"Mango lassi"
+],
+"Ciocolată caldă densă": [
+"Ciocolată caldă densă"
+],
+"Vin fiert (Glühwein)": [
+"Vin fiert (Glühwein)"
+],
+"Aperol Spritz": [
+"Aperol Spritz"
+],
+"Mojito": [
+"Mojito"
+],
+"Sex on the beach": [
+"Sex on the beach"
+],
+"Tiramisu, cheesecake, brownies, baklava, cozonac, papanași": [
+"Tiramisu, cheesecake, brownies, baklava, cozonac, papanași"
+],
+"Tiramisu": [
+"Tiramisu"
+],
+"Panna cotta cu fructe de pădure": [
+"Panna cotta cu fructe de pădure"
+],
+"Cheesecake New York": [
+"Cheesecake New York"
+],
+"Crème brûlée": [
+"Crème brûlée"
+],
+"Brownies cu ciocolată": [
+"Brownies cu ciocolată"
+],
+"Plăcintă cu mere (apple pie)": [
+"Plăcintă cu mere (apple pie)"
+],
+"Pavlova cu fructe": [
+"Pavlova cu fructe"
+],
+"Clătite crêpes": [
+"Clătite crêpes"
+],
+"Churros cu sos de ciocolată": [
+"Churros cu sos de ciocolată"
+],
+"Baklava": [
+"Baklava"
+],
+"Fondant de ciocolată (lava cake)": [
+"Fondant de ciocolată (lava cake)"
+],
+"Tort de morcovi (carrot cake)": [
+"Tort de morcovi (carrot cake)"
+],
+"Plăcintă cu nuci pecan (pecan pie)": [
+"Plăcintă cu nuci pecan (pecan pie)"
+],
+"Plăcintă cu dovleac (pumpkin pie)": [
+"Plăcintă cu dovleac (pumpkin pie)"
+],
+"Key lime pie": [
+"Key lime pie"
+],
+"Tartă cu lămâie": [
+"Tartă cu lămâie"
+],
+"Tarte tatin cu mere caramelizate": [
+"Tarte tatin cu mere caramelizate"
+],
+"Madeleine (prăjituri franțuzești)": [
+"Madeleine (prăjituri franțuzești)"
+],
+"Éclairs cu cremă de vanilie": [
+"Éclairs cu cremă de vanilie"
+],
+"Profiterol cu ciocolată": [
+"Profiterol cu ciocolată"
+],
+"Cannoli siciliani": [
+"Cannoli siciliani"
+],
+"Tres leches": [
+"Tres leches"
+],
+"Flan de vanilie cu caramel": [
+"Flan de vanilie cu caramel"
+],
+"Gulab jamun": [
+"Gulab jamun"
+],
+"Kheer (budincă de orez cu lapte)": [
+"Kheer (budincă de orez cu lapte)"
+],
+"Apple crumble": [
+"Apple crumble"
+],
+"Banoffee pie": [
+"Banoffee pie"
+],
+"Eton mess": [
+"Eton mess"
+],
+"Sticky toffee pudding": [
+"Sticky toffee pudding"
+],
+"Scones cu gem și smântână": [
+"Scones cu gem și smântână"
+],
+"Pastel de nata": [
+"Pastel de nata"
+],
+"Mango sticky rice": [
+"Mango sticky rice"
+],
+"Papanași prăjiți cu smântână și dulceață": [
+"Papanași prăjiți cu smântână și dulceață"
+],
+"Salam de biscuiți": [
+"Salam de biscuiți"
+],
+"Orez cu lapte (sütlaç)": [
+"Orez cu lapte (sütlaç)"
+],
+"Caută rețete sau ingrediente (ex: năut, ton, lămâie)…": [
+"Caută rețete sau ingrediente (ex: năut, ton, lămâie)…"
+],
+"Caută": [
+"Caută"
+],
+"Sortare": [
+"Sortare"
+],
+"Grilă": [
+"Grilă"
+],
+"Listă": [
+"Listă"
+],
+"cina de după o zi de lucru": [
+"cina de după o zi de lucru"
+],
+"fără carne, fără lactate, rapid": [
+"fără carne, fără lactate, rapid"
+],
+"nu pornești aragazul": [
+"nu pornești aragazul"
+],
+"după ingrediente, orientativ": [
+"după ingrediente, orientativ"
+],
+"alergii sau intoleranțe": [
+"alergii sau intoleranțe"
+],
+"gust intens, mâinile libere": [
+"gust intens, mâinile libere"
+],
+"listă scurtă, cost mic": [
+"listă scurtă, cost mic"
+],
+"masă în familie sau meal prep": [
+"masă în familie sau meal prep"
+],
+"impresionează fără improvizații": [
+"impresionează fără improvizații"
+],
+"ai deja tot ce trebuie": [
+"ai deja tot ce trebuie"
+],
+"Nume filtru salvat…": [
+"Nume filtru salvat…"
+],
+"Nume filtru salvat": [
+"Nume filtru salvat"
+],
+"ingredient, ex: pui, lămâie": [
+"ingredient, ex: pui, lămâie"
+],
+"Adaugă": [
+"Adaugă"
+],
+"ingredient de evitat": [
+"ingredient de evitat"
+],
+"Rețete pentru care ai toate ingredientele bifate în „Ce am în frigider”": [
+"Rețete pentru care ai toate ingredientele bifate în „Ce am în frigider”"
+],
+"Favorită": [
+"Favorită"
+],
+"Listă de cumpărături": [
+"Listă de cumpărături"
+],
+"ceapă": [
+"ceapă"
+],
+"usturoi": [
+"usturoi"
+],
+"unt": [
+"unt"
+],
+"făină": [
+"făină"
+],
+"zahăr": [
+"zahăr"
+],
+"roșii": [
+"roșii"
+],
+"măsline": [
+"măsline"
+],
+"lămâie": [
+"lămâie"
+],
+"lapte": [
+"lapte"
+],
+"ardei gras": [
+"ardei gras"
+],
+"cartofi": [
+"cartofi"
+],
+"morcovi": [
+"morcovi"
+],
+"roșii pasate": [
+"roșii pasate"
+],
+"carne de vită": [
+"carne de vită"
+],
+"ulei de măsline": [
+"ulei de măsline"
+],
+"ulei vegetal": [
+"ulei vegetal"
+],
+"chimen": [
+"chimen"
+],
+"pătrunjel": [
+"pătrunjel"
+],
+"fasole fiartă": [
+"fasole fiartă"
+],
+"boia": [
+"boia"
+],
+"orez": [
+"orez"
+],
+"frișcă": [
+"frișcă"
+],
+"lime": [
+"lime"
+],
+"castraveți": [
+"castraveți"
+],
+"coriandru proaspăt": [
+"coriandru proaspăt"
+],
+"sos de soia": [
+"sos de soia"
+],
+"carne de porc": [
+"carne de porc"
+],
+"cașcaval": [
+"cașcaval"
+],
+"oțet": [
+"oțet"
+],
+"scorțișoară": [
+"scorțișoară"
+],
+"ardei iute": [
+"ardei iute"
+],
+"ghimbir": [
+"ghimbir"
+],
+"muștar": [
+"muștar"
+],
+"supă / bulion": [
+"supă / bulion"
+],
+"iaurt": [
+"iaurt"
+],
+"parmezan / pecorino": [
+"parmezan / pecorino"
+],
+"pâine integrală": [
+"pâine integrală"
+],
+"bacon": [
+"bacon"
+],
+"busuioc": [
+"busuioc"
+],
+"ceapă verde": [
+"ceapă verde"
+],
+"cimbru": [
+"cimbru"
+],
+"ciuperci": [
+"ciuperci"
+],
+"mărar": [
+"mărar"
+],
+"pesmet": [
+"pesmet"
+],
+"pulpe de pui": [
+"pulpe de pui"
+],
+"vin": [
+"vin"
+],
+"zahăr brun": [
+"zahăr brun"
+],
+"mozzarella": [
+"mozzarella"
+],
+"salată verde": [
+"salată verde"
+],
+"smântână": [
+"smântână"
+],
+"drojdie": [
+"drojdie"
+],
+"nucșoară": [
+"nucșoară"
+],
+"paste făinoase": [
+"paste făinoase"
+],
+"spanac": [
+"spanac"
+],
+"turmeric": [
+"turmeric"
+],
+"varză": [
+"varză"
+],
+"amidon de porumb": [
+"amidon de porumb"
+],
+"avocado": [
+"avocado"
+],
+"ceapă roșie": [
+"ceapă roșie"
+],
+"lipii / pita": [
+"lipii / pita"
+],
+"mazăre congelată": [
+"mazăre congelată"
+],
+"roșii la conservă": [
+"roșii la conservă"
+],
+"garam masala": [
+"garam masala"
+],
+"năut": [
+"năut"
+],
+"oregano": [
+"oregano"
+],
+"cârnați": [
+"cârnați"
+],
+"maioneză": [
+"maioneză"
+],
+"praf de copt": [
+"praf de copt"
+],
+"șuncă": [
+"șuncă"
+],
+"țelină": [
+"țelină"
+],
+"vinete": [
+"vinete"
+],
+"brânză": [
+"brânză"
+],
+"dafin": [
+"dafin"
+],
+"dovlecei": [
+"dovlecei"
+],
+"miere": [
+"miere"
+],
+"nuci": [
+"nuci"
+],
+"ou (gălbenușuri)": [
+"ou (gălbenușuri)"
+],
+"pastă de roșii": [
+"pastă de roșii"
+],
+"tortilla": [
+"tortilla"
+],
+"ulei de susan": [
+"ulei de susan"
+],
+"chifle pentru burger": [
+"chifle pentru burger"
+],
+"ciocolată neagră": [
+"ciocolată neagră"
+],
+"lapte de cocos": [
+"lapte de cocos"
+],
+"pâine albă": [
+"pâine albă"
+],
+"susan": [
+"susan"
+],
+"tăiței asiatici": [
+"tăiței asiatici"
+],
+"extract de vanilie": [
+"extract de vanilie"
+],
+"fructe de sezon": [
+"fructe de sezon"
+],
+"linte": [
+"linte"
+],
+"mușchi de vită": [
+"mușchi de vită"
+],
+"ovăz": [
+"ovăz"
+],
+"foi de aluat / filo": [
+"foi de aluat / filo"
+],
+"murături": [
+"murături"
+],
+"orez basmati": [
+"orez basmati"
+],
+"paste integrale": [
+"paste integrale"
+],
+"sos de pește": [
+"sos de pește"
+],
+"alge nori": [
+"alge nori"
+],
+"broccoli": [
+"broccoli"
+],
+"carne tocată": [
+"carne tocată"
+],
+"curry": [
+"curry"
+],
+"file de pește alb": [
+"file de pește alb"
+],
+"iaurt grecesc": [
+"iaurt grecesc"
+],
+"mentă": [
+"mentă"
+],
+"piscoturi / biscuiți": [
+"piscoturi / biscuiți"
+],
+"porumb fără zahăr": [
+"porumb fără zahăr"
+],
+"quinoa": [
+"quinoa"
+],
+"rozmarin": [
+"rozmarin"
+],
+"ton în apă": [
+"ton în apă"
+],
+"aluat foietaj": [
+"aluat foietaj"
+],
+"aluat pentru tartă": [
+"aluat pentru tartă"
+],
+"alune / arahide": [
+"alune / arahide"
+],
+"arpagic": [
+"arpagic"
+],
+"bere": [
+"bere"
+],
+"cacao": [
+"cacao"
+],
+"carne de miel": [
+"carne de miel"
+],
+"cartof dulce": [
+"cartof dulce"
+],
+"chili": [
+"chili"
+],
+"cuișoare": [
+"cuișoare"
+],
+"feta": [
+"feta"
+],
+"gheață": [
+"gheață"
+],
+"gochujang": [
+"gochujang"
+],
+"mălai": [
+"mălai"
+],
+"mere": [
+"mere"
+],
+"ricotta": [
+"ricotta"
+],
+"roșii cherry": [
+"roșii cherry"
+],
+"Sos de soia": [
+"Sos de soia"
+],
+"zahăr pudră": [
+"zahăr pudră"
+],
+"anșoa": [
+"anșoa"
+],
+"bicarbonat": [
+"bicarbonat"
+],
+"bulgur": [
+"bulgur"
+],
+"cardamom": [
+"cardamom"
+],
+"coriandru măcinat": [
+"coriandru măcinat"
+],
+"germeni de fasole": [
+"germeni de fasole"
+],
+"ghee": [
+"ghee"
+],
+"linte roșie": [
+"linte roșie"
+],
+"Maioneză": [
+"Maioneză"
+],
+"măr mic": [
+"măr mic"
+],
+"midii": [
+"midii"
+],
+"rucola": [
+"rucola"
+],
+"sirop de arțar": [
+"sirop de arțar"
+],
+"sos de stridii": [
+"sos de stridii"
+],
+"șofran": [
+"șofran"
+],
+"tăiței integrali": [
+"tăiței integrali"
+],
+"afumătură": [
+"afumătură"
+],
+"ardei copt": [
+"ardei copt"
+],
+"brânză cottage": [
+"brânză cottage"
+],
+"carne de vițel": [
+"carne de vițel"
+],
+"chia": [
+"chia"
+],
+"conopidă": [
+"conopidă"
+],
+"cușcuș integral": [
+"cușcuș integral"
+],
+"Esență de rom": [
+"Esență de rom"
+],
+"foi de orez": [
+"foi de orez"
+],
+"Frigărui": [
+"Frigărui"
+],
+"gorgonzola": [
+"gorgonzola"
+],
+"hummus": [
+"hummus"
+],
+"ketchup": [
+"ketchup"
+],
+"Ketchup": [
+"Ketchup"
+],
+"kimchi": [
+"kimchi"
+],
+"mango": [
+"mango"
+],
+"mirin": [
+"mirin"
+],
+"orez jasmine": [
+"orez jasmine"
+],
+"orez pentru paella": [
+"orez pentru paella"
+],
+"orez pentru sushi": [
+"orez pentru sushi"
+],
+"ou (albușuri)": [
+"ou (albușuri)"
+],
+"paneer": [
+"paneer"
+],
+"pastă miso": [
+"pastă miso"
+],
+"piept de pui": [
+"piept de pui"
+],
+"portocală": [
+"portocală"
+],
+"ridichi": [
+"ridichi"
+],
+"Salsa": [
+"Salsa"
+],
+"salvie": [
+"salvie"
+],
+"sardine conservate": [
+"sardine conservate"
+],
+"sos BBQ": [
+"sos BBQ"
+],
+"sos Worcestershire": [
+"sos Worcestershire"
+],
+"stafide": [
+"stafide"
+],
+"tahini": [
+"tahini"
+],
+"urad dal": [
+"urad dal"
+],
+"vodcă": [
+"vodcă"
+],
+"zară": [
+"zară"
+],
+"Planificator săptămânal": [
+"Planificator săptămânal"
+],
+"Planifică mesele, apoi generează lista de cumpărături": [
+"Planifică mesele, apoi generează lista de cumpărături"
+],
+"Lun, {0} dec – Dum, {1} dec": [
+"Lun, 14 dec – Dum, 20 dec",
+"Lun, 7 dec – Dum, 13 dec"
+],
+"Completează automat": [
+"Completează automat"
+],
+"Toată săptămâna": [
+"Toată săptămâna"
+],
+"Golește": [
+"Golește"
+],
+"{0} mese planificate": [
+"0 mese planificate",
+"15 mese planificate",
+"21 mese planificate"
+],
+"{0} min de gătit": [
+"0 min de gătit",
+"547 min de gătit",
+"699 min de gătit"
+],
+"Planul → lista de cumpărături": [
+"Planul → lista de cumpărături"
+],
+"cu un plan complet generezi dintr-un click lista de cumpărături, deci cumperi o singură dată și nu arunci mâncare.": [
+"cu un plan complet generezi dintr-un click lista de cumpărături, deci cumperi o singură dată și nu arunci mâncare."
+],
+"Luni": [
+"Luni"
+],
+"{0} dec": [
+"14 dec",
+"15 dec",
+"16 dec"
+],
+"🌅 Mic dejun": [
+"🌅 Mic dejun"
+],
+"☀️ Prânz": [
+"☀️ Prânz"
+],
+"🌙 Cină": [
+"🌙 Cină"
+],
+"Marți": [
+"Marți"
+],
+"Miercuri": [
+"Miercuri"
+],
+"Joi": [
+"Joi"
+],
+"Vineri": [
+"Vineri"
+],
+"Sâmbătă": [
+"Sâmbătă"
+],
+"Duminică": [
+"Duminică"
+],
+"Săptămâna anterioară": [
+"Săptămâna anterioară"
+],
+"Săptămâna următoare": [
+"Săptămâna următoare"
+],
+"Cantitățile se adună automat din rețetele alese": [
+"Cantitățile se adună automat din rețetele alese"
+],
+"Rețete în listă ({0})": [
+"Rețete în listă (0)",
+"Rețete în listă (21)",
+"Rețete în listă (20)"
+],
+"Ajustează porțiile: cantitățile se recalculează": [
+"Ajustează porțiile: cantitățile se recalculează"
+],
+"Adaugă rețetă": [
+"Adaugă rețetă"
+],
+"Lista e goală. Apasă coșul de pe o rețetă sau planifică săptămâna.": [
+"Lista e goală. Apasă coșul de pe o rețetă sau planifică săptămâna."
+],
+"Răsfoiește rețetele": [
+"Răsfoiește rețetele"
+],
+"Găsește rețete după ingredientele pe care le ai": [
+"Găsește rețete după ingredientele pe care le ai"
+],
+"Ce ai acasă?": [
+"Ce ai acasă?"
+],
+"Bifează ingredientele pe care le ai": [
+"Bifează ingredientele pe care le ai"
+],
+"{0} ingrediente selectate": [
+"0 ingrediente selectate",
+"1 ingrediente selectate",
+"2 ingrediente selectate"
+],
+"Condimentele sunt în casă": [
+"Condimentele sunt în casă"
+],
+"Legume și fructe": [
+"Legume și fructe"
+],
+"Ananas": [
+"Ananas"
+],
+"Ardei copt": [
+"Ardei copt"
+],
+"Ardei gras": [
+"Ardei gras"
+],
+"Ardei iute": [
+"Ardei iute"
+],
+"Avocado": [
+"Avocado"
+],
+"Banane": [
+"Banane"
+],
+"Broccoli": [
+"Broccoli"
+],
+"Calmar": [
+"Calmar"
+],
+"Capere": [
+"Capere"
+],
+"Carne de homar sau creveți fierți": [
+"Carne de homar sau creveți fierți"
+],
+"Cartof dulce": [
+"Cartof dulce"
+],
+"Cartofi": [
+"Cartofi"
+],
+"Castraveți": [
+"Castraveți"
+],
+"Căpșuni": [
+"Căpșuni"
+],
+"Ceapă": [
+"Ceapă"
+],
+"Ceapă roșie": [
+"Ceapă roșie"
+],
+"Ceapă verde": [
+"Ceapă verde"
+],
+"Ciuperci": [
+"Ciuperci"
+],
+"Conopidă": [
+"Conopidă"
+],
+"Dovleac": [
+"Dovleac"
+],
+"Dovlecei": [
+"Dovlecei"
+],
+"Dulceață de afine": [
+"Dulceață de afine"
+],
+"Fenicul": [
+"Fenicul"
+],
+"Fructe de sezon": [
+"Fructe de sezon"
+],
+"Germeni de fasole": [
+"Germeni de fasole"
+],
+"Lămâie": [
+"Lămâie"
+],
+"Lichior de piersici": [
+"Lichior de piersici"
+],
+"Lime": [
+"Lime"
+],
+"Mango": [
+"Mango"
+],
+"Măr mic": [
+"Măr mic"
+],
+"Melasă de rodie": [
+"Melasă de rodie"
+],
+"Mere": [
+"Mere"
+],
+"Morcovi": [
+"Morcovi"
+],
+"Napi": [
+"Napi"
+],
+"Pară rasă": [
+"Pară rasă"
+],
+"Păstârnac": [
+"Păstârnac"
+],
+"Portocală": [
+"Portocală"
+],
+"Portocale": [
+"Portocale"
+],
+"Praz": [
+"Praz"
+],
+"Ridichi": [
+"Ridichi"
+],
+"Roșii": [
+"Roșii"
+],
+"Roșii cherry": [
+"Roșii cherry"
+],
+"Rucola": [
+"Rucola"
+],
+"Salată verde": [
+"Salată verde"
+],
+"Sfeclă roșie fiartă": [
+"Sfeclă roșie fiartă"
+],
+"Spanac": [
+"Spanac"
+],
+"Struguri": [
+"Struguri"
+],
+"Suc de la {0} portocale": [
+"Suc de la 2 portocale"
+],
+"Suc de portocale": [
+"Suc de portocale"
+],
+"Șalote": [
+"Șalote"
+],
+"Țelină": [
+"Țelină"
+],
+"Usturoi": [
+"Usturoi"
+],
+"Varză": [
+"Varză"
+],
+"Vinete": [
+"Vinete"
+],
+"Ierburi proaspete": [
+"Ierburi proaspete"
+],
+"Arpagic": [
+"Arpagic"
+],
+"Busuioc": [
+"Busuioc"
+],
+"Coriandru proaspăt": [
+"Coriandru proaspăt"
+],
+"Leuștean": [
+"Leuștean"
+],
+"Mărar": [
+"Mărar"
+],
+"Mentă": [
+"Mentă"
+],
+"Pătrunjel": [
+"Pătrunjel"
+],
+"Afumătură": [
+"Afumătură"
+],
+"Aripioare de pui": [
+"Aripioare de pui"
+],
+"Bacon": [
+"Bacon"
+],
+"Carne de miel": [
+"Carne de miel"
+],
+"Carne de porc": [
+"Carne de porc"
+],
+"Carne de vită": [
+"Carne de vită"
+],
+"Carne de vițel": [
+"Carne de vițel"
+],
+"Carne tocată": [
+"Carne tocată"
+],
+"Cârnați": [
+"Cârnați"
+],
+"Crenvurști": [
+"Crenvurști"
+],
+"Mușchi de vită": [
+"Mușchi de vită"
+],
+"Pancetta": [
+"Pancetta"
+],
+"Piept de pui": [
+"Piept de pui"
+],
+"Pulpe de pui": [
+"Pulpe de pui"
+],
+"Șuncă": [
+"Șuncă"
+],
+"Pește și fructe de mare": [
+"Pește și fructe de mare"
+],
+"File de pește alb": [
+"File de pește alb"
+],
+"Midii": [
+"Midii"
+],
+"Lactate, ouă, tofu": [
+"Lactate, ouă, tofu"
+],
+"Brânză": [
+"Brânză"
+],
+"Brânză cottage": [
+"Brânză cottage"
+],
+"Cașcaval": [
+"Cașcaval"
+],
+"Feta": [
+"Feta"
+],
+"Frișcă": [
+"Frișcă"
+],
+"Ghee": [
+"Ghee"
+],
+"Gorgonzola": [
+"Gorgonzola"
+],
+"Iaurt": [
+"Iaurt"
+],
+"Iaurt grecesc": [
+"Iaurt grecesc"
+],
+"Lapte": [
+"Lapte"
+],
+"Mascarpone": [
+"Mascarpone"
+],
+"Mozzarella": [
+"Mozzarella"
+],
+"Ou (albușuri)": [
+"Ou (albușuri)"
+],
+"Ou (gălbenușuri)": [
+"Ou (gălbenușuri)"
+],
+"Paneer": [
+"Paneer"
+],
+"Parmezan / pecorino": [
+"Parmezan / pecorino"
+],
+"Ricotta": [
+"Ricotta"
+],
+"Skyr": [
+"Skyr"
+],
+"Smântână": [
+"Smântână"
+],
+"Unt": [
+"Unt"
+],
+"Zară": [
+"Zară"
+],
+"Cereale, paste, semințe": [
+"Cereale, paste, semințe"
+],
+"Alune / arahide": [
+"Alune / arahide"
+],
+"Bulgur": [
+"Bulgur"
+],
+"Chia": [
+"Chia"
+],
+"Crackers integrali": [
+"Crackers integrali"
+],
+"Cușcuș integral": [
+"Cușcuș integral"
+],
+"Foi de lasagna": [
+"Foi de lasagna"
+],
+"Foi de orez": [
+"Foi de orez"
+],
+"Mălai": [
+"Mălai"
+],
+"Mămăligă": [
+"Mămăligă"
+],
+"Migdale": [
+"Migdale"
+],
+"Nuci": [
+"Nuci"
+],
+"Orez": [
+"Orez"
+],
+"Orez arborio": [
+"Orez arborio"
+],
+"Orez basmati": [
+"Orez basmati"
+],
+"Orez jasmine": [
+"Orez jasmine"
+],
+"Orez pentru paella": [
+"Orez pentru paella"
+],
+"Orez pentru sushi": [
+"Orez pentru sushi"
+],
+"Orzo": [
+"Orzo"
+],
+"Ovăz": [
+"Ovăz"
+],
+"Paste făinoase": [
+"Paste făinoase"
+],
+"Paste integrale": [
+"Paste integrale"
+],
+"Quinoa": [
+"Quinoa"
+],
+"Semințe de pin": [
+"Semințe de pin"
+],
+"Tăiței asiatici": [
+"Tăiței asiatici"
+],
+"Tăiței integrali": [
+"Tăiței integrali"
+],
+"Panificație": [
+"Panificație"
+],
+"Chifle pentru burger": [
+"Chifle pentru burger"
+],
+"Lipii / pita": [
+"Lipii / pita"
+],
+"Pâine albă": [
+"Pâine albă"
+],
+"Pâine integrală": [
+"Pâine integrală"
+],
+"Tortilla": [
+"Tortilla"
+],
+"Leguminoase (fierte / conserve)": [
+"Leguminoase (fierte / conserve)"
+],
+"Fasole fiartă": [
+"Fasole fiartă"
+],
+"Linte": [
+"Linte"
+],
+"Linte roșie": [
+"Linte roșie"
+],
+"Năut": [
+"Năut"
+],
+"Urad dal": [
+"Urad dal"
+],
+"Conserve și sosuri": [
+"Conserve și sosuri"
+],
+"Alge nori": [
+"Alge nori"
+],
+"Anșoa": [
+"Anșoa"
+],
+"Borș": [
+"Borș"
+],
+"Conserve de ton": [
+"Conserve de ton"
+],
+"Cornișoni": [
+"Cornișoni"
+],
+"Gem": [
+"Gem"
+],
+"Hummus": [
+"Hummus"
+],
+"Kimchi": [
+"Kimchi"
+],
+"Lapte de cocos": [
+"Lapte de cocos"
+],
+"Măsline": [
+"Măsline"
+],
+"Murături": [
+"Murături"
+],
+"Nutella sau gem": [
+"Nutella sau gem"
+],
+"Pastă de roșii": [
+"Pastă de roșii"
+],
+"Pastă laksa": [
+"Pastă laksa"
+],
+"Pastă massaman": [
+"Pastă massaman"
+],
+"Pastă miso": [
+"Pastă miso"
+],
+"Porumb fără zahăr": [
+"Porumb fără zahăr"
+],
+"Prăjitură de pește": [
+"Prăjitură de pește"
+],
+"Roșii la conservă": [
+"Roșii la conservă"
+],
+"Roșii pasate": [
+"Roșii pasate"
+],
+"Sardine conservate": [
+"Sardine conservate"
+],
+"Sos de carne": [
+"Sos de carne"
+],
+"Sos dulce-acrișor": [
+"Sos dulce-acrișor"
+],
+"Sos verde": [
+"Sos verde"
+],
+"Supă / bulion": [
+"Supă / bulion"
+],
+"Tahini": [
+"Tahini"
+],
+"Ton în apă": [
+"Ton în apă"
+],
+"Vinaigretă": [
+"Vinaigretă"
+],
+"Congelate": [
+"Congelate"
+],
+"Aluat foietaj": [
+"Aluat foietaj"
+],
+"Aluat pentru tartă": [
+"Aluat pentru tartă"
+],
+"Edamame": [
+"Edamame"
+],
+"Foi de aluat / filo": [
+"Foi de aluat / filo"
+],
+"Legume congelate pentru wok": [
+"Legume congelate pentru wok"
+],
+"Mazăre congelată": [
+"Mazăre congelată"
+],
+"Uleiuri, oțet și sosuri": [
+"Uleiuri, oțet și sosuri"
+],
+"Gochujang": [
+"Gochujang"
+],
+"Mirin": [
+"Mirin"
+],
+"Muștar": [
+"Muștar"
+],
+"Oțet": [
+"Oțet"
+],
+"Sos BBQ": [
+"Sos BBQ"
+],
+"Sos de pește": [
+"Sos de pește"
+],
+"Sos de soia dulce": [
+"Sos de soia dulce"
+],
+"Sos de soia închis": [
+"Sos de soia închis"
+],
+"Sos de stridii": [
+"Sos de stridii"
+],
+"Sos hoisin": [
+"Sos hoisin"
+],
+"Sos picant": [
+"Sos picant"
+],
+"Sos Worcestershire": [
+"Sos Worcestershire"
+],
+"Ulei de măsline": [
+"Ulei de măsline"
+],
+"Ulei de susan": [
+"Ulei de susan"
+],
+"Ulei vegetal": [
+"Ulei vegetal"
+],
+"Untură": [
+"Untură"
+],
+"Bacanie și coacere": [
+"Bacanie și coacere"
+],
+"Aluat de choux": [
+"Aluat de choux"
+],
+"Amidon de porumb": [
+"Amidon de porumb"
+],
+"Bezele": [
+"Bezele"
+],
+"Bicarbonat": [
+"Bicarbonat"
+],
+"Cacao": [
+"Cacao"
+],
+"Cafea": [
+"Cafea"
+],
+"Chipsuri din porumb": [
+"Chipsuri din porumb"
+],
+"Ciocolată neagră": [
+"Ciocolată neagră"
+],
+"Curmale": [
+"Curmale"
+],
+"Drojdie": [
+"Drojdie"
+],
+"Extract de vanilie": [
+"Extract de vanilie"
+],
+"Făină": [
+"Făină"
+],
+"Gelatină": [
+"Gelatină"
+],
+"Gris": [
+"Gris"
+],
+"Maia activă": [
+"Maia activă"
+],
+"Miere": [
+"Miere"
+],
+"Nucă măcinată": [
+"Nucă măcinată"
+],
+"Pesmet": [
+"Pesmet"
+],
+"Piscoturi / biscuiți": [
+"Piscoturi / biscuiți"
+],
+"Praf de copt": [
+"Praf de copt"
+],
+"Sirop de arțar": [
+"Sirop de arțar"
+],
+"Stafide": [
+"Stafide"
+],
+"Zahăr": [
+"Zahăr"
+],
+"Zahăr brun": [
+"Zahăr brun"
+],
+"Zahăr pudră": [
+"Zahăr pudră"
+],
+"Condimente": [
+"Condimente"
+],
+"Anason": [
+"Anason"
+],
+"Boia": [
+"Boia"
+],
+"Cardamom": [
+"Cardamom"
+],
+"Cayenne": [
+"Cayenne"
+],
+"Chili": [
+"Chili"
+],
+"Chimen": [
+"Chimen"
+],
+"Cimbru": [
+"Cimbru"
+],
+"Cinci condimente chinezești": [
+"Cinci condimente chinezești"
+],
+"Condiment cajun": [
+"Condiment cajun"
+],
+"Coriandru măcinat": [
+"Coriandru măcinat"
+],
+"Cuișoare": [
+"Cuișoare"
+],
+"Curry": [
+"Curry"
+],
+"Dafin": [
+"Dafin"
+],
+"Garam masala": [
+"Garam masala"
+],
+"Ghimbir": [
+"Ghimbir"
+],
+"Nucșoară": [
+"Nucșoară"
+],
+"Oregano": [
+"Oregano"
+],
+"Piper": [
+"Piper"
+],
+"Pudră de sambar": [
+"Pudră de sambar"
+],
+"Pudră de tandoori": [
+"Pudră de tandoori"
+],
+"Pudră pav bhaji": [
+"Pudră pav bhaji"
+],
+"Rozmarin": [
+"Rozmarin"
+],
+"Salvie": [
+"Salvie"
+],
+"Sare": [
+"Sare"
+],
+"Scorțișoară": [
+"Scorțișoară"
+],
+"Sumac": [
+"Sumac"
+],
+"Susan": [
+"Susan"
+],
+"Șofran": [
+"Șofran"
+],
+"Turmeric": [
+"Turmeric"
+],
+"Wasabi": [
+"Wasabi"
+],
+"Băuturi": [
+"Băuturi"
+],
+"Aperol": [
+"Aperol"
+],
+"Bere": [
+"Bere"
+],
+"Prosecco": [
+"Prosecco"
+],
+"Rom alb": [
+"Rom alb"
+],
+"Suc de merișoare": [
+"Suc de merișoare"
+],
+"Vin": [
+"Vin"
+],
+"Vodcă": [
+"Vodcă"
+],
+"Bifează mai sus ce ai în frigider și în cămară. Îți arăt ce poți găti acum și ce îți lipsește.": [
+"Bifează mai sus ce ai în frigider și în cămară. Îți arăt ce poți găti acum și ce îți lipsește."
+],
+"Ingrediente excluse": [
+"Ingrediente excluse"
+],
+"Alergii sau ce nu-ți place: rețetele cu ele dispar din liste, sugestii și planul automat": [
+"Alergii sau ce nu-ți place: rețetele cu ele dispar din liste, sugestii și planul automat"
+],
+"+ Exclude un ingredient…": [
+"+ Exclude un ingredient…"
+],
+"Foaie de hârtie de copt": [
+"Foaie de hârtie de copt"
+],
+"Frigărui de lemn": [
+"Frigărui de lemn"
+],
+"Filtrează ingredientele…": [
+"Filtrează ingredientele…"
+],
+"Exclude ingredient": [
+"Exclude ingredient"
+],
+"Jurnal de gătit": [
+"Jurnal de gătit"
+],
+"Ce ai gătit și când": [
+"Ce ai gătit și când"
+],
+"Gătite în total": [
+"Gătite în total"
+],
+"incluzând „Deja gătite” din Notion": [
+"incluzând „Deja gătite” din Notion"
+],
+"Luna aceasta": [
+"Luna aceasta"
+],
+"decembrie": [
+"decembrie"
+],
+"Serie de zile": [
+"Serie de zile"
+],
+"începe azi": [
+"începe azi"
+],
+"Rețete diferite": [
+"Rețete diferite"
+],
+"din {0}": [
+"din 361",
+"din 1",
+"din 4"
+],
+"Preferata": [
+"Preferata"
+],
+"încă nimic": [
+"încă nimic"
+],
+"Ultimele {0} de săptămâni": [
+"Ultimele 20 de săptămâni"
+],
+"Fiecare pătrat este o zi": [
+"Fiecare pătrat este o zi"
+],
+"Adaugă în jurnal": [
+"Adaugă în jurnal"
+],
+"{0} · Salată mediteraneeană cu năut": [
+"01 · Salată mediteraneeană cu năut"
+],
+"{0} · Salată de ton cu fasole albă": [
+"02 · Salată de ton cu fasole albă"
+],
+"{0} · Quinoa cu legume": [
+"03 · Quinoa cu legume"
+],
+"{0} · Bulgur cu năut și pătrunjel": [
+"04 · Bulgur cu năut și pătrunjel"
+],
+"{0} · Salată de linte cu morcov": [
+"05 · Salată de linte cu morcov"
+],
+"{0} · Wrap integral cu pui și hummus": [
+"06 · Wrap integral cu pui și hummus"
+],
+"{0} · Sandviș integral cu avocado și ou": [
+"07 · Sandviș integral cu avocado și ou"
+],
+"{0} · Wrap vegetarian cu hummus": [
+"08 · Wrap vegetarian cu hummus"
+],
+"{0} · Pita integrală cu ton și iaurt": [
+"09 · Pita integrală cu ton și iaurt"
+],
+"{0} · Sandviș cu pui și ardei copt": [
+"10 · Sandviș cu pui și ardei copt"
+],
+"{0} · Pui cu orez brun și broccoli": [
+"11 · Pui cu orez brun și broccoli"
+],
+"{0} · Paste integrale cu pui și roșii": [
+"12 · Paste integrale cu pui și roșii"
+],
+"{0} · Somon cu quinoa și fasole verde": [
+"13 · Somon cu quinoa și fasole verde"
+],
+"{0} · Chifteluțe de curcan cu cușcuș integral": [
+"14 · Chifteluțe de curcan cu cușcuș integral"
+],
+"{0} · Tofu cu legume asiatice": [
+"15 · Tofu cu legume asiatice"
+],
+"{0} · Frittata cu spanac și ciuperci": [
+"16 · Frittata cu spanac și ciuperci"
+],
+"{0} · Curry de linte roșie": [
+"17 · Curry de linte roșie"
+],
+"{0} · Tocăniță de năut cu pui": [
+"18 · Tocăniță de năut cu pui"
+],
+"{0} · Cartof dulce cu fasole neagră": [
+"19 · Cartof dulce cu fasole neagră"
+],
+"{0} · Chifteluțe de pui cu dovlecel": [
+"20 · Chifteluțe de pui cu dovlecel"
+],
+"{0} · Brânză cottage cu legume și crackers integrali": [
+"21 · Brânză cottage cu legume și crackers integrali"
+],
+"{0} · Overnight oats cu iaurt și fructe": [
+"22 · Overnight oats cu iaurt și fructe"
+],
+"{0} · Salată cu edamame și quinoa": [
+"23 · Salată cu edamame și quinoa"
+],
+"{0} · Salată de paste integrale cu ton": [
+"24 · Salată de paste integrale cu ton"
+],
+"{0} · Sandviș integral cu sardine și avocado": [
+"25 · Sandviș integral cu sardine și avocado"
+],
+"{0} · Curcan cu legume la tigaie": [
+"26 · Curcan cu legume la tigaie"
+],
+"{0} · Pui cu cușcuș și lămâie": [
+"27 · Pui cu cușcuș și lămâie"
+],
+"{0} · Shaorma sănătoasă la caserolă": [
+"28 · Shaorma sănătoasă la caserolă"
+],
+"{0} · Chili cu curcan și fasole roșie": [
+"29 · Chili cu curcan și fasole roșie"
+],
+"{0} · Pui cu cartof dulce și salată": [
+"30 · Pui cu cartof dulce și salată"
+],
+"{0} · Cod cu fasole verde și cartofi natur": [
+"31 · Cod cu fasole verde și cartofi natur"
+],
+"{0} · Salată de sardine cu fasole și rucola": [
+"32 · Salată de sardine cu fasole și rucola"
+],
+"{0} · Wrap cu somon gătit și sos de iaurt": [
+"33 · Wrap cu somon gătit și sos de iaurt"
+],
+"{0} · Paste integrale cu ton și năut": [
+"34 · Paste integrale cu ton și năut"
+],
+"{0} · Păstrăv cu bulgur și dovlecel": [
+"35 · Păstrăv cu bulgur și dovlecel"
+],
+"{0} · Falafel la cuptor cu salată": [
+"36 · Falafel la cuptor cu salată"
+],
+"{0} · Bowl mexican cu fasole neagră": [
+"37 · Bowl mexican cu fasole neagră"
+],
+"{0} · Fasole albă cu spanac și roșii": [
+"38 · Fasole albă cu spanac și roșii"
+],
+"{0} · Ardei umplut cu linte și quinoa": [
+"39 · Ardei umplut cu linte și quinoa"
+],
+"{0} · Salată asiatică cu tofu și varză": [
+"40 · Salată asiatică cu tofu și varză"
+],
+"{0} · Mâncare de mazăre cu pui": [
+"41 · Mâncare de mazăre cu pui"
+],
+"{0} · Tocăniță de fasole verde cu pui": [
+"42 · Tocăniță de fasole verde cu pui"
+],
+"{0} · Varză dulce cu curcan": [
+"43 · Varză dulce cu curcan"
+],
+"{0} · Tocăniță de ciuperci cu mămăligă": [
+"44 · Tocăniță de ciuperci cu mămăligă"
+],
+"{0} · Salată de vinete fără maioneză": [
+"45 · Salată de vinete fără maioneză"
+],
+"{0} · Iaurt grecesc cu năut și castravete": [
+"46 · Iaurt grecesc cu năut și castravete"
+],
+"{0} · Lipie cu brânză cottage și spanac": [
+"47 · Lipie cu brânză cottage și spanac"
+],
+"{0} · Skyr cu mere, ovăz și nuci": [
+"48 · Skyr cu mere, ovăz și nuci"
+],
+"{0} · Sandviș cu pastă de fasole albă": [
+"49 · Sandviș cu pastă de fasole albă"
+],
+"{0} · Salată de orez integral cu linte": [
+"50 · Salată de orez integral cu linte"
+],
+"{0} · Terci de ovăz cu mere și scorțișoară": [
+"53 · Terci de ovăz cu mere și scorțișoară"
+],
+"{0} · Chia pudding cu fructe de pădure": [
+"54 · Chia pudding cu fructe de pădure"
+],
+"{0} · Toast integral cu avocado și ou fiert": [
+"55 · Toast integral cu avocado și ou fiert"
+],
+"{0} · Granola caldă de ovăz cu iaurt": [
+"60 · Granola caldă de ovăz cu iaurt"
+],
+"{0} · Supă de roșii cu busuioc și năut": [
+"69 · Supă de roșii cu busuioc și năut"
+],
+"{0} · Supă de ciuperci cu ovăz": [
+"70 · Supă de ciuperci cu ovăz"
+],
+"{0} · Chili vegetarian cu fasole și porumb": [
+"77 · Chili vegetarian cu fasole și porumb"
+],
+"{0} · Spaghete carbonara": [
+"125 · Spaghete carbonara"
+],
+"{0} · Spaghete aglio e olio": [
+"126 · Spaghete aglio e olio"
+],
+"{0} · Penne all'arrabbiata": [
+"127 · Penne all'arrabbiata"
+],
+"{0} · Spaghete cacio e pepe": [
+"128 · Spaghete cacio e pepe"
+],
+"{0} · Ragù alla bolognese cu tagliatelle": [
+"129 · Ragù alla bolognese cu tagliatelle"
+],
+"{0} · Lasagna": [
+"130 · Lasagna"
+],
+"{0} · Paste alla puttanesca": [
+"132 · Paste alla puttanesca"
+],
+"{0} · Fettuccine Alfredo": [
+"133 · Fettuccine Alfredo"
+],
+"{0} · Pasta alla Norma (cu vinete)": [
+"138 · Pasta alla Norma (cu vinete)"
+],
+"{0} · Penne alla vodka": [
+"139 · Penne alla vodka"
+],
+"{0} · Pizza Margherita": [
+"140 · Pizza Margherita"
+],
+"{0} · Focaccia cu rozmarin și sare grunjoasă": [
+"141 · Focaccia cu rozmarin și sare grunjoasă"
+],
+"{0} · Quiche Lorraine": [
+"142 · Quiche Lorraine"
+],
+"{0} · Bruschette cu roșii și busuioc": [
+"143 · Bruschette cu roșii și busuioc"
+],
+"{0} · Pad Thai cu creveți": [
+"145 · Pad Thai cu creveți"
+],
+"{0} · Bibimbap cu vită și legume": [
+"146 · Bibimbap cu vită și legume"
+],
+"{0} · Gyoza (găluște japoneze la tigaie)": [
+"148 · Gyoza (găluște japoneze la tigaie)"
+],
+"{0} · Pui teriyaki cu orez": [
+"149 · Pui teriyaki cu orez"
+],
+"{0} · Orez prăjit stil Yangzhou": [
+"150 · Orez prăjit stil Yangzhou"
+],
+"{0} · Mapo tofu": [
+"151 · Mapo tofu"
+],
+"{0} · Gỏi cuốn (rulouri vietnameze cu creveți)": [
+"152 · Gỏi cuốn (rulouri vietnameze cu creveți)"
+],
+"{0} · Curry verde thailandez cu pui": [
+"153 · Curry verde thailandez cu pui"
+],
+"{0} · Vită cu broccoli": [
+"155 · Vită cu broccoli"
+],
+"{0} · Katsu curry (cotlet pane cu curry japonez)": [
+"156 · Katsu curry (cotlet pane cu curry japonez)"
+],
+"{0} · Pui satay cu sos de arahide": [
+"157 · Pui satay cu sos de arahide"
+],
+"{0} · Bulgogi de vită": [
+"158 · Bulgogi de vită"
+],
+"{0} · Lo mein cu legume și ou": [
+"159 · Lo mein cu legume și ou"
+],
+"{0} · Maki cu somon și castravete": [
+"160 · Maki cu somon și castravete"
+],
+"{0} · Okonomiyaki (clătită japoneză cu varză)": [
+"161 · Okonomiyaki (clătită japoneză cu varză)"
+],
+"{0} · Japchae (tăiței din cartof dulce)": [
+"162 · Japchae (tăiței din cartof dulce)"
+],
+"{0} · Butter chicken (murgh makhani)": [
+"163 · Butter chicken (murgh makhani)"
+],
+"{0} · Chicken tikka masala": [
+"164 · Chicken tikka masala"
+],
+"{0} · Palak paneer": [
+"165 · Palak paneer"
+],
+"{0} · Chana masala (năut cu condimente)": [
+"166 · Chana masala (năut cu condimente)"
+],
+"{0} · Dal tadka (linte galbenă cu condimente)": [
+"167 · Dal tadka (linte galbenă cu condimente)"
+],
+"{0} · Chicken biryani": [
+"168 · Chicken biryani"
+],
+"{0} · Aloo gobi (cartofi cu conopidă)": [
+"169 · Aloo gobi (cartofi cu conopidă)"
+],
+"{0} · Pui tandoori la cuptor": [
+"170 · Pui tandoori la cuptor"
+],
+"{0} · Moussaka": [
+"173 · Moussaka"
+],
+"{0} · Souvlaki de pui cu tzatziki și pita": [
+"174 · Souvlaki de pui cu tzatziki și pita"
+],
+"{0} · Spanakopita (plăcintă grecească cu spanac)": [
+"175 · Spanakopita (plăcintă grecească cu spanac)"
+],
+"{0} · Paella cu fructe de mare și pui": [
+"176 · Paella cu fructe de mare și pui"
+],
+"{0} · Tortilla española (omletă cu cartofi)": [
+"177 · Tortilla española (omletă cu cartofi)"
+],
+"{0} · Gambas al ajillo (creveți cu usturoi)": [
+"178 · Gambas al ajillo (creveți cu usturoi)"
+],
+"{0} · Falafel": [
+"179 · Falafel"
+],
+"{0} · Shawarma de pui cu sos de usturoi": [
+"180 · Shawarma de pui cu sos de usturoi"
+],
+"{0} · Köfte la grătar cu iaurt": [
+"182 · Köfte la grătar cu iaurt"
+],
+"{0} · Imam bayildi (vinete umplute cu ceapă și roșii)": [
+"183 · Imam bayildi (vinete umplute cu ceapă și roșii)"
+],
+"{0} · Menemen (omletă turcească cu roșii și ardei)": [
+"184 · Menemen (omletă turcească cu roșii și ardei)"
+],
+"{0} · Shakshuka": [
+"185 · Shakshuka"
+],
+"{0} · Ratatouille": [
+"186 · Ratatouille"
+],
+"{0} · Fattoush (salată libaneză cu pâine crocantă)": [
+"187 · Fattoush (salată libaneză cu pâine crocantă)"
+],
+"{0} · Tabbouleh": [
+"188 · Tabbouleh"
+],
+"{0} · Salată grecească (horiatiki)": [
+"189 · Salată grecească (horiatiki)"
+],
+"{0} · Salată caprese": [
+"190 · Salată caprese"
+],
+"{0} · Gazpacho andaluz": [
+"191 · Gazpacho andaluz"
+],
+"{0} · Tzatziki": [
+"192 · Tzatziki"
+],
+"{0} · Hummus clasic": [
+"193 · Hummus clasic"
+],
+"{0} · Baba ganoush (pastă de vinete)": [
+"194 · Baba ganoush (pastă de vinete)"
+],
+"{0} · Fajitas cu vită și ardei": [
+"196 · Fajitas cu vită și ardei"
+],
+"{0} · Quesadilla cu pui și cașcaval": [
+"197 · Quesadilla cu pui și cașcaval"
+],
+"{0} · Burrito bowl cu pui, orez și fasole": [
+"199 · Burrito bowl cu pui, orez și fasole"
+],
+"{0} · Chili con carne": [
+"200 · Chili con carne"
+],
+"{0} · Guacamole": [
+"201 · Guacamole"
+],
+"{0} · Pico de gallo": [
+"202 · Pico de gallo"
+],
+"{0} · Ceviche de pește alb": [
+"203 · Ceviche de pește alb"
+],
+"{0} · Huevos rancheros": [
+"205 · Huevos rancheros"
+],
+"{0} · Arepas cu pui și avocado": [
+"206 · Arepas cu pui și avocado"
+],
+"{0} · Supă de tortilla cu pui": [
+"207 · Supă de tortilla cu pui"
+],
+"{0} · Cheeseburger acasă": [
+"208 · Cheeseburger acasă"
+],
+"{0} · Macaroane cu brânză (mac & cheese)": [
+"209 · Macaroane cu brânză (mac & cheese)"
+],
+"{0} · Pulled pork la cuptor": [
+"210 · Pulled pork la cuptor"
+],
+"{0} · Coaste de porc BBQ glazurate": [
+"211 · Coaste de porc BBQ glazurate"
+],
+"{0} · Aripioare Buffalo": [
+"212 · Aripioare Buffalo"
+],
+"{0} · Fish and chips": [
+"213 · Fish and chips"
+],
+"{0} · Shepherd's pie": [
+"214 · Shepherd's pie"
+],
+"{0} · Meatloaf (pâine de carne)": [
+"215 · Meatloaf (pâine de carne)"
+],
+"{0} · Pui prăjit crocant (fried chicken)": [
+"216 · Pui prăjit crocant (fried chicken)"
+],
+"{0} · Eggs Benedict": [
+"217 · Eggs Benedict"
+],
+"{0} · Sandviș Club cu pui și bacon": [
+"218 · Sandviș Club cu pui și bacon"
+],
+"{0} · Philly cheesesteak": [
+"219 · Philly cheesesteak"
+],
+"{0} · Chicken parmigiana": [
+"223 · Chicken parmigiana"
+],
+"{0} · Tiramisu": [
+"224 · Tiramisu"
+],
+"{0} · Panna cotta cu fructe de pădure": [
+"225 · Panna cotta cu fructe de pădure"
+],
+"{0} · Cheesecake New York": [
+"226 · Cheesecake New York"
+],
+"{0} · Crème brûlée": [
+"227 · Crème brûlée"
+],
+"{0} · Brownies cu ciocolată": [
+"228 · Brownies cu ciocolată"
+],
+"{0} · Plăcintă cu mere (apple pie)": [
+"229 · Plăcintă cu mere (apple pie)"
+],
+"{0} · Pavlova cu fructe": [
+"230 · Pavlova cu fructe"
+],
+"{0} · Clătite crêpes": [
+"233 · Clătite crêpes"
+],
+"{0} · Churros cu sos de ciocolată": [
+"234 · Churros cu sos de ciocolată"
+],
+"{0} · Baklava": [
+"235 · Baklava"
+],
+"{0} · Fondant de ciocolată (lava cake)": [
+"237 · Fondant de ciocolată (lava cake)"
+],
+"{0} · Supă franțuzească de ceapă": [
+"239 · Supă franțuzească de ceapă"
+],
+"{0} · Supă miso cu tofu": [
+"240 · Supă miso cu tofu"
+],
+"{0} · Tom yum cu creveți": [
+"241 · Tom yum cu creveți"
+],
+"{0} · Ramen cu ou și carne de porc": [
+"243 · Ramen cu ou și carne de porc"
+],
+"{0} · Minestrone": [
+"244 · Minestrone"
+],
+"{0} · Supă avgolemono cu pui": [
+"246 · Supă avgolemono cu pui"
+],
+"{0} · Ciorbă de burtă": [
+"247 · Ciorbă de burtă"
+],
+"{0} · Salată Caesar cu pui": [
+"249 · Salată Caesar cu pui"
+],
+"{0} · Salată Niçoise cu ton": [
+"250 · Salată Niçoise cu ton"
+],
+"{0} · Salată Cobb": [
+"251 · Salată Cobb"
+],
+"{0} · Salată Waldorf": [
+"252 · Salată Waldorf"
+],
+"{0} · Panzanella (salată de pâine și roșii)": [
+"254 · Panzanella (salată de pâine și roșii)"
+],
+"{0} · Salată thailandeză de papaya verde (som tam)": [
+"255 · Salată thailandeză de papaya verde (som tam)"
+],
+"{0} · Bruschetta cu roșii și mozzarella": [
+"256 · Bruschetta cu roșii și mozzarella"
+],
+"{0} · Patatas bravas": [
+"257 · Patatas bravas"
+],
+"{0} · Rulouri de primăvară vegetale": [
+"258 · Rulouri de primăvară vegetale"
+],
+"{0} · Samosa cu cartofi și mazăre": [
+"259 · Samosa cu cartofi și mazăre"
+],
+"{0} · Gougères (bile de aluat cu brânză)": [
+"261 · Gougères (bile de aluat cu brânză)"
+],
+"{0} · Boeuf bourguignon": [
+"262 · Boeuf bourguignon"
+],
+"{0} · Coq au vin (pui în vin roșu)": [
+"263 · Coq au vin (pui în vin roșu)"
+],
+"{0} · Beef Stroganoff": [
+"264 · Beef Stroganoff"
+],
+"{0} · Osso buco alla milanese": [
+"265 · Osso buco alla milanese"
+],
+"{0} · Pui cacciatore": [
+"266 · Pui cacciatore"
+],
+"{0} · Giouvetsi (carne de vită cu orzo)": [
+"268 · Giouvetsi (carne de vită cu orzo)"
+],
+"{0} · Feijoada simplificată": [
+"269 · Feijoada simplificată"
+],
+"{0} · Wiener Schnitzel": [
+"270 · Wiener Schnitzel"
+],
+"{0} · Steak frites": [
+"271 · Steak frites"
+],
+"{0} · Beef Wellington": [
+"273 · Beef Wellington"
+],
+"{0} · Pui la cuptor cu lămâie și rozmarin": [
+"274 · Pui la cuptor cu lămâie și rozmarin"
+],
+"{0} · Saltimbocca alla romana": [
+"276 · Saltimbocca alla romana"
+],
+"{0} · Gratin dauphinois": [
+"282 · Gratin dauphinois"
+],
+"{0} · Pancakes pufoase americane": [
+"286 · Pancakes pufoase americane"
+],
+"{0} · French toast (pâine prăjită în ou)": [
+"287 · French toast (pâine prăjită în ou)"
+],
+"{0} · Mic dejun englezesc (full English)": [
+"288 · Mic dejun englezesc (full English)"
+],
+"{0} · Sarmale în foi de varză murată": [
+"293 · Sarmale în foi de varză murată"
+],
+"{0} · Mici (mititei) la grătar": [
+"294 · Mici (mititei) la grătar"
+],
+"{0} · Ciorbă de perișoare": [
+"295 · Ciorbă de perișoare"
+],
+"{0} · Mămăligă cu brânză și smântână": [
+"297 · Mămăligă cu brânză și smântână"
+],
+"{0} · Salată de boeuf": [
+"298 · Salată de boeuf"
+],
+"{0} · Ostropel de pui": [
+"299 · Ostropel de pui"
+],
+"{0} · Tochitură moldovenească": [
+"300 · Tochitură moldovenească"
+],
+"{0} · Iahnie de fasole cu afumătură": [
+"301 · Iahnie de fasole cu afumătură"
+],
+"{0} · Plăcintă cu brânză la cuptor": [
+"302 · Plăcintă cu brânză la cuptor"
+],
+"{0} · Salată de vinete": [
+"304 · Salată de vinete"
+],
+"{0} · Fasole bătută": [
+"306 · Fasole bătută"
+],
+"{0} · Ardei umpluți cu carne și orez": [
+"309 · Ardei umpluți cu carne și orez"
+],
+"{0} · Pelmeni rusești cu smântână": [
+"311 · Pelmeni rusești cu smântână"
+],
+"{0} · Pierogi ruskie (cartofi și brânză)": [
+"312 · Pierogi ruskie (cartofi și brânză)"
+],
+"{0} · Bigos (tocană de varză cu carne)": [
+"313 · Bigos (tocană de varză cu carne)"
+],
+"{0} · Khachapuri adjaruli (pâine cu brânză și ou)": [
+"314 · Khachapuri adjaruli (pâine cu brânză și ou)"
+],
+"{0} · Borș rusesc (borscht) cu smântână": [
+"315 · Borș rusesc (borscht) cu smântână"
+],
+"{0} · Lángos cu usturoi și smântână": [
+"316 · Lángos cu usturoi și smântână"
+],
+"{0} · Zacuscă de vinete tradițională": [
+"317 · Zacuscă de vinete tradițională"
+],
+"{0} · Sugo de roșii de casă": [
+"325 · Sugo de roșii de casă"
+],
+"{0} · Mango lassi": [
+"330 · Mango lassi"
+],
+"{0} · Ciocolată caldă densă": [
+"333 · Ciocolată caldă densă"
+],
+"{0} · Vin fiert (Glühwein)": [
+"335 · Vin fiert (Glühwein)"
+],
+"{0} · Aperol Spritz": [
+"336 · Aperol Spritz"
+],
+"{0} · Mojito": [
+"337 · Mojito"
+],
+"{0} · Sex on the beach": [
+"339 · Sex on the beach"
+],
+"{0} · Cozonac cu nucă": [
+"340 · Cozonac cu nucă"
+],
+"{0} · Pâine cu maia (sourdough)": [
+"342 · Pâine cu maia (sourdough)"
+],
+"{0} · Covrigi moi (pretzels)": [
+"343 · Covrigi moi (pretzels)"
+],
+"{0} · Bagels acasă": [
+"344 · Bagels acasă"
+],
+"{0} · Brioșe franțuzești (brioche)": [
+"345 · Brioșe franțuzești (brioche)"
+],
+"{0} · Cinnamon rolls cu glazură": [
+"346 · Cinnamon rolls cu glazură"
+],
+"{0} · Hot cross buns": [
+"347 · Hot cross buns"
+],
+"{0} · Pâine cu usturoi și pătrunjel": [
+"348 · Pâine cu usturoi și pătrunjel"
+],
+"{0} · Chapati (lipii indiene)": [
+"351 · Chapati (lipii indiene)"
+],
+"{0} · Cassoulet cu fasole, cârnați și rață": [
+"353 · Cassoulet cu fasole, cârnați și rață"
+],
+"{0} · Bouillabaisse (supă de pește marsiliană)": [
+"354 · Bouillabaisse (supă de pește marsiliană)"
+],
+"{0} · Tartiflette cu cartofi și reblochon": [
+"355 · Tartiflette cu cartofi și reblochon"
+],
+"{0} · Pot-au-feu (fiertură de vită cu legume)": [
+"357 · Pot-au-feu (fiertură de vită cu legume)"
+],
+"{0} · Bangers and mash (cârnați cu piure)": [
+"358 · Bangers and mash (cârnați cu piure)"
+],
+"{0} · Toad in the hole": [
+"359 · Toad in the hole"
+],
+"{0} · Friptură de duminică cu Yorkshire pudding": [
+"360 · Friptură de duminică cu Yorkshire pudding"
+],
+"{0} · Fish pie cu piure": [
+"362 · Fish pie cu piure"
+],
+"{0} · Cornish pasty": [
+"363 · Cornish pasty"
+],
+"{0} · Scotch eggs": [
+"364 · Scotch eggs"
+],
+"{0} · Käsespätzle (găluște cu brânză)": [
+"366 · Käsespätzle (găluște cu brânză)"
+],
+"{0} · Gravlax (somon marinat) cu sos de muștar": [
+"367 · Gravlax (somon marinat) cu sos de muștar"
+],
+"{0} · Jansson's frestelse (gratin cu cartofi și anșoa)": [
+"368 · Jansson's frestelse (gratin cu cartofi și anșoa)"
+],
+"{0} · Caldo verde (supă cu varză și cârnați)": [
+"369 · Caldo verde (supă cu varză și cârnați)"
+],
+"{0} · Francesinha (sandviș portughez cu sos)": [
+"370 · Francesinha (sandviș portughez cu sos)"
+],
+"{0} · Fondue de brânză": [
+"371 · Fondue de brânză"
+],
+"{0} · Moules frites (midii cu cartofi prăjiți)": [
+"372 · Moules frites (midii cu cartofi prăjiți)"
+],
+"{0} · Jambalaya": [
+"374 · Jambalaya"
+],
+"{0} · Green bean casserole": [
+"375 · Green bean casserole"
+],
+"{0} · Brisket de vită la cuptor": [
+"378 · Brisket de vită la cuptor"
+],
+"{0} · Pâine de porumb (cornbread)": [
+"379 · Pâine de porumb (cornbread)"
+],
+"{0} · Sloppy joes": [
+"380 · Sloppy joes"
+],
+"{0} · Grilled cheese (sandviș cu cașcaval topit)": [
+"381 · Grilled cheese (sandviș cu cașcaval topit)"
+],
+"{0} · Chicken pot pie (plăcintă cu pui)": [
+"382 · Chicken pot pie (plăcintă cu pui)"
+],
+"{0} · Pot roast (friptură înăbușită cu legume)": [
+"383 · Pot roast (friptură înăbușită cu legume)"
+],
+"{0} · Hot dog clasic": [
+"384 · Hot dog clasic"
+],
+"{0} · Lobster roll cu creveți sau homar": [
+"385 · Lobster roll cu creveți sau homar"
+],
+"{0} · Shrimp and grits (creveți cu mămăligă)": [
+"387 · Shrimp and grits (creveți cu mămăligă)"
+],
+"{0} · Cincinnati chili cu spaghete": [
+"389 · Cincinnati chili cu spaghete"
+],
+"{0} · Nashville hot chicken": [
+"391 · Nashville hot chicken"
+],
+"{0} · Birria tacos cu consommé": [
+"395 · Birria tacos cu consommé"
+],
+"{0} · Carnitas de porc": [
+"396 · Carnitas de porc"
+],
+"{0} · Pozole rojo": [
+"397 · Pozole rojo"
+],
+"{0} · Elote (porumb la grătar cu maioneză)": [
+"398 · Elote (porumb la grătar cu maioneză)"
+],
+"{0} · Nachos cu cașcaval, fasole și salsa": [
+"399 · Nachos cu cașcaval, fasole și salsa"
+],
+"{0} · Tacos al pastor": [
+"400 · Tacos al pastor"
+],
+"{0} · Carne asada cu salsa": [
+"401 · Carne asada cu salsa"
+],
+"{0} · Chiles rellenos": [
+"403 · Chiles rellenos"
+],
+"{0} · Arroz mexicano (orez mexican)": [
+"406 · Arroz mexicano (orez mexican)"
+],
+"{0} · Frijoles refritos (fasole prăjită)": [
+"407 · Frijoles refritos (fasole prăjită)"
+],
+"{0} · Tamales cu pui și sos verde": [
+"408 · Tamales cu pui și sos verde"
+],
+"{0} · Lomo saltado": [
+"410 · Lomo saltado"
+],
+"{0} · Moqueca (tocană de pește cu lapte de cocos)": [
+"411 · Moqueca (tocană de pește cu lapte de cocos)"
+],
+"{0} · Ropa vieja (carne de vită destrămată cu ardei)": [
+"412 · Ropa vieja (carne de vită destrămată cu ardei)"
+],
+"{0} · Jerk chicken": [
+"413 · Jerk chicken"
+],
+"{0} · Pão de queijo (chifle cu brânză)": [
+"414 · Pão de queijo (chifle cu brânză)"
+],
+"{0} · Nasi goreng (orez prăjit indonezian)": [
+"415 · Nasi goreng (orez prăjit indonezian)"
+],
+"{0} · Tteokbokki (găluște de orez în sos picant)": [
+"416 · Tteokbokki (găluște de orez în sos picant)"
+],
+"{0} · Kimchi fried rice": [
+"417 · Kimchi fried rice"
+],
+"{0} · Yaki udon cu pui și legume": [
+"419 · Yaki udon cu pui și legume"
+],
+"{0} · Tempura de creveți și legume": [
+"420 · Tempura de creveți și legume"
+],
+"{0} · Tonkatsu (cotlet de porc pane)": [
+"421 · Tonkatsu (cotlet de porc pane)"
+],
+"{0} · Onigiri cu somon": [
+"422 · Onigiri cu somon"
+],
+"{0} · Bao buns cu porc glazurat": [
+"423 · Bao buns cu porc glazurat"
+],
+"{0} · Char siu (porc glazurat chinezesc)": [
+"424 · Char siu (porc glazurat chinezesc)"
+],
+"{0} · Massaman curry cu vită sau pui": [
+"425 · Massaman curry cu vită sau pui"
+],
+"{0} · Pad see ew": [
+"426 · Pad see ew"
+],
+"{0} · Rendang de vită": [
+"427 · Rendang de vită"
+],
+"{0} · Laksa cu creveți": [
+"428 · Laksa cu creveți"
+],
+"{0} · Pui portocaliu (orange chicken)": [
+"430 · Pui portocaliu (orange chicken)"
+],
+"{0} · Pui prăjit coreean (Korean fried chicken)": [
+"431 · Pui prăjit coreean (Korean fried chicken)"
+],
+"{0} · Kimchi jjigae (tocană de kimchi)": [
+"432 · Kimchi jjigae (tocană de kimchi)"
+],
+"{0} · Gyudon (bol cu vită și orez)": [
+"433 · Gyudon (bol cu vită și orez)"
+],
+"{0} · Oyakodon (bol cu pui și ou)": [
+"434 · Oyakodon (bol cu pui și ou)"
+],
+"{0} · Yakitori (frigărui de pui japoneze)": [
+"435 · Yakitori (frigărui de pui japoneze)"
+],
+"{0} · Kimbap (rulade coreene cu orez)": [
+"436 · Kimbap (rulade coreene cu orez)"
+],
+"{0} · Supă iute-acrișoară (hot and sour)": [
+"438 · Supă iute-acrișoară (hot and sour)"
+],
+"{0} · Tom kha gai (supă cu pui și lapte de cocos)": [
+"439 · Tom kha gai (supă cu pui și lapte de cocos)"
+],
+"{0} · Congee (terci de orez cu ou)": [
+"440 · Congee (terci de orez cu ou)"
+],
+"{0} · Idli cu sambar": [
+"441 · Idli cu sambar"
+],
+"{0} · Masala dosa cu cartofi": [
+"442 · Masala dosa cu cartofi"
+],
+"{0} · Rajma masala (fasole roșie în sos)": [
+"443 · Rajma masala (fasole roșie în sos)"
+],
+"{0} · Aloo paratha (lipii umplute cu cartofi)": [
+"444 · Aloo paratha (lipii umplute cu cartofi)"
+],
+"{0} · Paneer tikka la cuptor": [
+"445 · Paneer tikka la cuptor"
+],
+"{0} · Dal makhani (linte neagră cu unt)": [
+"446 · Dal makhani (linte neagră cu unt)"
+],
+"{0} · Khichdi (orez cu linte)": [
+"447 · Khichdi (orez cu linte)"
+],
+"{0} · Pav bhaji (legume cu chifle)": [
+"448 · Pav bhaji (legume cu chifle)"
+],
+"{0} · Poha (fulgi de orez cu legume)": [
+"453 · Poha (fulgi de orez cu legume)"
+],
+"{0} · Raita de castraveți": [
+"455 · Raita de castraveți"
+],
+"{0} · Gyros de pui cu tzatziki": [
+"456 · Gyros de pui cu tzatziki"
+],
+"{0} · Doner kebab de casă": [
+"457 · Doner kebab de casă"
+],
+"{0} · Lahmacun (pizza turcească)": [
+"458 · Lahmacun (pizza turcească)"
+],
+"{0} · Mujaddara (linte cu orez și ceapă)": [
+"459 · Mujaddara (linte cu orez și ceapă)"
+],
+"{0} · Fasolada (supă de fasole grecească)": [
+"462 · Fasolada (supă de fasole grecească)"
+],
+"{0} · Spanakorizo (orez cu spanac)": [
+"463 · Spanakorizo (orez cu spanac)"
+],
+"{0} · Salmorejo cordobez": [
+"464 · Salmorejo cordobez"
+],
+"{0} · Croquetas de jamón": [
+"465 · Croquetas de jamón"
+],
+"{0} · Pisto manchego (legume înăbușite)": [
+"467 · Pisto manchego (legume înăbușite)"
+],
+"{0} · Shish tawook (frigărui de pui libaneze)": [
+"469 · Shish tawook (frigărui de pui libaneze)"
+],
+"{0} · Harira (supă marocană cu năut și linte)": [
+"470 · Harira (supă marocană cu năut și linte)"
+],
+"{0} · Pastitsio (paste coapte cu carne)": [
+"471 · Pastitsio (paste coapte cu carne)"
+],
+"{0} · Kleftiko (miel la cuptor)": [
+"472 · Kleftiko (miel la cuptor)"
+],
+"{0} · Muhammara (pastă de ardei copți și nuci)": [
+"473 · Muhammara (pastă de ardei copți și nuci)"
+],
+"{0} · Spaghete cu chiftele (spaghetti and meatballs)": [
+"474 · Spaghete cu chiftele (spaghetti and meatballs)"
+],
+"{0} · Baked ziti (paste coapte cu mozzarella)": [
+"476 · Baked ziti (paste coapte cu mozzarella)"
+],
+"{0} · Pasta primavera cu legume": [
+"480 · Pasta primavera cu legume"
+],
+"{0} · Pizza quattro formaggi": [
+"483 · Pizza quattro formaggi"
+],
+"{0} · Calzone cu mozzarella și șuncă": [
+"484 · Calzone cu mozzarella și șuncă"
+],
+"{0} · Parmigiana de vinete": [
+"485 · Parmigiana de vinete"
+],
+"{0} · Pasta e fagioli (paste cu fasole)": [
+"487 · Pasta e fagioli (paste cu fasole)"
+],
+"{0} · Avocado toast cu ou poșat": [
+"490 · Avocado toast cu ou poșat"
+],
+"{0} · Waffles belgiene": [
+"491 · Waffles belgiene"
+],
+"{0} · Hash browns crocante": [
+"494 · Hash browns crocante"
+],
+"{0} · Burrito de dimineață cu ou și fasole": [
+"496 · Burrito de dimineață cu ou și fasole"
+],
+"{0} · Supă cremă de roșii cu busuioc": [
+"498 · Supă cremă de roșii cu busuioc"
+],
+"{0} · Supă cremă de ciuperci": [
+"501 · Supă cremă de ciuperci"
+],
+"{0} · Supă de mazăre despicată cu șuncă": [
+"502 · Supă de mazăre despicată cu șuncă"
+],
+"{0} · Coleslaw cremos": [
+"503 · Coleslaw cremos"
+],
+"{0} · Salată de cartofi americană": [
+"504 · Salată de cartofi americană"
+],
+"{0} · Salată de ouă": [
+"507 · Salată de ouă"
+],
+"{0} · Inele de ceapă pane": [
+"513 · Inele de ceapă pane"
+],
+"{0} · Mozzarella sticks": [
+"514 · Mozzarella sticks"
+],
+"{0} · Arancini cu mozzarella": [
+"515 · Arancini cu mozzarella"
+],
+"{0} · Pui la cuptor cu legume (roasted chicken)": [
+"519 · Pui la cuptor cu legume (roasted chicken)"
+],
+"{0} · Piure de cartofi cremos": [
+"527 · Piure de cartofi cremos"
+],
+"{0} · Cartofi copți cu cașcaval și smântână": [
+"528 · Cartofi copți cu cașcaval și smântână"
+],
+"{0} · Sandviș BLT": [
+"533 · Sandviș BLT"
+],
+"{0} · Tuna melt (sandviș cald cu ton și cașcaval)": [
+"534 · Tuna melt (sandviș cald cu ton și cașcaval)"
+],
+"{0} · Tort de morcovi (carrot cake)": [
+"538 · Tort de morcovi (carrot cake)"
+],
+"{0} · Plăcintă cu nuci pecan (pecan pie)": [
+"541 · Plăcintă cu nuci pecan (pecan pie)"
+],
+"{0} · Plăcintă cu dovleac (pumpkin pie)": [
+"542 · Plăcintă cu dovleac (pumpkin pie)"
+],
+"{0} · Key lime pie": [
+"543 · Key lime pie"
+],
+"{0} · Tartă cu lămâie": [
+"544 · Tartă cu lămâie"
+],
+"{0} · Tarte tatin cu mere caramelizate": [
+"545 · Tarte tatin cu mere caramelizate"
+],
+"{0} · Madeleine (prăjituri franțuzești)": [
+"546 · Madeleine (prăjituri franțuzești)"
+],
+"{0} · Éclairs cu cremă de vanilie": [
+"547 · Éclairs cu cremă de vanilie"
+],
+"{0} · Profiterol cu ciocolată": [
+"548 · Profiterol cu ciocolată"
+],
+"{0} · Cannoli siciliani": [
+"549 · Cannoli siciliani"
+],
+"{0} · Tres leches": [
+"550 · Tres leches"
+],
+"{0} · Flan de vanilie cu caramel": [
+"551 · Flan de vanilie cu caramel"
+],
+"{0} · Gulab jamun": [
+"553 · Gulab jamun"
+],
+"{0} · Kheer (budincă de orez cu lapte)": [
+"554 · Kheer (budincă de orez cu lapte)"
+],
+"{0} · Apple crumble": [
+"555 · Apple crumble"
+],
+"{0} · Banoffee pie": [
+"557 · Banoffee pie"
+],
+"{0} · Eton mess": [
+"558 · Eton mess"
+],
+"{0} · Sticky toffee pudding": [
+"559 · Sticky toffee pudding"
+],
+"{0} · Scones cu gem și smântână": [
+"560 · Scones cu gem și smântână"
+],
+"{0} · Pastel de nata": [
+"565 · Pastel de nata"
+],
+"{0} · Mango sticky rice": [
+"566 · Mango sticky rice"
+],
+"{0} · Papanași prăjiți cu smântână și dulceață": [
+"567 · Papanași prăjiți cu smântână și dulceață"
+],
+"{0} · Salam de biscuiți": [
+"569 · Salam de biscuiți"
+],
+"{0} · Orez cu lapte (sütlaç)": [
+"573 · Orez cu lapte (sütlaç)"
+],
+"Istoric": [
+"Istoric"
+],
+"Nimic încă. Apasă „Am gătit-o azi” pe o rețetă.": [
+"Nimic încă. Apasă „Am gătit-o azi” pe o rețetă."
+],
+"Lun, {0} aug: {1} gătite": [
+"Lun, 3 aug: 0 gătite",
+"Lun, 10 aug: 0 gătite",
+"Lun, 17 aug: 0 gătite"
+],
+"Mar, {0} aug: {1} gătite": [
+"Mar, 4 aug: 0 gătite",
+"Mar, 11 aug: 0 gătite",
+"Mar, 18 aug: 0 gătite"
+],
+"Mie, {0} aug: {1} gătite": [
+"Mie, 5 aug: 0 gătite",
+"Mie, 12 aug: 0 gătite",
+"Mie, 19 aug: 0 gătite"
+],
+"Joi, {0} aug: {1} gătite": [
+"Joi, 6 aug: 0 gătite",
+"Joi, 13 aug: 0 gătite",
+"Joi, 20 aug: 0 gătite"
+],
+"Vin, {0} aug: {1} gătite": [
+"Vin, 7 aug: 0 gătite",
+"Vin, 14 aug: 0 gătite",
+"Vin, 21 aug: 0 gătite"
+],
+"Sâm, {0} aug: {1} gătite": [
+"Sâm, 8 aug: 0 gătite",
+"Sâm, 15 aug: 0 gătite",
+"Sâm, 22 aug: 0 gătite"
+],
+"Dum, {0} aug: {1} gătite": [
+"Dum, 9 aug: 0 gătite",
+"Dum, 16 aug: 0 gătite",
+"Dum, 23 aug: 0 gătite"
+],
+"Mar, {0} sep: {1} gătite": [
+"Mar, 1 sep: 0 gătite",
+"Mar, 8 sep: 0 gătite",
+"Mar, 15 sep: 0 gătite"
+],
+"Mie, {0} sep: {1} gătite": [
+"Mie, 2 sep: 0 gătite",
+"Mie, 9 sep: 0 gătite",
+"Mie, 16 sep: 0 gătite"
+],
+"Joi, {0} sep: {1} gătite": [
+"Joi, 3 sep: 0 gătite",
+"Joi, 10 sep: 0 gătite",
+"Joi, 17 sep: 0 gătite"
+],
+"Vin, {0} sep: {1} gătite": [
+"Vin, 4 sep: 0 gătite",
+"Vin, 11 sep: 0 gătite",
+"Vin, 18 sep: 0 gătite"
+],
+"Sâm, {0} sep: {1} gătite": [
+"Sâm, 5 sep: 0 gătite",
+"Sâm, 12 sep: 0 gătite",
+"Sâm, 19 sep: 0 gătite"
+],
+"Dum, {0} sep: {1} gătite": [
+"Dum, 6 sep: 0 gătite",
+"Dum, 13 sep: 0 gătite",
+"Dum, 20 sep: 0 gătite"
+],
+"Lun, {0} sep: {1} gătite": [
+"Lun, 7 sep: 0 gătite",
+"Lun, 14 sep: 0 gătite",
+"Lun, 21 sep: 0 gătite"
+],
+"Joi, {0} oct: {1} gătite": [
+"Joi, 1 oct: 0 gătite",
+"Joi, 8 oct: 0 gătite",
+"Joi, 15 oct: 0 gătite"
+],
+"Vin, {0} oct: {1} gătite": [
+"Vin, 2 oct: 0 gătite",
+"Vin, 9 oct: 0 gătite",
+"Vin, 16 oct: 0 gătite"
+],
+"Sâm, {0} oct: {1} gătite": [
+"Sâm, 3 oct: 0 gătite",
+"Sâm, 10 oct: 0 gătite",
+"Sâm, 17 oct: 0 gătite"
+],
+"Dum, {0} oct: {1} gătite": [
+"Dum, 4 oct: 0 gătite",
+"Dum, 11 oct: 0 gătite",
+"Dum, 18 oct: 0 gătite"
+],
+"Lun, {0} oct: {1} gătite": [
+"Lun, 5 oct: 0 gătite",
+"Lun, 12 oct: 0 gătite",
+"Lun, 19 oct: 0 gătite"
+],
+"Mar, {0} oct: {1} gătite": [
+"Mar, 6 oct: 0 gătite",
+"Mar, 13 oct: 0 gătite",
+"Mar, 20 oct: 0 gătite"
+],
+"Mie, {0} oct: {1} gătite": [
+"Mie, 7 oct: 0 gătite",
+"Mie, 14 oct: 0 gătite",
+"Mie, 21 oct: 0 gătite"
+],
+"Dum, {0} noi: {1} gătite": [
+"Dum, 1 noi: 0 gătite",
+"Dum, 8 noi: 0 gătite",
+"Dum, 15 noi: 0 gătite"
+],
+"Lun, {0} noi: {1} gătite": [
+"Lun, 2 noi: 0 gătite",
+"Lun, 9 noi: 0 gătite",
+"Lun, 16 noi: 0 gătite"
+],
+"Mar, {0} noi: {1} gătite": [
+"Mar, 3 noi: 0 gătite",
+"Mar, 10 noi: 0 gătite",
+"Mar, 17 noi: 0 gătite"
+],
+"Mie, {0} noi: {1} gătite": [
+"Mie, 4 noi: 0 gătite",
+"Mie, 11 noi: 0 gătite",
+"Mie, 18 noi: 0 gătite"
+],
+"Joi, {0} noi: {1} gătite": [
+"Joi, 5 noi: 0 gătite",
+"Joi, 12 noi: 0 gătite",
+"Joi, 19 noi: 0 gătite"
+],
+"Vin, {0} noi: {1} gătite": [
+"Vin, 6 noi: 0 gătite",
+"Vin, 13 noi: 0 gătite",
+"Vin, 20 noi: 0 gătite"
+],
+"Sâm, {0} noi: {1} gătite": [
+"Sâm, 7 noi: 0 gătite",
+"Sâm, 14 noi: 0 gătite",
+"Sâm, 21 noi: 0 gătite"
+],
+"Mar, {0} dec: {1} gătite": [
+"Mar, 1 dec: 0 gătite",
+"Mar, 8 dec: 0 gătite",
+"Mar, 15 dec: 0 gătite"
+],
+"Mie, {0} dec: {1} gătite": [
+"Mie, 2 dec: 0 gătite",
+"Mie, 9 dec: 0 gătite",
+"Mie, 16 dec: 0 gătite"
+],
+"Joi, {0} dec: {1} gătite": [
+"Joi, 3 dec: 0 gătite",
+"Joi, 10 dec: 0 gătite",
+"Joi, 17 dec: 0 gătite"
+],
+"Vin, {0} dec: {1} gătite": [
+"Vin, 4 dec: 0 gătite",
+"Vin, 11 dec: 0 gătite",
+"Vin, 18 dec: 0 gătite"
+],
+"Sâm, {0} dec: {1} gătite": [
+"Sâm, 5 dec: 0 gătite",
+"Sâm, 12 dec: 0 gătite",
+"Sâm, 19 dec: 0 gătite"
+],
+"Dum, {0} dec: {1} gătite": [
+"Dum, 6 dec: 0 gătite",
+"Dum, 13 dec: 0 gătite",
+"Dum, 20 dec: 0 gătite"
+],
+"Lun, {0} dec: {1} gătite": [
+"Lun, 7 dec: 0 gătite",
+"Lun, 14 dec: 0 gătite",
+"Lun, 14 dec: 1 gătite"
+],
+"Notă (opțional)": [
+"Notă (opțional)"
+],
+"Numere calculate din rețetele tale, fără date inventate": [
+"Numere calculate din rețetele tale, fără date inventate"
+],
+"Calculat din ingrediente": [
+"Calculat din ingrediente"
+],
+"Carne: {0}": [
+"Carne: 149"
+],
+"Vegetarian: {0}": [
+"Vegetarian: 118"
+],
+"Vegetal: {0}": [
+"Vegetal: 63"
+],
+"Pește: {0}": [
+"Pește: 31"
+],
+"{0}% din rețete nu au carne sau pește. Poți construi o săptămână fără carne fără să repeți mâncarea, iar cele cu pește sunt {1} de ținut în plan pentru varietate.": [
+"50% din rețete nu au carne sau pește. Poți construi o săptămână fără carne fără să repeți mâncarea, iar cele cu pește sunt 31 de ținut în plan pentru varietate."
+],
+"Fără foc vs. cu gătit": [
+"Fără foc vs. cu gătit"
+],
+"Estimat după pașii de preparare": [
+"Estimat după pașii de preparare"
+],
+"Fără foc / la rece: {0}": [
+"Fără foc / la rece: 50"
+],
+"Cu gătit: {0}": [
+"Cu gătit: 311"
+],
+"Fără foc / la rece": [
+"Fără foc / la rece"
+],
+"Cu gătit": [
+"Cu gătit"
+],
+"{0} rețete se pot face fără aragaz sau cuptor. Sunt cele mai sigure pentru pachetul de la serviciu și pentru zilele fără timp.": [
+"50 rețete se pot face fără aragaz sau cuptor. Sunt cele mai sigure pentru pachetul de la serviciu și pentru zilele fără timp."
+],
+"Ingredientele cele mai folosite": [
+"Ingredientele cele mai folosite"
+],
+"În câte rețete apar (fără condimente)": [
+"În câte rețete apar (fără condimente)"
+],
+"dacă ții în casă ceapă, usturoi, ou, poți găti aproape oricând fără drum la magazin, pentru că apar în cele mai multe rețete.": [
+"dacă ții în casă ceapă, usturoi, ou, poți găti aproape oricând fără drum la magazin, pentru că apar în cele mai multe rețete."
+],
+"Ce cumperi cel mai des": [
+"Ce cumperi cel mai des"
+],
+"Rețete care ating fiecare raion": [
+"Rețete care ating fiecare raion"
+],
+"Altele": [
+"Altele"
+],
+"raionul „Legume și fructe” apare în cele mai multe rețete, deci acolo se duce cea mai mare parte din coș. Parcurge lista pe raioane ca să termini mai repede cumpărăturile.": [
+"raionul „Legume și fructe” apare în cele mai multe rețete, deci acolo se duce cea mai mare parte din coș. Parcurge lista pe raioane ca să termini mai repede cumpărăturile."
+],
+"Complexitate": [
+"Complexitate"
+],
+"Număr de ingrediente pe rețetă": [
+"Număr de ingrediente pe rețetă"
+],
+"{0} ingrediente": [
+"3 ingrediente",
+"4 ingrediente",
+"5 ingrediente"
+],
+"{0}+ ingrediente": [
+"8+ ingrediente"
+],
+"{0} rețete au cel mult {1} ingrediente: listă scurtă, cost mic și pregătire rapidă. Pentru săptămânile aglomerate, alege-le pe acestea.": [
+"50 rețete au cel mult 5 ingrediente: listă scurtă, cost mic și pregătire rapidă. Pentru săptămânile aglomerate, alege-le pe acestea."
+],
+"Bucătării din lume": [
+"Bucătării din lume"
+],
+"Rețete cu bucătărie atribuită": [
+"Rețete cu bucătărie atribuită"
+],
+"{0} bucătării diferite în meniu: poți alterna gusturile pe parcursul săptămânii fără să repeți aceeași familie de arome; cea mai bogată este SUA ({1} rețete).": [
+"38 bucătării diferite în meniu: poți alterna gusturile pe parcursul săptămânii fără să repeți aceeași familie de arome; cea mai bogată este SUA (52 rețete)."
+],
+"Nivel de dificultate": [
+"Nivel de dificultate"
+],
+"Ușor ≤ {0} min și puține ingrediente; Avansat peste {1} min": [
+"Ușor ≤ 20 min și puține ingrediente; Avansat peste 45 min"
+],
+"Ușor: {0}": [
+"Ușor: 158"
+],
+"Mediu: {0}": [
+"Mediu: 148"
+],
+"Avansat: {0}": [
+"Avansat: 55"
+],
+"{0} rețete sunt ușoare, bune pentru zilele de lucru; cele {1} avansate cer timp și tehnică, deci le planifici pentru weekend sau pentru ocazii.": [
+"158 rețete sunt ușoare, bune pentru zilele de lucru; cele 55 avansate cer timp și tehnică, deci le planifici pentru weekend sau pentru ocazii."
+],
+"Metode de gătit": [
+"Metode de gătit"
+],
+"O rețetă poate folosi mai multe": [
+"O rețetă poate folosi mai multe"
+],
+"{0} rețete merg la cuptor (le pui și pleci din bucătărie), iar {1} nu cer deloc foc. Filtrează după metodă când ai doar un aragaz liber sau vrei să nu stai lângă tigaie.": [
+"109 rețete merg la cuptor (le pui și pleci din bucătărie), iar 50 nu cer deloc foc. Filtrează după metodă când ai doar un aragaz liber sau vrei să nu stai lângă tigaie."
+],
+"Calculat din ingrediente (orientativ)": [
+"Calculat din ingrediente (orientativ)"
+],
+"dacă gătești pentru cineva cu intoleranțe, ai {0} rețete fără gluten și {1} fără lactoză; {2} sunt picante, deci le ții separat de mesele cu copii. Verifică mereu etichetele produselor.": [
+"dacă gătești pentru cineva cu intoleranțe, ai 138 rețete fără gluten și 190 fără lactoză; 57 sunt picante, deci le ții separat de mesele cu copii. Verifică mereu etichetele produselor."
+],
+"Ce ai gătit pe lună": [
+"Ce ai gătit pe lună"
+],
+"Din jurnal": [
+"Din jurnal"
+],
+"Încă nu ai intrări în jurnal.": [
+"Încă nu ai intrări în jurnal."
+],
+"fără intrări nu se vede ritmul tău. Apasă „Am gătit-o” pe rețete și aici apare evoluția lunară.": [
+"fără intrări nu se vede ritmul tău. Apasă „Am gătit-o” pe rețete și aici apare evoluția lunară."
+],
+"Notele tale": [
+"Notele tale"
+],
+"Rețete cotate cu stele": [
+"Rețete cotate cu stele"
+],
+"încă nu ai note, deci nu se poate spune care rețete merită repetate. Notează după fiecare masă gătită și vei vedea favoritele tale reale.": [
+"încă nu ai note, deci nu se poate spune care rețete merită repetate. Notează după fiecare masă gătită și vei vedea favoritele tale reale."
+],
+"În cifre": [
+"În cifre"
+],
+"timp mediu de pregătire": [
+"timp mediu de pregătire"
+],
+"{0} – {1} min": [
+"5 – 2880 min"
+],
+"interval de timp": [
+"interval de timp"
+],
+"ingrediente diferite în toate rețetele": [
+"ingrediente diferite în toate rețetele"
+],
+"rețete se fac în {0} minute sau mai puțin": [
+"rețete se fac în 10 minute sau mai puțin"
+],
+"rețete fără carne și fără pește": [
+"rețete fără carne și fără pește"
+],
+"Teme, text, copie de siguranță": [
+"Teme, text, copie de siguranță"
+],
+"Aceleași trei teme ca în celelalte proiecte Dashivo": [
+"Aceleași trei teme ca în celelalte proiecte Dashivo"
+],
+"Dashivo Red": [
+"Dashivo Red"
+],
+"Meniu roșu · carduri albe": [
+"Meniu roșu · carduri albe"
+],
+"Midnight Orange": [
+"Midnight Orange"
+],
+"Albastru închis · portocaliu": [
+"Albastru închis · portocaliu"
+],
+"Cream Pastel": [
+"Cream Pastel"
+],
+"Crem cald · meniu negru": [
+"Crem cald · meniu negru"
+],
+"Mărimea textului": [
+"Mărimea textului"
+],
+"Util pe telefon, în bucătărie": [
+"Util pe telefon, în bucătărie"
+],
+"Mic": [
+"Mic"
+],
+"Normal": [
+"Normal"
+],
+"Mare": [
+"Mare"
+],
+"Foarte mare": [
+"Foarte mare"
+],
+"Sursa datelor": [
+"Sursa datelor"
+],
+"Rețetele vin din pagina Notion „Retete de mancare”": [
+"Rețetele vin din pagina Notion „Retete de mancare”"
+],
+"{0} rețete din Notion (sincronizate la {1}.{2}, cu fotografii luate de pe alte site-uri) + {3} rețete compuse de Claude după preparatele clasice, cu fotografii reale de pe Wikimedia Commons. {4} rețete fără fotografie reală sunt ascunse. Pagina nu se actualizează singură: pentru rețete noi, cere o reîmprospătare.": [
+"50 rețete din Notion (sincronizate la 07.12.2026, cu fotografii luate de pe alte site-uri) + 311 rețete compuse de Claude după preparatele clasice, cu fotografii reale de pe Wikimedia Commons. 212 rețete fără fotografie reală sunt ascunse. Pagina nu se actualizează singură: pentru rețete noi, cere o reîmprospătare."
+],
+"Deschide în Notion": [
+"Deschide în Notion"
+],
+"Copie de siguranță": [
+"Copie de siguranță"
+],
+"Favorite, note, jurnal, plan și listă sunt salvate doar în acest browser": [
+"Favorite, note, jurnal, plan și listă sunt salvate doar în acest browser"
+],
+"Exportă": [
+"Exportă"
+],
+"Importă": [
+"Importă"
+],
+"Resetare": [
+"Resetare"
+],
+"Șterge datele locale (nu atinge Notion)": [
+"Șterge datele locale (nu atinge Notion)"
+],
+"Șterge datele locale": [
+"Șterge datele locale"
+],
+"Scurtături": [
+"Scurtături"
+],
+"/ sau Ctrl+K": [
+"/ sau Ctrl+K"
+],
+"căutare rapidă": [
+"căutare rapidă"
+],
+"R": [
+"R"
+],
+"rețetă aleatorie": [
+"rețetă aleatorie"
+],
+"H": [
+"H"
+],
+"acasă": [
+"acasă"
+],
+"L": [
+"L"
+],
+"lista de cumpărături": [
+"lista de cumpărături"
+],
+"pași în modul gătit": [
+"pași în modul gătit"
+],
+"Esc": [
+"Esc"
+],
+"închide": [
+"închide"
+],
+"G": [
+"G"
+],
+"pe pagina unei rețete: pornește modul gătit": [
+"pe pagina unei rețete: pornește modul gătit"
+],
+"Vegetal · {0} min": [
+"Vegetal · 10 min",
+"Vegetal · 20 min",
+"Vegetal · 15 min"
+],
+"Pește · {0} min": [
+"Pește · 7 min",
+"Pește · 25 min",
+"Pește · 15 min"
+],
+"pagină": [
+"pagină"
+],
+"acțiune": [
+"acțiune"
+],
+"Completează planul săptămânii": [
+"Completează planul săptămânii"
+],
+"Rețete rapide (≤ {0} min)": [
+"Rețete rapide (≤ 10 min)"
+],
+"filtru": [
+"filtru"
+],
+"Doar favorite": [
+"Doar favorite"
+],
+"Caută rețete, ingrediente sau pagini…": [
+"Caută rețete, ingrediente sau pagini…"
+],
+"Căutare": [
+"Căutare"
+],
+"{0} minute · Vegetarian": [
+"50 minute · Vegetarian",
+"5 minute · Vegetarian",
+"15 minute · Vegetarian"
+],
+"Toate rețetele": [
+"Toate rețetele"
+],
+"Rețeta {0} · Europa de Vest & Nord": [
+"Rețeta 366 · Europa de Vest & Nord",
+"Rețeta 368 · Europa de Vest & Nord",
+"Rețeta 363 · Europa de Vest & Nord"
+],
+"{0} minute": [
+"50 minute",
+"25 minute",
+"15 minute"
+],
+"🌍 Germania": [
+"🌍 Germania"
+],
+"Nivel: Mediu": [
+"Nivel: Mediu"
+],
+"rețetă populară": [
+"rețetă populară"
+],
+"nivelul mediu: cere atenție la câțiva pași (temperatură, timpi), dar rămâne accesibilă.": [
+"nivelul mediu: cere atenție la câțiva pași (temperatură, timpi), dar rămâne accesibilă."
+],
+"Încă negătită": [
+"Încă negătită"
+],
+"Mod gătit": [
+"Mod gătit"
+],
+"Am gătit-o azi": [
+"Am gătit-o azi"
+],
+"La cumpărături": [
+"La cumpărături"
+],
+"În plan": [
+"În plan"
+],
+"Trimite": [
+"Trimite"
+],
+"Tipărește": [
+"Tipărește"
+],
+"Bifează ce ai deja": [
+"Bifează ce ai deja"
+],
+"Copiază": [
+"Copiază"
+],
+"porții": [
+"porții"
+],
+"{0} g făină": [
+"300 g făină",
+"200 g făină",
+"150 g făină"
+],
+"{0} × ouă": [
+"3 × ouă",
+"2 × ouă",
+"6 × ouă"
+],
+"{0} ml apă": [
+"150 ml apă",
+"180 ml apă"
+],
+"{0} g cașcaval ras": [
+"200 g cașcaval ras"
+],
+"{0} × cepe": [
+"2 × cepe"
+],
+"{0} g unt": [
+"30 g unt",
+"150 g unt",
+"60 g unt"
+],
+"· după gust": [
+"· după gust"
+],
+"Preparare": [
+"Preparare"
+],
+"{0} pași · aprox. {1} min": [
+"3 pași · aprox. 50 min",
+"3 pași · aprox. 70 min",
+"3 pași · aprox. 30 min"
+],
+"Amestecă făina, ouăle, apa, nucșoara și sarea într-un aluat moale.": [
+"Amestecă făina, ouăle, apa, nucșoara și sarea într-un aluat moale."
+],
+"Presează prin sită sau răzătoare în apă clocotită; scoate când ies la suprafață.": [
+"Presează prin sită sau răzătoare în apă clocotită; scoate când ies la suprafață."
+],
+"Stratifică cu brânză și ceapă rumenită în unt.": [
+"Stratifică cu brânză și ceapă rumenită în unt."
+],
+"Așa arată preparatul": [
+"Așa arată preparatul"
+],
+"Fotografie reală, cu autor și licență": [
+"Fotografie reală, cu autor și licență"
+],
+"Wikimedia Commons": [
+"Wikimedia Commons"
+],
+"autor": [
+"autor"
+],
+"licență": [
+"licență"
+],
+"despre preparat": [
+"despre preparat"
+],
+"Arată preparatul în varianta lui clasică; garnitura sau porționarea pot diferi de rețeta de aici.": [
+"Arată preparatul în varianta lui clasică; garnitura sau porționarea pot diferi de rețeta de aici."
+],
+"ai un reper vizual pentru cum trebuie să arate farfuria, deci știi când ți-a ieșit rețeta și când mai trebuie ajustat ceva.": [
+"ai un reper vizual pentru cum trebuie să arate farfuria, deci știi când ți-a ieșit rețeta și când mai trebuie ajustat ceva."
+],
+"Fotografia nu arată preparatul? Ascunde rețeta": [
+"Fotografia nu arată preparatul? Ascunde rețeta"
+],
+"Pentru pachetul de lucru": [
+"Pentru pachetul de lucru"
+],
+"Păstrează preparatul într-o caserolă închisă ermetic, la frigider. Transportă alimentele perisabile la rece și evită să le lași la temperatura camerei mai mult de {0} ore. Pentru mâncarea caldă, răcește rapid înainte de refrigerare și reîncălzește corespunzător.": [
+"Păstrează preparatul într-o caserolă închisă ermetic, la frigider. Transportă alimentele perisabile la rece și evită să le lași la temperatura camerei mai mult de 2 ore. Pentru mâncarea caldă, răcește rapid înainte de refrigerare și reîncălzește corespunzător."
+],
+"Notițele mele": [
+"Notițele mele"
+],
+"Rețete asemănătoare": [
+"Rețete asemănătoare"
+],
+"După ingredientele comune": [
+"După ingredientele comune"
+],
+"Rețetă compusă de Claude după varianta clasică a preparatului, nu copiată de pe o pagină anume și nu provine din Notion. Cantitățile sunt orientative: ajustează după gust.": [
+"Rețetă compusă de Claude după varianta clasică a preparatului, nu copiată de pe o pagină anume și nu provine din Notion. Cantitățile sunt orientative: ajustează după gust."
+],
+"{0} stele": [
+"1 stele",
+"2 stele",
+"3 stele"
+],
+"Mai puține porții": [
+"Mai puține porții"
+],
+"Mai multe porții": [
+"Mai multe porții"
+],
+"Notițe personale: ce ai schimbat, cât ți-a plăcut, cu ce ai servit…": [
+"Notițe personale: ce ai schimbat, cât ți-a plăcut, cu ce ai servit…"
+],
+"{0} minute · Vegetal": [
+"25 minute · Vegetal",
+"15 minute · Vegetal",
+"5 minute · Vegetal"
+],
+"Rețeta {0} · Cereale & vegetal": [
+"Rețeta 39 · Cereale & vegetal",
+"Rețeta 19 · Cereale & vegetal",
+"Rețeta 04 · Cereale & vegetal"
+],
+"pachet sănătos pentru lucru": [
+"pachet sănătos pentru lucru"
+],
+"Notion": [
+"Notion"
+],
+"porție": [
+"porție"
+],
+"{0} ardei mare": [
+"1 ardei mare"
+],
+"{0} g linte fiartă": [
+"100 g linte fiartă",
+"150 g linte fiartă"
+],
+"{0} g quinoa fiartă": [
+"100 g quinoa fiartă"
+],
+"{0} g roșii pasate": [
+"70 g roșii pasate",
+"120 g roșii pasate",
+"150 g roșii pasate"
+],
+"{0} pas · aprox. {1} min": [
+"1 pas · aprox. 25 min",
+"1 pas · aprox. 15 min",
+"1 pas · aprox. 5 min"
+],
+"Amestecă lintea, quinoa, roșiile și pătrunjelul. Umple jumătățile de ardei și coace la {0}°C {1}–{2} minute.": [
+"Amestecă lintea, quinoa, roșiile și pătrunjelul. Umple jumătățile de ardei și coace la 200°C 20–25 minute."
+],
+"Fotografia vine de pe site-ul Light Orange Bean și nu a fost făcută pentru această rețetă; ia-o ca reper vizual.": [
+"Fotografia vine de pe site-ul Light Orange Bean și nu a fost făcută pentru această rețetă; ia-o ca reper vizual."
+],
+"{0} cartof dulce mediu ({1} g) · {2} g fasole neagră fiartă · {3} avocado · {4} roșie · lime": [
+"1 cartof dulce mediu (200 g) · 130 g fasole neagră fiartă · ¼ avocado · 1 roșie · lime"
+],
+"Nivel: Ușor": [
+"Nivel: Ușor"
+],
+"{0} cartof dulce mediu ({1} g)": [
+"1 cartof dulce mediu (200 g)"
+],
+"{0} g fasole neagră fiartă": [
+"130 g fasole neagră fiartă"
+],
+"{0} avocado": [
+"¼ avocado",
+"1 avocado"
+],
+"{0} roșie": [
+"1 roșie"
+],
+"Înțeapă cartoful și gătește-l la microunde {0}–{1} minute, până este moale. Adaugă fasolea încălzită, roșia și avocado.": [
+"Înțeapă cartoful și gătește-l la microunde 6–10 minute, până este moale. Adaugă fasolea încălzită, roșia și avocado."
+],
+"Fotografia vine de pe site-ul SnapCalorie și nu a fost făcută pentru această rețetă; ia-o ca reper vizual.": [
+"Fotografia vine de pe site-ul SnapCalorie și nu a fost făcută pentru această rețetă; ia-o ca reper vizual."
+],
+"Cartof dulce cu fasole neagră · săptămâna din Lun, {0} dec": [
+"Cartof dulce cu fasole neagră · săptămâna din Lun, 14 dec"
+],
+"Lun {0}": [
+"Lun 14"
+],
+"Mar {0}": [
+"Mar 15"
+],
+"Mie {0}": [
+"Mie 16"
+],
+"Joi {0}": [
+"Joi 17"
+],
+"Vin {0}": [
+"Vin 18"
+],
+"Sâm {0}": [
+"Sâm 19"
+],
+"Dum {0}": [
+"Dum 20"
+],
+"Anulează": [
+"Anulează"
+],
+"Resetează": [
+"Resetează"
+],
+"{0} rețete ({1}% din {2}) în tot meniul. Cel mai strict filtru este „≤ {3} min”: fără el ai {4} (+{5}).": [
+"36 rețete (10% din 361) în tot meniul. Cel mai strict filtru este „≤ 10 min”: fără el ai 361 (+325).",
+"89 rețete (25% din 361) în tot meniul. Cel mai strict filtru este „≤ 20 min”: fără el ai 158 (+69)."
+],
+"Scoate filtrul": [
+"Scoate filtrul"
+],
+"Rețeta {0} · Sandvișuri & wrap-uri": [
+"Rețeta 08 · Sandvișuri & wrap-uri",
+"Rețeta 25 · Sandvișuri & wrap-uri",
+"Rețeta 47 · Sandvișuri & wrap-uri"
+],
+"{0} lipie integrală": [
+"1 lipie integrală"
+],
+"{0} g hummus": [
+"70 g hummus"
+],
+"{0} morcov mic": [
+"1 morcov mic"
+],
+"{0} castravete": [
+"½ castravete",
+"1 castravete"
+],
+"{0} ardei": [
+"½ ardei",
+"1 ardei"
+],
+"Întinde hummusul pe lipie, pune legumele tăiate subțire și rulează. Opțional, adaugă {0} g tofu.": [
+"Întinde hummusul pe lipie, pune legumele tăiate subțire și rulează. Opțional, adaugă 80 g tofu."
+],
+"Fotografia vine de pe site-ul Flavor and Feast și nu a fost făcută pentru această rețetă; ia-o ca reper vizual.": [
+"Fotografia vine de pe site-ul Flavor and Feast și nu a fost făcută pentru această rețetă; ia-o ca reper vizual."
+],
+"Rețeta {0} · Gustări & aperitive": [
+"Rețeta 21 · Gustări & aperitive",
+"Rețeta 46 · Gustări & aperitive",
+"Rețeta 256 · Gustări & aperitive"
+],
+"{0} g brânză cottage slabă": [
+"180 g brânză cottage slabă"
+],
+"{0} × roșii cherry": [
+"6 × roșii cherry"
+],
+"{0} g crackers integrali": [
+"40 g crackers integrali"
+],
+"Pune brânza cu mărar într-o caserolă, adaugă legumele. Păstrează crackers separat.": [
+"Pune brânza cu mărar într-o caserolă, adaugă legumele. Păstrează crackers separat."
+],
+"{0} minute + refrigerare peste noapte · Vegetarian": [
+"5 minute + refrigerare peste noapte · Vegetarian"
+],
+"Rețeta {0} · Mic dejun": [
+"Rețeta 22 · Mic dejun",
+"Rețeta 288 · Mic dejun",
+"Rețeta 440 · Mic dejun"
+],
+"{0} minute + refrigerare peste noapte": [
+"5 minute + refrigerare peste noapte"
+],
+"{0} g ovăz": [
+"50 g ovăz",
+"30 g ovăz",
+"40 g ovăz"
+],
+"{0} g iaurt natural {1}%": [
+"150 g iaurt natural 2%"
+],
+"{0} ml lapte fără zahăr adăugat": [
+"100 ml lapte fără zahăr adăugat",
+"200 ml lapte fără zahăr adăugat"
+],
+"{0} g fructe de pădure": [
+"80 g fructe de pădure"
+],
+"{0} g chia": [
+"10 g chia"
+],
+"Amestecă ovăzul cu iaurtul, laptele și chia, lasă peste noapte la frigider și adaugă fructele dimineața.": [
+"Amestecă ovăzul cu iaurtul, laptele și chia, lasă peste noapte la frigider și adaugă fructele dimineața."
+],
+"Fotografia vine de pe site-ul Beleefy și nu a fost făcută pentru această rețetă; ia-o ca reper vizual.": [
+"Fotografia vine de pe site-ul Beleefy și nu a fost făcută pentru această rețetă; ia-o ca reper vizual."
+],
+"{0} minute · Pește": [
+"5 minute · Pește",
+"20 minute · Pește",
+"70 minute · Pește"
+],
+"{0} g sardine conservate": [
+"90 g sardine conservate"
+],
+"{0} felii pâine integrală": [
+"2 felii pâine integrală"
+],
+"Scurge sardinele și zdrobește-le cu avocado și lămâie. Întinde pe pâine și adaugă roșiile.": [
+"Scurge sardinele și zdrobește-le cu avocado și lămâie. Întinde pe pâine și adaugă roșiile."
+],
+"{0} g iaurt grecesc {1}%": [
+"170 g iaurt grecesc 2%"
+],
+"{0} g năut fiert": [
+"120 g năut fiert",
+"150 g năut fiert",
+"100 g năut fiert"
+],
+"piper": [
+"piper"
+],
+"Amestecă iaurtul cu mărar și lămâie. Adaugă deasupra năutul și castravetele cubulețe.": [
+"Amestecă iaurtul cu mărar și lămâie. Adaugă deasupra năutul și castravetele cubulețe."
+],
+"Fotografia vine de pe site-ul SELF și nu a fost făcută pentru această rețetă; ia-o ca reper vizual.": [
+"Fotografia vine de pe site-ul SELF și nu a fost făcută pentru această rețetă; ia-o ca reper vizual."
+],
+"{0} g cottage slabă": [
+"130 g cottage slabă"
+],
+"{0} g spanac baby": [
+"50 g spanac baby"
+],
+"Întinde brânza pe lipie, adaugă spanacul și roșia, presară oregano și rulează.": [
+"Întinde brânza pe lipie, adaugă spanacul și roșia, presară oregano și rulează."
+],
+"{0} rețete ({1}% din {2}) în secțiunea „Mic dejun”. Cel mai strict filtru este „≤ {3} min”: fără el ai {4} (+{5}).": [
+"5 rețete (1% din 361) în secțiunea „Mic dejun”. Cel mai strict filtru este „≤ 10 min”: fără el ai 16 (+11).",
+"11 rețete (3% din 361) în secțiunea „Mic dejun”. Cel mai strict filtru este „≤ 20 min”: fără el ai 16 (+5)."
+],
+"niciun rezultat în secțiunea „Supe & ciorbe”. Scoate „≤ {0} min” și ai {1} rețete.": [
+"niciun rezultat în secțiunea „Supe & ciorbe”. Scoate „≤ 10 min” și ai 17 rețete."
+],
+"Nicio rețetă nu se potrivește filtrelor în „Supe & ciorbe”. Scoate o pastilă de mai sus sau resetează.": [
+"Nicio rețetă nu se potrivește filtrelor în „Supe & ciorbe”. Scoate o pastilă de mai sus sau resetează."
+],
+"Resetează filtrele": [
+"Resetează filtrele"
+],
+"niciun rezultat în secțiunea „Mâncare gătită”. Scoate „≤ {0} min” și ai {1} rețete.": [
+"niciun rezultat în secțiunea „Mâncare gătită”. Scoate „≤ 10 min” și ai 16 rețete."
+],
+"Nicio rețetă nu se potrivește filtrelor în „Mâncare gătită”. Scoate o pastilă de mai sus sau resetează.": [
+"Nicio rețetă nu se potrivește filtrelor în „Mâncare gătită”. Scoate o pastilă de mai sus sau resetează."
+],
+"niciun rezultat în secțiunea „Carne & pește”. Scoate „≤ {0} min” și ai {1} rețete.": [
+"niciun rezultat în secțiunea „Carne & pește”. Scoate „≤ 10 min” și ai 16 rețete."
+],
+"Nicio rețetă nu se potrivește filtrelor în „Carne & pește”. Scoate o pastilă de mai sus sau resetează.": [
+"Nicio rețetă nu se potrivește filtrelor în „Carne & pește”. Scoate o pastilă de mai sus sau resetează."
+],
+"niciun rezultat în secțiunea „Paste, risotto & pizza”. Scoate „≤ {0} min” și ai {1} rețete.": [
+"niciun rezultat în secțiunea „Paste, risotto & pizza”. Scoate „≤ 10 min” și ai 23 rețete."
+],
+"Nicio rețetă nu se potrivește filtrelor în „Paste, risotto & pizza”. Scoate o pastilă de mai sus sau resetează.": [
+"Nicio rețetă nu se potrivește filtrelor în „Paste, risotto & pizza”. Scoate o pastilă de mai sus sau resetează."
+],
+"niciun rezultat în secțiunea „Cereale & vegetal”. Scoate „≤ {0} min” și ai {1} rețete.": [
+"niciun rezultat în secțiunea „Cereale & vegetal”. Scoate „≤ 10 min” și ai 9 rețete."
+],
+"Nicio rețetă nu se potrivește filtrelor în „Cereale & vegetal”. Scoate o pastilă de mai sus sau resetează.": [
+"Nicio rețetă nu se potrivește filtrelor în „Cereale & vegetal”. Scoate o pastilă de mai sus sau resetează."
+],
+"{0} rețete ({1}% din {2}) în secțiunea „Salate & bowl-uri”. Cel mai strict filtru este „≤ {3} min”: fără el ai {4} (+{5}).": [
+"8 rețete (2% din 361) în secțiunea „Salate & bowl-uri”. Cel mai strict filtru este „≤ 10 min”: fără el ai 19 (+11).",
+"15 rețete (4% din 361) în secțiunea „Salate & bowl-uri”. Cel mai strict filtru este „≤ 20 min”: fără el ai 18 (+3)."
+],
+"{0} rețete ({1}% din {2}) în secțiunea „Sandvișuri & wrap-uri”. Cel mai strict filtru este „≤ {3} min”: fără el ai {4} (+{5}).": [
+"9 rețete (2% din 361) în secțiunea „Sandvișuri & wrap-uri”. Cel mai strict filtru este „≤ 10 min”: fără el ai 11 (+2)."
+],
+"{0} rețete ({1}% din {2}) în secțiunea „Gustări & aperitive”. Cel mai strict filtru este „≤ {3} min”: fără el ai {4} (+{5}). Lista e foarte scurtă; relaxează-l ca să ai de ales.": [
+"3 rețete (1% din 361) în secțiunea „Gustări & aperitive”. Cel mai strict filtru este „≤ 10 min”: fără el ai 12 (+9). Lista e foarte scurtă; relaxează-l ca să ai de ales."
+],
+"niciun rezultat în secțiunea „Asia”. Scoate „≤ {0} min” și ai {1} rețete.": [
+"niciun rezultat în secțiunea „Asia”. Scoate „≤ 10 min” și ai 36 rețete."
+],
+"Nicio rețetă nu se potrivește filtrelor în „Asia”. Scoate o pastilă de mai sus sau resetează.": [
+"Nicio rețetă nu se potrivește filtrelor în „Asia”. Scoate o pastilă de mai sus sau resetează."
+],
+"niciun rezultat în secțiunea „India”. Scoate „≤ {0} min” și ai {1} rețete.": [
+"niciun rezultat în secțiunea „India”. Scoate „≤ 10 min” și ai 16 rețete.",
+"niciun rezultat în secțiunea „India”. Scoate „≤ 20 min” și ai 6 rețete.",
+"niciun rezultat în secțiunea „India”. Scoate „≤ 30 min” și ai 5 rețete."
+],
+"Nicio rețetă nu se potrivește filtrelor în „India”. Scoate o pastilă de mai sus sau resetează.": [
+"Nicio rețetă nu se potrivește filtrelor în „India”. Scoate o pastilă de mai sus sau resetează."
+],
+"{0} rețete ({1}% din {2}) în secțiunea „Mediterana & Orient”. Cel mai strict filtru este „≤ {3} min”: fără el ai {4} (+{5}). Lista e foarte scurtă; relaxează-l ca să ai de ales.": [
+"3 rețete (1% din 361) în secțiunea „Mediterana & Orient”. Cel mai strict filtru este „≤ 10 min”: fără el ai 31 (+28). Lista e foarte scurtă; relaxează-l ca să ai de ales."
+],
+"niciun rezultat în secțiunea „România & Europa de Est”. Scoate „≤ {0} min” și ai {1} rețete.": [
+"niciun rezultat în secțiunea „România & Europa de Est”. Scoate „≤ 10 min” și ai 18 rețete."
+],
+"Nicio rețetă nu se potrivește filtrelor în „România & Europa de Est”. Scoate o pastilă de mai sus sau resetează.": [
+"Nicio rețetă nu se potrivește filtrelor în „România & Europa de Est”. Scoate o pastilă de mai sus sau resetează."
+],
+"niciun rezultat în secțiunea „Europa de Vest & Nord”. Scoate „≤ {0} min” și ai {1} rețete.": [
+"niciun rezultat în secțiunea „Europa de Vest & Nord”. Scoate „≤ 10 min” și ai 17 rețete.",
+"niciun rezultat în secțiunea „Europa de Vest & Nord”. Scoate „≤ 20 min” și ai 2 rețete."
+],
+"Nicio rețetă nu se potrivește filtrelor în „Europa de Vest & Nord”. Scoate o pastilă de mai sus sau resetează.": [
+"Nicio rețetă nu se potrivește filtrelor în „Europa de Vest & Nord”. Scoate o pastilă de mai sus sau resetează."
+],
+"{0} rețete ({1}% din {2}) în secțiunea „Mexic & America Latină”. Cel mai strict filtru este „≤ {3} min”: fără el ai {4} (+{5}). Lista e foarte scurtă; relaxează-l ca să ai de ales.": [
+"2 rețete (1% din 361) în secțiunea „Mexic & America Latină”. Cel mai strict filtru este „≤ 10 min”: fără el ai 26 (+24). Lista e foarte scurtă; relaxează-l ca să ai de ales."
+],
+"{0} rețetă ({1}% din {2}) în secțiunea „Clasice americane & britanice”. Cel mai strict filtru este „≤ {3} min”: fără el ai {4} (+{5}). Lista e foarte scurtă; relaxează-l ca să ai de ales.": [
+"1 rețetă (0% din 361) în secțiunea „Clasice americane & britanice”. Cel mai strict filtru este „≤ 10 min”: fără el ai 26 (+25). Lista e foarte scurtă; relaxează-l ca să ai de ales."
+],
+"niciun rezultat în secțiunea „Pâine & patiserie”. Scoate „≤ {0} min” și ai {1} rețete.": [
+"niciun rezultat în secțiunea „Pâine & patiserie”. Scoate „≤ 10 min” și ai 9 rețete."
+],
+"Nicio rețetă nu se potrivește filtrelor în „Pâine & patiserie”. Scoate o pastilă de mai sus sau resetează.": [
+"Nicio rețetă nu se potrivește filtrelor în „Pâine & patiserie”. Scoate o pastilă de mai sus sau resetează."
+],
+"niciun rezultat în secțiunea „Conserve, dulcețuri & murături”. Scoate „≤ {0} min” și ai {1} rețete.": [
+"niciun rezultat în secțiunea „Conserve, dulcețuri & murături”. Scoate „≤ 10 min” și ai 2 rețete.",
+"niciun rezultat în secțiunea „Conserve, dulcețuri & murături”. Scoate „≤ 20 min” și ai 1 rețete."
+],
+"Nicio rețetă nu se potrivește filtrelor în „Conserve, dulcețuri & murături”. Scoate o pastilă de mai sus sau resetează.": [
+"Nicio rețetă nu se potrivește filtrelor în „Conserve, dulcețuri & murături”. Scoate o pastilă de mai sus sau resetează."
+],
+"{0} rețete ({1}% din {2}) în secțiunea „Băuturi & smoothie”. Cel mai strict filtru este „≤ {3} min”: fără el ai {4} (+{5}).": [
+"5 rețete (1% din 361) în secțiunea „Băuturi & smoothie”. Cel mai strict filtru este „≤ 10 min”: fără el ai 6 (+1)."
+],
+"niciun rezultat în secțiunea „Deserturi”. Scoate „≤ {0} min” și ai {1} rețete.": [
+"niciun rezultat în secțiunea „Deserturi”. Scoate „≤ 10 min” și ai 35 rețete.",
+"niciun rezultat în secțiunea „Deserturi”. Scoate „≤ 10 min” și ai 0 rețete."
+],
+"Nicio rețetă nu se potrivește filtrelor în „Deserturi”. Scoate o pastilă de mai sus sau resetează.": [
+"Nicio rețetă nu se potrivește filtrelor în „Deserturi”. Scoate o pastilă de mai sus sau resetează."
+],
+"{0} minute · Carne": [
+"70 minute · Carne",
+"30 minute · Carne",
+"150 minute · Carne"
+],
+"Rețeta {0} · România & Europa de Est": [
+"Rețeta 298 · România & Europa de Est",
+"Rețeta 316 · România & Europa de Est",
+"Rețeta 315 · România & Europa de Est"
+],
+"🌍 România": [
+"🌍 România"
+],
+"{0} × cartofi": [
+"3 × cartofi",
+"2 × cartofi",
+"4 × cartofi"
+],
+"{0} × morcovi": [
+"2 × morcovi"
+],
+"{0} rădăcină de pătrunjel": [
+"1 rădăcină de pătrunjel"
+],
+"{0} g piept de pui fiert": [
+"200 g piept de pui fiert"
+],
+"{0} g murături": [
+"150 g murături"
+],
+"{0} g mazăre": [
+"100 g mazăre"
+],
+"{0} g maioneză": [
+"150 g maioneză"
+],
+"{0} linguriță muștar": [
+"1 linguriță muștar"
+],
+"Fierbe cartofii, morcovii și pătrunjelul cu coajă; răcește și curăță.": [
+"Fierbe cartofii, morcovii și pătrunjelul cu coajă; răcește și curăță."
+],
+"Taie totul cubulețe mici împreună cu puiul și murăturile.": [
+"Taie totul cubulețe mici împreună cu puiul și murăturile."
+],
+"Amestecă cu mazărea, maioneza și muștarul și lasă {0} ore la rece.": [
+"Amestecă cu mazărea, maioneza și muștarul și lasă 2 ore la rece."
+],
+"Rețeta {0} · Carne & pește": [
+"Rețeta 31 · Carne & pește",
+"Rețeta 20 · Carne & pește",
+"Rețeta 26 · Carne & pește"
+],
+"{0} g file de cod": [
+"150 g file de cod"
+],
+"{0} g fasole verde": [
+"150 g fasole verde"
+],
+"{0} g cartofi": [
+"150 g cartofi",
+"500 g cartofi",
+"600 g cartofi"
+],
+"Fierbe cartofii {0}–{1} minute, coace codul la {2}°C aproximativ {3}–{4} minute până este complet gătit și fierbe fasolea verde.": [
+"Fierbe cartofii 12–15 minute, coace codul la 190°C aproximativ 12–15 minute până este complet gătit și fierbe fasolea verde."
+],
+"Fotografia vine de pe site-ul MealPractice și nu a fost făcută pentru această rețetă; ia-o ca reper vizual.": [
+"Fotografia vine de pe site-ul MealPractice și nu a fost făcută pentru această rețetă; ia-o ca reper vizual."
+],
+"🌍 Marea Britanie": [
+"🌍 Marea Britanie"
+],
+"rețetă clasică internațională": [
+"rețetă clasică internațională"
+],
+"nivelul ușor: poate fi gătită și după o zi de lucru, fără tehnică specială.": [
+"nivelul ușor: poate fi gătită și după o zi de lucru, fără tehnică specială."
+],
+"{0} × cârnați": [
+"2 × cârnați"
+],
+"{0} felii bacon": [
+"2 felii bacon",
+"4 felii bacon"
+],
+"{0} g fasole la cuptor": [
+"100 g fasole la cuptor"
+],
+"{0} g ciuperci": [
+"100 g ciuperci"
+],
+"{0} felii pâine": [
+"2 felii pâine"
+],
+"Rumenește cârnații și bacon {0} minute.": [
+"Rumenește cârnații și bacon 8 minute."
+],
+"Prăjește ciupercile și roșia, încălzește fasolea.": [
+"Prăjește ciupercile și roșia, încălzește fasolea."
+],
+"Prăjește ouăle și servește totul cu pâine prăjită.": [
+"Prăjește ouăle și servește totul cu pâine prăjită."
+],
+"Rețeta {0} · Supe & ciorbe": [
+"Rețeta 247 · Supe & ciorbe",
+"Rețeta 462 · Supe & ciorbe",
+"Rețeta 239 · Supe & ciorbe"
+],
+"{0} g burtă de vită": [
+"500 g burtă de vită"
+],
+"{0} ceapă": [
+"1 ceapă"
+],
+"{0} morcov": [
+"1 morcov"
+],
+"{0} linguri smântână": [
+"2 linguri smântână"
+],
+"{0} × gălbenușuri": [
+"2 × gălbenușuri"
+],
+"{0} linguri oțet": [
+"2 linguri oțet"
+],
+"{0} căței usturoi": [
+"4 căței usturoi",
+"3 căței usturoi",
+"5 căței usturoi"
+],
+"Fierbe burta în apă cu ceapă și morcov {0} ore, apoi taie-o fâșii.": [
+"Fierbe burta în apă cu ceapă și morcov 2 ore, apoi taie-o fâșii."
+],
+"Adaugă burta în supă, {0} minute.": [
+"Adaugă burta în supă, 15 minute."
+],
+"Amestecă gălbenușurile cu smântâna și adaugă în ciorbă; servește cu usturoi, oțet și ardei iute.": [
+"Amestecă gălbenușurile cu smântâna și adaugă în ciorbă; servește cu usturoi, oțet și ardei iute."
+],
+"Rețeta {0} · Salate & bowl-uri": [
+"Rețeta 23 · Salate & bowl-uri",
+"Rețeta 503 · Salate & bowl-uri",
+"Rețeta 50 · Salate & bowl-uri"
+],
+"{0} g edamame decorticat congelat": [
+"150 g edamame decorticat congelat"
+],
+"Fierbe edamame conform ambalajului, de regulă {0}–{1} minute. Răcește-l și combină-l cu quinoa și legumele.": [
+"Fierbe edamame conform ambalajului, de regulă 4–6 minute. Răcește-l și combină-l cu quinoa și legumele."
+],
+"Fotografia vine de pe site-ul Samsung Food și nu a fost făcută pentru această rețetă; ia-o ca reper vizual.": [
+"Fotografia vine de pe site-ul Samsung Food și nu a fost făcută pentru această rețetă; ia-o ca reper vizual."
+],
+"„zzzz”": [
+"„zzzz”"
+],
+"„pui”": [
+"„pui”"
+],
+"Rețeta {0} · Mâncare gătită": [
+"Rețeta 43 · Mâncare gătită"
+],
+"{0} g carne tocată slabă de curcan": [
+"130 g carne tocată slabă de curcan"
+],
+"{0} g varză": [
+"250 g varză",
+"200 g varză"
+],
+"Gătește curcanul, adaugă varza, roșiile și {0} ml apă. Fierbe acoperit {1}–{2} minute până sunt pătrunse.": [
+"Gătește curcanul, adaugă varza, roșiile și 100 ml apă. Fierbe acoperit 15–20 minute până sunt pătrunse."
+],
+"Fotografia vine de pe site-ul Yandex Open Kitchen și nu a fost făcută pentru această rețetă; ia-o ca reper vizual.": [
+"Fotografia vine de pe site-ul Yandex Open Kitchen și nu a fost făcută pentru această rețetă; ia-o ca reper vizual."
+],
+"{0} rețetă ({1}% din {2}) în secțiunea „Deserturi”. Cel mai strict filtru este „≤ {3} min”: fără el ai {4} (+{5}). Lista e foarte scurtă; relaxează-l ca să ai de ales.": [
+"1 rețetă (0% din 361) în secțiunea „Deserturi”. Cel mai strict filtru este „≤ 20 min”: fără el ai 11 (+10). Lista e foarte scurtă; relaxează-l ca să ai de ales."
+],
+"{0} g căpșuni · {1} ml frișcă · {2} bezele · {3} lingură zahăr": [
+"300 g căpșuni · 250 ml frișcă · 4 bezele · 1 lingură zahăr"
+],
+"{0} ou · {1} albușuri · {2} g spanac · {3} g ciuperci · {4} roșie · piper": [
+"1 ou · 2 albușuri · 70 g spanac · 100 g ciuperci · 1 roșie · piper"
+],
+"{0} g ovăz · {1} g iaurt natural {2}% · {3} ml lapte fără zahăr adăugat · {4} g fructe de pădure · {5} g chia": [
+"50 g ovăz · 150 g iaurt natural 2% · 100 ml lapte fără zahăr adăugat · 80 g fructe de pădure · 10 g chia"
+],
+"{0} g skyr simplu · {1} măr mic · {2} g ovăz · {3} g nuci · scorțișoară": [
+"170 g skyr simplu · 1 măr mic · 30 g ovăz · 10 g nuci · scorțișoară"
+],
+"{0} g ovăz · {1} ml lapte fără zahăr adăugat · {2} măr mic · {3} g nuci · Scorțișoară": [
+"50 g ovăz · 200 ml lapte fără zahăr adăugat · 1 măr mic · 10 g nuci · Scorțișoară"
+],
+"{0} g chia · {1} ml lapte fără zahăr adăugat · {2} g fructe de pădure · {3} g iaurt grecesc {4}%": [
+"25 g chia · 150 ml lapte fără zahăr adăugat · 80 g fructe de pădure · 100 g iaurt grecesc 2%"
+],
+"{0} felii pâine integrală · {1} avocado mic · {2} ou · Zeama de la {3} lămâie · Piper, sare": [
+"2 felii pâine integrală · ½ avocado mic · 1 ou · Zeama de la ½ lămâie · Piper, sare"
+],
+"{0} g ovăz · {1} g nuci · {2} linguriță scorțișoară · {3} g iaurt natural {4}% · {5} măr mic": [
+"40 g ovăz · 10 g nuci · 1 linguriță scorțișoară · 150 g iaurt natural 2% · 1 măr mic"
+],
+"{0} felii brioșă sau pâine · {1} ouă · {2} ml lapte · {3} linguriță scorțișoară · Unt · Fructe · Miere": [
+"4 felii brioșă sau pâine · 2 ouă · 100 ml lapte · 1 linguriță scorțișoară · Unt · Fructe · Miere"
+],
+"{0} g fulgi de orez · {1} ceapă · {2} cartof mic · {3} g arahide · {4} linguriță turmeric · {5} linguriță semințe de muștar · Frunze de curry · Lămâie": [
+"200 g fulgi de orez · 1 ceapă · 1 cartof mic · 50 g arahide · 1 linguriță turmeric · 1 linguriță semințe de muștar · Frunze de curry · Lămâie"
+],
+"{0} felii de pâine · {1} avocado · {2} ouă · {3} lingură oțet · Suc de lămâie · Fulgi de ardei iute · Sare": [
+"2 felii de pâine · 1 avocado · 2 ouă · 1 lingură oțet · Suc de lămâie · Fulgi de ardei iute · Sare"
+],
+"{0} tortilla mari · {1} ouă · {2} g fasole neagră · {3} g cașcaval · {4} roșie · Salsa": [
+"2 tortilla mari · 4 ouă · 100 g fasole neagră · 60 g cașcaval · 1 roșie · Salsa"
+],
+"{0} linguri pastă miso · {1} g tofu · {2} bucată de alge nori · {3} fire ceapă verde · {4} ml apă": [
+"3 linguri pastă miso · 200 g tofu · 1 bucată de alge nori · 3 fire ceapă verde · 600 ml apă"
+],
+"{0} g roșii coapte · {1} g pâine veche · {2} cățel usturoi · {3} ml ulei de măsline · {4} linguri oțet · {5} ouă fierte · Șuncă": [
+"800 g roșii coapte · 150 g pâine veche · 1 cățel usturoi · 100 ml ulei de măsline · 2 linguri oțet · 2 ouă fierte · Șuncă"
+],
+"{0} g linte roșie uscată · {1} g roșii pasate · {2} g spanac · curry · turmeric · usturoi": [
+"75 g linte roșie uscată · 150 g roșii pasate · 50 g spanac · curry · turmeric · usturoi"
+],
+"{0} g piept de pui · {1} g năut fiert · {2} g roșii pasate · {3} ceapă · {4} ardei · boia": [
+"100 g piept de pui · 130 g năut fiert · 150 g roșii pasate · ½ ceapă · ½ ardei · boia"
+],
+"{0} g fasole albă fiartă · {1} g spanac · {2} g roșii pasate · {3} cățel usturoi · oregano": [
+"180 g fasole albă fiartă · 100 g spanac · 150 g roșii pasate · 1 cățel usturoi · oregano"
+],
+"{0} g piept de pui · {1} g mazăre congelată · {2} morcov mic · {3} g roșii pasate · mărar": [
+"120 g piept de pui · 180 g mazăre congelată · 1 morcov mic · 100 g roșii pasate · mărar"
+],
+"{0} g piept de pui · {1} g fasole verde · {2} g roșii pasate · usturoi · mărar": [
+"120 g piept de pui · 200 g fasole verde · 150 g roșii pasate · usturoi · mărar"
+],
+"{0} g ciuperci · {1} ceapă mică · {2} g roșii pasate · {3} g mălai · usturoi · pătrunjel": [
+"250 g ciuperci · 1 ceapă mică · 100 g roșii pasate · 50 g mălai · usturoi · pătrunjel"
+],
+"{0} g piept de curcan · {1} dovlecel · {2} ardei · {3} g ciuperci · {4} linguriță ulei de măsline · boia": [
+"130 g piept de curcan · ½ dovlecel · ½ ardei · 100 g ciuperci · 1 linguriță ulei de măsline · boia"
+],
+"{0} g piept de pui · {1} g cușcuș integral · {2} morcov · {3} g broccoli · lămâie · oregano": [
+"120 g piept de pui · 60 g cușcuș integral · 1 morcov · 100 g broccoli · lămâie · oregano"
+],
+"{0} g pui · {1} g orez integral cu fierbere rapidă · {2} g varză · {3} castravete · {4} roșie · {5} linguri iaurt {6}% · usturoi": [
+"130 g pui · 50 g orez integral cu fierbere rapidă · 100 g varză · ½ castravete · 1 roșie · 2 linguri iaurt 2% · usturoi"
+],
+"{0} g file de cod · {1} g fasole verde · {2} g cartofi · lămâie · mărar": [
+"150 g file de cod · 150 g fasole verde · 150 g cartofi · lămâie · mărar"
+],
+"{0} g paste integrale · {1} g piept de pui · {2} g roșii pasate · {3} g spanac · usturoi": [
+"70 g paste integrale · 100 g piept de pui · 150 g roșii pasate · 50 g spanac · usturoi"
+],
+"{0} g paste integrale · {1} g ton în apă · {2} g năut fiert · {3} roșie · pătrunjel · lămâie": [
+"50 g paste integrale · 80 g ton în apă · 80 g năut fiert · 1 roșie · pătrunjel · lămâie"
+],
+"{0} g spaghete · {1} căței usturoi · {2} linguri ulei de măsline · {3} ardei iute uscat · Pătrunjel proaspăt · Sare": [
+"200 g spaghete · 4 căței usturoi · 4 linguri ulei de măsline · 1 ardei iute uscat · Pătrunjel proaspăt · Sare"
+],
+"{0} g fettuccine · {1} g unt · {2} ml frișcă · {3} g parmezan ras · Nucșoară · Sare, piper": [
+"200 g fettuccine · 60 g unt · 150 ml frișcă · 80 g parmezan ras · Nucșoară · Sare, piper"
+],
+"{0} felii pâine albă · {1} roșii · {2} căței usturoi · Busuioc proaspăt · {3} linguri ulei de măsline · Sare": [
+"4 felii pâine albă · 3 roșii · 2 căței usturoi · Busuioc proaspăt · 3 linguri ulei de măsline · Sare"
+],
+"{0} g quinoa uscată · {1} dovlecel · {2} ardei · {3} morcov · {4} linguriță ulei de măsline · oregano": [
+"60 g quinoa uscată · ½ dovlecel · ½ ardei · 1 morcov · 1 linguriță ulei de măsline · oregano"
+],
+"{0} g bulgur · {1} g năut fiert · {2} roșie · pătrunjel · mentă · lămâie": [
+"60 g bulgur · 100 g năut fiert · 1 roșie · pătrunjel · mentă · lămâie"
+],
+"{0} g tofu ferm · {1} g legume congelate pentru wok · {2} linguriță ulei de măsline · ghimbir · sos de soia redus în sare": [
+"150 g tofu ferm · 200 g legume congelate pentru wok · 1 linguriță ulei de măsline · ghimbir · sos de soia redus în sare"
+],
+"{0} g năut fiert · {1} roșie · {2} castravete · {3} ceapă roșie · pătrunjel · {4} linguriță ulei de măsline · zeamă de lămâie": [
+"150 g năut fiert · 1 roșie · ½ castravete · ¼ ceapă roșie · pătrunjel · 1 linguriță ulei de măsline · zeamă de lămâie"
+],
+"{0} g ton în apă, scurs · {1} g fasole albă fiartă, scursă și clătită · {2} ardei gras · {3} ceapă roșie · Zeama de la {4} lămâie · {5} linguriță ulei de măsline extravirgin · Piper, pătrunjel, după gust": [
+"100 g ton în apă, scurs · 150 g fasole albă fiartă, scursă și clătită · ½ ardei gras · ¼ ceapă roșie · Zeama de la ½ lămâie · 1 linguriță ulei de măsline extravirgin · Piper, pătrunjel, după gust"
+],
+"{0} g linte fiartă · {1} morcov ras · {2} ardei roșu · o mână de spanac · {3} linguriță muștar · zeamă de lămâie": [
+"180 g linte fiartă · 1 morcov ras · ½ ardei roșu · o mână de spanac · 1 linguriță muștar · zeamă de lămâie"
+],
+"{0} g edamame decorticat congelat · {1} g quinoa fiartă · {2} castravete · {3} morcov · lămâie": [
+"150 g edamame decorticat congelat · 100 g quinoa fiartă · ½ castravete · 1 morcov · lămâie"
+],
+"{0} g paste integrale · {1} g ton în apă · {2} g porumb fără zahăr adăugat · roșii cherry · lămâie": [
+"65 g paste integrale · 100 g ton în apă · 50 g porumb fără zahăr adăugat · roșii cherry · lămâie"
+],
+"{0} g sardine conservate · {1} g fasole albă fiartă · {2} g rucola · {3} roșie · lămâie": [
+"90 g sardine conservate · 120 g fasole albă fiartă · 50 g rucola · 1 roșie · lămâie"
+],
+"{0} g fasole neagră fiartă · {1} g quinoa fiartă · {2} ardei · {3} roșie · {4} g avocado · lime": [
+"150 g fasole neagră fiartă · 100 g quinoa fiartă · ½ ardei · 1 roșie · 30 g avocado · lime"
+],
+"{0} g tofu ferm · {1} g varză · {2} morcov · {3} g tăiței integrali · {4} linguriță susan · lime": [
+"160 g tofu ferm · 150 g varză · 1 morcov · 40 g tăiței integrali · 1 linguriță susan · lime"
+],
+"{0} g vinete coapte · {1} ceapă · {2} linguriță ulei de măsline · {3} felii pâine integrală · {4} roșie": [
+"180 g vinete coapte · ¼ ceapă · 1 linguriță ulei de măsline · 2 felii pâine integrală · 1 roșie"
+],
+"{0} g orez integral fiert · {1} g linte fiartă · {2} roșie · {3} castravete · pătrunjel · lămâie": [
+"100 g orez integral fiert · 150 g linte fiartă · 1 roșie · ½ castravete · pătrunjel · lămâie"
+],
+"{0} mere · {1} tulpini de țelină · {2} g nuci · {3} g struguri · {4} linguri iaurt · {5} linguri maioneză · Suc de lămâie": [
+"2 mere · 2 tulpini de țelină · 50 g nuci · 100 g struguri · 3 linguri iaurt · 2 linguri maioneză · Suc de lămâie"
+],
+"{0} g pâine veche · {1} roșii coapte · {2} castravete · {3} ceapă roșie · Busuioc · {4} linguri ulei de măsline · {5} linguri oțet · Sare": [
+"200 g pâine veche · 4 roșii coapte · 1 castravete · ½ ceapă roșie · Busuioc · 4 linguri ulei de măsline · 2 linguri oțet · Sare"
+],
+"{0} g papaya verde sau morcov · {1} roșii cherry · {2} g fasole verde · {3} g alune · {4} linguri sos de pește · {5} linguri suc de lime · {6} lingură zahăr · {7} ardei iute · {8} cățel usturoi": [
+"300 g papaya verde sau morcov · 2 roșii cherry · 100 g fasole verde · 30 g alune · 2 linguri sos de pește · 2 linguri suc de lime · 1 lingură zahăr · 1 ardei iute · 1 cățel usturoi"
+],
+"{0} g varză albă · {1} morcov · {2} linguri maioneză · {3} lingură oțet · {4} linguriță zahăr · Sare, piper": [
+"300 g varză albă · 1 morcov · 4 linguri maioneză · 1 lingură oțet · 1 linguriță zahăr · Sare, piper"
+],
+"{0} ouă fierte · {1} linguri maioneză · {2} linguriță muștar · Arpagic · Sare, piper": [
+"4 ouă fierte · 2 linguri maioneză · 1 linguriță muștar · Arpagic · Sare, piper"
+],
+"{0} lipie integrală · {1} g piept de pui gătit · {2} g hummus · salată verde · roșie · castravete": [
+"1 lipie integrală · 100 g piept de pui gătit · 40 g hummus · salată verde · roșie · castravete"
+],
+"{0} felii pâine integrală · {1} avocado mic · {2} ou fiert · rucola · lămâie": [
+"2 felii pâine integrală · ½ avocado mic · 1 ou fiert · rucola · lămâie"
+],
+"{0} lipie integrală · {1} g hummus · {2} morcov mic · {3} castravete · spanac · {4} ardei": [
+"1 lipie integrală · 70 g hummus · 1 morcov mic · ½ castravete · spanac · ½ ardei"
+],
+"{0} pita integrală · {1} g ton în apă · {2} linguri iaurt grecesc {3}% · castravete · salată · mărar": [
+"1 pita integrală · 100 g ton în apă · 2 linguri iaurt grecesc 2% · castravete · salată · mărar"
+],
+"{0} felii pâine integrală · {1} g pui gătit · {2} ardei copt · {3} linguriță muștar · salată verde": [
+"2 felii pâine integrală · 100 g pui gătit · ½ ardei copt · 1 linguriță muștar · salată verde"
+],
+"{0} g sardine conservate · {1} avocado · {2} felii pâine integrală · roșii · lămâie · pătrunjel": [
+"90 g sardine conservate · ¼ avocado · 2 felii pâine integrală · roșii · lămâie · pătrunjel"
+],
+"{0} lipie integrală · {1} g somon gătit și răcit · {2} g iaurt {3}% · castravete · salată verde · mărar": [
+"1 lipie integrală · 100 g somon gătit și răcit · 40 g iaurt 2% · castravete · salată verde · mărar"
+],
+"{0} lipie integrală · {1} g cottage slabă · {2} g spanac baby · {3} roșie · oregano": [
+"1 lipie integrală · 130 g cottage slabă · 50 g spanac baby · 1 roșie · oregano"
+],
+"{0} g fasole albă fiartă · {1} felii pâine integrală · {2} ardei · usturoi · lămâie · rucola": [
+"150 g fasole albă fiartă · 2 felii pâine integrală · ½ ardei · usturoi · lămâie · rucola"
+],
+"{0} felii de pâine · {1} felii bacon · {2} roșii · Salată · {3} linguri maioneză": [
+"4 felii de pâine · 6 felii bacon · 2 roșii · Salată · 2 linguri maioneză"
+],
+"{0} felii de pâine · {1} conserve de ton · {2} linguri maioneză · {3} g cheddar · {4} roșie · Unt": [
+"4 felii de pâine · 2 conserve de ton · 2 linguri maioneză · 100 g cheddar · 1 roșie · Unt"
+],
+"{0} g brânză cottage slabă · {1} castravete · {2} roșii cherry · {3} g crackers integrali · mărar": [
+"180 g brânză cottage slabă · 1 castravete · 6 roșii cherry · 40 g crackers integrali · mărar"
+],
+"{0} g iaurt grecesc {1}% · {2} g năut fiert · {3} castravete · mărar · lămâie · piper": [
+"170 g iaurt grecesc 2% · 120 g năut fiert · ½ castravete · mărar · lămâie · piper"
+],
+"{0} felii baghetă · {1} roșii · {2} g mozzarella · Busuioc · {3} linguri ulei de măsline · {4} cățel usturoi": [
+"4 felii baghetă · 2 roșii · 100 g mozzarella · Busuioc · 2 linguri ulei de măsline · 1 cățel usturoi"
+],
+"{0} g iaurt · {1} castravete · {2} linguriță chimen prăjit · Mentă · Sare": [
+"250 g iaurt · 1 castravete · ½ linguriță chimen prăjit · Mentă · Sare"
+],
+"{0} ardei copți · {1} g nuci · {2} linguri pesmet · {3} lingură melasă de rodie · {4} linguriță chimen · {5} cățel usturoi · {6} linguri ulei de măsline": [
+"3 ardei copți · 80 g nuci · 2 linguri pesmet · 1 lingură melasă de rodie · 1 linguriță chimen · 1 cățel usturoi · 4 linguri ulei de măsline"
+],
+"{0} g orez fiert rece · {1} ouă · {2} g șuncă · {3} g mazăre congelată · {4} fire ceapă verde · {5} linguri sos de soia · {6} linguriță ulei de susan · {7} linguri ulei vegetal": [
+"300 g orez fiert rece · 2 ouă · 100 g șuncă · 80 g mazăre congelată · 3 fire ceapă verde · 2 linguri sos de soia · 1 linguriță ulei de susan · 2 linguri ulei vegetal"
+],
+"{0} g orez fiert rece · {1} g kimchi · {2} g bacon sau șuncă · {3} ouă · {4} lingură sos de soia · {5} linguriță ulei de susan · Ceapă verde": [
+"300 g orez fiert rece · 150 g kimchi · 100 g bacon sau șuncă · 2 ouă · 1 lingură sos de soia · 1 linguriță ulei de susan · Ceapă verde"
+],
+"{0} g creveți · {1} căței usturoi · {2} ardei iute uscat · {3} linguri ulei de măsline · Pătrunjel · Lămâie · Pâine": [
+"300 g creveți · 5 căței usturoi · 1 ardei iute uscat · 6 linguri ulei de măsline · Pătrunjel · Lămâie · Pâine"
+],
+"{0} ouă · {1} roșii · {2} ardei lungi · {3} ceapă · {4} linguri ulei de măsline · Boia · Sare": [
+"4 ouă · 3 roșii · 2 ardei lungi · 1 ceapă · 2 linguri ulei de măsline · Boia · Sare"
+],
+"{0} pita · {1} roșii · {2} castravete · {3} ridichi · Salată verde · Mentă și pătrunjel · {4} linguri sumac · {5} linguri ulei de măsline · {6} linguri suc de lămâie": [
+"1 pita · 2 roșii · 1 castravete · 4 ridichi · Salată verde · Mentă și pătrunjel · 2 linguri sumac · 4 linguri ulei de măsline · 2 linguri suc de lămâie"
+],
+"{0} roșii · {1} castravete · {2} ceapă roșie · {3} g feta · {4} g măsline Kalamata · {5} linguriță oregano · {6} linguri ulei de măsline · Sare": [
+"3 roșii · 1 castravete · ½ ceapă roșie · 100 g feta · 60 g măsline Kalamata · 1 linguriță oregano · 4 linguri ulei de măsline · Sare"
+],
+"{0} roșii mari · {1} g mozzarella · Busuioc proaspăt · {2} linguri ulei de măsline · Sare, piper": [
+"3 roșii mari · 200 g mozzarella · Busuioc proaspăt · 3 linguri ulei de măsline · Sare, piper"
+],
+"{0} g roșii coapte · {1} castravete · {2} ardei gras verde · {3} cățel usturoi · {4} felie de pâine albă · {5} linguri ulei de măsline · {6} linguri oțet · Sare": [
+"700 g roșii coapte · 1 castravete · 1 ardei gras verde · 1 cățel usturoi · 1 felie de pâine albă · 3 linguri ulei de măsline · 2 linguri oțet · Sare"
+],
+"{0} g iaurt grecesc · {1} castravete · {2} căței usturoi · {3} lingură ulei de măsline · {4} lingură suc de lămâie · Mărar · Sare": [
+"250 g iaurt grecesc · 1 castravete · 2 căței usturoi · 1 lingură ulei de măsline · 1 lingură suc de lămâie · Mărar · Sare"
+],
+"{0} g năut fiert · {1} linguri tahini · {2} linguri suc de lămâie · {3} cățel usturoi · {4} linguri ulei de măsline · Chimen · Sare": [
+"400 g năut fiert · 3 linguri tahini · 2 linguri suc de lămâie · 1 cățel usturoi · 3 linguri ulei de măsline · Chimen · Sare"
+],
+"{0} g fasole albă fiartă · {1} căței usturoi · {2} linguri ulei · {3} ceapă mică · Sare": [
+"400 g fasole albă fiartă · 3 căței usturoi · 3 linguri ulei · 1 ceapă mică · Sare"
+],
+"{0} tortilla · {1} g pui fiert · {2} g cașcaval ras · {3} ardei gras · Chimen · Unt sau ulei · Salsa · Smântână": [
+"4 tortilla · 200 g pui fiert · 150 g cașcaval ras · 1 ardei gras · Chimen · Unt sau ulei · Salsa · Smântână"
+],
+"{0} avocado · {1} ceapă roșie · {2} roșie · {3} ardei iute · Coriandru · Suc de lime · Sare": [
+"2 avocado · ½ ceapă roșie · 1 roșie · 1 ardei iute · Coriandru · Suc de lime · Sare"
+],
+"{0} roșii · {1} ceapă roșie · {2} ardei iute · Coriandru · Suc de lime · Sare": [
+"4 roșii · 1 ceapă roșie · 1 ardei iute · Coriandru · Suc de lime · Sare"
+],
+"{0} știuleți de porumb · {1} linguri maioneză · {2} g brânză feta · {3} lime · {4} linguriță boia iute · Coriandru": [
+"2 știuleți de porumb · 2 linguri maioneză · 50 g brânză feta · 1 lime · 1 linguriță boia iute · Coriandru"
+],
+"{0} g chipsuri din porumb · {1} g cașcaval ras · {2} g fasole neagră · {3} roșie · {4} ardei iute · Smântână · Guacamole": [
+"150 g chipsuri din porumb · 150 g cașcaval ras · 150 g fasole neagră · 1 roșie · 1 ardei iute · Smântână · Guacamole"
+],
+"{0} felii pâine · {1} g cașcaval cheddar · {2} g unt": [
+"4 felii pâine · 150 g cașcaval cheddar · 30 g unt"
+],
+"{0} crenvurști · {1} chifle · Ceapă prăjită · Muștar · Ketchup · Murături": [
+"4 crenvurști · 4 chifle · Ceapă prăjită · Muștar · Ketchup · Murături"
+],
+"{0} baghetă · {1} g unt moale · {2} căței usturoi · Pătrunjel · Sare": [
+"1 baghetă · 80 g unt moale · 4 căței usturoi · Pătrunjel · Sare"
+],
+"{0} mango · {1} g iaurt natural · {2} ml lapte · {3} lingură miere · Cardamom · Gheață": [
+"1 mango · 200 g iaurt natural · 100 ml lapte · 1 lingură miere · Cardamom · Gheață"
+],
+"{0} ml lapte · {1} g ciocolată neagră · {2} lingură zahăr · {3} linguriță cacao · {4} praf de scorțișoară": [
+"400 ml lapte · 60 g ciocolată neagră · 1 lingură zahăr · 1 linguriță cacao · 1 praf de scorțișoară"
+],
+"{0} ml vin roșu · {1} portocală · {2} g zahăr · {3} batoane de scorțișoară · {4} cuișoare · {5} anason stelat": [
+"750 ml vin roșu · 1 portocală · 100 g zahăr · 2 batoane de scorțișoară · 4 cuișoare · 1 anason stelat"
+],
+"{0} ml Aperol · {1} ml prosecco · {2} ml apă minerală · {3} felie de portocală · Gheață": [
+"90 ml Aperol · 120 ml prosecco · 30 ml apă minerală · 1 felie de portocală · Gheață"
+],
+"{0} ml rom alb · {1} lime · {2} lingurițe zahăr · {3} frunze de mentă · Apă minerală · Gheață": [
+"60 ml rom alb · 1 lime · 2 lingurițe zahăr · 10 frunze de mentă · Apă minerală · Gheață"
+],
+"{0} ml vodcă · {1} ml lichior de piersici · {2} ml suc de portocale · {3} ml suc de merișoare · Gheață": [
+"40 ml vodcă · 20 ml lichior de piersici · 60 ml suc de portocale · 60 ml suc de merișoare · Gheață"
+],
+"{0} rețete ({1}% din {2}) în secțiunea „Supe & ciorbe”. Cel mai strict filtru este „≤ {3} min”: fără el ai {4} (+{5}). Lista e foarte scurtă; relaxează-l ca să ai de ales.": [
+"2 rețete (1% din 361) în secțiunea „Supe & ciorbe”. Cel mai strict filtru este „≤ 20 min”: fără el ai 6 (+4). Lista e foarte scurtă; relaxează-l ca să ai de ales."
+],
+"{0} rețete ({1}% din {2}) în secțiunea „Mâncare gătită”. Filtrele nu se suprapun cu niciun efect: oricare l-ai scoate, lista rămâne la fel, deci poți sta liniștit cu toate.": [
+"6 rețete (2% din 361) în secțiunea „Mâncare gătită”. Filtrele nu se suprapun cu niciun efect: oricare l-ai scoate, lista rămâne la fel, deci poți sta liniștit cu toate."
+],
+"{0} rețete ({1}% din {2}) în secțiunea „Carne & pește”. Cel mai strict filtru este „≤ {3} min”: fără el ai {4} (+{5}).": [
+"4 rețete (1% din 361) în secțiunea „Carne & pește”. Cel mai strict filtru este „≤ 20 min”: fără el ai 6 (+2)."
+],
+"{0} rețete ({1}% din {2}) în secțiunea „Paste, risotto & pizza”. Cel mai strict filtru este „≤ {3} min”: fără el ai {4} (+{5}).": [
+"5 rețete (1% din 361) în secțiunea „Paste, risotto & pizza”. Cel mai strict filtru este „≤ 20 min”: fără el ai 10 (+5)."
+],
+"{0} rețete ({1}% din {2}) în secțiunea „Cereale & vegetal”. Cel mai strict filtru este „≤ {3} min”: fără el ai {4} (+{5}).": [
+"4 rețete (1% din 361) în secțiunea „Cereale & vegetal”. Cel mai strict filtru este „≤ 20 min”: fără el ai 6 (+2)."
+],
+"{0} rețete ({1}% din {2}) în secțiunea „Sandvișuri & wrap-uri”. Filtrele nu se suprapun cu niciun efect: oricare l-ai scoate, lista rămâne la fel, deci poți sta liniștit cu toate.": [
+"11 rețete (3% din 361) în secțiunea „Sandvișuri & wrap-uri”. Filtrele nu se suprapun cu niciun efect: oricare l-ai scoate, lista rămâne la fel, deci poți sta liniștit cu toate."
+],
+"{0} rețete ({1}% din {2}) în secțiunea „Gustări & aperitive”. Cel mai strict filtru este „≤ {3} min”: fără el ai {4} (+{5}).": [
+"5 rețete (1% din 361) în secțiunea „Gustări & aperitive”. Cel mai strict filtru este „≤ 20 min”: fără el ai 8 (+3)."
+],
+"{0} rețete ({1}% din {2}) în secțiunea „Asia”. Cel mai strict filtru este „≤ {3} min”: fără el ai {4} (+{5}). Lista e foarte scurtă; relaxează-l ca să ai de ales.": [
+"2 rețete (1% din 361) în secțiunea „Asia”. Cel mai strict filtru este „≤ 20 min”: fără el ai 11 (+9). Lista e foarte scurtă; relaxează-l ca să ai de ales."
+],
+"{0} rețete ({1}% din {2}) în secțiunea „Mediterana & Orient”. Cel mai strict filtru este „≤ {3} min”: fără el ai {4} (+{5}).": [
+"8 rețete (2% din 361) în secțiunea „Mediterana & Orient”. Cel mai strict filtru este „≤ 20 min”: fără el ai 15 (+7)."
+],
+"{0} rețetă ({1}% din {2}) în secțiunea „România & Europa de Est”. Cel mai strict filtru este „≤ {3} min”: fără el ai {4} (+{5}). Lista e foarte scurtă; relaxează-l ca să ai de ales.": [
+"1 rețetă (0% din 361) în secțiunea „România & Europa de Est”. Cel mai strict filtru este „≤ 20 min”: fără el ai 2 (+1). Lista e foarte scurtă; relaxează-l ca să ai de ales."
+],
+"{0} rețete ({1}% din {2}) în secțiunea „Mexic & America Latină”. Cel mai strict filtru este „≤ {3} min”: fără el ai {4} (+{5}).": [
+"5 rețete (1% din 361) în secțiunea „Mexic & America Latină”. Cel mai strict filtru este „≤ 20 min”: fără el ai 10 (+5)."
+],
+"{0} rețete ({1}% din {2}) în secțiunea „Clasice americane & britanice”. Cel mai strict filtru este „≤ {3} min”: fără el ai {4} (+{5}). Lista e foarte scurtă; relaxează-l ca să ai de ales.": [
+"2 rețete (1% din 361) în secțiunea „Clasice americane & britanice”. Cel mai strict filtru este „≤ 20 min”: fără el ai 5 (+3). Lista e foarte scurtă; relaxează-l ca să ai de ales."
+],
+"{0} rețetă ({1}% din {2}) în secțiunea „Pâine & patiserie”. Cel mai strict filtru este „≤ {3} min”: fără el ai {4} (+{5}). Lista e foarte scurtă; relaxează-l ca să ai de ales.": [
+"1 rețetă (0% din 361) în secțiunea „Pâine & patiserie”. Cel mai strict filtru este „≤ 20 min”: fără el ai 2 (+1). Lista e foarte scurtă; relaxează-l ca să ai de ales."
+],
+"{0} rețete ({1}% din {2}) în secțiunea „Băuturi & smoothie”. Filtrele nu se suprapun cu niciun efect: oricare l-ai scoate, lista rămâne la fel, deci poți sta liniștit cu toate.": [
+"6 rețete (2% din 361) în secțiunea „Băuturi & smoothie”. Filtrele nu se suprapun cu niciun efect: oricare l-ai scoate, lista rămâne la fel, deci poți sta liniștit cu toate."
+],
+"{0} g carne tocată de pui": [
+"150 g carne tocată de pui"
+],
+"{0} g dovlecel ras și stors": [
+"100 g dovlecel ras și stors"
+],
+"{0} lingură fulgi de ovăz": [
+"1 lingură fulgi de ovăz"
+],
+"Amestecă ingredientele, formează chifteluțe și coace la {0}°C {1}–{2} minute, până ating {3}°C la interior. Servește cu iaurt {4}% și salată.": [
+"Amestecă ingredientele, formează chifteluțe și coace la 200°C 18–22 minute, până ating 74°C la interior. Servește cu iaurt 2% și salată."
+],
+"Fotografia vine de pe site-ul WorldRecipes și nu a fost făcută pentru această rețetă; ia-o ca reper vizual.": [
+"Fotografia vine de pe site-ul WorldRecipes și nu a fost făcută pentru această rețetă; ia-o ca reper vizual."
+],
+"{0} rețete ({1}% din {2}) în secțiunea „Supe & ciorbe”. Cel mai strict filtru este „Vegetal”: fără el ai {3} (+{4}). Lista e foarte scurtă; relaxează-l ca să ai de ales.": [
+"3 rețete (1% din 361) în secțiunea „Supe & ciorbe”. Cel mai strict filtru este „Vegetal”: fără el ai 7 (+4). Lista e foarte scurtă; relaxează-l ca să ai de ales."
+],
+"{0} g roșii pasate · {1} g năut fiert · {2} ceapă · {3} cățel usturoi · Busuioc, piper, sare": [
+"250 g roșii pasate · 100 g năut fiert · ½ ceapă · 1 cățel usturoi · Busuioc, piper, sare"
+],
+"{0} g ciuperci · {1} ceapă · {2} cățel usturoi · {3} g ovăz · Pătrunjel, piper, sare": [
+"200 g ciuperci · ½ ceapă · 1 cățel usturoi · 20 g ovăz · Pătrunjel, piper, sare"
+],
+"{0} rețete ({1}% din {2}) în tot meniul. Cel mai strict filtru este „Vegetal”: fără el ai {3} (+{4}).": [
+"43 rețete (12% din 361) în tot meniul. Cel mai strict filtru este „Vegetal”: fără el ai 156 (+113)."
+],
+"{0} g cartofi · {1} ceapă mică · {2} linguri ulei · Sare, piper": [
+"500 g cartofi · 1 ceapă mică · 2 linguri ulei · Sare, piper"
+],
+"{0} g fasole roșie fiartă · {1} g porumb fără zahăr adăugat · {2} g roșii pasate · {3} ardei gras · {4} ceapă · Chimen, boia, chili": [
+"130 g fasole roșie fiartă · 50 g porumb fără zahăr adăugat · 150 g roșii pasate · ½ ardei gras · ½ ceapă · Chimen, boia, chili"
+],
+"{0} g penne · {1} g roșii la conservă · {2} căței usturoi · {3} ardei iute uscat · {4} linguri ulei de măsline · Busuioc proaspăt · Sare": [
+"200 g penne · 400 g roșii la conservă · 3 căței usturoi · 1 ardei iute uscat · 3 linguri ulei de măsline · Busuioc proaspăt · Sare"
+],
+"{0} g năut fiert · {1} lingură făină de ovăz · usturoi · pătrunjel · chimen · roșii · castravete": [
+"160 g năut fiert · 1 lingură făină de ovăz · usturoi · pătrunjel · chimen · roșii · castravete"
+],
+"{0} foi de orez · {1} morcov · {2} castravete · {3} g tăiței de orez · Salată · Mentă și coriandru · Sos dulce-acrișor": [
+"8 foi de orez · 1 morcov · 1 castravete · 50 g tăiței de orez · Salată · Mentă și coriandru · Sos dulce-acrișor"
+],
+"{0} g bulgur · {1} roșii · {2} smocuri pătrunjel · Mentă proaspătă · {3} fire ceapă verde · {4} linguri ulei de măsline · {5} linguri suc de lămâie · Sare": [
+"80 g bulgur · 3 roșii · 2 smocuri pătrunjel · Mentă proaspătă · 4 fire ceapă verde · 4 linguri ulei de măsline · 3 linguri suc de lămâie · Sare"
+],
+"{0} g fasole pinto sau neagră fiartă · {1} ceapă · {2} căței usturoi · {3} linguri ulei · {4} linguriță chimen · Sare": [
+"400 g fasole pinto sau neagră fiartă · 1 ceapă · 2 căței usturoi · 3 linguri ulei · 1 linguriță chimen · Sare"
+],
+"{0} g făină integrală · {1} ml apă · {2} lingură ulei · {3} praf de sare": [
+"250 g făină integrală · 150 ml apă · 1 lingură ulei · 1 praf de sare"
+],
+"{0} rețete ({1}% din {2}) în secțiunea „Mic dejun”. Cel mai strict filtru este „Vegetal”: fără el ai {3} (+{4}). Lista e foarte scurtă; relaxează-l ca să ai de ales.": [
+"2 rețete (1% din 361) în secțiunea „Mic dejun”. Cel mai strict filtru este „Vegetal”: fără el ai 15 (+13). Lista e foarte scurtă; relaxează-l ca să ai de ales."
+],
+"{0} rețete ({1}% din {2}) în secțiunea „Mâncare gătită”. Cel mai strict filtru este „Vegetal”: fără el ai {3} (+{4}).": [
+"4 rețete (1% din 361) în secțiunea „Mâncare gătită”. Cel mai strict filtru este „Vegetal”: fără el ai 9 (+5)."
+],
+"niciun rezultat în secțiunea „Carne & pește”. Scoate „Vegetal” și ai {0} rețete.": [
+"niciun rezultat în secțiunea „Carne & pește”. Scoate „Vegetal” și ai 12 rețete."
+],
+"{0} rețete ({1}% din {2}) în secțiunea „Paste, risotto & pizza”. Cel mai strict filtru este „Vegetal”: fără el ai {3} (+{4}). Lista e foarte scurtă; relaxează-l ca să ai de ales.": [
+"3 rețete (1% din 361) în secțiunea „Paste, risotto & pizza”. Cel mai strict filtru este „Vegetal”: fără el ai 11 (+8). Lista e foarte scurtă; relaxează-l ca să ai de ales."
+],
+"{0} rețete ({1}% din {2}) în secțiunea „Cereale & vegetal”. Cel mai strict filtru este „Vegetal”: fără el ai {3} (+{4}).": [
+"6 rețete (2% din 361) în secțiunea „Cereale & vegetal”. Cel mai strict filtru este „Vegetal”: fără el ai 7 (+1)."
+],
+"{0} rețete ({1}% din {2}) în secțiunea „Salate & bowl-uri”. Cel mai strict filtru este „Vegetal”: fără el ai {3} (+{4}).": [
+"8 rețete (2% din 361) în secțiunea „Salate & bowl-uri”. Cel mai strict filtru este „Vegetal”: fără el ai 18 (+10)."
+],
+"{0} rețete ({1}% din {2}) în secțiunea „Sandvișuri & wrap-uri”. Cel mai strict filtru este „Vegetal”: fără el ai {3} (+{4}). Lista e foarte scurtă; relaxează-l ca să ai de ales.": [
+"2 rețete (1% din 361) în secțiunea „Sandvișuri & wrap-uri”. Cel mai strict filtru este „Vegetal”: fără el ai 11 (+9). Lista e foarte scurtă; relaxează-l ca să ai de ales."
+],
+"{0} rețete ({1}% din {2}) în secțiunea „Gustări & aperitive”. Cel mai strict filtru este „Vegetal”: fără el ai {3} (+{4}). Lista e foarte scurtă; relaxează-l ca să ai de ales.": [
+"2 rețete (1% din 361) în secțiunea „Gustări & aperitive”. Cel mai strict filtru este „Vegetal”: fără el ai 7 (+5). Lista e foarte scurtă; relaxează-l ca să ai de ales."
+],
+"🌍 SUA": [
+"🌍 SUA"
+],
+"{0} g varză albă": [
+"300 g varză albă"
+],
+"{0} linguri maioneză": [
+"4 linguri maioneză"
+],
+"{0} lingură oțet": [
+"1 lingură oțet"
+],
+"{0} linguriță zahăr": [
+"1 linguriță zahăr"
+],
+"Taie varza și morcovul fâșii fine.": [
+"Taie varza și morcovul fâșii fine."
+],
+"Amestecă cu maioneza, oțetul și zahărul; lasă {0} de minute.": [
+"Amestecă cu maioneza, oțetul și zahărul; lasă 20 de minute."
+],
+"Săptămâna aceasta": [
+"Săptămâna aceasta"
+],
+"pește × {0}": [
+"pește × 1",
+"pește × 2"
+],
+"carne × {0}": [
+"carne × 2",
+"carne × 4"
+],
+"vegetal × {0}": [
+"vegetal × 12",
+"vegetal × 15",
+"vegetal × 14"
+],
+"planul are {0} mese și {1} min de gătit în total (≈ {2} min/zi). Dacă o zi iese încărcată, schimbă o masă cu una fără foc din secțiunea Salate sau Sandvișuri.": [
+"planul are 15 mese și 547 min de gătit în total (≈ 78 min/zi). Dacă o zi iese încărcată, schimbă o masă cu una fără foc din secțiunea Salate sau Sandvișuri.",
+"planul are 21 mese și 699 min de gătit în total (≈ 100 min/zi). Dacă o zi iese încărcată, schimbă o masă cu una fără foc din secțiunea Salate sau Sandvișuri.",
+"planul are 20 mese și 639 min de gătit în total (≈ 91 min/zi). Dacă o zi iese încărcată, schimbă o masă cu una fără foc din secțiunea Salate sau Sandvișuri."
+],
+"Plan completat pentru zilele lucrătoare": [
+"Plan completat pentru zilele lucrătoare"
+],
+"Schimbă": [
+"Schimbă"
+],
+"Gătită": [
+"Gătită"
+],
+"Marchează gătită": [
+"Marchează gătită"
+],
+"Scoate": [
+"Scoate"
+],
+"Ștergi tot planul din săptămâna aceasta?": [
+"Ștergi tot planul din săptămâna aceasta?"
+],
+"Șterge": [
+"Șterge"
+],
+"Planul a fost adăugat în lista de cumpărături": [
+"Planul a fost adăugat în lista de cumpărături"
+],
+"Deschide": [
+"Deschide"
+],
+"{0} rețete · {1} articole": [
+"21 rețete · 79 articole",
+"20 rețete · 76 articole"
+],
+"Ascunde ce am deja în casă": [
+"Ascunde ce am deja în casă"
+],
+"Prețuri (lei)": [
+"Prețuri (lei)"
+],
+"Debifează tot": [
+"Debifează tot"
+],
+"{0}/{1} bifate": [
+"0/79 bifate",
+"0/76 bifate"
+],
+"{0} buc": [
+"2 buc",
+"1 buc",
+"1½ buc"
+],
+"{0} × ardei lungi": [
+"2 × ardei lungi"
+],
+"{0} ardei iute": [
+"1 ardei iute"
+],
+"{0} kg + {1} buc": [
+"1,1 kg + 2 buc"
+],
+"{0} cartof fiert": [
+"1 cartof fiert"
+],
+"{0} cartof mic": [
+"1 cartof mic"
+],
+"castravete": [
+"castravete"
+],
+"Ceapă prăjită": [
+"Ceapă prăjită"
+],
+"{0} × fire ceapă verde": [
+"3 × fire ceapă verde"
+],
+"{0} g": [
+"100 g",
+"120 g",
+"600 g"
+],
+"după gust": [
+"după gust"
+],
+"Fructe": [
+"Fructe"
+],
+"{0} linguri": [
+"2 linguri",
+"4 linguri"
+],
+"{0} linguri suc de lămâie": [
+"2 linguri suc de lămâie"
+],
+"{0} măr mic": [
+"1 măr mic"
+],
+"{0} pară rasă": [
+"1 pară rasă"
+],
+"{0} × ridichi": [
+"4 × ridichi"
+],
+"{0} × roșii": [
+"3 × roșii",
+"2 × roșii"
+],
+"salată": [
+"salată"
+],
+"{0} g spanac": [
+"50 g spanac",
+"70 g spanac",
+"100 g spanac"
+],
+"{0} × tulpini de țelină": [
+"2 × tulpini de țelină"
+],
+"{0} căței": [
+"8 căței"
+],
+"{0} cățel usturoi": [
+"1 cățel usturoi"
+],
+"Coriandru": [
+"Coriandru"
+],
+"Mentă și pătrunjel": [
+"Mentă și pătrunjel"
+],
+"{0} g carne tocată de vită și porc": [
+"600 g carne tocată de vită și porc"
+],
+"{0} × crenvurști": [
+"4 × crenvurști"
+],
+"{0} g mușchi de vită": [
+"300 g mușchi de vită"
+],
+"{0} g piept de pui": [
+"100 g piept de pui"
+],
+"Cașcaval ras": [
+"Cașcaval ras"
+],
+"{0} ml": [
+"200 ml",
+"600 ml",
+"100 ml"
+],
+"{0} ml frișcă": [
+"200 ml frișcă",
+"150 ml frișcă"
+],
+"{0} linguri iaurt grecesc {1}%": [
+"2 linguri iaurt grecesc 2%",
+"4 linguri iaurt grecesc 2%"
+],
+"{0} ml lapte": [
+"100 ml lapte",
+"200 ml lapte",
+"150 ml lapte"
+],
+"{0} ml lapte călduț": [
+"200 ml lapte călduț"
+],
+"{0} g mozzarella": [
+"100 g mozzarella"
+],
+"{0} ou": [
+"1 ou"
+],
+"{0} × albușuri": [
+"2 × albușuri"
+],
+"{0} g skyr simplu": [
+"170 g skyr simplu"
+],
+"{0} g unt topit": [
+"30 g unt topit"
+],
+"{0} g arahide": [
+"50 g arahide"
+],
+"{0} g nuci": [
+"10 g nuci"
+],
+"{0} g orez integral fiert": [
+"100 g orez integral fiert"
+],
+"{0} g orez": [
+"100 g orez"
+],
+"{0} g fulgi de orez": [
+"200 g fulgi de orez"
+],
+"{0} g paste integrale": [
+"70 g paste integrale"
+],
+"{0} × chifle": [
+"4 × chifle"
+],
+"{0} pita integrală": [
+"1 pita integrală"
+],
+"{0} pita": [
+"1 pita"
+],
+"{0} felii": [
+"4 felii"
+],
+"{0} felii baghetă": [
+"4 felii baghetă"
+],
+"{0} felii brioșă sau pâine": [
+"4 felii brioșă sau pâine"
+],
+"{0} × tortilla": [
+"2 × tortilla"
+],
+"{0} g fasole neagră": [
+"400 g fasole neagră"
+],
+"{0} g fasole albă înmuiată": [
+"300 g fasole albă înmuiată"
+],
+"{0} × filete de anșoa": [
+"8 × filete de anșoa"
+],
+"{0} ml + {1} linguri": [
+"150 ml + 12 linguri"
+],
+"{0} ml ulei de măsline": [
+"150 ml ulei de măsline"
+],
+"{0} linguri ulei de măsline": [
+"2 linguri ulei de măsline",
+"4 linguri ulei de măsline",
+"6 linguri ulei de măsline"
+],
+"{0} g ton în apă": [
+"100 g ton în apă",
+"200 g ton în apă"
+],
+"{0} ml ketchup": [
+"100 ml ketchup"
+],
+"{0} lingură + {1} linguriță": [
+"1 lingură + 1 linguriță"
+],
+"{0} lingură muștar": [
+"1 lingură muștar"
+],
+"{0} linguriță semințe de muștar": [
+"1 linguriță semințe de muștar"
+],
+"{0} linguri sos de soia": [
+"4 linguri sos de soia",
+"3 linguri sos de soia",
+"2 linguri sos de soia"
+],
+"Ulei": [
+"Ulei"
+],
+"{0} lingură": [
+"1 lingură"
+],
+"{0} lingură ulei de susan": [
+"1 lingură ulei de susan"
+],
+"Ulei pentru prăjit": [
+"Ulei pentru prăjit"
+],
+"{0} plic drojdie uscată": [
+"1 plic drojdie uscată"
+],
+"{0} g pesmet": [
+"80 g pesmet",
+"100 g pesmet"
+],
+"{0} linguriță": [
+"1 linguriță"
+],
+"{0} linguriță praf de copt": [
+"1 linguriță praf de copt"
+],
+"{0} lingură zahăr": [
+"1 lingură zahăr"
+],
+"{0} lingură zahăr brun": [
+"1 lingură zahăr brun"
+],
+"Frunze de curry": [
+"Frunze de curry"
+],
+"{0} bucată de ghimbir": [
+"1 bucată de ghimbir"
+],
+"{0} lingurițe": [
+"2 lingurițe"
+],
+"{0} linguriță scorțișoară": [
+"1 linguriță scorțișoară"
+],
+"{0} linguri sumac": [
+"2 linguri sumac"
+],
+"{0} linguriță turmeric": [
+"1 linguriță turmeric"
+],
+"Alte articole": [
+"Alte articole"
+],
+"Adaugă alt articol (ex: pâine, lapte)…": [
+"Adaugă alt articol (ex: pâine, lapte)…"
+],
+"Articol extra": [
+"Articol extra"
+],
+"🌍 China": [
+"🌍 China"
+],
+"{0} l apă": [
+"1 l apă",
+"1½ l apă",
+"1,2 l apă"
+],
+"Fierbe orezul cu apa și ghimbirul {0}–{1} de minute, până devine terci.": [
+"Fierbe orezul cu apa și ghimbirul 45–50 de minute, până devine terci."
+],
+"Servește cu ou fiert, soia, ceapă verde și ulei de susan.": [
+"Servește cu ou fiert, soia, ceapă verde și ulei de susan."
+],
+"Mic dejun · Luni": [
+"Mic dejun · Luni"
+],
+"Vegetarian · {0} min": [
+"Vegetarian · 15 min",
+"Vegetarian · 5 min",
+"Vegetarian · 10 min"
+],
+"Carne · {0} min": [
+"Carne · 30 min",
+"Carne · 10 min",
+"Carne · 8 min"
+],
+"Caută o rețetă…": [
+"Caută o rețetă…"
+],
+"Notat în jurnal": [
+"Notat în jurnal"
+],
+"✓ gătită": [
+"✓ gătită"
+],
+"Amestecă orezul și lintea răcite cu legumele tăiate. Condimentează cu pătrunjel și lămâie.": [
+"Amestecă orezul și lintea răcite cu legumele tăiate. Condimentează cu pătrunjel și lămâie."
+],
+"Fotografia vine de pe site-ul Mr. Cook și nu a fost făcută pentru această rețetă; ia-o ca reper vizual.": [
+"Fotografia vine de pe site-ul Mr. Cook și nu a fost făcută pentru această rețetă; ia-o ca reper vizual."
+],
+"🌍 Italia": [
+"🌍 Italia"
+],
+"Prăjește feliile de baghetă și freacă-le cu usturoi.": [
+"Prăjește feliile de baghetă și freacă-le cu usturoi."
+],
+"Pune roșiile cubulețe, mozzarella și busuiocul deasupra, cu ulei.": [
+"Pune roșiile cubulețe, mozzarella și busuiocul deasupra, cu ulei."
+],
+"🌍 Franța": [
+"🌍 Franța"
+],
+"Bate ouăle cu laptele și scorțișoara.": [
+"Bate ouăle cu laptele și scorțișoara."
+],
+"Înmoaie feliile și rumenește-le în unt {0}–{1} minute pe fiecare parte.": [
+"Înmoaie feliile și rumenește-le în unt 2–3 minute pe fiecare parte."
+],
+"🌍 Suedia": [
+"🌍 Suedia"
+],
+"Taie cartofii bețe subțiri și ceapa felii.": [
+"Taie cartofii bețe subțiri și ceapa felii."
+],
+"Așază straturi în tavă cu anșoa și unt; toarnă frișca.": [
+"Așază straturi în tavă cu anșoa și unt; toarnă frișca."
+],
+"Presară pesmet și coace la {0}°C {1} de minute.": [
+"Presară pesmet și coace la 200°C 45 de minute."
+],
+"🌍 Ungaria": [
+"🌍 Ungaria"
+],
+"Frământă făina cu drojdia, laptele, cartoful pisat și sare; lasă să crească {0} oră.": [
+"Frământă făina cu drojdia, laptele, cartoful pisat și sare; lasă să crească 1 oră."
+],
+"Întinde discuri și prăjește în ulei {0} minute pe fiecare parte.": [
+"Întinde discuri și prăjește în ulei 2 minute pe fiecare parte."
+],
+"Unge cu usturoi, smântână și cașcaval.": [
+"Unge cu usturoi, smântână și cașcaval."
+],
+"🌍 India": [
+"🌍 India"
+],
+"Spală fulgii și lasă-i la scurs.": [
+"Spală fulgii și lasă-i la scurs."
+],
+"Prăjește muștarul, arahidele, ceapa și cartoful tăiat mărunt.": [
+"Prăjește muștarul, arahidele, ceapa și cartoful tăiat mărunt."
+],
+"Adaugă turmeric și fulgii {0} minute; stropește cu lămâie.": [
+"Adaugă turmeric și fulgii 3 minute; stropește cu lămâie."
+],
+"Rețeta {0} · Asia": [
+"Rețeta 158 · Asia",
+"Rețeta 162 · Asia",
+"Rețeta 150 · Asia"
+],
+"🌍 Coreea": [
+"🌍 Coreea"
+],
+"Taie vita felii foarte subțiri.": [
+"Taie vita felii foarte subțiri."
+],
+"Amestecă sosul de soia, zahărul, uleiul de susan, usturoiul și para rasă și marinează carnea {0} de minute.": [
+"Amestecă sosul de soia, zahărul, uleiul de susan, usturoiul și para rasă și marinează carnea 30 de minute."
+],
+"Rumenește carnea în tigaie foarte încinsă, câte puțin, {0}–{1} minute; presară ceapă verde și susan.": [
+"Rumenește carnea în tigaie foarte încinsă, câte puțin, 2–3 minute; presară ceapă verde și susan."
+],
+"Rețeta {0} · Mexic & America Latină": [
+"Rețeta 205 · Mexic & America Latină",
+"Rețeta 207 · Mexic & America Latină",
+"Rețeta 396 · Mexic & America Latină"
+],
+"🌍 Mexic": [
+"🌍 Mexic"
+],
+"Călește ceapa și ardeiul iute, adaugă roșiile și fierbe {0} minute.": [
+"Călește ceapa și ardeiul iute, adaugă roșiile și fierbe 8 minute."
+],
+"Încălzește fasolea și tortilla.": [
+"Încălzește fasolea și tortilla."
+],
+"Prăjește ouăle ochiuri și servește-le peste tortilla, cu fasole și sos.": [
+"Prăjește ouăle ochiuri și servește-le peste tortilla, cu fasole și sos."
+],
+"Prăjește ovăzul și nucile mărunțite {0} minute la tigaie uscată, amestecând, cu scorțișoara.": [
+"Prăjește ovăzul și nucile mărunțite 5 minute la tigaie uscată, amestecând, cu scorțișoara."
+],
+"Pune iaurtul într-un bol, adaugă mărul tăiat și granola caldă.": [
+"Pune iaurtul într-un bol, adaugă mărul tăiat și granola caldă."
+],
+"Rețeta {0} · Mediterana & Orient": [
+"Rețeta 177 · Mediterana & Orient",
+"Rețeta 187 · Mediterana & Orient",
+"Rețeta 184 · Mediterana & Orient"
+],
+"🌍 Spania": [
+"🌍 Spania"
+],
+"Taie cartofii felii subțiri și ceapa fâșii; gătește-le în ulei la foc mic {0} de minute, până sunt moi.": [
+"Taie cartofii felii subțiri și ceapa fâșii; gătește-le în ulei la foc mic 20 de minute, până sunt moi."
+],
+"Scurge uleiul și amestecă cartofii cu ouăle bătute și sare.": [
+"Scurge uleiul și amestecă cartofii cu ouăle bătute și sare."
+],
+"Gătește amestecul în tigaie {0} minute, răstoarnă-l pe o farfurie și întoarce-l pentru încă {1} minute.": [
+"Gătește amestecul în tigaie 5 minute, răstoarnă-l pe o farfurie și întoarce-l pentru încă 4 minute."
+],
+"🌍 Liban": [
+"🌍 Liban"
+],
+"Taie pita și coace-o {0} minute la cuptor, până devine crocantă.": [
+"Taie pita și coace-o 5 minute la cuptor, până devine crocantă."
+],
+"Taie legumele mărunt și amestecă-le cu ierburile.": [
+"Taie legumele mărunt și amestecă-le cu ierburile."
+],
+"Condimentează cu ulei, lămâie, sumac și sare; adaugă pita chiar înainte de servire.": [
+"Condimentează cu ulei, lămâie, sumac și sare; adaugă pita chiar înainte de servire."
+],
+"Amestecă ingredientele uscate, apoi laptele, oul și untul fără să mixezi prea mult.": [
+"Amestecă ingredientele uscate, apoi laptele, oul și untul fără să mixezi prea mult."
+],
+"Coace porții în tigaie {0} minute pe fiecare parte.": [
+"Coace porții în tigaie 2 minute pe fiecare parte."
+],
+"Servește cu sirop și fructe.": [
+"Servește cu sirop și fructe."
+],
+"Rețeta {0} · Clasice americane & britanice": [
+"Rețeta 215 · Clasice americane & britanice",
+"Rețeta 384 · Clasice americane & britanice",
+"Rețeta 211 · Clasice americane & britanice"
+],
+"Amestecă carnea cu ceapa, ouăle, pesmetul înmuiat în lapte, condimentele.": [
+"Amestecă carnea cu ceapa, ouăle, pesmetul înmuiat în lapte, condimentele."
+],
+"Formează o pâine și pune-o în tavă; acoperă cu ketchup amestecat cu muștar.": [
+"Formează o pâine și pune-o în tavă; acoperă cu ketchup amestecat cu muștar."
+],
+"Coace la {0}°C {1}–{2} de minute.": [
+"Coace la 180°C 55–60 de minute."
+],
+"🌍 Turcia": [
+"🌍 Turcia"
+],
+"Călește ceapa și ardeii în ulei {0} minute, adaugă roșiile și gătește {1} minute.": [
+"Călește ceapa și ardeii în ulei 5 minute, adaugă roșiile și gătește 8 minute."
+],
+"Fă adâncituri, sparge ouăle și gătește {0}–{1} minute; servește cu pâine.": [
+"Fă adâncituri, sparge ouăle și gătește 3–4 minute; servește cu pâine."
+],
+"Taie mărul cubulețe și amestecă-l cu skyrul, ovăzul, nucile și scorțișoara.": [
+"Taie mărul cubulețe și amestecă-l cu skyrul, ovăzul, nucile și scorțișoara."
+],
+"Fotografia vine de pe site-ul Nourished by Caroline și nu a fost făcută pentru această rețetă; ia-o ca reper vizual.": [
+"Fotografia vine de pe site-ul Nourished by Caroline și nu a fost făcută pentru această rețetă; ia-o ca reper vizual."
+],
+"Amestecă tonul cu iaurtul și mărarul. Umple pita cu compoziția și legumele.": [
+"Amestecă tonul cu iaurtul și mărarul. Umple pita cu compoziția și legumele."
+],
+"🌍 Grecia": [
+"🌍 Grecia"
+],
+"Fierbe fasolea {0} de minute și scurge.": [
+"Fierbe fasolea 30 de minute și scurge."
+],
+"Adaugă legumele, roșiile și {0} litri apă și fierbe {1} de minute.": [
+"Adaugă legumele, roșiile și 1,2 litri apă și fierbe 45 de minute."
+],
+"Adaugă uleiul și pătrunjelul.": [
+"Adaugă uleiul și pătrunjelul."
+],
+"Sotează ciupercile și spanacul, adaugă ouăle bătute. Acoperă și gătește până se încheagă complet. Servește cu pâine integrală.": [
+"Sotează ciupercile și spanacul, adaugă ouăle bătute. Acoperă și gătește până se încheagă complet. Servește cu pâine integrală."
+],
+"Fotografia vine de pe site-ul HomecookAI și nu a fost făcută pentru această rețetă; ia-o ca reper vizual.": [
+"Fotografia vine de pe site-ul HomecookAI și nu a fost făcută pentru această rețetă; ia-o ca reper vizual."
+],
+"Rețeta {0} · Paste, risotto & pizza": [
+"Rețeta 12 · Paste, risotto & pizza"
+],
+"Fierbe pastele. Gătește complet puiul cubulețe, adaugă roșiile și spanacul, fierbe {0} minute și amestecă cu pastele.": [
+"Fierbe pastele. Gătește complet puiul cubulețe, adaugă roșiile și spanacul, fierbe 5 minute și amestecă cu pastele."
+],
+"Fotografia vine de pe site-ul Grete Roede și nu a fost făcută pentru această rețetă; ia-o ca reper vizual.": [
+"Fotografia vine de pe site-ul Grete Roede și nu a fost făcută pentru această rețetă; ia-o ca reper vizual."
+],
+"Fierbe sau grătărește crenvurștii.": [
+"Fierbe sau grătărește crenvurștii."
+],
+"Pune în chifle calde cu sosuri și murături.": [
+"Pune în chifle calde cu sosuri și murături."
+],
+"deschide lista →": [
+"deschide lista →"
+],
+"Congee (terci de orez cu o · ×{0}": [
+"Congee (terci de orez cu o · ×1"
+],
+"Decembrie {0}": [
+"Decembrie 2026",
+"Decembrie 26"
+],
+"Luni, {0} decembrie {1}": [
+"Luni, 14 decembrie 2026"
+],
+"arată cât de constant gătești. Dacă o lună scade, planifică din nou săptămâna ca să revii la ritm.": [
+"arată cât de constant gătești. Dacă o lună scade, planifică din nou săptămâna ca să revii la ritm."
+],
+"{0} × piepți de pui gătiți": [
+"2 × piepți de pui gătiți"
+],
+"{0} × ouă fierte": [
+"2 × ouă fierte"
+],
+"Salată": [
+"Salată"
+],
+"Rumenește bacon.": [
+"Rumenește bacon."
+],
+"Aranjează pe salată în rânduri puiul, bacon, ouăle, avocado, roșiile și gorgonzola.": [
+"Aranjează pe salată în rânduri puiul, bacon, ouăle, avocado, roșiile și gorgonzola."
+],
+"Servește cu vinaigretă.": [
+"Servește cu vinaigretă."
+],
+"Adaugă în lista de cumpărături": [
+"Adaugă în lista de cumpărături"
+],
+"{0} × pita integrală": [
+"2 × pita integrală"
+],
+"Gătită de {0} dată · ultima: Luni, {1} decembrie {2}": [
+"Gătită de 1 dată · ultima: Luni, 14 decembrie 2026"
+],
+"Lista a fost copiată": [
+"Lista a fost copiată"
+],
+"Copiat în clipboard": [
+"Copiat în clipboard"
+],
+"Golești lista de cumpărături (rețetele și articolele extra)?": [
+"Golești lista de cumpărături (rețetele și articolele extra)?"
+],
+"{0} g tăiței asiatici": [
+"150 g tăiței asiatici"
+],
+"{0} g carne de vită": [
+"150 g carne de vită",
+"200 g carne de vită",
+"300 g carne de vită"
+],
+"Fierbe tăițeii {0} minute, scurge-i și amestecă-i cu o lingură de sos de soia și ulei de susan.": [
+"Fierbe tăițeii 6 minute, scurge-i și amestecă-i cu o lingură de sos de soia și ulei de susan."
+],
+"Sotează separat vita fâșii, morcovul, ceapa și spanacul, câte {0}–{1} minute.": [
+"Sotează separat vita fâșii, morcovul, ceapa și spanacul, câte 2–3 minute."
+],
+"Amestecă totul cu restul de sos de soia, zahăr și susan.": [
+"Amestecă totul cu restul de sos de soia, zahăr și susan."
+],
+"Aproape: îți lipsește {0}–{1} ({2})": [
+"Aproape: îți lipsește 1–2 (5)",
+"Aproape: îți lipsește 1–2 (7)",
+"Aproape: îți lipsește 1–2 (10)"
+],
+"O mică plimbare până la magazin": [
+"O mică plimbare până la magazin"
+],
+"Îți lipsesc: făină": [
+"Îți lipsesc: făină"
+],
+"Îți lipsesc: paste făinoase, parmezan / pecorino": [
+"Îți lipsesc: paste făinoase, parmezan / pecorino"
+],
+"Îți lipsesc: făină, maia activă": [
+"Îți lipsesc: făină, maia activă"
+],
+"Îți lipsesc: iaurt, castraveți": [
+"Îți lipsesc: iaurt, castraveți"
+],
+"Îți lipsesc: cartofi, ceapă": [
+"Îți lipsesc: cartofi, ceapă"
+],
+"Adaugă rețeta în listă": [
+"Adaugă rețeta în listă"
+],
+"Cu cele mai multe ingrediente potrivite ({0})": [
+"Cu cele mai multe ingrediente potrivite (1)",
+"Cu cele mai multe ingrediente potrivite (2)",
+"Cu cele mai multe ingrediente potrivite (8)"
+],
+"Potrivire de cel puțin {0}%": [
+"Potrivire de cel puțin 40%"
+],
+"Îți lipsesc: ceapă roșie, roșii, lime": [
+"Îți lipsesc: ceapă roșie, roșii, lime"
+],
+"Îți lipsesc: fasole fiartă, roșii, lime": [
+"Îți lipsesc: fasole fiartă, roșii, lime"
+],
+"Îți lipsesc: ceapă": [
+"Îți lipsesc: ceapă"
+],
+"Îți lipsesc: făină, ghee": [
+"Îți lipsesc: făină, ghee"
+],
+"Îți lipsesc: lapte, unt": [
+"Îți lipsesc: lapte, unt"
+],
+"Îți lipsesc: iaurt": [
+"Îți lipsesc: iaurt"
+],
+"Poți găti acum ({0})": [
+"Poți găti acum (1)",
+"Poți găti acum (3)",
+"Poți găti acum (4)"
+],
+"Ai toate ingredientele principale": [
+"Ai toate ingredientele principale"
+],
+"Ai tot ce trebuie": [
+"Ai tot ce trebuie"
+],
+"Gătește": [
+"Gătește"
+],
+"Îți lipsesc: ou, măsline": [
+"Îți lipsesc: ou, măsline"
+],
+"Îți lipsesc: vinete, lămâie": [
+"Îți lipsesc: vinete, lămâie"
+],
+"Îți lipsesc: fasole fiartă, usturoi": [
+"Îți lipsesc: fasole fiartă, usturoi"
+],
+"Îți lipsesc: carne de porc, oțet, usturoi, tortilla": [
+"Îți lipsesc: carne de porc, oțet, usturoi, tortilla"
+],
+"Îți lipsesc: pui, năut, roșii pasate": [
+"Îți lipsesc: pui, năut, roșii pasate"
+],
+"Îți lipsesc: fasole fiartă, zahăr, roșii pasate": [
+"Îți lipsesc: fasole fiartă, zahăr, roșii pasate"
+],
+"Îți lipsesc: conopidă, roșii, ulei vegetal": [
+"Îți lipsesc: conopidă, roșii, ulei vegetal"
+],
+"Îți lipsesc: ou, roșii, măsline": [
+"Îți lipsesc: ou, roșii, măsline"
+],
+"Îți lipsesc: mușchi de vită, cașcaval, chifle pentru burger": [
+"Îți lipsesc: mușchi de vită, cașcaval, chifle pentru burger"
+],
+"Îți lipsesc: roșii, lime": [
+"Îți lipsesc: roșii, lime"
+],
+"Îți lipsesc: file de pește alb, lime, porumb fără zahăr": [
+"Îți lipsesc: file de pește alb, lime, porumb fără zahăr"
+],
+"Îți lipsesc: roșii, feta, măsline": [
+"Îți lipsesc: roșii, feta, măsline"
+],
+"Îți lipsesc: usturoi, ovăz": [
+"Îți lipsesc: usturoi, ovăz"
+],
+"Îți lipsesc: curcan, dovlecei, măsline": [
+"Îți lipsesc: curcan, dovlecei, măsline"
+],
+"Îți lipsesc: roșii pasate, mălai, usturoi": [
+"Îți lipsesc: roșii pasate, mălai, usturoi"
+],
+"Îți lipsesc: roșii, ulei vegetal": [
+"Îți lipsesc: roșii, ulei vegetal"
+],
+"Îți lipsesc: curcan, măsline": [
+"Îți lipsesc: curcan, măsline"
+],
+"Îți lipsesc: vinete, roșii, usturoi, măsline": [
+"Îți lipsesc: vinete, roșii, usturoi, măsline"
+],
+"Îți lipsesc: roșii, usturoi, măsline, ou": [
+"Îți lipsesc: roșii, usturoi, măsline, ou"
+],
+"Îți lipsesc: quinoa, morcovi, măsline": [
+"Îți lipsesc: quinoa, morcovi, măsline"
+],
+"Îți lipsesc: vinete": [
+"Îți lipsesc: vinete"
+],
+"Îți lipsesc: cod, fasole fiartă": [
+"Îți lipsesc: cod, fasole fiartă"
+],
+"Îți lipsesc: iaurt grecesc, năut": [
+"Îți lipsesc: iaurt grecesc, năut"
+],
+"Îți lipsesc: pâine integrală, ou": [
+"Îți lipsesc: pâine integrală, ou"
+],
+"Îți lipsesc: năut, roșii, măsline": [
+"Îți lipsesc: năut, roșii, măsline"
+],
+"Îți lipsesc: ton în apă, fasole fiartă, măsline": [
+"Îți lipsesc: ton în apă, fasole fiartă, măsline"
+],
+"Îți lipsesc: paneer, iaurt, Frigărui": [
+"Îți lipsesc: paneer, iaurt, Frigărui"
+],
+"Îți lipsesc: orez, alune / arahide, muștar": [
+"Îți lipsesc: orez, alune / arahide, muștar"
+],
+"Îți lipsesc: spanac, orez, măsline": [
+"Îți lipsesc: spanac, orez, măsline"
+],
+"Îți lipsesc: pâine integrală, ou, oțet": [
+"Îți lipsesc: pâine integrală, ou, oțet"
+],
+"Îți lipsesc: roșii": [
+"Îți lipsesc: roșii"
+],
+"Îți lipsesc: file de pește alb, porumb fără zahăr": [
+"Îți lipsesc: file de pește alb, porumb fără zahăr"
+],
+"Îți lipsesc: fasole fiartă, roșii": [
+"Îți lipsesc: fasole fiartă, roșii"
+],
+"Îți lipsesc: fasole fiartă, quinoa, roșii": [
+"Îți lipsesc: fasole fiartă, quinoa, roșii"
+],
+"Îți lipsesc: mușchi de vită, tortilla, smântână": [
+"Îți lipsesc: mușchi de vită, tortilla, smântână"
+],
+"Îți lipsesc: quinoa, măsline": [
+"Îți lipsesc: quinoa, măsline"
+],
+"Îți lipsesc: edamame, quinoa": [
+"Îți lipsesc: edamame, quinoa"
+],
+"Îți lipsesc: pui, cușcuș integral": [
+"Îți lipsesc: pui, cușcuș integral"
+],
+"Îți lipsesc: păstrăv, bulgur": [
+"Îți lipsesc: păstrăv, bulgur"
+],
+"Îți lipsesc: mazăre congelată, șuncă": [
+"Îți lipsesc: mazăre congelată, șuncă"
+],
+"Îți lipsesc: linte, spanac, muștar": [
+"Îți lipsesc: linte, spanac, muștar"
+],
+"Îți lipsesc: lipii / pita, hummus, spanac": [
+"Îți lipsesc: lipii / pita, hummus, spanac"
+],
+"Îți lipsesc: carne de vită, supă / bulion, pastă de roșii": [
+"Îți lipsesc: carne de vită, supă / bulion, pastă de roșii"
+],
+"Îți lipsesc: vin, zahăr": [
+"Îți lipsesc: vin, zahăr"
+],
+"Îți lipsesc: Aperol, prosecco": [
+"Îți lipsesc: Aperol, prosecco"
+],
+"Îți lipsesc: carne de porc, usturoi, tortilla": [
+"Îți lipsesc: carne de porc, usturoi, tortilla"
+],
+"Îți lipsesc: fasole fiartă": [
+"Îți lipsesc: fasole fiartă"
+],
+"Îți lipsesc: ulei vegetal": [
+"Îți lipsesc: ulei vegetal"
+],
+"Îți lipsesc: năut, măsline": [
+"Îți lipsesc: năut, măsline"
+],
+"Îți lipsesc: fasole fiartă, quinoa": [
+"Îți lipsesc: fasole fiartă, quinoa"
+],
+"Îți lipsesc: sardine conservate, pâine integrală": [
+"Îți lipsesc: sardine conservate, pâine integrală"
+],
+"Îți lipsesc: orez, linte": [
+"Îți lipsesc: orez, linte"
+],
+"Îți lipsesc: feta, măsline": [
+"Îți lipsesc: feta, măsline"
+],
+"Îți lipsesc: bulgur, năut": [
+"Îți lipsesc: bulgur, năut"
+],
+"Îți lipsesc: usturoi, măsline": [
+"Îți lipsesc: usturoi, măsline"
+],
+"Îți lipsesc: mozzarella, măsline": [
+"Îți lipsesc: mozzarella, măsline"
+],
+"Îți lipsesc: mazăre congelată, unt, chifle pentru burger": [
+"Îți lipsesc: mazăre congelată, unt, chifle pentru burger"
+],
+"Îți lipsesc: vinete, usturoi, măsline": [
+"Îți lipsesc: vinete, usturoi, măsline"
+],
+"Îți lipsesc: lipii / pita, salată verde, măsline": [
+"Îți lipsesc: lipii / pita, salată verde, măsline"
+],
+"Îți lipsesc: creveți, supă / bulion, sos de pește": [
+"Îți lipsesc: creveți, supă / bulion, sos de pește"
+],
+"Îți lipsesc: file de pește alb, lapte de cocos, usturoi": [
+"Îți lipsesc: file de pește alb, lapte de cocos, usturoi"
+],
+"Îți lipsesc: usturoi, măsline, ou": [
+"Îți lipsesc: usturoi, măsline, ou"
+],
+"Îți lipsesc: brânză cottage, crackers integrali": [
+"Îți lipsesc: brânză cottage, crackers integrali"
+],
+"Îți lipsesc: sardine conservate, fasole fiartă": [
+"Îți lipsesc: sardine conservate, fasole fiartă"
+],
+"Îți lipsesc: lipii / pita, măsline": [
+"Îți lipsesc: lipii / pita, măsline"
+],
+"Îți lipsesc: pui, măsline": [
+"Îți lipsesc: pui, măsline"
+],
+"Îți lipsesc: lipii / pita, pui, hummus": [
+"Îți lipsesc: lipii / pita, pui, hummus"
+],
+"Îți lipsesc: linte, muștar": [
+"Îți lipsesc: linte, muștar"
+],
+"Îți lipsesc: lipii / pita, hummus": [
+"Îți lipsesc: lipii / pita, hummus"
+],
+"Îți lipsesc: orez, măsline": [
+"Îți lipsesc: orez, măsline"
+],
+"Îți lipsesc: ou, ou (albușuri)": [
+"Îți lipsesc: ou, ou (albușuri)"
+],
+"Îți lipsesc: lipii / pita, brânză cottage": [
+"Îți lipsesc: lipii / pita, brânză cottage"
+],
+"Îți lipsesc: fasole fiartă, pâine integrală, usturoi": [
+"Îți lipsesc: fasole fiartă, pâine integrală, usturoi"
+],
+"Îți lipsesc: vodcă, suc de merișoare": [
+"Îți lipsesc: vodcă, suc de merișoare"
+],
+"Îți lipsesc: nuci, iaurt, maioneză": [
+"Îți lipsesc: nuci, iaurt, maioneză"
+],
+"Îți lipsesc: carne de vită, muștar, Cornișoni": [
+"Îți lipsesc: carne de vită, muștar, Cornișoni"
+],
+"Îți lipsesc: ovăz": [
+"Îți lipsesc: ovăz"
+],
+"Îți lipsesc: măsline": [
+"Îți lipsesc: măsline"
+],
+"Îți lipsesc: vinete, măsline": [
+"Îți lipsesc: vinete, măsline"
+],
+"Îți lipsesc: file de pește alb, lapte de cocos": [
+"Îți lipsesc: file de pește alb, lapte de cocos"
+],
+"Îți lipsesc: măsline, ou": [
+"Îți lipsesc: măsline, ou"
+],
+"Îți lipsesc: fasole fiartă, pâine integrală": [
+"Îți lipsesc: fasole fiartă, pâine integrală"
+],
+"Îți lipsesc: carne de porc, tortilla": [
+"Îți lipsesc: carne de porc, tortilla"
+],
+"Îți lipsesc: pui, unt": [
+"Îți lipsesc: pui, unt"
+],
+"Îți lipsesc: năut, făină": [
+"Îți lipsesc: năut, făină"
+],
+"Îți lipsesc: roșii pasate, mălai": [
+"Îți lipsesc: roșii pasate, mălai"
+],
+"Îți lipsesc: linte roșie, ghee": [
+"Îți lipsesc: linte roșie, ghee"
+],
+"Îți lipsesc: iaurt grecesc, măsline": [
+"Îți lipsesc: iaurt grecesc, măsline"
+],
+"Îți lipsesc: carne de porc, porumb fără zahăr": [
+"Îți lipsesc: carne de porc, porumb fără zahăr"
+],
+"Îți lipsesc: orez, supă / bulion": [
+"Îți lipsesc: orez, supă / bulion"
+],
+"Îți lipsesc: fasole fiartă, orez basmati": [
+"Îți lipsesc: fasole fiartă, orez basmati"
+],
+"Îți lipsesc: pui, bere": [
+"Îți lipsesc: pui, bere"
+],
+"Îți lipsesc: linte roșie, roșii pasate": [
+"Îți lipsesc: linte roșie, roșii pasate"
+],
+"Îți lipsesc: carne tocată, ovăz": [
+"Îți lipsesc: carne tocată, ovăz"
+],
+"Îți lipsesc: fasole fiartă, roșii pasate": [
+"Îți lipsesc: fasole fiartă, roșii pasate"
+],
+"Îți lipsesc: roșii pasate, năut": [
+"Îți lipsesc: roșii pasate, năut"
+],
+"Îți lipsesc: paste făinoase, măsline": [
+"Îți lipsesc: paste făinoase, măsline"
+],
+"Îți lipsesc: pâine albă, măsline": [
+"Îți lipsesc: pâine albă, măsline"
+],
+"Îți lipsesc: roșii pasate, Maioneză": [
+"Îți lipsesc: roșii pasate, Maioneză"
+],
+"Îți lipsesc: carne de vită, unt": [
+"Îți lipsesc: carne de vită, unt"
+],
+"Îți lipsesc: pâine albă, unt": [
+"Îți lipsesc: pâine albă, unt"
+],
+"Îți lipsesc: pâine albă, măsline, oțet": [
+"Îți lipsesc: pâine albă, măsline, oțet"
+],
+"Îți lipsesc: carne de porc, oțet, tortilla": [
+"Îți lipsesc: carne de porc, oțet, tortilla"
+],
+"Îți lipsesc: pulpe de pui, sos de soia, zahăr brun": [
+"Îți lipsesc: pulpe de pui, sos de soia, zahăr brun"
+],
+"Îți lipsesc: carne de vită, lipii / pita, iaurt": [
+"Îți lipsesc: carne de vită, lipii / pita, iaurt"
+],
+"Îți lipsesc: cârnați, măsline": [
+"Îți lipsesc: cârnați, măsline"
+],
+"Îți lipsesc: tofu, tăiței integrali": [
+"Îți lipsesc: tofu, tăiței integrali"
+],
+"Îți lipsesc: carne tocată, roșii pasate": [
+"Îți lipsesc: carne tocată, roșii pasate"
+],
+"Îți lipsesc: carne de vită, pastă de roșii, smântână": [
+"Îți lipsesc: carne de vită, pastă de roșii, smântână"
+],
+"Îți lipsesc: pui, bere, iaurt": [
+"Îți lipsesc: pui, bere, iaurt"
+],
+"Îți lipsesc: zahăr, măsline": [
+"Îți lipsesc: zahăr, măsline"
+],
+"Îți lipsesc: măsline, pâine integrală": [
+"Îți lipsesc: măsline, pâine integrală"
+],
+"Îți lipsesc: tahini, măsline": [
+"Îți lipsesc: tahini, măsline"
+],
+"Îți lipsesc: roșii pasate, zahăr": [
+"Îți lipsesc: roșii pasate, zahăr"
+],
+"{0} cartof": [
+"1 cartof"
+],
+"{0} ceapă mică": [
+"1 ceapă mică"
+],
+"{0} g gulie sau morcov": [
+"100 g gulie sau morcov"
+],
+"Prepară aluatul din făină, unt și apă rece; lasă {0} de minute.": [
+"Prepară aluatul din făină, unt și apă rece; lasă 30 de minute."
+],
+"Taie carnea și legumele cubulețe mici și condimentează.": [
+"Taie carnea și legumele cubulețe mici și condimentează."
+],
+"Umple cercuri de aluat, închide pe margine și unge cu ou.": [
+"Umple cercuri de aluat, închide pe margine și unge cu ou."
+],
+"Coace la {0}°C {1} de minute.": [
+"Coace la 200°C 50 de minute."
+],
+"zile la rând": [
+"zile la rând"
+],
+"Salată mediteraneeană cu n · ×{0}": [
+"Salată mediteraneeană cu n · ×1"
+],
+"Adăugat în jurnal": [
+"Adăugat în jurnal"
+],
+"Gătită de {0} dată · ultima: Joi, {1} decembrie {2}": [
+"Gătită de 1 dată · ultima: Joi, 17 decembrie 2026"
+],
+"{0} ceapă roșie": [
+"¼ ceapă roșie"
+],
+"{0} linguriță ulei de măsline": [
+"1 linguriță ulei de măsline"
+],
+"zeamă de lămâie": [
+"zeamă de lămâie"
+],
+"Clătește năutul, taie legumele cubulețe și amestecă totul cu uleiul și lămâia. Se consumă rece.": [
+"Clătește năutul, taie legumele cubulețe și amestecă totul cu uleiul și lămâia. Se consumă rece."
+],
+"Fotografia vine de pe site-ul Rawpixel și nu a fost făcută pentru această rețetă; ia-o ca reper vizual.": [
+"Fotografia vine de pe site-ul Rawpixel și nu a fost făcută pentru această rețetă; ia-o ca reper vizual."
+],
+"Rețeta {0} · Deserturi": [
+"Rețeta 559 · Deserturi",
+"Rețeta 554 · Deserturi"
+],
+"{0} g curmale": [
+"150 g curmale"
+],
+"{0} g zahăr brun": [
+"100 g zahăr brun"
+],
+"{0} linguriță bicarbonat": [
+"1 linguriță bicarbonat"
+],
+"{0} g zahăr brun pentru sos": [
+"80 g zahăr brun pentru sos"
+],
+"Fierbe curmalele în apă cu bicarbonat și mixează.": [
+"Fierbe curmalele în apă cu bicarbonat și mixează."
+],
+"Amestecă cu făina, zahărul, ouăle și untul și coace la {0}°C {1} de minute.": [
+"Amestecă cu făina, zahărul, ouăle și untul și coace la 180°C 30 de minute."
+],
+"Fierbe frișca cu zahărul și untul pentru sos și toarnă peste.": [
+"Fierbe frișca cu zahărul și untul pentru sos și toarnă peste."
+],
+"Nivel: Avansat": [
+"Nivel: Avansat"
+],
+"nivelul avansat: merită rezervată pentru weekend: cere timp, mai multe etape și puțină tehnică.": [
+"nivelul avansat: merită rezervată pentru weekend: cere timp, mai multe etape și puțină tehnică."
+],
+"{0} kg coaste de porc": [
+"1 kg coaste de porc"
+],
+"{0} linguri zahăr brun": [
+"4 linguri zahăr brun"
+],
+"{0} linguri boia": [
+"2 linguri boia"
+],
+"{0} lingură sare": [
+"1 lingură sare"
+],
+"{0} linguriță chimen": [
+"1 linguriță chimen"
+],
+"{0} ml sos BBQ": [
+"200 ml sos BBQ"
+],
+"Freacă coastele cu zahăr, boia, sare și chimen și lasă-le {0} oră.": [
+"Freacă coastele cu zahăr, boia, sare și chimen și lasă-le 1 oră."
+],
+"Coace acoperite cu folie la {0}°C {1} ore.": [
+"Coace acoperite cu folie la 150°C 2,5 ore."
+],
+"Unge cu sos BBQ amestecat cu oțet și coace neacoperite la {0}°C {1} minute.": [
+"Unge cu sos BBQ amestecat cu oțet și coace neacoperite la 220°C 15 minute."
+],
+"Ștergi toate datele locale: favorite, note, jurnal, plan, listă?": [
+"Ștergi toate datele locale: favorite, note, jurnal, plan, listă?"
+],
+"Șterge tot": [
+"Șterge tot"
+],
+"niciun rezultat în secțiunea „Asia”. Scoate „Vegetal” și ai {0} rețete.": [
+"niciun rezultat în secțiunea „Asia”. Scoate „Vegetal” și ai 18 rețete."
+],
+"{0} g piept de curcan": [
+"130 g piept de curcan"
+],
+"{0} dovlecel": [
+"½ dovlecel"
+],
+"Taie carnea și legumele fâșii. Gătește curcanul în tigaie antiaderentă, adaugă legumele și gătește până totul este pătruns.": [
+"Taie carnea și legumele fâșii. Gătește curcanul în tigaie antiaderentă, adaugă legumele și gătește până totul este pătruns."
+],
+"Fotografia vine de pe site-ul Küchengötter și nu a fost făcută pentru această rețetă; ia-o ca reper vizual.": [
+"Fotografia vine de pe site-ul Küchengötter și nu a fost făcută pentru această rețetă; ia-o ca reper vizual."
+],
+"Fierbe ovăzul cu laptele {0}–{1} minute, amestecând.": [
+"Fierbe ovăzul cu laptele 5–6 minute, amestecând."
+],
+"Rade sau taie mărul cubulețe și adaugă-l în ultimele {0} minute.": [
+"Rade sau taie mărul cubulețe și adaugă-l în ultimele 2 minute."
+],
+"Servește cu nucile mărunțite și scorțișoară.": [
+"Servește cu nucile mărunțite și scorțișoară."
+],
+"{0} g orez fiert rece": [
+"300 g orez fiert rece"
+],
+"{0} g șuncă": [
+"100 g șuncă"
+],
+"{0} g mazăre congelată": [
+"80 g mazăre congelată"
+],
+"{0} linguriță ulei de susan": [
+"1 linguriță ulei de susan"
+],
+"{0} linguri ulei vegetal": [
+"2 linguri ulei vegetal"
+],
+"Încinge uleiul într-un wok și omletează ouăle {0} minut, tăindu-le bucăți.": [
+"Încinge uleiul într-un wok și omletează ouăle 1 minut, tăindu-le bucăți."
+],
+"Adaugă șunca și mazărea {0} minute, apoi orezul rece {1} minute, amestecând constant.": [
+"Adaugă șunca și mazărea 2 minute, apoi orezul rece 4 minute, amestecând constant."
+],
+"Adaugă sosul de soia, uleiul de susan și ceapa verde.": [
+"Adaugă sosul de soia, uleiul de susan și ceapa verde."
+],
+"{0} g creveți": [
+"300 g creveți"
+],
+"{0} ardei iute uscat": [
+"1 ardei iute uscat"
+],
+"Pâine": [
+"Pâine"
+],
+"Încălzește uleiul cu usturoiul feliat și ardeiul iute {0} minute, la foc mic.": [
+"Încălzește uleiul cu usturoiul feliat și ardeiul iute 2 minute, la foc mic."
+],
+"Adaugă creveții și gătește {0}–{1} minute pe fiecare parte.": [
+"Adaugă creveții și gătește 2–3 minute pe fiecare parte."
+],
+"Presară pătrunjel și servește cu lămâie și pâine.": [
+"Presară pătrunjel și servește cu lămâie și pâine."
+],
+"{0} g pui fiert": [
+"200 g pui fiert"
+],
+"{0} l supă de pui": [
+"1 l supă de pui"
+],
+"Călește ceapa și usturoiul, adaugă roșiile și chimenul {0} minute.": [
+"Călește ceapa și usturoiul, adaugă roșiile și chimenul 5 minute."
+],
+"Adaugă supa și fierbe {0} minute.": [
+"Adaugă supa și fierbe 15 minute."
+],
+"Prăjește fâșiile de tortilla la cuptor {0} minute; servește supa cu pui, avocado și tortilla crocantă.": [
+"Prăjește fâșiile de tortilla la cuptor 8 minute; servește supa cu pui, avocado și tortilla crocantă."
+],
+"{0} × cepe mari": [
+"4 × cepe mari"
+],
+"{0} lingură făină": [
+"1 lingură făină"
+],
+"{0} ml vin alb": [
+"100 ml vin alb"
+],
+"{0} ml supă de vită": [
+"800 ml supă de vită"
+],
+"{0} g gruyère": [
+"100 g gruyère"
+],
+"Călește ceapa felii în unt la foc mic {0}–{1} de minute, până devine caramelizată.": [
+"Călește ceapa felii în unt la foc mic 35–40 de minute, până devine caramelizată."
+],
+"Adaugă făina, vinul și supa și fierbe {0} de minute.": [
+"Adaugă făina, vinul și supa și fierbe 20 de minute."
+],
+"Toarnă în căni, adaugă baghetă prăjită și brânză și gratinează {0} minute.": [
+"Toarnă în căni, adaugă baghetă prăjită și brânză și gratinează 5 minute."
+],
+"🌍 Austria": [
+"🌍 Austria"
+],
+"{0} × șnițele de vițel sau porc": [
+"2 × șnițele de vițel sau porc"
+],
+"Unt clarifiat sau ulei": [
+"Unt clarifiat sau ulei"
+],
+"Aplatizează carnea la {0} mm.": [
+"Aplatizează carnea la 5 mm."
+],
+"Trece prin făină, ou și pesmet.": [
+"Trece prin făină, ou și pesmet."
+],
+"Prăjește în unt sau ulei {0}–{1} minute pe fiecare parte; servește cu lămâie.": [
+"Prăjește în unt sau ulei 2–3 minute pe fiecare parte; servește cu lămâie."
+],
+"🌍 Rusia": [
+"🌍 Rusia"
+],
+"{0} g sfeclă roșie": [
+"400 g sfeclă roșie"
+],
+"{0} linguri pastă de roșii": [
+"2 linguri pastă de roșii"
+],
+"Fierbe carnea {0} de minute în apă.": [
+"Fierbe carnea 50 de minute în apă."
+],
+"Adaugă cartofii, apoi sfecla, morcovul și ceapa rase și varza, cu pasta de roșii.": [
+"Adaugă cartofii, apoi sfecla, morcovul și ceapa rase și varza, cu pasta de roșii."
+],
+"Fierbe încă {0} de minute; servește cu smântână și mărar.": [
+"Fierbe încă 30 de minute; servește cu smântână și mărar."
+],
+"{0} kg friptură de vită": [
+"1 kg friptură de vită"
+],
+"Coace friptura la {0}°C {1} de minute, apoi {2}°C {3} de minute; lasă-o să se odihnească.": [
+"Coace friptura la 200°C 20 de minute, apoi 160°C 60 de minute; lasă-o să se odihnească."
+],
+"Amestecă făina, ouăle și laptele și toarnă în forme cu ulei încins.": [
+"Amestecă făina, ouăle și laptele și toarnă în forme cu ulei încins."
+],
+"Coace {0} de minute la {1}°C; servește cu cartofi și morcovi copți.": [
+"Coace 20 de minute la 220°C; servește cu cartofi și morcovi copți."
+],
+"{0} kg ceafă de porc": [
+"1 kg ceafă de porc"
+],
+"{0} × portocale": [
+"2 × portocale"
+],
+"{0} lingură oregano": [
+"1 lingură oregano"
+],
+"Taie carnea bucăți mari și pune-o cu portocale, ceapă, usturoi și condimente în oală.": [
+"Taie carnea bucăți mari și pune-o cu portocale, ceapă, usturoi și condimente în oală."
+],
+"Gătește la {0}°C {1} ore.": [
+"Gătește la 160°C 2,5 ore."
+],
+"Destramă și rumenește în tigaie până devine crocantă; servește în tortilla.": [
+"Destramă și rumenește în tigaie până devine crocantă; servește în tortilla."
+],
+"🌍 Thailanda": [
+"🌍 Thailanda"
+],
+"{0} g tăiței de orez lați": [
+"200 g tăiței de orez lați"
+],
+"{0} g pui": [
+"200 g pui"
+],
+"{0} g broccoli": [
+"150 g broccoli"
+],
+"{0} linguri sos de soia închis": [
+"3 linguri sos de soia închis"
+],
+"{0} lingură sos de stridii": [
+"1 lingură sos de stridii"
+],
+"{0} linguri ulei": [
+"2 linguri ulei"
+],
+"Rumenește puiul cu usturoiul {0} minute și omletează ouăle.": [
+"Rumenește puiul cu usturoiul 4 minute și omletează ouăle."
+],
+"Adaugă tăițeii, broccoli și sosurile și prăjește {0}–{1} minute în wok foarte încins.": [
+"Adaugă tăițeii, broccoli și sosurile și prăjește 3–4 minute în wok foarte încins."
+],
+"{0} g carne tocată de miel": [
+"200 g carne tocată de miel"
+],
+"{0} linguriță boia": [
+"1 linguriță boia"
+],
+"Frământă aluatul cu făină, apă, drojdie și sare; lasă {0} oră.": [
+"Frământă aluatul cu făină, apă, drojdie și sare; lasă 1 oră."
+],
+"Mixează carnea cu legumele, usturoiul, pătrunjelul și boiaua.": [
+"Mixează carnea cu legumele, usturoiul, pătrunjelul și boiaua."
+],
+"Întinde subțire, acoperă cu amestec și coace la {0}°C {1} minute; servește cu lămâie.": [
+"Întinde subțire, acoperă cu amestec și coace la 250°C 8 minute; servește cu lămâie."
+],
+"{0} g mazăre despicată": [
+"250 g mazăre despicată"
+],
+"{0} g șuncă afumată": [
+"150 g șuncă afumată"
+],
+"Fierbe mazărea cu șunca și legumele {0} oră.": [
+"Fierbe mazărea cu șunca și legumele 1 oră."
+],
+"Mixează parțial pentru consistență.": [
+"Mixează parțial pentru consistență."
+],
+"{0} g orez basmati": [
+"100 g orez basmati"
+],
+"{0} l lapte": [
+"1 l lapte"
+],
+"{0} g zahăr": [
+"100 g zahăr"
+],
+"{0} linguriță cardamom": [
+"1 linguriță cardamom"
+],
+"{0} g stafide": [
+"30 g stafide"
+],
+"{0} g migdale": [
+"30 g migdale"
+],
+"Fierbe orezul în lapte la foc mic {0}–{1} de minute, amestecând.": [
+"Fierbe orezul în lapte la foc mic 35–40 de minute, amestecând."
+],
+"Adaugă zahărul, cardamomul, stafidele și migdalele.": [
+"Adaugă zahărul, cardamomul, stafidele și migdalele."
+],
+"{0} g bulgur": [
+"60 g bulgur"
+],
+"Prepară bulgurul conform ambalajului, lasă-l să se răcească și amestecă-l cu restul ingredientelor tocate.": [
+"Prepară bulgurul conform ambalajului, lasă-l să se răcească și amestecă-l cu restul ingredientelor tocate."
+]
+}

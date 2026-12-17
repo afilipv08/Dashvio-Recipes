@@ -1,0 +1,841 @@
+REȚETE
+Acasă
+Rețete
+Toate
+Supe & ciorbe
+Mâncare gătită
+Carne & pește
+Paste, risotto & pizza
+Cereale & vegetal
+Salate & bowl-uri
+Sandvișuri & wrap-uri
+Gustări & aperitive
+Asia
+Mediterana & Orient
+România & Europa de Est
+Europa de Vest & Nord
+Mexic & America Latină
+Clasice americane & britanice
+Pâine & patiserie
+Conserve, dulcețuri & murături
+Băuturi & smoothie
+Deserturi
+PLANIFICARE
+Planificator
+Cumpărături
+Ce am în frigider
+URMĂRIRE
+Jurnal
+Statistici
+Setări
+DASHIVO
+din Notion
+{0} rețete
+{0} din Notion + {1} sugestii
+Gătite
+Favorite
+marcate cu ♥
+Timp mediu
+{0} min
+{0} rețete ≤ {1} min
+Lista de cumpărături
+goală
+Impact
+{0} din {1} rețete se fac în cel mult {2} minute și {3} nu cer deloc foc: ai mereu o variantă pentru zilele fără timp. Doar {4} au fost gătite până acum, deci majoritatea meniului încă nu e testată; notează ce gătești ca să vezi ce merită repetat.
+Bună ziua, Filip
+Ce gătești azi?
+Vegetal
+încă negătită
+Deschide rețeta
+Altă idee
+Pune în plan
+Planul de azi
+— nepus în plan
+Prânz
+Cină
+Rapide, sub {0} minute
+Când nu ai timp
+Vezi toate
+Secțiuni
+Răsfoiește rețetele după tipul de preparat
+Sursa principală de proteine
+Prima proteină din fiecare rețetă
+Alte legume
+rețete
+Cât durează
+Rețete pe intervale de timp
+≤ {0} min
+De încercat
+Rețete negătite încă, alese pentru azi
+Surprinde-mă
+Plan
+Meniu
+Navigare principală
+Închide meniul
+Navigare
+Căutare rapidă ( / )
+Caută (/)
+Rețetă aleatorie (R)
+Rețetă aleatorie
+Design
+Alege designul
+Sus
+Navigare rapidă
+Meniu complet
+Caută, filtrează și sortează cele {0} rețete
+După număr
+Alfabetic
+Cele mai rapide
+Cele mai bine cotate
+Gătite recent
+Cele mai puține ingrediente
+Filtre
+Filtre rapide
+Rapid & ușor
+Vegetal sub {0} min
+Fără foc sub {0} min
+Fără lactoză și ouă
+Picante la cuptor
+Maxim {0} ingrediente
+Pentru {0}+ porții
+Pentru oaspeți
+Din frigider acum
+Salvează filtrul curent
+Dietă
+Proteine
+Masă
+Nivel
+Metodă
+Restricții & gust
+Orientativ, după ingredientele listate; verifică etichetele produselor.
+Bucătării din lume ({0})
+Conține
+Fără
+Timp maxim
+orice
+Ingrediente
+oricâte
+Porții minime
+Nota ta minimă
+oricare
+Starea
+Negătite
+Am tot în frigider
+Lipsesc ≤ {0}
+Origine
+Din Notion
+Sugestii noi
+din {0} rețete
+Ovăz, iaurt, ouă, pancakes, omlete
+Doar secțiunea
+sugestie
+Ciorbe, supe și creme din toată lumea
+avansat
+Tocănițe, chili, curry, preparate cu sos
+Pui, vită, pește la tigaie sau cuptor, clasice de restaurant
+Italia clasică
+carbonara, lasagna, risotto, pizza
+Quinoa, bulgur, tofu, orez, legume umplute
+Preparate reci, de la Caesar la poke
+Rapide, de la wrap la croque monsieur
+Iaurt, brânză, creme, gustări reci și calde
+Thailanda, Japonia, Coreea, China, Vietnam
+Curry, biryani, dal, paneer, naan
+Grecia, Spania, Turcia, Liban, Maroc
+Sarmale, mici, zacuscă, cozonac, papanași, ciorbe, plăcinte
+Franța, Germania, Spania, Portugalia, Scandinavia, Anglia
+Tacos, fajitas, ceviche, empanadas
+Burger, mac & cheese, fish & chips, BBQ
+Pâine, focaccia, chifle, bagels, lipii, grisine
+Zacuscă, gemuri, compoturi, murături, sosuri de casă
+Limonade, socată, cocktailuri clasice, vin fiert
+Tiramisu, cheesecake, brownies, baklava, cozonac, papanași
+Caută rețete sau ingrediente (ex: năut, ton, lămâie)…
+Caută
+Sortare
+Grilă
+Listă
+cina de după o zi de lucru
+fără carne, fără lactate, rapid
+nu pornești aragazul
+după ingrediente, orientativ
+alergii sau intoleranțe
+gust intens, mâinile libere
+listă scurtă, cost mic
+masă în familie sau meal prep
+impresionează fără improvizații
+ai deja tot ce trebuie
+Nume filtru salvat…
+Nume filtru salvat
+ingredient, ex
+pui, lămâie
+Adaugă
+ingredient de evitat
+Rețete pentru care ai toate ingredientele bifate în „Ce am în frigider”
+Favorită
+Listă de cumpărături
+Planificator săptămânal
+Planifică mesele, apoi generează lista de cumpărături
+Completează automat
+Toată săptămâna
+Golește
+{0} mese planificate
+{0} min de gătit
+Planul → lista de cumpărături
+cu un plan complet generezi dintr-un click lista de cumpărături, deci cumperi o singură dată și nu arunci mâncare.
+Săptămâna anterioară
+Săptămâna următoare
+Cantitățile se adună automat din rețetele alese
+Rețete în listă ({0})
+Ajustează porțiile
+cantitățile se recalculează
+Adaugă rețetă
+Lista e goală. Apasă coșul de pe o rețetă sau planifică săptămâna.
+Răsfoiește rețetele
+Găsește rețete după ingredientele pe care le ai
+Ce ai acasă?
+Bifează ingredientele pe care le ai
+{0} ingrediente selectate
+Condimentele sunt în casă
+Bifează mai sus ce ai în frigider și în cămară. Îți arăt ce poți găti acum și ce îți lipsește.
+Ingrediente excluse
+Alergii sau ce nu-ți place: rețetele cu ele dispar din liste, sugestii și planul automat
++ Exclude un ingredient…
+Filtrează ingredientele…
+Exclude ingredient
+Jurnal de gătit
+Ce ai gătit și când
+Gătite în total
+incluzând „Deja gătite” din Notion
+Luna aceasta
+Serie de zile
+începe azi
+Rețete diferite
+din {0}
+Preferata
+încă nimic
+Ultimele {0} de săptămâni
+Fiecare pătrat este o zi
+Adaugă în jurnal
+Istoric
+Nimic încă. Apasă „Am gătit-o azi” pe o rețetă.
+{0} gătite
+Notă (opțional)
+Numere calculate din rețetele tale, fără date inventate
+Calculat din ingrediente
+{0}% din rețete nu au carne sau pește. Poți construi o săptămână fără carne fără să repeți mâncarea, iar cele cu pește sunt {1} de ținut în plan pentru varietate.
+Fără foc vs. cu gătit
+Estimat după pașii de preparare
+Fără foc / la rece: {0}
+Cu gătit
+Fără foc / la rece
+{0} rețete se pot face fără aragaz sau cuptor. Sunt cele mai sigure pentru pachetul de la serviciu și pentru zilele fără timp.
+Ingredientele cele mai folosite
+În câte rețete apar (fără condimente)
+dacă ții în casă ceapă, usturoi, ou, poți găti aproape oricând fără drum la magazin, pentru că apar în cele mai multe rețete.
+Ce cumperi cel mai des
+Rețete care ating fiecare raion
+Complexitate
+Număr de ingrediente pe rețetă
+{0} ingrediente
+{0}+ ingrediente
+{0} rețete au cel mult {1} ingrediente: listă scurtă, cost mic și pregătire rapidă. Pentru săptămânile aglomerate, alege-le pe acestea.
+Bucătării din lume
+Rețete cu bucătărie atribuită
+{0} bucătării diferite în meniu: poți alterna gusturile pe parcursul săptămânii fără să repeți aceeași familie de arome; cea mai bogată este SUA ({1} rețete).
+Nivel de dificultate
+Ușor ≤ {0} min și puține ingrediente; Avansat peste {1} min
+{0} rețete sunt ușoare, bune pentru zilele de lucru; cele {1} avansate cer timp și tehnică, deci le planifici pentru weekend sau pentru ocazii.
+Metode de gătit
+O rețetă poate folosi mai multe
+{0} rețete merg la cuptor (le pui și pleci din bucătărie), iar {1} nu cer deloc foc. Filtrează după metodă când ai doar un aragaz liber sau vrei să nu stai lângă tigaie.
+Calculat din ingrediente (orientativ)
+dacă gătești pentru cineva cu intoleranțe, ai {0} rețete fără gluten și {1} fără lactoză; {2} sunt picante, deci le ții separat de mesele cu copii. Verifică mereu etichetele produselor.
+Ce ai gătit pe lună
+Din jurnal
+Încă nu ai intrări în jurnal.
+fără intrări nu se vede ritmul tău. Apasă „Am gătit-o” pe rețete și aici apare evoluția lunară.
+Notele tale
+Rețete cotate cu stele
+încă nu ai note, deci nu se poate spune care rețete merită repetate. Notează după fiecare masă gătită și vei vedea favoritele tale reale.
+În cifre
+timp mediu de pregătire
+{0} – {1} min
+interval de timp
+ingrediente diferite în toate rețetele
+rețete se fac în {0} minute sau mai puțin
+rețete fără carne și fără pește
+Teme, text, copie de siguranță
+Aceleași trei teme ca în celelalte proiecte Dashivo
+Dashivo Red
+Meniu roșu
+carduri albe
+Midnight Orange
+Albastru închis
+portocaliu
+Cream Pastel
+Crem cald
+meniu negru
+Mărimea textului
+Util pe telefon, în bucătărie
+Mic
+Normal
+Mare
+Foarte mare
+Sursa datelor
+Rețetele vin din pagina Notion „Retete de mancare”
+{0} rețete din Notion (sincronizate la {1}.{2}, cu fotografii luate de pe alte site-uri) + {3} rețete compuse de Claude după preparatele clasice, cu fotografii reale de pe Wikimedia Commons. {4} rețete fără fotografie reală sunt ascunse. Pagina nu se actualizează singură: pentru rețete noi, cere o reîmprospătare.
+Deschide în Notion
+Copie de siguranță
+Favorite, note, jurnal, plan și listă sunt salvate doar în acest browser
+Exportă
+Importă
+Resetare
+Șterge datele locale (nu atinge Notion)
+Șterge datele locale
+Scurtături
+/ sau Ctrl+K
+căutare rapidă
+rețetă aleatorie
+acasă
+lista de cumpărături
+pași în modul gătit
+Esc
+închide
+pe pagina unei rețete
+pornește modul gătit
+pagină
+acțiune
+Completează planul săptămânii
+Rețete rapide (≤ {0} min)
+filtru
+Doar favorite
+Caută rețete, ingrediente sau pagini…
+Căutare
+Toate rețetele
+Rețeta {0}
+nivelul mediu
+cere atenție la câțiva pași (temperatură, timpi), dar rămâne accesibilă.
+Încă negătită
+Mod gătit
+Am gătit-o azi
+La cumpărături
+În plan
+Trimite
+Tipărește
+Bifează ce ai deja
+Copiază
+porții
+· după gust
+Preparare
+{0} pași
+aprox. {0} min
+Așa arată preparatul
+Fotografie reală, cu autor și licență
+Wikimedia Commons
+autor
+licență
+despre preparat
+Arată preparatul în varianta lui clasică; garnitura sau porționarea pot diferi de rețeta de aici.
+ai un reper vizual pentru cum trebuie să arate farfuria, deci știi când ți-a ieșit rețeta și când mai trebuie ajustat ceva.
+Fotografia nu arată preparatul? Ascunde rețeta
+Pentru pachetul de lucru
+Păstrează preparatul într-o caserolă închisă ermetic, la frigider. Transportă alimentele perisabile la rece și evită să le lași la temperatura camerei mai mult de {0} ore. Pentru mâncarea caldă, răcește rapid înainte de refrigerare și reîncălzește corespunzător.
+Notițele mele
+Rețete asemănătoare
+După ingredientele comune
+Rețetă compusă de Claude după varianta clasică a preparatului, nu copiată de pe o pagină anume și nu provine din Notion. Cantitățile sunt orientative: ajustează după gust.
+{0} stele
+Mai puține porții
+Mai multe porții
+Notițe personale
+ce ai schimbat, cât ți-a plăcut, cu ce ai servit…
+Notion
+porție
+{0} pas
+Anulează
+Resetează
+Scoate filtrul
+Resetează filtrele
+nivelul ușor
+poate fi gătită și după o zi de lucru, fără tehnică specială.
+Săptămâna aceasta
+pește × {0}
+carne × {0}
+vegetal × {0}
+planul are {0} mese și {1} min de gătit în total (≈ {2} min/zi). Dacă o zi iese încărcată, schimbă o masă cu una fără foc din secțiunea Salate sau Sandvișuri.
+Plan completat pentru zilele lucrătoare
+Schimbă
+Gătită
+Marchează gătită
+Scoate
+Ștergi tot planul din săptămâna aceasta?
+Șterge
+Planul a fost adăugat în lista de cumpărături
+Deschide
+{0} articole
+Ascunde ce am deja în casă
+Prețuri (lei)
+Debifează tot
+{0}/{1} bifate
+{0} kg + {1} buc
+după gust
+{0} ml + {1} linguri
+{0} lingură + {1} linguriță
+Alte articole
+Adaugă alt articol (ex: pâine, lapte)…
+Articol extra
+Caută o rețetă…
+Notat în jurnal
+gătită
+deschide lista →
+Congee (terci de orez cu o
+Decembrie {0}
+arată cât de constant gătești. Dacă o lună scade, planifică din nou săptămâna ca să revii la ritm.
+Adaugă în lista de cumpărături
+Gătită de {0} dată
+ultima
+Lista a fost copiată
+Copiat în clipboard
+Golești lista de cumpărături (rețetele și articolele extra)?
+Aproape
+îți lipsește {0}–{1} ({2})
+O mică plimbare până la magazin
+Îți lipsesc
+paste făinoase, parmezan / pecorino
+făină, maia activă
+iaurt, castraveți
+cartofi, ceapă
+Adaugă rețeta în listă
+Cu cele mai multe ingrediente potrivite ({0})
+Potrivire de cel puțin {0}%
+ceapă roșie, roșii, lime
+fasole fiartă, roșii, lime
+făină, ghee
+lapte, unt
+Poți găti acum ({0})
+Ai toate ingredientele principale
+Ai tot ce trebuie
+Gătește
+ou, măsline
+vinete, lămâie
+fasole fiartă, usturoi
+carne de porc, oțet, usturoi, tortilla
+pui, năut, roșii pasate
+fasole fiartă, zahăr, roșii pasate
+conopidă, roșii, ulei vegetal
+ou, roșii, măsline
+mușchi de vită, cașcaval, chifle pentru burger
+roșii, lime
+file de pește alb, lime, porumb fără zahăr
+roșii, feta, măsline
+usturoi, ovăz
+curcan, dovlecei, măsline
+roșii pasate, mălai, usturoi
+roșii, ulei vegetal
+curcan, măsline
+vinete, roșii, usturoi, măsline
+roșii, usturoi, măsline, ou
+quinoa, morcovi, măsline
+cod, fasole fiartă
+iaurt grecesc, năut
+pâine integrală, ou
+năut, roșii, măsline
+ton în apă, fasole fiartă, măsline
+paneer, iaurt, Frigărui
+orez, alune / arahide, muștar
+spanac, orez, măsline
+pâine integrală, ou, oțet
+file de pește alb, porumb fără zahăr
+fasole fiartă, roșii
+fasole fiartă, quinoa, roșii
+mușchi de vită, tortilla, smântână
+quinoa, măsline
+edamame, quinoa
+pui, cușcuș integral
+păstrăv, bulgur
+mazăre congelată, șuncă
+linte, spanac, muștar
+lipii / pita, hummus, spanac
+carne de vită, supă / bulion, pastă de roșii
+vin, zahăr
+Aperol, prosecco
+carne de porc, usturoi, tortilla
+năut, măsline
+fasole fiartă, quinoa
+sardine conservate, pâine integrală
+orez, linte
+feta, măsline
+bulgur, năut
+usturoi, măsline
+mozzarella, măsline
+mazăre congelată, unt, chifle pentru burger
+vinete, usturoi, măsline
+lipii / pita, salată verde, măsline
+creveți, supă / bulion, sos de pește
+file de pește alb, lapte de cocos, usturoi
+usturoi, măsline, ou
+brânză cottage, crackers integrali
+sardine conservate, fasole fiartă
+lipii / pita, măsline
+pui, măsline
+lipii / pita, pui, hummus
+linte, muștar
+lipii / pita, hummus
+orez, măsline
+ou, ou (albușuri)
+lipii / pita, brânză cottage
+fasole fiartă, pâine integrală, usturoi
+vodcă, suc de merișoare
+nuci, iaurt, maioneză
+carne de vită, muștar, Cornișoni
+vinete, măsline
+file de pește alb, lapte de cocos
+măsline, ou
+fasole fiartă, pâine integrală
+carne de porc, tortilla
+pui, unt
+năut, făină
+roșii pasate, mălai
+linte roșie, ghee
+iaurt grecesc, măsline
+carne de porc, porumb fără zahăr
+orez, supă / bulion
+fasole fiartă, orez basmati
+pui, bere
+linte roșie, roșii pasate
+carne tocată, ovăz
+fasole fiartă, roșii pasate
+roșii pasate, năut
+paste făinoase, măsline
+pâine albă, măsline
+roșii pasate, Maioneză
+carne de vită, unt
+pâine albă, unt
+pâine albă, măsline, oțet
+carne de porc, oțet, tortilla
+pulpe de pui, sos de soia, zahăr brun
+carne de vită, lipii / pita, iaurt
+cârnați, măsline
+tofu, tăiței integrali
+carne tocată, roșii pasate
+carne de vită, pastă de roșii, smântână
+pui, bere, iaurt
+zahăr, măsline
+măsline, pâine integrală
+tahini, măsline
+roșii pasate, zahăr
+zile la rând
+Salată mediteraneeană cu n
+Adăugat în jurnal
+nivelul avansat
+merită rezervată pentru weekend
+cere timp, mai multe etape și puțină tehnică.
+Ștergi toate datele locale
+favorite, note, jurnal, plan, listă?
+Șterge tot
+use strict
+NFD
+<path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/>
+<path d="M4 4h6a3 3 0 013 3v13a2 2 0 00-2-2H4z"/><path d="M20 4h-6a3 3 0 00-1 .2V20a2 2 0 012-2h5z"/>
+<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18"/>
+<circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/><path d="M2 3h3l2.4 12.2a2 2 0 002 1.6h8.2a2 2 0 002-1.5L21 8H6"/>
+<rect x="5" y="2" width="14" height="20" rx="2"/><path d="M5 10h14M9 6v1M9 13v3"/>
+<path d="M6 3h12a1 1 0 011 1v16a1 1 0 01-1 1H6a1 1 0 01-1-1V4a1 1 0 011-1z"/><path d="M9 8h6M9 12h6M9 16h3"/>
+<path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/>
+<circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 00.3 1.8l.1.1a2 2 0 11-2.8 2.8l-.1-.1a1.7 1.7 0 00-1.8-.3 1.7 1.7 0 00-1 1.5V21a2 2 0 11-4 0v-.1a1.7 1.7 0 00-1.1-1.5 1.7 1.7 0 00-1.8.3l-.1.1a2 2 0 11-2.8-2.8l.1-.1a1.7 1.7 0 00.3-1.8 1.7 1.7 0 00-1.5-1H3a2 2 0 110-4h.1a1.7 1.7 0 001.5-1.1 1.7 1.7 0 00-.3-1.8l-.1-.1a2 2 0 112.8-2.8l.1.1a1.7 1.7 0 001.8.3H9a1.7 1.7 0 001-1.5V3a2 2 0 114 0v.1a1.7 1.7 0 001 1.5 1.7 1.7 0 001.8-.3l.1-.1a2 2 0 112.8 2.8l-.1.1a1.7 1.7 0 00-.3 1.8V9a1.7 1.7 0 001.5 1H21a2 2 0 110 4h-.1a1.7 1.7 0 00-1.5 1z"/>
+<path d="M20.8 5.6a5.2 5.2 0 00-7.4 0L12 7l-1.4-1.4a5.2 5.2 0 00-7.4 7.4L12 21.8l8.8-8.8a5.2 5.2 0 000-7.4z"/>
+<path d="M20 6L9 17l-5-5"/>
+<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>
+<circle cx="9" cy="8" r="3.5"/><path d="M2 20c0-3.5 3-6 7-6s7 2.5 7 6"/><path d="M17 4.5a3.5 3.5 0 010 7M22 20c0-2.6-1.7-4.6-4.5-5.5"/>
+<path d="M12 5v14M5 12h14"/>
+<path d="M5 12h14"/>
+<path d="M18 6L6 18M6 6l12 12"/>
+<circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/>
+<path d="M16 3h5v5M4 20L21 3M21 16v5h-5M15 15l6 6M4 4l5 5"/>
+<path d="M6 9V3h12v6M6 18H4a1 1 0 01-1-1v-6a1 1 0 011-1h16a1 1 0 011 1v6a1 1 0 01-1 1h-2"/><rect x="6" y="14" width="12" height="7"/>
+<circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/>
+<rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a1 1 0 01-1-1V4a1 1 0 011-1h10a1 1 0 011 1v1"/>
+<path d="M15 18l-6-6 6-6"/>
+<path d="M9 18l6-6-6-6"/>
+<path d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/>
+<circle cx="12" cy="13" r="8"/><path d="M12 9v4l2 2M9 2h6"/>
+<path d="M14 3h7v7M10 14L21 3M18 14v5a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h5"/>
+<path d="M12 3v12M7 10l5 5 5-5M4 21h16"/>
+<path d="M12 21V9M7 14l5-5 5 5M4 3h16"/>
+<path d="M3 6h18M8 6V4h8v2M6 6l1 15h10l1-15"/>
+<path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8zM19 16l.8 2.2L22 19l-2.2.8L19 22l-.8-2.2L16 19l2.2-.8z"/>
+<path d="M7 4l13 8-13 8z"/>
+<path d="M3 6h18M3 12h18M3 18h18"/>
+<circle cx="13.5" cy="6.5" r="1"/><circle cx="17.5" cy="10.5" r="1"/><circle cx="8.5" cy="7.5" r="1"/><circle cx="6.5" cy="12.5" r="1"/><path d="M12 2a10 10 0 100 20c1.1 0 2-.9 2-2 0-.5-.2-1-.5-1.3-.3-.4-.5-.8-.5-1.3 0-1.1.9-2 2-2h2.4a4.6 4.6 0 004.6-4.6C22 6 17.5 2 12 2z"/>
+<path d="M11 20A7 7 0 014 13C4 7 9 4 20 4c0 11-3 16-9 16zM4 21c3-5 6-8 11-11"/>
+<path d="M12 22c4 0 7-2.7 7-7 0-3-2-5.2-3.5-7C14.3 6.6 14 4 13 2c-3 3-7 6-7 12 0 5 2.7 8 6 8z"/>
+<path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/>
+<rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/>
+<path d="M15 4V2M15 16v-2M8 9H6M24 9h-2M17.8 6.2L19 5M17.8 11.8L19 13M3 21l9-9M12.2 6.2L11 5"/>
+<circle cx="12" cy="12" r="9"/><path d="M12 8h.01M11 12h1v5h1"/>
+<path d="M18 8a6 6 0 10-12 0c0 7-3 9-3 9h18s-3-2-3-9M13.7 21a2 2 0 01-3.4 0"/>
+<path d="M1 12s4-7 11-7 11 7 11 7-4 7-11 7S1 12 1 12z"/><circle cx="12" cy="12" r="3"/>
+<circle cx="12" cy="12" r="9"/><path d="M5.6 5.6l12.8 12.8"/>
+<path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/>
+<path d="M6 6l12 12M18 6L6 18"/>
+<path d="M9 5l7 7-7 7"/>
+<path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 01-1 1H5a1 1 0 01-1-1V7a1 1 0 011-1h5"/>
+<path d="M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3"/>
+<path d="M12 16V4M6 9l6-6 6 6M4 20h16"/>
+Confirmă
+back on
+modal on dlg
+btn ghost
+btn pri
+AbortError
+Nu am putut copia
+<circle class="track" cx="90" cy="90" r="
+English
+United States
+Deutsch
+Deutschland
+France
+Italiano
+Română
+<span style="font:800 11px var(--font);letter-spacing:.08em">
+up notr
+Choose your country
+tl notr
+ti lang-i
+Enter
+card kpi
+min ·
+Bună dimineața
+Bună ziua
+Bună seara
+din Notion +
+pbar g grow
+rețete ≤ 10 min
+rețete se fac în cel mult 10 minute și
+nu cer deloc foc
+ai mereu o variantă pentru zilele fără timp. Doar
+au fost gătite până acum, deci majoritatea meniului încă nu e testată; notează ce gătești ca să vezi ce merită repetat.
+card hero-c mt
+Toate rețetele sunt excluse de filtrele tale de ingrediente.
+, Filip
+grid mt
+card c6
+btn sm
+Rapide, sub 10 minute
+card c12
+rețetă
+în curând
+alte legume
+≤ 5 min
+mini-list wide
+rețete ·
+Vegetal sub 30 min
+Fără foc sub 15 min
+Maxim 6 ingrediente
+Pentru 4+ porții
+proteină
+metodă
+fără
+nota ≥
+favorite
+gătite
+negătite
+sugestii noi
+am tot în frigider
+lipsesc ≤
+în secțiunea „{0}”
+în tot meniul
+nu ai niciun filtru activ, deci vezi toate cele {0} rețete {1}. Fiecare filtru nou îngustează lista; vezi aici cât taie.
+niciun rezultat {0}. Scoate „{1}” și ai {2} rețete
+; sau „{0}” ({1}).
+{0} rețetă
+{0} ({1}% din {2}) {3}. Filtrele nu se suprapun cu niciun efect: oricare l-ai scoate, lista rămâne la fel, deci poți sta liniștit cu toate.
+{0} ({1}% din {2}) {3}. Cel mai strict filtru este „{4}”: fără el ai {5} (+{6}).
+Lista e foarte scurtă; relaxează-l ca să ai de ales.
+on fav
+card rcard
+tg d-
+tg hot
+tg cui
+tg lvl-a
+tg sug
+muted rc-ing
+Scoasă din lista de cumpărături
+Adăugată în lista de cumpărături
+card sum-r
+ascunse (ingrediente excluse)
+btn sm ghost
+.flt-btn .flt-n
+card empty
+Nicio rețetă nu se potrivește filtrelor în „{0}”. Scoate o pastilă de mai sus sau resetează.
+Nicio rețetă nu se potrivește filtrelor. Scoate o pastilă de mai sus sau resetează.
+Încă nu ai rețete în „{0}”.
+btn flt-btn
+in sm
+Dă un nume filtrului ca să-l poți reutiliza
+Alege mai întâi cel puțin un filtru
+Filtru salvat
+Bifează ce ai în frigider ca să funcționeze
+chip-grp pre
+chip pre
+chip pre usr
+Aplică filtrul tău salvat
+Șterge filtrul
+cg-l ml
+muted fnote
+Bucătării din lume (
+oricare dintre ele
+toate deodată
+Comută între „toate” și „oricare”
+pill neg
+Lipsesc ≤ 2
+card tools-r
+row grow
+Caută, filtrează și sortează cele
+Rețetă negăsită
+Rețeta nu există.
+Înapoi la rețete
+page detail
+· pasul
+Gătită de
+dată
+· ultima
+· marcată în Notion ca „Deja gătite”
+ib sm
+row nav-r
+card det-hero
+Rețeta
+var(--bad, #c8000a)
+var(--warn, #b7791f)
+row act-r
+card c5
+Ingrediente copiate
+card c7
+pași
+· aprox.
+card c12 photo-fig
+muted fig-c
+Ascunzi rețeta? Dacă fotografia nu arată preparatul, o poți readuce oricând din Setări.
+Ascunde
+Rețeta a fost ascunsă
+card c12 pack
+Păstrează preparatul într-o caserolă închisă ermetic, la frigider. Transportă alimentele perisabile la rece și evită să le lași la temperatura camerei mai mult de 2 ore. Pentru mâncarea caldă, răcește rapid înainte de refrigerare și reîncălzește corespunzător.
+Costuri pentru
+Cost brut = toate ingredientele; cost personal = fără ce ai primit gratuit
+Ingredient
+Cost brut
+Cost personal
+Total
+Pe porție
+card c12 src
+Sursă rețetă
+Fotografia vine de pe site-ul {0} și nu a fost făcută pentru această rețetă; ia-o ca reper vizual.
+Nimic găsit
+modal on pal
+Escape
+seg wrap
+· săptămâna din
+Pus în plan
+btn ghost sm
+btn danger
+row sum-r
+mese planificate
+min de gătit
+planul are
+mese și
+min de gătit în total (≈
+min/zi). Dacă o zi iese încărcată, schimbă o masă cu una fără foc din secțiunea Salate sau Sandvișuri.
+plan-g mt
+card plan-d
+Rețete în listă (
+stepper sm
+card tools-r mt
+btn sm danger
+row prog-r mt
+Total estimat
+card aisle
+.shop .ck
+in price
+Preț
+card mt
+pbar g
+Adăugată în listă
+btn sm pri
+Poți găti acum
+îți lipsește 1–2
+Cu cele mai multe ingrediente potrivite
+Potrivire de cel puțin 40%
+chip-grp pan
+ingrediente selectate
+chip on
+sel inl
+srch grow
+hc l
+Ultimele 20 de săptămâni
+„Deja gătite” (fără dată)
+Nicio rețetă cu bucătărie.
+bucătării diferite în meniu
+poți alterna gusturile pe parcursul săptămânii fără să repeți aceeași familie de arome; cea mai bogată este
+rețete).
+adaugă rețete cu bucătărie atribuită ca să vezi echilibrul meniului.
+Ușor ≤ 20 min și puține ingrediente; Avansat peste 45 min
+rețete sunt ușoare, bune pentru zilele de lucru; cele
+avansate cer timp și tehnică, deci le planifici pentru weekend sau pentru ocazii.
+% din rețete nu au carne sau pește. Poți construi o săptămână fără carne fără să repeți mâncarea, iar cele cu pește sunt
+de ținut în plan pentru varietate.
+rețete se pot face fără aragaz sau cuptor. Sunt cele mai sigure pentru pachetul de la serviciu și pentru zilele fără timp.
+dacă ții în casă
+, poți găti aproape oricând fără drum la magazin, pentru că apar în cele mai multe rețete.
+raionul „{0}” apare în cele mai multe rețete, deci acolo se duce cea mai mare parte din coș. Parcurge lista pe raioane ca să termini mai repede cumpărăturile.
+rețete au cel mult 5 ingrediente: listă scurtă, cost mic și pregătire rapidă. Pentru săptămânile aglomerate, alege-le pe acestea.
+rețete merg la cuptor (le pui și pleci din bucătărie), iar
+nu cer deloc foc. Filtrează după metodă când ai doar un aragaz liber sau vrei să nu stai lângă tigaie.
+dacă gătești pentru cineva cu intoleranțe, ai
+rețete fără gluten și
+fără lactoză;
+sunt picante, deci le ții separat de mesele cu copii. Verifică mereu etichetele produselor.
+rețetele de 4–5 stele sunt cele de repetat în plan; cele de 1–2 stele pot fi excluse din sugestii.
+rețete se fac în 10 minute sau mai puțin
+rețete din Notion (sincronizate la
+, cu fotografii luate de pe alte site-uri) +
+rețete compuse de Claude după preparatele clasice, cu fotografii reale de pe Wikimedia Commons.
+rețete fără fotografie reală sunt ascunse. Pagina nu se actualizează singură: pentru rețete noi, cere o reîmprospătare.
+Rețete ascunse de tine
+Ascunse pentru că fotografia nu arăta preparatul
+Rețetele sunt din nou vizibile
+Arată-le din nou
+Înlocuiești datele curente cu cele din fișier?
+Date importate
+Fișier invalid
+facts keys
+ico-btn side-close
+Dashivo
+ico-btn burger
+theme-wrap lang-wrap
+ico-btn lang-btn notr
+Language
+· Dashivo
+.nav a
+Eroare
+A apărut o eroare
+#tabbar a
+Rețete rapide (≤ 10 min)
+ArrowDown
+ArrowUp
+modal on pal cmd
+.act-r .btn.pri
+Cronometru pornit
+Gata
+Oprește
+ArrowRight
+ArrowLeft
+Poftă bună!
+btn pri lg
+Am gătit-o
+Închide
+Pasul
+btn lg
+Cronometru
+Înapoi
+Înainte

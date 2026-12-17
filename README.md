@@ -28,6 +28,14 @@ Mic dejun · Supe & ciorbe · Mâncare gătită · Carne & pește · Paste, riso
 - Filtre rapide integrate și filtre salvate de tine (rămân în browser)
 - Pastile cu filtrele active, ștergere cu un clic, contoare pe secțiuni și o linie de impact: câte rețete rămân și care filtru taie cel mai mult
 
+## Limbi (EN · DE · FR · ES · IT · RO)
+- Butonul cu steag din bara de sus schimbă limba; alegerea se salvează în `localStorage` sub cheia `dashivo-lang`, aceeași cheie ca la celelalte site-uri Dashivo de pe `afilipv08.github.io` (engleza e prima, ca standard Dashivo). Fără alegere salvată se folosește limba browserului, altfel engleza.
+- Româna e limba-sursă. Textele din interfață, titlurile, ingredientele (cantități, unități, nume) și cei 959 de pași de preparare au traduceri în celelalte 5 limbi. Traducerile sunt aplicate la rulare (`src/js/01-i18n.js`), cheia fiind textul românesc.
+- Căutarea și filtrele „Conține / Fără" înțeleg și numele traduse (ex. „chicken").
+- Rămân neschimbate: textele scrise de tine (notițe, liste proprii), numele autorilor și licențele fotografiilor, numele de fișiere de pe Wikimedia.
+- Fișiere: `data/i18n/tr/*.txt` (traduceri, câmpuri separate prin `|`, ordine en|de|fr|es|it), `scripts/i18n_build.py` (le îmbină în `data/i18n/*.json`), `scripts/build.py` (le inserează în `index.html`), `scripts/i18n_crawl.py <limbă> <iesire.json>` (parcurge site-ul cu Playwright și listează textele rămase netraduse).
+- Calitate: traducere automată; pentru un text greșit, corectează linia din `data/i18n/tr/` și reconstruiește.
+
 ## Construire
 - Reconstruire: `python3 scripts/build.py` (citește `data/recipes.json` + `src/`)
 - Rețete din Notion: se exportă în `data/raw_*.json`

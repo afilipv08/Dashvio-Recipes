@@ -25,15 +25,20 @@ function buildShell() {
   side.replaceChildren(h('button', { class: 'ico-btn side-close', 'aria-label': 'Închide meniul', onclick: closeSide }, ic('x')),
     h('div', { class: 'brand' }, h('div', { class: 'brand-logo' }, h('img', { class: 'logo-red', src: window.__LOGO__, alt: 'Dashivo' }), h('img', { class: 'logo-white', src: window.__LOGOW__, alt: '' })), h('div', { class: 'brand-app' }, 'REȚETE')), nav,
     h('div', { class: 'side-foot' }, 'DASHIVO', h('br'), 'REȚETE · din Notion · v1.1'));
-  const pop = h('div', { class: 'pop', id: 'theme-pop' });
+  const pop = h('div', { class: 'pop', id: 'theme-pop' }), lpop = h('div', { class: 'pop', id: 'lang-pop' });
   const drawPop = () => pop.replaceChildren(h('div', { class: 'pop-t' }, 'Alege designul'), THEMES.map(t => h('button', { class: 'ti' + (S.theme === t.id ? ' on' : ''), onclick: () => { applyTheme(t.id); drawPop(); pop.classList.remove('on'); render(); } }, h('b', {}, t.name), h('small', {}, t.desc))));
   $('#top').replaceChildren(h('button', { class: 'ico-btn burger', id: 'side-toggle', 'aria-label': 'Meniu', onclick: toggleSide }, ic('menu')),
     h('div', { class: 'ttl' }, h('h1', { id: 'ttl-h' }), h('p', { id: 'ttl-p' })),
     h('button', { class: 'ico-btn', 'aria-label': 'Caută (/)', title: 'Căutare rapidă ( / )', onclick: openPalette }, ic('search')),
     h('button', { class: 'ico-btn', 'aria-label': 'Rețetă aleatorie', title: 'Rețetă aleatorie (R)', onclick: randomRecipe }, ic('shuffle')),
     h('a', { class: 'ico-btn', href: '#/cumparaturi', 'aria-label': 'Cumpărături', title: 'Lista de cumpărături' }, ic('cart'), h('span', { class: 'dot', 'data-badge': 'cumparaturi', style: { display: 'none' } })),
-    h('div', { class: 'theme-wrap' }, h('button', { class: 'ico-btn', 'aria-label': 'Alege designul', title: 'Design', onclick: e => { e.stopPropagation(); drawPop(); pop.classList.toggle('on'); } }, ic('palette')), pop));
-  document.addEventListener('click', e => { if (!e.target.closest('.theme-wrap')) pop.classList.remove('on'); });
+    h('div', { class: 'theme-wrap lang-wrap' }, h('button', { class: 'ico-btn lang-btn notr', id: 'langBtn', 'aria-label': 'Language', onclick: e => { e.stopPropagation(); pop.classList.remove('on'); langMenu(lpop); } }), lpop),
+    h('div', { class: 'theme-wrap' }, h('button', { class: 'ico-btn', 'aria-label': 'Alege designul', title: 'Design', onclick: e => { e.stopPropagation(); lpop.classList.remove('on'); drawPop(); pop.classList.toggle('on'); } }, ic('palette')), pop));
+  langBtnUpdate();
+  if (window.__shellClick) document.removeEventListener('click', window.__shellClick);
+  window.__shellClick = e => { if (!e.target.closest('.theme-wrap')) { pop.classList.remove('on'); lpop.classList.remove('on'); } };
+  document.addEventListener('click', window.__shellClick);
+  $('#to-top') && $('#to-top').remove(); $('#tabbar') && $('#tabbar').remove();
   document.body.append(h('button', { id: 'to-top', 'aria-label': 'Sus', onclick: () => scrollTo({ top: 0, behavior: 'smooth' }) }, ic('up', 20)));
   const tabs = [['', 'home', 'Acasă'], ['retete', 'book', 'Rețete'], ['saptamana', 'cal', 'Plan'], ['cumparaturi', 'cart', 'Cumpărături']];
   document.body.append(h('nav', { id: 'tabbar', 'aria-label': 'Navigare rapidă' }, tabs.map(([k, icn, lab]) => h('a', { href: '#/' + k, 'data-t': k }, ic(icn, 22), h('span', {}, lab), k === 'cumparaturi' ? h('i', { class: 'tb-dot', 'data-badge': 'cumparaturi', style: { display: 'none' } }) : null)),
@@ -47,7 +52,7 @@ function randomRecipe() { const p = pool(); if (p.length) go('reteta/' + p[Math.
 let current = null;
 function mount(res) {
   current = res; const v = $('#view'); v.replaceChildren(res.el); $('#ttl-h').textContent = res.title; $('#ttl-p').textContent = res.sub || '';
-  document.title = 'Rețete'; updateBadges();
+  document.title = tr('Rețete'); updateBadges();
 }
 function render() {
   const { name, arg } = parseRoute();
@@ -137,5 +142,5 @@ function openCook(r, servings) {
 }
 
 /* ---------- start ---------- */
-loadState(); applyTheme(S.theme); applyScale(); buildShell(); lastHash = location.hash.split('?')[0]; render();
+loadState(); applyTheme(S.theme); applyScale(); buildShell(); lastHash = location.hash.split('?')[0]; render(); I18N.apply(); I18N.observe();
 if ('serviceWorker' in navigator && location.protocol.startsWith('http')) navigator.serviceWorker.register('sw.js').catch(() => { });
