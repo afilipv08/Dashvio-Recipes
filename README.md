@@ -35,3 +35,7 @@ Mic dejun · Supe & ciorbe · Mâncare gătită · Carne & pește · Paste, riso
 - Rețete internaționale: `python3 scripts/extra_world.py` → `data/extra_world.json` și `python3 scripts/extra_world2.py` → `data/extra_world2.json` (orice `data/extra_*.json` se îmbină automat)
 - Apoi `python3 scripts/parse.py` (ingrediente, dietă, proteine, nivel) și `python3 scripts/build.py`
 - Publicare: workflow-ul copiază `main` pe `gh-pages` la fiecare push
+
+## v1.1 (2026-12-17)
+
+Standard vizual Dashivo: logo fin în meniu, meniu îngust, iconițe mici, fără texte tăiate, favicon propriu și doar numele aplicației în tab (`standard.css`).

@@ -24,7 +24,7 @@ function buildShell() {
   });
   side.replaceChildren(h('button', { class: 'ico-btn side-close', 'aria-label': 'Închide meniul', onclick: closeSide }, ic('x')),
     h('div', { class: 'brand' }, h('div', { class: 'brand-logo' }, h('img', { class: 'logo-red', src: window.__LOGO__, alt: 'Dashivo' }), h('img', { class: 'logo-white', src: window.__LOGOW__, alt: '' })), h('div', { class: 'brand-app' }, 'REȚETE')), nav,
-    h('div', { class: 'side-foot' }, 'DASHIVO', h('br'), 'REȚETE · din Notion · v1.0'));
+    h('div', { class: 'side-foot' }, 'DASHIVO', h('br'), 'REȚETE · din Notion · v1.1'));
   const pop = h('div', { class: 'pop', id: 'theme-pop' });
   const drawPop = () => pop.replaceChildren(h('div', { class: 'pop-t' }, 'Alege designul'), THEMES.map(t => h('button', { class: 'ti' + (S.theme === t.id ? ' on' : ''), onclick: () => { applyTheme(t.id); drawPop(); pop.classList.remove('on'); render(); } }, h('b', {}, t.name), h('small', {}, t.desc))));
   $('#top').replaceChildren(h('button', { class: 'ico-btn burger', id: 'side-toggle', 'aria-label': 'Meniu', onclick: toggleSide }, ic('menu')),
@@ -47,7 +47,7 @@ function randomRecipe() { const p = pool(); if (p.length) go('reteta/' + p[Math.
 let current = null;
 function mount(res) {
   current = res; const v = $('#view'); v.replaceChildren(res.el); $('#ttl-h').textContent = res.title; $('#ttl-p').textContent = res.sub || '';
-  document.title = (res.title || 'Rețete') + ' · Dashivo Rețete'; updateBadges();
+  document.title = 'Rețete'; updateBadges();
 }
 function render() {
   const { name, arg } = parseRoute();

@@ -6,7 +6,7 @@ rd = lambda p: (R / p).read_text(encoding='utf-8')
 recipes = json.load(open(R/'data/recipes.json', encoding='utf-8'))
 aisles = json.load(open(R/'data/aisles.json', encoding='utf-8'))
 meta = {'count': len(recipes), 'notion_count': sum(1 for r in recipes if not r.get('suggested')), 'sug_count': sum(1 for r in recipes if r.get('suggested')), 'hidden': (len(json.load(open(R/'data/recipes_all.json', encoding='utf-8'))) - len(recipes)) if (R/'data/recipes_all.json').exists() else 0, 'synced': '07.12.2026', 'notion': 'https://app.notion.com/p/3f871711010381689698e2b4519869c0'}
-css = '\n'.join(rd(f'src/{f}') for f in ['fonts.css', 'dashivo/styles.css', 'dashivo/themes.css', 'dashivo/shell.css', 'app.css'])
+css = '\n'.join(rd(f'src/{f}') for f in ['fonts.css', 'dashivo/styles.css', 'dashivo/themes.css', 'dashivo/shell.css', 'app.css', 'dashivo/standard.css'])
 js = '\n'.join(rd(f'src/js/{f}') for f in sorted(p.name for p in (R/'src/js').glob('*.js')))
 logo = 'data:image/png;base64,' + base64.b64encode((R/'src/dashivo/assets/logo.png').read_bytes()).decode()
 logow = 'data:image/png;base64,' + base64.b64encode((R/'src/dashivo/assets/logo-white.png').read_bytes()).decode()
@@ -14,8 +14,8 @@ dj = lambda o: json.dumps(o, ensure_ascii=False).replace('</', '<\\/')
 html = f'''<!DOCTYPE html>
 <html lang="ro" data-theme="dashivo"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Dashivo Rețete</title><meta name="theme-color" content="#c8000a">
-<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icons/icon-192.png"><link rel="apple-touch-icon" href="icons/icon-192.png">
+<title>Rețete</title><meta name="theme-color" content="#c8000a">
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTUiIGZpbGw9IiNjODAwMGEiLz48ZyBmaWxsPSJub25lIiBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iNC41IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxwYXRoIGQ9Ik0xMiAzM2g0MGMwIDExLTkgMTgtMjAgMThTMTIgNDQgMTIgMzN6Ii8+PHBhdGggZD0iTTI1IDE0Yy00IDUgMyA3LTEgMTJNMzkgMTRjLTQgNSAzIDctMSAxMiIvPjwvZz48L3N2Zz4="><link rel="apple-touch-icon" href="icons/icon-192.png">
 <meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes">
 <style>{css}</style></head><body>
 <div class="app"><div class="back" id="back" onclick="closeSide()"></div><aside class="side" id="side" aria-label="Navigare principală"></aside>
@@ -24,7 +24,7 @@ html = f'''<!DOCTYPE html>
 <script>{js}</script></body></html>'''
 (R/'index.html').write_text(html, encoding='utf-8')
 (R/'.nojekyll').write_text('')
-(R/'manifest.webmanifest').write_text(json.dumps({'name': 'Dashivo Rețete', 'short_name': 'Rețete', 'start_url': './', 'display': 'standalone', 'background_color': '#f6f4f2', 'theme_color': '#c8000a', 'lang': 'ro',
+(R/'manifest.webmanifest').write_text(json.dumps({'name': 'Rețete', 'short_name': 'Rețete', 'start_url': './', 'display': 'standalone', 'background_color': '#f6f4f2', 'theme_color': '#c8000a', 'lang': 'ro',
   'icons': [{'src': 'icons/icon-192.png', 'sizes': '192x192', 'type': 'image/png'}, {'src': 'icons/icon-512.png', 'sizes': '512x512', 'type': 'image/png', 'purpose': 'any maskable'}]}, ensure_ascii=False, indent=1))
 ver = datetime.datetime.utcnow().strftime('%Y%m%d%H%M')
 (R/'sw.js').write_text(f"""const C='dashivo-retete-{ver}';
