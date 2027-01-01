@@ -54,7 +54,7 @@ names = sorted(dat, key=lambda s: (order.index(dat[s]), s.lower()))
 (D/'src_dat.txt').write_text('\n'.join(names)+'\n', encoding='utf-8')
 (D/'src_dat_groups.json').write_text(json.dumps(dat, ensure_ascii=False), encoding='utf-8')
 (D/'src_titles.tsv').write_text(''.join('%d\t%s\n' % (x['n'], x['title']) for x in r), encoding='utf-8')
-(D/'src_steps.tsv').write_text(''.join('%d.%d\t%s\n' % (x['n'], k, s) for x in r for k, s in enumerate(x['steps'])), encoding='utf-8')
+(D/'src_steps.tsv').write_text(''.join('%d.%d\t%s\n' % (x['n'], k, s) for x in r for k, s in enumerate(x.get('steps_raw') or x['steps'])), encoding='utf-8')
 if '--data' in sys.argv: print('dat', len(names), 'titluri', len(r)); raise SystemExit   # doar datele: src_ui.txt are linii numerotate, nu se regenerează
 # --- UI
 crawl = json.load(open(D/'crawl_ro.json', encoding='utf-8')); lit = json.load(open(D/'literals_ro.json', encoding='utf-8'))

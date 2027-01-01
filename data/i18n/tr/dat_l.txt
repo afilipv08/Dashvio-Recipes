@@ -1,0 +1,76 @@
+opțional|optional|optional|facultatif|opcional|facoltativo
+Hawaii|Hawaii|Hawaii|Hawaï|Hawái|Hawaii
+Puerto Rico|Puerto Rico|Puerto Rico|Porto Rico|Puerto Rico|Porto Rico
+acai congelat|frozen acai|gefrorenes Açaí|açaí surgelé|açaí congelado|açaí surgelato
+piure de acai congelat|frozen acai purée|gefrorenes Açaí-Püree|purée d'açaí surgelée|puré de açaí congelado|purea di açaí surgelata
+angostura bitter|Angostura bitters|Angosturabitter|angostura bitter|amargo de angostura|angostura bitter
+picături angostura bitter|dashes Angostura bitters|Spritzer Angosturabitter|traits d'angostura bitter|gotas de amargo de angostura|gocce di angostura bitter
+clătite chinezești|Chinese pancakes|chinesische Pfannkuchen|crêpes chinoises|tortitas chinas|crespelle cinesi
+clătite chinezești subțiri|thin Chinese pancakes|dünne chinesische Pfannkuchen|fines crêpes chinoises|tortitas chinas finas|crespelle cinesi sottili
+ton proaspăt|fresh tuna|frischer Thunfisch|thon frais|atún fresco|tonno fresco
+ton proaspăt pentru sushi|sushi-grade tuna|Thunfisch in Sushi-Qualität|thon qualité sushi|atún para sushi|tonno per sushi
+ananas congelat|frozen pineapple|gefrorene Ananas|ananas surgelé|piña congelada|ananas surgelato
+apă fierbinte|hot water|heißes Wasser|eau chaude|agua caliente|acqua calda
+bagels|bagels|Bagels|bagels|bagels|bagel
+baghetă prăjită|toasted baguette|geröstetes Baguette|baguette grillée|baguette tostada|baguette tostata
+banane coapte|ripe bananas|reife Bananen|bananes mûres|plátanos maduros|banane mature
+Banană și fructe de pădure|Banana and berries|Banane und Beeren|Banane et fruits rouges|Plátano y frutos rojos|Banana e frutti di bosco
+bourbon|bourbon|Bourbon|bourbon|bourbon|bourbon
+brandy|brandy|Brandy|brandy|brandy|brandy
+Campari|Campari|Campari|Campari|Campari|Campari
+ceapă roșie mică|small red onion|kleine rote Zwiebel|petit oignon rouge|cebolla roja pequeña|cipolla rossa piccola
+colorant roșu alimentar|red food colouring|rote Lebensmittelfarbe|colorant alimentaire rouge|colorante alimentario rojo|colorante alimentare rosso
+cremă de cocos|coconut cream|Kokoscreme|crème de coco|crema de coco|crema di cocco
+cârnați bratwurst|bratwurst sausages|Bratwürste|saucisses bratwurst|salchichas bratwurst|salsicce bratwurst
+drojdie uscată|dry yeast|Trockenhefe|levure sèche|levadura seca|lievito secco
+Dulceață|Jam|Marmelade|Confiture|Mermelada|Marmellata
+Dulceață de merișoare|Cranberry jam|Preiselbeermarmelade|Confiture d'airelles|Mermelada de arándanos rojos|Marmellata di mirtilli rossi
+espresso|espresso|Espresso|espresso|espresso|espresso
+espresso fierbinți|hot espressos|heiße Espressi|espressos chauds|espressos calientes|espressi bollenti
+file de somon|salmon fillet|Lachsfilet|filet de saumon|filete de salmón|filetto di salmone
+foietaj|puff pastry|Blätterteig|pâte feuilletée|hojaldre|pasta sfoglia
+făină de migdale|almond flour|Mandelmehl|poudre d'amandes|harina de almendra|farina di mandorle
+ghimbir proaspăt|fresh ginger|frischer Ingwer|gingembre frais|jengibre fresco|zenzero fresco
+gin|gin|Gin|gin|ginebra|gin
+Granola|Granola|Granola|Granola|Granola|Granola
+gruyère ras|grated gruyère|geriebener Gruyère|gruyère râpé|gruyère rallado|gruyère grattugiato
+kirsch|kirsch|Kirschwasser|kirsch|kirsch|kirsch
+lichior de cafea|coffee liqueur|Kaffeelikör|liqueur de café|licor de café|liquore al caffè
+matcha|matcha|Matcha|matcha|matcha|matcha
+Mentă și oregano|Mint and oregano|Minze und Oregano|Menthe et origan|Menta y orégano|Menta e origano
+mingi de înghețată de vanilie|scoops of vanilla ice cream|Kugeln Vanilleeis|boules de glace à la vanille|bolas de helado de vainilla|palline di gelato alla vaniglia
+mozzarella mini|mini mozzarella|Mini-Mozzarella|mini mozzarella|mozzarella mini|mozzarelline
+muștar Dijon|Dijon mustard|Dijon-Senf|moutarde de Dijon|mostaza de Dijon|senape di Digione
+măr|apple|Apfel|pomme|manzana|mela
+ou pentru uns|egg for brushing|Ei zum Bestreichen|œuf pour dorer|huevo para pintar|uovo per spennellare
+oțet balsamic|balsamic vinegar|Balsamico-Essig|vinaigre balsamique|vinagre balsámico|aceto balsamico
+pastramă|pastrami|Pastrami|pastrami|pastrami|pastrami
+pepperoni sau salam picant|pepperoni or spicy salami|Pepperoni oder scharfe Salami|pepperoni ou salami piquant|pepperoni o salami picante|salame piccante
+pin|pine nuts|Pinienkerne|pignons de pin|piñones|pinoli
+pâine de secară|rye bread|Roggenbrot|pain de seigle|pan de centeno|pane di segale
+pâine înmuiată|soaked bread|eingeweichtes Brot|pain trempé|pan remojado|pane ammollato
+pâine înmuiată în lapte|bread soaked in milk|in Milch eingeweichtes Brot|pain trempé dans du lait|pan remojado en leche|pane ammollato nel latte
+Pătrunjel verde|Fresh parsley|Frische Petersilie|Persil frais|Perejil fresco|Prezzemolo fresco
+rață întreagă|whole duck|ganze Ente|canard entier|pato entero|anatra intera
+roșii verzi sau roșii|green or red tomatoes|grüne oder rote Tomaten|tomates vertes ou rouges|tomates verdes o rojos|pomodori verdi o rossi
+Semințe de dovleac|Pumpkin seeds|Kürbiskerne|Graines de courge|Semillas de calabaza|Semi di zucca
+smoc de pătrunjel|handful of parsley|Handvoll Petersilie|poignée de persil|puñado de perejil|ciuffo di prezzemolo
+smântână dulce pentru frișcă|whipping cream|Schlagsahne|crème liquide entière|nata para montar|panna da montare
+somon afumat|smoked salmon|Räucherlachs|saumon fumé|salmón ahumado|salmone affumicato
+somon pentru sushi|sushi-grade salmon|Lachs in Sushi-Qualität|saumon qualité sushi|salmón para sushi|salmone per sushi
+somon proaspăt|fresh salmon|frischer Lachs|saumon frais|salmón fresco|salmone fresco
+Sos burger|Burger sauce|Burgersauce|Sauce burger|Salsa para hamburguesa|Salsa burger
+sos Thousand Island|Thousand Island dressing|Thousand-Island-Sauce|sauce Thousand Island|salsa Mil Islas|salsa Thousand Island
+suc de ananas|pineapple juice|Ananassaft|jus d'ananas|zumo de piña|succo di ananas
+suc de lămâie verde|lime juice|Limettensaft|jus de citron vert|zumo de lima|succo di lime
+tequila|tequila|Tequila|tequila|tequila|tequila
+tortilla mici|small tortillas|kleine Tortillas|petites tortillas|tortillas pequeñas|tortillas piccole
+triple sec|triple sec|Triple Sec|triple sec|triple sec|triple sec
+vermut roșu|sweet red vermouth|roter Wermut|vermouth rouge|vermut rojo|vermut rosso
+vișine din compot|canned sour cherries|Sauerkirschen aus dem Glas|griottes au sirop|guindas en almíbar|amarene sciroppate
+waffles|waffles|Waffeln|gaufres|gofres|waffle
+înghețată de vanilie|vanilla ice cream|Vanilleeis|glace à la vanille|helado de vainilla|gelato alla vaniglia
+ghimbir murat|pickled ginger|eingelegter Ingwer|gingembre mariné|jengibre encurtido|zenzero marinato
+wasabi|wasabi|Wasabi|wasabi|wasabi|wasabi
+busuioc proaspăt|fresh basil|frisches Basilikum|basilic frais|albahaca fresca|basilico fresco
+coajă de portocală|orange peel|Orangenschale|zeste d'orange|piel de naranja|scorza d'arancia

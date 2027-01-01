@@ -1,0 +1,497 @@
+[
+ {
+  "n": 801,
+  "title": "Croissante franțuzești cu unt",
+  "cat": "panificatie",
+  "cuisine": "Franța",
+  "time": "180 minute",
+  "servings": 12,
+  "icon": "🥐",
+  "ingredients": [
+   "500 g făină",
+   "250 g unt rece",
+   "150 ml lapte",
+   "130 ml apă",
+   "50 g zahăr",
+   "10 g drojdie uscată",
+   "10 g sare",
+   "1 ou pentru uns"
+  ],
+  "steps": [
+   "Frământă făina cu laptele, apa, zahărul, drojdia și sarea 5 minute și lasă aluatul la rece 1 oră.",
+   "Întinde untul rece într-un pătrat subțire, așază-l pe aluatul întins și închide-l ca pe un plic.",
+   "Întinde și împăturește aluatul în trei, de 3 ori, cu 30 de minute la rece între împăturiri.",
+   "Taie triunghiuri, rulează-le și lasă croissantele la dospit 2 ore.",
+   "Unge-le cu ou și coace la 200°C 16–18 minute, până sunt aurii."
+  ],
+  "suggested": true,
+  "cooked": false
+ },
+ {
+  "n": 802,
+  "title": "Macarons franțuzești",
+  "cat": "desert",
+  "cuisine": "Franța",
+  "time": "90 minute",
+  "servings": 20,
+  "icon": "🍬",
+  "ingredients": [
+   "125 g făină de migdale",
+   "125 g zahăr pudră",
+   "90 g albuș",
+   "90 g zahăr",
+   "100 g ciocolată neagră",
+   "80 ml smântână dulce pentru frișcă"
+  ],
+  "steps": [
+   "Cerne făina de migdale cu zahărul pudră.",
+   "Bate albușurile cu zahărul până obții o bezea fermă și lucioasă.",
+   "Încorporează migdalele cu spatula până când compoziția curge ca o panglică.",
+   "Formează discuri de 3 cm pe hârtie de copt și lasă-le 30 de minute, până prind crustă.",
+   "Coace la 150°C 14 minute și lasă-le să se răcească.",
+   "Topește ciocolata cu smântâna, răcește crema și lipește discurile două câte două."
+  ],
+  "suggested": true,
+  "cooked": false
+ },
+ {
+  "n": 803,
+  "title": "Sushi nigiri asortat",
+  "cat": "asia",
+  "cuisine": "Japonia",
+  "time": "50 minute",
+  "servings": 4,
+  "icon": "🍣",
+  "ingredients": [
+   "300 g orez pentru sushi",
+   "50 ml oțet de orez",
+   "1 lingură zahăr",
+   "1 linguriță sare",
+   "200 g somon pentru sushi",
+   "150 g ton proaspăt pentru sushi",
+   "100 g creveți fierți",
+   "1 linguriță wasabi",
+   "60 ml sos de soia",
+   "30 g ghimbir murat"
+  ],
+  "steps": [
+   "Spală orezul până când apa rămâne limpede, fierbe-l și lasă-l acoperit 10 minute.",
+   "Amestecă-l cu oțetul, zahărul și sarea și răcește-l până la temperatura corpului.",
+   "Taie peștele în felii subțiri, perpendicular pe fibră.",
+   "Formează cu mâinile umede pernuțe de orez de 20 g, pune puțin wasabi și apasă peștele sau creveții deasupra.",
+   "Servește imediat cu sos de soia și ghimbir murat."
+  ],
+  "suggested": true,
+  "cooked": false
+ },
+ {
+  "n": 804,
+  "title": "Carpaccio de vită cu rucola și parmezan",
+  "cat": "gustari",
+  "cuisine": "Italia",
+  "time": "20 minute",
+  "servings": 4,
+  "icon": "🥩",
+  "ingredients": [
+   "300 g mușchi de vită",
+   "60 g rucola",
+   "40 g parmezan",
+   "3 linguri ulei de măsline",
+   "½ lămâie",
+   "1 lingură capere",
+   "sare",
+   "piper"
+  ],
+  "steps": [
+   "Pune mușchiul la congelator 30 de minute, apoi taie-l în felii foarte subțiri.",
+   "Așază feliile pe farfurii reci, fără să se suprapună prea mult.",
+   "Stropește cu ulei și lămâie, sărează și piperează.",
+   "Adaugă rucola, caperele și lamele de parmezan și servește imediat."
+  ],
+  "suggested": true,
+  "cooked": false
+ },
+ {
+  "n": 805,
+  "title": "Steak tartare",
+  "cat": "gustari",
+  "cuisine": "Franța",
+  "time": "20 minute",
+  "servings": 2,
+  "icon": "🥩",
+  "ingredients": [
+   "300 g mușchi de vită",
+   "2 gălbenușuri",
+   "1 ceapă roșie mică",
+   "1 lingură capere",
+   "1 lingură muștar Dijon",
+   "1 linguriță sos Worcestershire",
+   "2 linguri ulei de măsline",
+   "4 felii baghetă prăjită",
+   "sare",
+   "piper"
+  ],
+  "steps": [
+   "Toacă mușchiul rece mărunt, din cuțit.",
+   "Amestecă-l cu ceapa și caperele tocate, muștarul, sosul Worcestershire și uleiul.",
+   "Potrivește de sare și piper și formează două porții rotunde.",
+   "Pune gălbenușul deasupra și servește imediat cu bagheta prăjită."
+  ],
+  "suggested": true,
+  "cooked": false
+ },
+ {
+  "n": 806,
+  "title": "Tort Pădurea Neagră",
+  "cat": "desert",
+  "cuisine": "Germania",
+  "time": "90 minute",
+  "servings": 12,
+  "icon": "🍒",
+  "ingredients": [
+   "6 ouă",
+   "180 g zahăr",
+   "120 g făină",
+   "50 g cacao",
+   "700 ml smântână dulce pentru frișcă",
+   "500 g vișine din compot",
+   "60 ml kirsch (opțional)",
+   "50 g ciocolată neagră",
+   "40 g zahăr pudră"
+  ],
+  "steps": [
+   "Bate ouăle cu zahărul 8 minute, până se triplează în volum.",
+   "Încorporează delicat făina cu cacao și coace blatul la 175°C 30 de minute.",
+   "Taie blatul rece în trei și însiropează-l cu sucul vișinelor și kirsch.",
+   "Bate smântâna cu zahărul pudră și umple straturile cu frișcă și vișine.",
+   "Îmbracă tortul în frișcă, presară ciocolata rasă și ține-l la rece 4 ore."
+  ],
+  "suggested": true,
+  "cooked": false
+ },
+ {
+  "n": 807,
+  "title": "Tartă cu cremă de vanilie și fructe de pădure",
+  "cat": "desert",
+  "cuisine": "Franța",
+  "time": "75 minute",
+  "servings": 8,
+  "icon": "🍓",
+  "ingredients": [
+   "250 g făină",
+   "125 g unt rece",
+   "80 g zahăr pudră",
+   "1 ou",
+   "500 ml lapte",
+   "4 gălbenușuri",
+   "100 g zahăr",
+   "40 g amidon de porumb",
+   "1 linguriță extract de vanilie",
+   "200 g căpșuni",
+   "100 g afine"
+  ],
+  "steps": [
+   "Freacă făina cu untul și zahărul pudră, leagă aluatul cu oul și ține-l la rece 30 de minute.",
+   "Întinde aluatul în formă, înțeapă-l și coace la 180°C 25 de minute.",
+   "Amestecă gălbenușurile cu zahărul și amidonul, toarnă laptele fierbinte și fierbe crema 2 minute, amestecând.",
+   "Adaugă vanilia, răcește crema și toarn-o în tartă.",
+   "Decorează cu căpșuni și afine și răcește 1 oră."
+  ],
+  "suggested": true,
+  "cooked": false
+ },
+ {
+  "n": 808,
+  "title": "Margarita",
+  "cat": "bauturi",
+  "cuisine": "Mexic",
+  "time": "5 minute",
+  "servings": 1,
+  "icon": "🍸",
+  "ingredients": [
+   "50 ml tequila",
+   "25 ml triple sec",
+   "25 ml suc de lămâie verde",
+   "1 linguriță sare",
+   "100 g gheață"
+  ],
+  "steps": [
+   "Umezește marginea paharului cu lămâie verde și trece-o prin sare.",
+   "Agită tequila, triple sec și sucul cu gheață 15 secunde.",
+   "Strecoară în pahar și servește imediat."
+  ],
+  "suggested": true,
+  "cooked": false
+ },
+ {
+  "n": 809,
+  "title": "Negroni",
+  "cat": "bauturi",
+  "cuisine": "Italia",
+  "time": "5 minute",
+  "servings": 1,
+  "icon": "🍹",
+  "ingredients": [
+   "30 ml gin",
+   "30 ml Campari",
+   "30 ml vermut roșu",
+   "1 felie portocală",
+   "100 g gheață"
+  ],
+  "steps": [
+   "Pune gheața într-un pahar scund.",
+   "Toarnă ginul, Campari și vermutul și amestecă 20 de secunde.",
+   "Decorează cu felia de portocală."
+  ],
+  "suggested": true,
+  "cooked": false
+ },
+ {
+  "n": 810,
+  "title": "Sangria",
+  "cat": "bauturi",
+  "cuisine": "Spania",
+  "time": "15 minute",
+  "servings": 6,
+  "icon": "🍷",
+  "ingredients": [
+   "750 ml vin roșu",
+   "50 ml brandy",
+   "2 portocale",
+   "1 lămâie",
+   "1 măr",
+   "2 linguri zahăr",
+   "250 ml apă minerală",
+   "200 g gheață"
+  ],
+  "steps": [
+   "Taie portocalele, lămâia și mărul în felii.",
+   "Amestecă fructele cu zahărul, brandy-ul și vinul într-o carafă.",
+   "Ține la rece 2 ore.",
+   "Adaugă apa minerală și gheața chiar înainte de servire."
+  ],
+  "suggested": true,
+  "cooked": false
+ },
+ {
+  "n": 811,
+  "title": "Piña colada",
+  "cat": "bauturi",
+  "cuisine": "Puerto Rico",
+  "time": "5 minute",
+  "servings": 2,
+  "icon": "🍍",
+  "ingredients": [
+   "100 ml rom alb",
+   "120 ml cremă de cocos",
+   "200 ml suc de ananas",
+   "150 g ananas congelat",
+   "150 g gheață"
+  ],
+  "steps": [
+   "Pune toate ingredientele în blender.",
+   "Mixează 30 de secunde, până devine cremos.",
+   "Servește în pahare înalte, cu o felie de ananas."
+  ],
+  "suggested": true,
+  "cooked": false
+ },
+ {
+  "n": 812,
+  "title": "Old fashioned",
+  "cat": "bauturi",
+  "cuisine": "SUA",
+  "time": "5 minute",
+  "servings": 1,
+  "icon": "🥃",
+  "ingredients": [
+   "60 ml bourbon",
+   "1 linguriță zahăr",
+   "3 picături angostura bitter",
+   "1 coajă de portocală",
+   "100 g gheață"
+  ],
+  "steps": [
+   "Zdrobește zahărul cu angostura și o linguriță de apă.",
+   "Adaugă gheața și bourbonul și amestecă 20 de secunde.",
+   "Răsucește coaja de portocală deasupra și pune-o în pahar."
+  ],
+  "suggested": true,
+  "cooked": false
+ },
+ {
+  "n": 813,
+  "title": "Espresso martini",
+  "cat": "bauturi",
+  "cuisine": "Marea Britanie",
+  "time": "5 minute",
+  "servings": 1,
+  "icon": "🍸",
+  "ingredients": [
+   "50 ml vodcă",
+   "25 ml lichior de cafea",
+   "30 ml espresso",
+   "10 ml sirop de zahăr",
+   "100 g gheață"
+  ],
+  "steps": [
+   "Prepară espresso-ul și lasă-l să se răcească 1 minut.",
+   "Agită energic toate ingredientele cu gheață 20 de secunde, ca să se formeze spuma.",
+   "Strecoară într-un pahar răcit și decorează cu 3 boabe de cafea."
+  ],
+  "suggested": true,
+  "cooked": false
+ },
+ {
+  "n": 814,
+  "title": "Milkshake cu căpșuni",
+  "cat": "bauturi",
+  "cuisine": "SUA",
+  "time": "10 minute",
+  "servings": 2,
+  "icon": "🍓",
+  "ingredients": [
+   "300 g căpșuni",
+   "300 g înghețată de vanilie",
+   "200 ml lapte",
+   "50 ml smântână dulce pentru frișcă"
+  ],
+  "steps": [
+   "Mixează căpșunile cu înghețata și laptele până devin cremoase.",
+   "Toarnă în pahare înalte și pune frișca bătută deasupra."
+  ],
+  "suggested": true,
+  "cooked": false
+ },
+ {
+  "n": 815,
+  "title": "Rață Peking",
+  "cat": "asia",
+  "cuisine": "China",
+  "time": "120 minute",
+  "servings": 4,
+  "icon": "🦆",
+  "ingredients": [
+   "1.8 kg rață întreagă",
+   "3 linguri miere",
+   "2 linguri sos de soia",
+   "1 linguriță five spice",
+   "100 g sos hoisin",
+   "2 castraveți",
+   "6 fire ceapă verde",
+   "16 clătite chinezești subțiri"
+  ],
+  "steps": [
+   "Opărește rața cu apă clocotită și usucă foarte bine pielea.",
+   "Unge-o cu miere, sos de soia și five spice și las-o neacoperită la frigider 12 ore.",
+   "Coace rața pe grătar la 180°C 80 de minute, apoi la 220°C 10 minute, pentru pielea crocantă.",
+   "Taie carnea în felii subțiri cu tot cu piele.",
+   "Servește în clătite calde, cu sos hoisin, castravete și ceapă verde."
+  ],
+  "suggested": true,
+  "cooked": false
+ },
+ {
+  "n": 816,
+  "title": "Dim sum la abur cu porc și creveți",
+  "cat": "asia",
+  "cuisine": "China",
+  "time": "60 minute",
+  "servings": 4,
+  "icon": "🥟",
+  "ingredients": [
+   "250 g carne tocată de porc",
+   "150 g creveți",
+   "30 foi de wonton",
+   "2 fire ceapă verde",
+   "10 g ghimbir proaspăt",
+   "2 linguri sos de soia",
+   "1 lingură ulei de susan",
+   "1 lingură amidon de porumb"
+  ],
+  "steps": [
+   "Toacă creveții, ceapa verde și ghimbirul.",
+   "Amestecă-le cu porcul, sosul de soia, uleiul de susan și amidonul până devin lipicioase.",
+   "Pune câte o lingură de umplutură în fiecare foaie și strânge marginile în sus.",
+   "Gătește la abur 10 minute, într-un coș de bambus tapetat cu hârtie de copt."
+  ],
+  "suggested": true,
+  "cooked": false
+ },
+ {
+  "n": 817,
+  "title": "Tartă cu lămâie și bezea",
+  "cat": "desert",
+  "cuisine": "Franța",
+  "time": "90 minute",
+  "servings": 8,
+  "icon": "🍋",
+  "ingredients": [
+   "250 g făină",
+   "125 g unt rece",
+   "250 g zahăr",
+   "5 ouă",
+   "4 lămâi",
+   "30 g amidon de porumb",
+   "80 g unt"
+  ],
+  "steps": [
+   "Freacă făina cu 125 g unt și 50 g zahăr, leagă aluatul cu un ou și ține-l la rece 30 de minute.",
+   "Întinde aluatul în formă și coace la 180°C 25 de minute.",
+   "Separă 4 ouă și fierbe gălbenușurile cu zeama lămâilor, 100 g zahăr și amidonul, până se îngroașă.",
+   "Adaugă restul de unt și toarnă crema în tartă.",
+   "Bate albușurile cu restul de zahăr, întinde bezeaua și coace 8 minute la 200°C, până se rumenește."
+  ],
+  "suggested": true,
+  "cooked": false
+ },
+ {
+  "n": 818,
+  "title": "Mille-feuille cu cremă de vanilie",
+  "cat": "desert",
+  "cuisine": "Franța",
+  "time": "70 minute",
+  "servings": 6,
+  "icon": "🍰",
+  "ingredients": [
+   "500 g foietaj",
+   "500 ml lapte",
+   "5 gălbenușuri",
+   "120 g zahăr",
+   "45 g amidon de porumb",
+   "1 linguriță extract de vanilie",
+   "150 g zahăr pudră",
+   "20 g ciocolată neagră"
+  ],
+  "steps": [
+   "Întinde foietajul, înțeapă-l și coace-l între două tăvi la 200°C 25 de minute.",
+   "Amestecă gălbenușurile cu zahărul și amidonul, toarnă laptele fierbinte și fierbe 2 minute, amestecând.",
+   "Adaugă vanilia și răcește crema complet.",
+   "Taie foietajul în dreptunghiuri egale și așază trei foi cu două straturi de cremă.",
+   "Glazurează cu zahăr pudră amestecat cu puțină apă și trage linii de ciocolată topită."
+  ],
+  "suggested": true,
+  "cooked": false
+ },
+ {
+  "n": 819,
+  "title": "Cappuccino italian",
+  "cat": "bauturi",
+  "cuisine": "Italia",
+  "time": "5 minute",
+  "servings": 1,
+  "icon": "☕",
+  "ingredients": [
+   "30 ml espresso",
+   "130 ml lapte",
+   "1 linguriță cacao (opțional)"
+  ],
+  "steps": [
+   "Prepară espresso-ul direct în ceașcă.",
+   "Încălzește laptele la 60–65°C și spumează-l până devine fin și lucios.",
+   "Toarnă laptele peste cafea și presară cacao."
+  ],
+  "suggested": true,
+  "cooked": false
+ }
+]

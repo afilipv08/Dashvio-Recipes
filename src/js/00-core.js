@@ -1,6 +1,7 @@
 'use strict';
 /* ================= Dashivo Rețete · core ================= */
 const DATA = window.__RECIPES__, AISLES = window.__AISLES__, META = window.__META__;
+DATA.forEach((r, i) => { r.rk = i; });   /* ordinea: cele mai celebre primele */
 const BY_ID = new Map(DATA.map(r => [r.n, r]));
 const RO_DAYS = ['Luni', 'Marți', 'Miercuri', 'Joi', 'Vineri', 'Sâmbătă', 'Duminică'];
 const RO_DAYS_S = ['Lun', 'Mar', 'Mie', 'Joi', 'Vin', 'Sâm', 'Dum'];
@@ -205,13 +206,15 @@ function thumb(r, cls = '') {
   const hue = hashStr(r.title) % 360;
   const box = h('div', { class: 'thumb ' + cls, style: { '--hue': hue } }, h('span', { class: 'th-em' }, r.icon || '🍽️'));
   if (r.img) {
-    const im = h('img', { src: r.img, alt: r.title, loading: 'lazy', decoding: 'async', referrerpolicy: 'no-referrer' });
+    const im = h('img', { alt: r.title, loading: 'lazy', decoding: 'async', referrerpolicy: 'no-referrer' });
+    if (r.thumb && cls !== 'big') { if (!/\bsm\b/.test(cls)) { im.sizes = '(max-width: 560px) 46vw, 340px'; im.srcset = r.thumb + ' 480w, ' + r.img + ' 1000w'; } im.src = r.thumb; }   /* poza mică în liste, cea mare pe ecrane dense */
+    else im.src = r.img;
     let tries = 0;
     im.addEventListener('load', () => { if (/^https?:/.test(r.img)) imgOK = true; });   /* dovadă că rețeaua merge; pozele locale nu contează */
     im.addEventListener('error', () => {
       if (!tries++) { setTimeout(() => { im.src = r.img; }, 1800); return; }   /* o a doua încercare, apoi renunță */
       im.remove();
-      if (!r.photo && imgOK && navigator.onLine) { NOIMG.add(r.n); const c = box.closest('.rcard'); if (c) c.remove(); }
+      if (/^https?:/.test(r.img) && imgOK && navigator.onLine) { NOIMG.add(r.n); const c = box.closest('.rcard'); if (c) c.remove(); }
     });
     box.append(im);
   }

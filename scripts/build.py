@@ -4,8 +4,13 @@ import json, base64, pathlib, datetime
 R = pathlib.Path(__file__).resolve().parent.parent
 rd = lambda p: (R / p).read_text(encoding='utf-8')
 recipes = json.load(open(R/'data/recipes.json', encoding='utf-8'))
+fame = {n: i for i, n in enumerate(json.load(open(R/'data/fame.json')))}   # cele mai celebre preparate primele; rețetele proprii (1-50) la coada secțiunii
+recipes.sort(key=lambda r: (fame.get(r['n'], 9999 if r['n'] > 50 else 99999), r['n']))
+LEAN = ('steps_raw', 'kind', 'source', 'photo', 'imgSource', 'suggested', 'notion', 'id', 'benefit_src')   # date interne, nu ajung în pagină
+for r in recipes:
+    for k in LEAN: r.pop(k, None)
 aisles = json.load(open(R/'data/aisles.json', encoding='utf-8'))
-meta = {'count': len(recipes), 'notion_count': sum(1 for r in recipes if r.get('notion')), 'src_count': sum(1 for r in recipes if r.get('source')), 'sug_count': sum(1 for r in recipes if r.get('suggested')), 'synced': '07.12.2026', 'notion': 'https://app.notion.com/p/3f871711010381689698e2b4519869c0'}
+meta = {'count': len(recipes)}
 css = '\n'.join(rd(f'src/{f}') for f in ['fonts.css', 'dashivo/styles.css', 'dashivo/themes.css', 'dashivo/shell.css', 'app.css', 'dashivo/standard.css'])
 js = '\n'.join(rd(f'src/js/{f}') for f in sorted(p.name for p in (R/'src/js').glob('*.js')))
 logo = 'data:image/png;base64,' + base64.b64encode((R/'src/dashivo/assets/logo.png').read_bytes()).decode()

@@ -24,7 +24,7 @@ function buildShell() {
   });
   side.replaceChildren(h('button', { class: 'ico-btn side-close', 'aria-label': 'Închide meniul', onclick: closeSide }, ic('x')),
     h('div', { class: 'brand' }, h('div', { class: 'brand-logo' }, h('img', { class: 'logo-red', src: window.__LOGO__, alt: 'Dashivo' }), h('img', { class: 'logo-white', src: window.__LOGOW__, alt: '' })), h('div', { class: 'brand-app' }, 'REȚETE')), nav,
-    h('div', { class: 'side-foot' }, 'DASHIVO', h('br'), 'REȚETE · v2.1'));
+    h('div', { class: 'side-foot' }, 'DASHIVO', h('br'), 'REȚETE · v3.0'));
   const pop = h('div', { class: 'pop', id: 'theme-pop' }), lpop = h('div', { class: 'pop', id: 'lang-pop' });
   const drawPop = () => pop.replaceChildren(h('div', { class: 'pop-t' }, 'Alege designul'), THEMES.map(t => h('button', { class: 'ti' + (S.theme === t.id ? ' on' : ''), onclick: () => { applyTheme(t.id); drawPop(); pop.classList.remove('on'); render(); } }, h('b', {}, t.name), h('small', {}, t.desc))));
   $('#top').replaceChildren(h('button', { class: 'ico-btn burger', id: 'side-toggle', 'aria-label': 'Meniu', onclick: toggleSide }, ic('menu')),
@@ -89,7 +89,7 @@ function openPalette() {
   const mark = () => { [...list.children].forEach((c, i) => c.classList.toggle('on', i === idx)); const c = list.children[idx]; if (c && c.scrollIntoView) c.scrollIntoView({ block: 'nearest' }); };
   const draw = () => {
     const q = fold(inp.value.trim()); list.replaceChildren();
-    const rs = DATA.filter(r => !q || fold(r.title + ' ' + r.ingredients.join(' ') + ' ' + r.proteins.join(' ')).includes(q)).slice(0, q ? 12 : 5).map(r => ({ t: pad(r.n) + ' · ' + r.title, s: DIETS[r.diet] + (r.minutes ? ' · ' + r.minutes + ' min' : ''), fn: () => go('reteta/' + r.n), r }));
+    const rs = DATA.filter(r => !q || fold(r.title + ' ' + r.ingredients.join(' ') + ' ' + r.proteins.join(' ')).includes(q)).slice(0, q ? 12 : 5).map(r => ({ t: r.title, s: DIETS[r.diet] + (r.minutes ? ' · ' + r.minutes + ' min' : ''), fn: () => go('reteta/' + r.n), r }));
     items = [...rs, ...[...pages, ...acts].filter(x => !q || fold(x.t).includes(q))];
     if (!items.length) list.append(h('div', { class: 'empty' }, 'Nimic găsit'));
     items.forEach((x, i) => list.append(h('div', { class: 'it' + (i === idx ? ' on' : ''), onclick: () => { close(); x.fn(); } }, x.r ? thumb(x.r, 'sm') : null, h('div', { class: 'grow' }, h('b', {}, x.t)), h('small', {}, x.s))));

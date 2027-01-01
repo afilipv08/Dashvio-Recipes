@@ -196,7 +196,7 @@ function pickRecipe(title, slot, onPick, onText) {
   const draw = () => {
     bar.replaceChildren(SLOT_BY[slot] ? chipT('Doar ce se potrivește preferințelor', only, () => { only = !only; draw(); }) : null,
       onText ? ['Mănânc în oraș', 'Resturi din frigider', 'Comandăm mâncare'].map(t => chipT(t, false, () => { d.close(); onText(t); })) : null);
-    const q = fold(inp.value.trim()), all = pool().filter(r => (!q || hayOf(r).includes(q)) && (!only || fit(r))).sort((a, b) => (S.fav[b.n] ? 1 : 0) - (S.fav[a.n] ? 1 : 0) || a.n - b.n);
+    const q = fold(inp.value.trim()), all = pool().filter(r => (!q || hayOf(r).includes(q)) && (!only || fit(r))).sort((a, b) => (S.fav[b.n] ? 1 : 0) - (S.fav[a.n] ? 1 : 0) || a.rk - b.rk);
     list.replaceChildren(all.slice(0, 60).map(r => h('button', { type: 'button', class: 'it', onclick: () => { d.close(); onPick(r.n); } }, thumb(r, 'sm'), h('span', { class: 'grow' }, h('b', {}, r.title), h('small', {}, DIETS[r.diet] + ' · ' + r.minutes + ' min')), S.fav[r.n] ? h('small', {}, '♥') : null)),
       all.length ? null : h('div', { class: 'empty' }, only ? 'Nicio rețetă potrivită. Oprește filtrul de mai sus ca să vezi toate rețetele.' : 'Nimic găsit'),
       q && onText ? h('button', { type: 'button', class: 'it', onclick: () => { d.close(); onText(inp.value.trim()); } }, ic('plus', 16), h('span', { class: 'grow' }, tf('Adaugă ca text: „{0}”', inp.value.trim()))) : null);

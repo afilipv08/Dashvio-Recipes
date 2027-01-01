@@ -4,6 +4,7 @@ parse ingredient quantities, derive tags (protein, diet, speed, meal) and shoppi
 Everything derived is computed from the recipe text; nothing is invented."""
 import re
 import json, glob, re, unicodedata, sys, os
+from steps import split as split_step
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 def fold(s):
@@ -99,6 +100,8 @@ SPICE = {'oregano': 'oregano', 'cimbru': 'cimbru', 'curry': 'curry', 'turmeric':
 
 # reguli verificate primele: nume care altfel ar fi prinse de un cuvânt din interior (ex. „ulei de măsline” → măsline)
 FIRST_CANON = [
+ (r'faina de migdale', 'făină de migdale', 'bacanie'), (r'ton proaspat', 'ton proaspăt', 'peste'), (r'ghimbir murat', 'ghimbir murat', 'conserve'), (r'apa minerala', 'apă minerală', 'bauturi'), (r'clatite chinezesti', 'clătite chinezești', 'panificatie'),
+ (r'tequila|\bgin\b|campari|vermut|bourbon|triple sec|kirsch|vodca|lichior de cafea|rom alb', None, 'bauturi'), (r'angostura', 'angostura bitter', 'bauturi'), (r'crema de cocos', 'cremă de cocos', 'conserve'), (r'suc de ananas', 'suc de ananas', 'bauturi'),
  (r'topinambur', 'topinambur', 'legume'), (r'leurda', 'leurdă', 'legume'), (r'galangal', 'galangal', 'condimente'), (r'maghiran', 'maghiran', 'condimente'), (r'sangerete', 'sângerete', 'carne'), (r'manchego', 'manchego', 'lactate'),
  (r'faina de tapioca', 'făină de tapioca', 'bacanie'), (r'ulei de cocos', 'ulei de cocos', 'uleiuri'), (r'sirop de ghimbir', 'sirop de ghimbir', 'bacanie'), (r'mazare uscata', 'mazăre uscată', 'leguminoase'), (r'seminte de fenicul', 'semințe de fenicul', 'condimente'),
  (r'baton de vanilie', 'baton de vanilie', 'bacanie'), (r'supa crema de rosii', 'supă cremă de roșii', 'conserve'),
@@ -120,11 +123,13 @@ FIRST_CANON = [
  (r'lizano', 'sos Lizano', 'uleiuri'), (r'paine lunga alba', 'pâine albă', 'panificatie'), (r'rosii uscate', 'roșii uscate', 'conserve'), (r'mazare pastai', 'mazăre păstăi', 'legume'),
 ]
 
+def f_name(n): return re.sub(r'\s*\(.*?\)', '', n).strip()
+
 def canon(name, qty):
     f = fold(name)
     f = re.sub(r'\(.*?\)', '', f).strip()
     for pat, c, aisle in FIRST_CANON:
-        if re.search(pat, f): return c, aisle
+        if re.search(pat, f): return (c or f_name(name)), aisle
     if re.search(r'lamai|lime', f):
         return ('lămâie' if 'lamai' in f else 'lime'), 'legume'
     for pat, c, aisle in NEW_CANON + CANON:
@@ -205,10 +210,10 @@ def derive(r):
 BREAKFAST = {16, 22, 48}
 
 # ---- advanced-filter attributes (orientative, derived from text) ----
-GLUTEN = r'freekeh|\bgrau\b|rigatoni|cannelloni|baghet|wonton|placinta|\bpane\b|fettuccine|farfalle|macaroni|faina|paste|spaghete|penne|fusilli|linguine|tagliatelle|macaroane|lasagna|gnocchi|orzo|taitei|fidea|noodles|ramen|udon|cuscus|couscous|bulgur|orz\b|gris\b|seitan|paine|lipii|lipie|tortilla|pita|bagel|chifle|focaccia|aluat|foi de|crutoane|pesmet|panko|biscuiti|piscoturi|fursec|sos de soia|tamari|ovaz|fulgi de ovaz|tortellini|ravioli|naan|chapati|grisine|waffles|tostadas|bere|malț|malt|croissant|brioșă|briosa|clatite|pancake|wafe|cozonac|covrig|pizza|burger|bun\b|brioche|seitan|hoisin|worcestershire|kataifi|filo'
+GLUTEN = r'freekeh|foietaj|granola|\bgrau\b|rigatoni|cannelloni|baghet|wonton|placinta|\bpane\b|fettuccine|farfalle|macaroni|faina|paste|spaghete|penne|fusilli|linguine|tagliatelle|macaroane|lasagna|gnocchi|orzo|taitei|fidea|noodles|ramen|udon|cuscus|couscous|bulgur|orz\b|gris\b|seitan|paine|lipii|lipie|tortilla|pita|bagel|chifle|focaccia|aluat|foi de|crutoane|pesmet|panko|biscuiti|piscoturi|fursec|sos de soia|tamari|ovaz|fulgi de ovaz|tortellini|ravioli|naan|chapati|grisine|waffles|tostadas|bere|malț|malt|croissant|brioșă|briosa|clatite|pancake|wafe|cozonac|covrig|pizza|burger|bun\b|brioche|seitan|hoisin|worcestershire|kataifi|filo'
 LACTOSE = r'manchego|aluat pentru tarta|foietaj|chefir|stilton|burduf|gouda|emmental|gruyere|dulce de leche|lapte batut|lapte condensat|\blapte\b|iaurt|branza|unt\b|\bunt |smantana|frisca|parmezan|mozzarella|mascarpone|ricotta|cascaval|ghee|zara|inghetata|paneer|feta|halloumi|cottage|skyr|kefir|crema de branza|cheddar|gorgonzola|pecorino|brie|camembert|telemea|urda|lapte condensat|caramel|ciocolata cu lapte|mascarpone|sos alb|bechamel|queso|cream cheese|labneh|burrata|unt de'
-EGGS = r'aluat pentru tarta|\bou\b|\boua\b|\bouă\b|galbenus|albus|maioneza|aioli|bezele|merengue|carbonara|tempura'
-NUTS = r'\bpin\b|\bnuci\b|\bnuca\b(?! de cocos)|migdale|alune|arahide|fistic|caju|pecan|macadamia|\bpini\b|nutella|praline|marzipan|tahini(?!x)|unt de arahide|unt de migdale|baklava|pesto'
+EGGS = r'inghetata de|mingi de inghetata|waffles|thousand island|sos burger|sos tartar|taitei de (casa|ou)|bagels|brioche|aluat pentru tarta|\bou\b|\boua\b|\bouă\b|galbenus|albus|maioneza|aioli|bezele|merengue|carbonara|tempura'
+NUTS = r'granola|\bpin\b|\bnuci\b|\bnuca\b(?! de cocos)|migdale|alune|arahide|fistic|caju|pecan|macadamia|\bpini\b|nutella|praline|marzipan|tahini(?!x)|unt de arahide|unt de migdale|baklava|pesto'
 SUGAR = r'dulce de leche|lapte condensat|zahar|miere|sirop|dulceata|\bgem\b|ciocolat|nutella|caramel|melasa|ketchup|sos bbq|sos dulce|piscoturi|biscuiti|fursec|inghetata|\bsuc de\b|cola\b|prosecco|aperol|\bvin\b|vin fiert|bere|lichior|vodca|rom alb|curmale|bezele|magiun|compot|sos hoisin|mirin|granola|sirop'
 SPICY = r'sos picant|piper sichuan|habanero|iute|chili|harissa|cayenne|jalapeno|sriracha|gochujang|gochugaru|wasabi|pasta de curry|curry|tabasco|peperoncino|piper cayenne|chipotle|sambal|laksa|massaman|kimchi|ras el hanout|garam masala|paprika iute|hrean|cajun|five spice|tandoori|arrabbiata|diavola|ardei iute'
 METHODS = [('cuptor', r'cuptor|coace|\bcopt|gratinat|la cuptor|airfryer|air fryer'), ('tigaie', r'tigaie|wok|sote|calit|rumeni|prajit|prajeste|rumenesti|griddle|plita'),
@@ -256,8 +261,11 @@ def main():
     rf = os.path.join(ROOT, 'data', 'sourced', 'replace.json'); rep = json.load(open(rf, encoding='utf-8')) if os.path.exists(rf) else {}
     for r in recs:
         if str(r['n']) in rep: r.update(rep[str(r['n'])]); r.pop('level', None)
+    # doar preparate celebre: numerele din exclude.json nu ajung pe site
+    exc = set(json.load(open(os.path.join(ROOT, 'data', 'exclude.json')))); recs = [r for r in recs if r['n'] not in exc]
     recs.sort(key=lambda r: r['n'])
     for r in recs:
+        r['steps_raw'] = r['steps']; r['steps'] = [x for s in r['steps'] for x in split_step(s)]
         ings = []
         for line in r['ingredients']:
             ings += parse_ing(line)
@@ -285,6 +293,10 @@ def main():
             r['photo'] = {k: ph[k] for k in ('file', 'page', 'author', 'license', 'licenseUrl', 'item')}
         else:
             r.setdefault('photo', None)
+    # fotografii profesionale păstrate în repo: au prioritate peste orice altă poză
+    pro = json.load(open(os.path.join(ROOT, 'data', 'pro.json')))
+    for r in recs:
+        if str(r['n']) in pro: r.update(img='img/pro/%d.webp' % r['n'], thumb='img/pro/s/%d.webp' % r['n'], imgSource=None, photo=None)
     # regula site-ului: nicio rețetă fără fotografie și nicio fotografie folosită de două ori
     nop = [r['n'] for r in recs if not r.get('img')]; im = [r['img'] for r in recs]; tt = [fold(r['title']) for r in recs]
     assert not nop, ('fără fotografie (scripts/prune.py --nophoto)', nop)

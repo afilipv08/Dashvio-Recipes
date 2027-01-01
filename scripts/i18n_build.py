@@ -6,6 +6,7 @@ Formate (câmpuri separate prin |, ordinea limbilor: en de fr es it):
   titles_*.txt  n|en|de|fr|es|it            steps_*.txt  n.k|en|de|fr|es|it
 Raportează ce lipsește (sursă fără traducere) cu: python3 scripts/i18n_build.py --report"""
 import json, re, sys, pathlib, collections
+from steps import split as split_step
 R = pathlib.Path(__file__).resolve().parent.parent; D = R/'data/i18n'
 LANGS = ['en', 'de', 'fr', 'es', 'it']
 rd = lambda n: (D/n).read_text(encoding='utf-8').split('\n')
@@ -14,6 +15,8 @@ dat = [l for l in rd('src_dat.txt') if l]
 titles = dict(l.split('\t', 1) for l in rd('src_titles.tsv') if l)
 steps = dict(l.split('\t', 1) for l in rd('src_steps.tsv') if l)
 out = collections.OrderedDict(); bad = []
+EXC = {str(n) for n in json.load(open(R/'data/exclude.json'))}   # rețete scoase de pe site: traducerile lor se sar
+RCP = json.load(open(R/'data/recipes.json', encoding='utf-8')); USED = set(dat) | set(titles.values()) | set(steps.values())
 def put(src, vals, where):
     if len(vals) != 5 or not all(v.strip() for v in vals): bad.append((where, src[:40], len(vals))); return
     out[src] = [v.strip() for v in vals]
@@ -22,6 +25,8 @@ for f in sorted((D/'tr').glob('*.txt')):
     for ln, line in enumerate(f.read_text(encoding='utf-8').split('\n'), 1):
         if not line.strip(): continue
         p = line.split('|')
+        if kind in ('titles', 'steps') and p[0].split('.')[0] in EXC: continue
+        if f.name == 'dat_sourced.txt' and p[0] not in USED: continue
         if kind == 'dat': put(p[0], p[1:], f.name + ':%d' % ln)
         elif kind == 'ui':
             try: put(ui[int(p[0]) - 1], p[1:], f.name + ':%d' % ln)
@@ -32,7 +37,15 @@ for f in sorted((D/'tr').glob('*.txt')):
         elif kind == 'steps':
             if p[0] in steps: put(steps[p[0]], p[1:], f.name + ':%d' % ln)
             else: bad.append((f.name, p[0], 0))
-srcs = list(out)
+# pașii sunt afișați câte o propoziție: se adaugă și traducerea fiecărei propoziții
+for s, vals in list(out.items()):
+    a = split_step(s)
+    if len(a) < 2: continue
+    b = [split_step(v) for v in vals]
+    if all(len(x) == len(a) for x in b):
+        for i, x in enumerate(a): out.setdefault(x, [y[i] for y in b])
+    elif s in set(steps.values()) or s in {q for r in json.load(open(R/'data/recipes.json', encoding='utf-8')) for q in r.get('steps_raw', [])}: bad.append(('propoziții', s[:60], [len(a)] + [len(x) for x in b]))
+srcs = [s for s in out if not re.search(r'Notion|Claude|Wikimedia|NHLBI|Public Domain', s)]   # texte vechi despre origine, scoase din site
 json.dump(srcs, open(D/'src.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
 for i, L in enumerate(LANGS):
     json.dump([out[s][i] for s in srcs], open(D/(L + '.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
