@@ -176,33 +176,6 @@
   "cat": "paste",
   "cuisine": "Italia",
   "level": "Ușor",
-  "title": "Paste cu pesto genovese",
-  "icon": "🌿",
-  "time": "20 minute",
-  "servings": 2,
-  "ingredients": [
-   "200 g linguine",
-   "60 g busuioc proaspăt",
-   "30 g pin",
-   "30 g parmezan ras",
-   "1 cățel usturoi",
-   "80 ml ulei de măsline",
-   "Sare"
-  ],
-  "steps": [
-   "Mixează busuiocul, pinii, usturoiul, parmezanul și uleiul până obții un pesto fin, cu un praf de sare.",
-   "Fierbe pastele conform ambalajului și păstrează puțină apă de la fiert.",
-   "Amestecă pastele cu pestoul și 2–3 linguri de apă, ca sosul să se lege."
-  ],
-  "n": 131,
-  "kind": "rețetă clasică internațională",
-  "suggested": true,
-  "cooked": false
- },
- {
-  "cat": "paste",
-  "cuisine": "Italia",
-  "level": "Ușor",
   "title": "Paste alla puttanesca",
   "icon": "🍝",
   "time": "25 minute",
@@ -250,125 +223,6 @@
    "Amestecă pastele în sos, cu puțină apă de la fiert, până devin lucioase."
   ],
   "n": 133,
-  "kind": "rețetă clasică internațională",
-  "suggested": true,
-  "cooked": false
- },
- {
-  "cat": "paste",
-  "cuisine": "Italia",
-  "level": "Mediu",
-  "title": "Risotto ai funghi",
-  "icon": "🍄",
-  "time": "40 minute",
-  "servings": 2,
-  "ingredients": [
-   "180 g orez arborio",
-   "250 g ciuperci",
-   "1 ceapă",
-   "1 litru supă de legume fierbinte",
-   "100 ml vin alb",
-   "40 g unt",
-   "50 g parmezan ras",
-   "2 linguri ulei de măsline",
-   "Pătrunjel",
-   "Sare, piper"
-  ],
-  "steps": [
-   "Sotează ciupercile tăiate felii în ulei 6–8 minute, până se rumenesc; pune-le deoparte.",
-   "Înmoaie ceapa mărunțită în unt 3 minute, adaugă orezul și amestecă 1 minut, apoi vinul.",
-   "Adaugă supa câte o polonică, amestecând, timp de 18–20 de minute, până orezul e cremos dar cu miez.",
-   "Adaugă ciupercile, untul rămas și parmezanul; lasă 2 minute acoperit și servește cu pătrunjel."
-  ],
-  "n": 134,
-  "kind": "rețetă clasică internațională",
-  "suggested": true,
-  "cooked": false
- },
- {
-  "cat": "paste",
-  "cuisine": "Italia",
-  "level": "Mediu",
-  "title": "Risotto alla milanese",
-  "icon": "🍚",
-  "time": "40 minute",
-  "servings": 2,
-  "ingredients": [
-   "180 g orez arborio",
-   "1 ceapă mică",
-   "900 ml supă de legume fierbinte",
-   "1 vârf de linguriță de șofran",
-   "100 ml vin alb",
-   "40 g unt",
-   "60 g parmezan ras",
-   "Sare"
-  ],
-  "steps": [
-   "Înmoaie șofranul în puțină supă caldă.",
-   "Călește ceapa în jumătate din unt 3 minute, adaugă orezul și vinul și amestecă până se evaporă.",
-   "Adaugă supa câte o polonică, 18–20 de minute, apoi șofranul în ultimele 5 minute.",
-   "Amestecă la final untul rămas și parmezanul."
-  ],
-  "n": 135,
-  "kind": "rețetă clasică internațională",
-  "suggested": true,
-  "cooked": false
- },
- {
-  "cat": "paste",
-  "cuisine": "Italia",
-  "level": "Mediu",
-  "title": "Spaghete allo scoglio (cu fructe de mare)",
-  "icon": "🦐",
-  "time": "35 minute",
-  "servings": 2,
-  "ingredients": [
-   "200 g spaghete",
-   "200 g creveți",
-   "200 g midii",
-   "150 g calmar",
-   "300 g roșii la conservă",
-   "3 căței usturoi",
-   "100 ml vin alb",
-   "3 linguri ulei de măsline",
-   "Pătrunjel",
-   "Ardei iute"
-  ],
-  "steps": [
-   "Călește usturoiul și ardeiul iute în ulei, adaugă calmarul tăiat rondele 2 minute, apoi vinul.",
-   "Adaugă roșiile și fierbe 10 minute; adaugă midiile acoperite 4 minute, până se deschid, apoi creveții 2–3 minute.",
-   "Fierbe spaghetele, amestecă-le în sos și presară pătrunjel."
-  ],
-  "n": 136,
-  "kind": "rețetă clasică internațională",
-  "suggested": true,
-  "cooked": false
- },
- {
-  "cat": "paste",
-  "cuisine": "Italia",
-  "level": "Mediu",
-  "title": "Gnocchi de cartofi cu unt și salvie",
-  "icon": "🥔",
-  "time": "60 minute",
-  "servings": 2,
-  "ingredients": [
-   "500 g cartofi",
-   "150 g făină",
-   "1 ou",
-   "60 g unt",
-   "8 frunze de salvie",
-   "40 g parmezan ras",
-   "Nucșoară",
-   "Sare"
-  ],
-  "steps": [
-   "Fierbe cartofii cu coajă 25 de minute, curăță-i și paseaz-i fin cât sunt calzi.",
-   "Frământă cartofii cu făina, oul, sare și nucșoară într-un aluat moale; rulează în sulițe și taie bucăți mici.",
-   "Fierbe gnocchii în apă cu sare până ies la suprafață, aproximativ 2 minute.",
-   "Topește untul cu salvia până se rumenește ușor, adaugă gnocchii 1 minut și parmezan."
-  ],
-  "n": 137,
   "kind": "rețetă clasică internațională",
   "suggested": true,
   "cooked": false
@@ -543,33 +397,6 @@
   "cooked": false
  },
  {
-  "cat": "paste",
-  "cuisine": "Italia",
-  "level": "Mediu",
-  "title": "Spaghete cu roșii cherry și ricotta",
-  "icon": "🍝",
-  "time": "25 minute",
-  "servings": 2,
-  "ingredients": [
-   "200 g spaghete",
-   "250 g roșii cherry",
-   "150 g ricotta",
-   "2 căței usturoi",
-   "3 linguri ulei de măsline",
-   "Busuioc",
-   "Sare, piper"
-  ],
-  "steps": [
-   "Rumenește roșiile cherry întregi în ulei cu usturoiul 8 minute, până se sparg.",
-   "Fierbe spaghetele și păstrează puțină apă de la fiert.",
-   "Amestecă pastele cu roșiile, ricotta și apa de la fiert; presară busuioc."
-  ],
-  "n": 144,
-  "kind": "rețetă clasică internațională",
-  "suggested": true,
-  "cooked": false
- },
- {
   "cat": "asia",
   "cuisine": "Thailanda",
   "level": "Mediu",
@@ -628,36 +455,6 @@
    "Prăjește ouăle ochiuri; așază totul peste orez și adaugă gochujang."
   ],
   "n": 146,
-  "kind": "rețetă clasică internațională",
-  "suggested": true,
-  "cooked": false
- },
- {
-  "cat": "asia",
-  "cuisine": "China",
-  "level": "Mediu",
-  "title": "Pui Kung Pao",
-  "icon": "🌶️",
-  "time": "30 minute",
-  "servings": 2,
-  "ingredients": [
-   "300 g piept de pui",
-   "60 g alune prăjite",
-   "4 ardei iuți uscați",
-   "2 linguri sos de soia",
-   "1 lingură oțet",
-   "1 lingură zahăr",
-   "1 linguriță amidon de porumb",
-   "3 fire ceapă verde",
-   "2 căței usturoi",
-   "2 linguri ulei vegetal"
-  ],
-  "steps": [
-   "Taie puiul cubulețe și amestecă-l cu amidonul și o lingură de sos de soia.",
-   "Prăjește ardeii iuți în ulei 30 de secunde, apoi puiul 5 minute.",
-   "Adaugă usturoiul, ceapa, restul sosului de soia, oțetul și zahărul 2 minute; la final alunele."
-  ],
-  "n": 147,
   "kind": "rețetă clasică internațională",
   "suggested": true,
   "cooked": false
@@ -835,37 +632,6 @@
    "Adaugă legumele, sosul de pește și zahărul și fierbe 12 minute; servește cu orez și busuioc."
   ],
   "n": 153,
-  "kind": "rețetă clasică internațională",
-  "suggested": true,
-  "cooked": false
- },
- {
-  "cat": "asia",
-  "cuisine": "China",
-  "level": "Mediu",
-  "title": "Pui dulce-acrișor",
-  "icon": "🍍",
-  "time": "40 minute",
-  "servings": 2,
-  "ingredients": [
-   "300 g piept de pui",
-   "1 ardei gras",
-   "150 g ananas la conservă",
-   "3 linguri ketchup",
-   "2 linguri oțet",
-   "2 linguri zahăr",
-   "1 lingură sos de soia",
-   "4 linguri amidon de porumb",
-   "1 ou",
-   "Ulei vegetal pentru prăjit"
-  ],
-  "steps": [
-   "Taie puiul cubulețe, tăvălește-l prin ou și amidon.",
-   "Prăjește bucățile în ulei încins 4–5 minute până sunt aurii.",
-   "Fierbe ketchupul, oțetul, zahărul și sosul de soia 3 minute; adaugă ardeiul și ananasul.",
-   "Amestecă puiul în sos chiar înainte de servire."
-  ],
-  "n": 154,
   "kind": "rețetă clasică internațională",
   "suggested": true,
   "cooked": false
@@ -1356,63 +1122,6 @@
   "cooked": false
  },
  {
-  "cat": "india",
-  "cuisine": "India",
-  "level": "Ușor",
-  "title": "Naan cu usturoi",
-  "icon": "🫓",
-  "time": "45 minute",
-  "servings": 4,
-  "ingredients": [
-   "250 g făină",
-   "120 g iaurt",
-   "1 linguriță praf de copt",
-   "1 linguriță zahăr",
-   "2 căței usturoi",
-   "30 g unt",
-   "Coriandru",
-   "Sare"
-  ],
-  "steps": [
-   "Amestecă făina, iaurtul, praful de copt, zahărul, sarea și puțină apă într-un aluat moale; lasă 30 de minute.",
-   "Împarte în 4, întinde în ovale și coace pe tigaie foarte încinsă 2 minute pe fiecare parte.",
-   "Unge cu unt topit cu usturoi și coriandru."
-  ],
-  "n": 171,
-  "kind": "rețetă clasică internațională",
-  "suggested": true,
-  "cooked": false
- },
- {
-  "cat": "india",
-  "cuisine": "India",
-  "level": "Mediu",
-  "title": "Korma de legume",
-  "icon": "🍛",
-  "time": "45 minute",
-  "servings": 2,
-  "ingredients": [
-   "300 g legume mixte (conopidă, morcov, cartof)",
-   "1 ceapă",
-   "150 ml lapte de cocos",
-   "50 g migdale",
-   "1 lingură ghimbir ras",
-   "2 căței usturoi",
-   "2 lingurițe garam masala",
-   "2 linguri ulei vegetal",
-   "Sare"
-  ],
-  "steps": [
-   "Mixează ceapa cu migdalele, usturoiul și ghimbirul într-o pastă.",
-   "Prăjește pasta în ulei cu garam masala 6 minute.",
-   "Adaugă legumele tăiate cubulețe și 150 ml apă, fierbe 12 minute, apoi laptele de cocos 5 minute."
-  ],
-  "n": 172,
-  "kind": "rețetă clasică internațională",
-  "suggested": true,
-  "cooked": false
- },
- {
   "cat": "mediterana",
   "cuisine": "Grecia",
   "level": "Avansat",
@@ -1651,38 +1360,6 @@
    "Taie puiul fâșii și rulează-l în lipii cu legume, murături și sos."
   ],
   "n": 180,
-  "kind": "rețetă clasică internațională",
-  "suggested": true,
-  "cooked": false
- },
- {
-  "cat": "mediterana",
-  "cuisine": "Maroc",
-  "level": "Mediu",
-  "title": "Tagine de pui cu măsline și lămâie murată",
-  "icon": "🍋",
-  "time": "70 minute",
-  "servings": 4,
-  "ingredients": [
-   "500 g pulpe de pui",
-   "2 cepe",
-   "3 căței usturoi",
-   "1 linguriță ghimbir măcinat",
-   "1 linguriță turmeric",
-   "1 linguriță scorțișoară",
-   "1 vârf de șofran",
-   "80 g măsline verzi",
-   "1 lămâie",
-   "Coriandru proaspăt",
-   "2 linguri ulei de măsline"
-  ],
-  "steps": [
-   "Rumenește puiul în ulei 6 minute pe fiecare parte și pune-l deoparte.",
-   "Călește ceapa și usturoiul cu condimentele 5 minute.",
-   "Adaugă puiul, 300 ml apă și lămâia tăiată felii; fierbe acoperit 35 de minute.",
-   "Adaugă măslinele și coriandrul pentru ultimele 5 minute."
-  ],
-  "n": 181,
   "kind": "rețetă clasică internațională",
   "suggested": true,
   "cooked": false
@@ -2050,38 +1727,6 @@
   "cat": "mexic",
   "cuisine": "Mexic",
   "level": "Mediu",
-  "title": "Tacos cu pui și salsa",
-  "icon": "🌮",
-  "time": "40 minute",
-  "servings": 2,
-  "ingredients": [
-   "400 g piept de pui",
-   "8 tortilla mici",
-   "1 lingură boia",
-   "1 linguriță chimen",
-   "1 linguriță oregano",
-   "Suc de lime",
-   "3 roșii",
-   "1 ceapă roșie",
-   "1 ardei iute",
-   "Coriandru",
-   "Ulei"
-  ],
-  "steps": [
-   "Marinează puiul tăiat fâșii cu condimente, lime și ulei 20 de minute.",
-   "Rumenește 6–8 minute în tigaie încinsă.",
-   "Amestecă roșiile, ceapa, ardeiul iute, coriandrul și lime pentru salsa.",
-   "Servește în tortilla calde."
-  ],
-  "n": 195,
-  "kind": "rețetă clasică internațională",
-  "suggested": true,
-  "cooked": false
- },
- {
-  "cat": "mexic",
-  "cuisine": "Mexic",
-  "level": "Mediu",
   "title": "Fajitas cu vită și ardei",
   "icon": "🌮",
   "time": "35 minute",
@@ -2131,35 +1776,6 @@
    "Servește cu salsa și smântână."
   ],
   "n": 197,
-  "kind": "rețetă clasică internațională",
-  "suggested": true,
-  "cooked": false
- },
- {
-  "cat": "mexic",
-  "cuisine": "Mexic",
-  "level": "Mediu",
-  "title": "Enchiladas cu pui și sos roșu",
-  "icon": "🌯",
-  "time": "55 minute",
-  "servings": 2,
-  "ingredients": [
-   "300 g pui fiert",
-   "6 tortilla",
-   "400 g roșii pasate",
-   "1 ceapă",
-   "2 căței usturoi",
-   "1 lingură pudră de chili",
-   "1 linguriță chimen",
-   "150 g cașcaval ras",
-   "Smântână"
-  ],
-  "steps": [
-   "Fierbe roșiile cu ceapa, usturoiul și condimentele 12 minute pentru sos.",
-   "Umple tortilla cu pui și puțin cașcaval și rulează.",
-   "Așază în tavă, toarnă sosul, adaugă cașcavalul și coace la 190°C 20 de minute."
-  ],
-  "n": 198,
   "kind": "rețetă clasică internațională",
   "suggested": true,
   "cooked": false
@@ -2299,34 +1915,6 @@
    "Adaugă ceapa, ardeiul iute și coriandrul; servește cu cartof dulce și porumb."
   ],
   "n": 203,
-  "kind": "rețetă clasică internațională",
-  "suggested": true,
-  "cooked": false
- },
- {
-  "cat": "mexic",
-  "cuisine": "Argentina",
-  "level": "Mediu",
-  "title": "Empanadas cu carne",
-  "icon": "🥟",
-  "time": "75 minute",
-  "servings": 4,
-  "ingredients": [
-   "250 g carne tocată de vită",
-   "1 ceapă",
-   "2 ouă fierte",
-   "50 g măsline",
-   "1 linguriță chimen",
-   "1 linguriță boia",
-   "12 foi de aluat pentru empanadas",
-   "1 ou pentru uns"
-  ],
-  "steps": [
-   "Rumenește ceapa și carnea cu chimen și boia 10 minute; răcește și amestecă cu ouă și măsline tăiate.",
-   "Pune umplutura pe fiecare foaie, îndoaie și sigilează cu furculița.",
-   "Unge cu ou și coace la 200°C 20 de minute."
-  ],
-  "n": 204,
   "kind": "rețetă clasică internațională",
   "suggested": true,
   "cooked": false
@@ -2756,89 +2344,6 @@
  },
  {
   "cat": "clasice",
-  "cuisine": "SUA",
-  "level": "Ușor",
-  "title": "Panini cu mozzarella, roșii și busuioc",
-  "icon": "🥪",
-  "time": "15 minute",
-  "servings": 2,
-  "ingredients": [
-   "4 felii ciabatta",
-   "150 g mozzarella",
-   "2 roșii",
-   "Busuioc",
-   "2 linguri ulei de măsline",
-   "Sare, piper"
-  ],
-  "steps": [
-   "Așază mozzarella, roșiile și busuiocul între felii.",
-   "Rumenește în grill sau tigaie presat 3 minute pe fiecare parte."
-  ],
-  "n": 220,
-  "kind": "rețetă clasică internațională",
-  "suggested": true,
-  "cooked": false
- },
- {
-  "cat": "clasice",
-  "cuisine": "Franța",
-  "level": "Mediu",
-  "title": "Croque monsieur",
-  "icon": "🥪",
-  "time": "25 minute",
-  "servings": 2,
-  "ingredients": [
-   "4 felii pâine",
-   "100 g șuncă",
-   "100 g cașcaval gruyère",
-   "30 g unt",
-   "30 g făină",
-   "250 ml lapte",
-   "Nucșoară"
-  ],
-  "steps": [
-   "Pregătește un bechamel din unt, făină și lapte, cu nucșoară.",
-   "Asamblează sandvișuri cu șuncă și cașcaval, acoperă cu bechamel și cașcaval.",
-   "Coace la 200°C 10 minute, până se rumenește."
-  ],
-  "n": 221,
-  "kind": "rețetă clasică internațională",
-  "suggested": true,
-  "cooked": false
- },
- {
-  "cat": "clasice",
-  "cuisine": "Vietnam",
-  "level": "Mediu",
-  "title": "Banh mi cu pui",
-  "icon": "🥖",
-  "time": "40 minute",
-  "servings": 2,
-  "ingredients": [
-   "2 baghete mici",
-   "300 g pui",
-   "1 morcov",
-   "½ ridiche albă",
-   "2 linguri oțet",
-   "1 lingură zahăr",
-   "2 linguri sos de soia",
-   "Maioneză",
-   "Castravete",
-   "Coriandru",
-   "Ardei iute"
-  ],
-  "steps": [
-   "Marinează morcovul și ridichea 15 minute în oțet cu zahăr și sare.",
-   "Rumenește puiul cu sos de soia 8 minute.",
-   "Umple baghetele cu maioneză, pui, castravete, legume murate și coriandru."
-  ],
-  "n": 222,
-  "kind": "rețetă clasică internațională",
-  "suggested": true,
-  "cooked": false
- },
- {
-  "cat": "clasice",
   "cuisine": "Italia",
   "level": "Mediu",
   "title": "Chicken parmigiana",
@@ -3055,58 +2560,6 @@
   "cat": "desert",
   "cuisine": "Franța",
   "level": "Ușor",
-  "title": "Mousse de ciocolată",
-  "icon": "🍫",
-  "time": "25 minute",
-  "servings": 4,
-  "ingredients": [
-   "150 g ciocolată neagră",
-   "3 ouă",
-   "200 ml frișcă",
-   "1 lingură zahăr"
-  ],
-  "steps": [
-   "Topește ciocolata și lasă-o să se răcească; amestecă gălbenușurile.",
-   "Bate albușurile cu zahărul spumă și frișca separat.",
-   "Încorporează delicat totul și răcește 3 ore."
-  ],
-  "n": 231,
-  "kind": "rețetă clasică internațională",
-  "suggested": true,
-  "cooked": false
- },
- {
-  "cat": "desert",
-  "cuisine": "SUA",
-  "level": "Ușor",
-  "title": "Banana bread",
-  "icon": "🍌",
-  "time": "70 minute",
-  "servings": 8,
-  "ingredients": [
-   "3 banane coapte",
-   "100 g unt topit",
-   "120 g zahăr brun",
-   "2 ouă",
-   "250 g făină",
-   "1 linguriță bicarbonat",
-   "Scorțișoară",
-   "Nuci"
-  ],
-  "steps": [
-   "Pisează bananele și amestecă cu untul, zahărul și ouăle.",
-   "Adaugă făina cu bicarbonatul și scorțișoara; încorporează nucile.",
-   "Coace la 175°C 50–55 de minute."
-  ],
-  "n": 232,
-  "kind": "rețetă clasică internațională",
-  "suggested": true,
-  "cooked": false
- },
- {
-  "cat": "desert",
-  "cuisine": "Franța",
-  "level": "Ușor",
   "title": "Clătite crêpes",
   "icon": "🥞",
   "time": "30 minute",
@@ -3188,34 +2641,6 @@
  },
  {
   "cat": "desert",
-  "cuisine": "SUA",
-  "level": "Ușor",
-  "title": "Fursecuri cu ciocolată (chocolate chip cookies)",
-  "icon": "🍪",
-  "time": "30 minute",
-  "servings": 12,
-  "ingredients": [
-   "125 g unt",
-   "100 g zahăr brun",
-   "50 g zahăr",
-   "1 ou",
-   "200 g făină",
-   "½ linguriță bicarbonat",
-   "150 g ciocolată cu bucăți",
-   "Sare"
-  ],
-  "steps": [
-   "Bate untul cu ambele zahăruri și oul.",
-   "Adaugă făina cu bicarbonatul și sarea, apoi ciocolata.",
-   "Formează bile, așază-le la distanță și coace la 180°C 10–12 minute."
-  ],
-  "n": 236,
-  "kind": "rețetă clasică internațională",
-  "suggested": true,
-  "cooked": false
- },
- {
-  "cat": "desert",
   "cuisine": "Franța",
   "level": "Mediu",
   "title": "Fondant de ciocolată (lava cake)",
@@ -3236,28 +2661,6 @@
    "Toarnă în forme unse și coace la 200°C 9–10 minute; răstoarnă imediat."
   ],
   "n": 237,
-  "kind": "rețetă clasică internațională",
-  "suggested": true,
-  "cooked": false
- },
- {
-  "cat": "desert",
-  "cuisine": "Italia",
-  "level": "Ușor",
-  "title": "Affogato (înghețată cu espresso)",
-  "icon": "☕",
-  "time": "5 minute",
-  "servings": 1,
-  "ingredients": [
-   "2 mingi de înghețată de vanilie",
-   "2 espresso fierbinți",
-   "Ciocolată rasă"
-  ],
-  "steps": [
-   "Pune înghețata în pahare.",
-   "Toarnă espresso fierbinte deasupra și servește imediat."
-  ],
-  "n": 238,
   "kind": "rețetă clasică internațională",
   "suggested": true,
   "cooked": false
@@ -3345,37 +2748,6 @@
  },
  {
   "cat": "supe",
-  "cuisine": "Vietnam",
-  "level": "Avansat",
-  "title": "Pho de vită",
-  "icon": "🍜",
-  "time": "150 minute",
-  "servings": 4,
-  "ingredients": [
-   "500 g carne de vită cu os",
-   "1,5 litri apă",
-   "1 ceapă",
-   "1 bucată de ghimbir",
-   "2 anason stelat",
-   "1 baton de scorțișoară",
-   "2 linguri sos de pește",
-   "200 g tăiței de orez",
-   "Germeni de fasole",
-   "Busuioc și coriandru",
-   "Lime"
-  ],
-  "steps": [
-   "Rumenește ceapa și ghimbirul pe flacără sau în cuptor.",
-   "Fierbe vita cu ele, anasonul și scorțișoara 2 ore, spumând; strecoară și adaugă sos de pește.",
-   "Fierbe tăițeii, adaugă vita feliată subțire, toarnă supa fierbinte și servește cu ierburi."
-  ],
-  "n": 242,
-  "kind": "rețetă clasică internațională",
-  "suggested": true,
-  "cooked": false
- },
- {
-  "cat": "supe",
   "cuisine": "Japonia",
   "level": "Avansat",
   "title": "Ramen cu ou și carne de porc",
@@ -3436,34 +2808,6 @@
  },
  {
   "cat": "supe",
-  "cuisine": "SUA",
-  "level": "Mediu",
-  "title": "Clam chowder cu midii și cartofi",
-  "icon": "🍲",
-  "time": "45 minute",
-  "servings": 2,
-  "ingredients": [
-   "500 g midii",
-   "3 cartofi",
-   "100 g bacon",
-   "1 ceapă",
-   "500 ml lapte",
-   "100 ml frișcă",
-   "30 g unt",
-   "Cimbru"
-  ],
-  "steps": [
-   "Rumenește bacon și ceapa 6 minute.",
-   "Adaugă cartofii cuburi, laptele și cimbrul și fierbe 15 minute.",
-   "Adaugă midiile fierte 3 minute și frișca."
-  ],
-  "n": 245,
-  "kind": "rețetă clasică internațională",
-  "suggested": true,
-  "cooked": false
- },
- {
-  "cat": "supe",
   "cuisine": "Grecia",
   "level": "Mediu",
   "title": "Supă avgolemono cu pui",
@@ -3512,35 +2856,6 @@
    "Amestecă gălbenușurile cu smântâna și adaugă în ciorbă; servește cu usturoi, oțet și ardei iute."
   ],
   "n": 247,
-  "kind": "rețetă clasică internațională",
-  "suggested": true,
-  "cooked": false
- },
- {
-  "cat": "supe",
-  "cuisine": "Ungaria",
-  "level": "Mediu",
-  "title": "Gulaș unguresc",
-  "icon": "🍲",
-  "time": "120 minute",
-  "servings": 4,
-  "ingredients": [
-   "500 g carne de vită",
-   "2 cepe",
-   "2 cartofi",
-   "1 ardei gras",
-   "2 linguri boia dulce",
-   "200 g roșii pasate",
-   "2 căței usturoi",
-   "1 linguriță chimen",
-   "Ulei"
-  ],
-  "steps": [
-   "Rumenește carnea cuburi, apoi ceapa 8 minute.",
-   "Adaugă boiaua, usturoiul, chimenul, roșiile și 800 ml apă; fierbe 1 oră.",
-   "Adaugă cartofii și ardeiul și fierbe încă 25 de minute."
-  ],
-  "n": 248,
   "kind": "rețetă clasică internațională",
   "suggested": true,
   "cooked": false
@@ -3659,35 +2974,6 @@
  },
  {
   "cat": "salate",
-  "cuisine": "Hawaii",
-  "level": "Ușor",
-  "title": "Poke bowl cu somon",
-  "icon": "🍣",
-  "time": "25 minute",
-  "servings": 2,
-  "ingredients": [
-   "150 g somon proaspăt",
-   "150 g orez pentru sushi",
-   "1 avocado",
-   "1 castravete",
-   "Edamame",
-   "3 linguri sos de soia",
-   "1 lingură ulei de susan",
-   "Susan",
-   "Alge nori"
-  ],
-  "steps": [
-   "Fierbe orezul și lasă-l să se răcească puțin.",
-   "Marinează somonul cuburi în sos de soia și ulei de susan 10 minute.",
-   "Așază orezul, somonul, avocado, castravetele și edamame în bol și presară susan."
-  ],
-  "n": 253,
-  "kind": "rețetă clasică internațională",
-  "suggested": true,
-  "cooked": false
- },
- {
-  "cat": "salate",
   "cuisine": "Italia",
   "level": "Ușor",
   "title": "Panzanella (salată de pâine și roșii)",
@@ -3738,31 +3024,6 @@
    "Amestecă cu papaya, fasolea, roșiile și alunele."
   ],
   "n": 255,
-  "kind": "rețetă clasică internațională",
-  "suggested": true,
-  "cooked": false
- },
- {
-  "cat": "gustari",
-  "cuisine": "Italia",
-  "level": "Ușor",
-  "title": "Bruschetta cu roșii și mozzarella",
-  "icon": "🍅",
-  "time": "15 minute",
-  "servings": 2,
-  "ingredients": [
-   "4 felii baghetă",
-   "2 roșii",
-   "100 g mozzarella",
-   "Busuioc",
-   "2 linguri ulei de măsline",
-   "1 cățel usturoi"
-  ],
-  "steps": [
-   "Prăjește feliile de baghetă și freacă-le cu usturoi.",
-   "Pune roșiile cubulețe, mozzarella și busuiocul deasupra, cu ulei."
-  ],
-  "n": 256,
   "kind": "rețetă clasică internațională",
   "suggested": true,
   "cooked": false
@@ -3845,30 +3106,6 @@
    "Prăjește 4–5 minute până devin aurii."
   ],
   "n": 259,
-  "kind": "rețetă clasică internațională",
-  "suggested": true,
-  "cooked": false
- },
- {
-  "cat": "gustari",
-  "cuisine": "Italia",
-  "level": "Ușor",
-  "title": "Caprese pe frigărui",
-  "icon": "🍅",
-  "time": "10 minute",
-  "servings": 2,
-  "ingredients": [
-   "100 g mozzarella mini",
-   "12 roșii cherry",
-   "Busuioc",
-   "Ulei de măsline",
-   "Oțet balsamic"
-  ],
-  "steps": [
-   "Înșiră mozzarella, o frunză de busuioc și roșia pe frigărui.",
-   "Stropește cu ulei și oțet."
-  ],
-  "n": 260,
   "kind": "rețetă clasică internațională",
   "suggested": true,
   "cooked": false
@@ -4053,33 +3290,6 @@
  },
  {
   "cat": "mancare-gatita",
-  "cuisine": "Ungaria",
-  "level": "Mediu",
-  "title": "Tocăniță de vită cu boia (paprikás)",
-  "icon": "🥘",
-  "time": "100 minute",
-  "servings": 4,
-  "ingredients": [
-   "600 g carne de vită",
-   "2 cepe",
-   "2 linguri boia dulce",
-   "1 ardei gras",
-   "2 roșii",
-   "100 ml smântână",
-   "2 linguri ulei"
-  ],
-  "steps": [
-   "Călește ceapa și adaugă boiaua; adaugă carnea și rumenește 8 minute.",
-   "Adaugă ardeiul, roșiile și 300 ml apă; fierbe 80 de minute.",
-   "Încheie cu smântână."
-  ],
-  "n": 267,
-  "kind": "rețetă clasică internațională",
-  "suggested": true,
-  "cooked": false
- },
- {
-  "cat": "mancare-gatita",
   "cuisine": "Grecia",
   "level": "Mediu",
   "title": "Giouvetsi (carne de vită cu orzo)",
@@ -4189,35 +3399,6 @@
  },
  {
   "cat": "carne-peste",
-  "cuisine": "Suedia",
-  "level": "Mediu",
-  "title": "Köttbullar (chiftele suedeze)",
-  "icon": "🧆",
-  "time": "45 minute",
-  "servings": 2,
-  "ingredients": [
-   "400 g carne tocată de vită și porc",
-   "1 ceapă mică",
-   "50 g pesmet",
-   "100 ml lapte",
-   "1 ou",
-   "Nucșoară",
-   "200 ml smântână",
-   "200 ml supă de vită",
-   "Dulceață de merișoare"
-  ],
-  "steps": [
-   "Amestecă carnea cu ceapa rasă, pesmetul înmuiat în lapte, oul și condimentele; formează bile.",
-   "Rumenește 8–10 minute.",
-   "Fierbe supa cu smântâna 5 minute și adaugă bilele; servește cu dulceață și piure."
-  ],
-  "n": 272,
-  "kind": "rețetă clasică internațională",
-  "suggested": true,
-  "cooked": false
- },
- {
-  "cat": "carne-peste",
   "cuisine": "Marea Britanie",
   "level": "Avansat",
   "title": "Beef Wellington",
@@ -4273,31 +3454,6 @@
  },
  {
   "cat": "carne-peste",
-  "cuisine": "Franța",
-  "level": "Mediu",
-  "title": "Somon la cuptor cu sos de lămâie și unt",
-  "icon": "🐟",
-  "time": "25 minute",
-  "servings": 2,
-  "ingredients": [
-   "2 file de somon",
-   "30 g unt",
-   "2 linguri suc de lămâie",
-   "2 căței usturoi",
-   "Mărar",
-   "Sparanghel"
-  ],
-  "steps": [
-   "Coace somonul la 200°C 12 minute, cu sparanghel alături.",
-   "Topește untul cu usturoiul și lămâia și toarnă peste pește; presară mărar."
-  ],
-  "n": 275,
-  "kind": "rețetă clasică internațională",
-  "suggested": true,
-  "cooked": false
- },
- {
-  "cat": "carne-peste",
   "cuisine": "Italia",
   "level": "Mediu",
   "title": "Saltimbocca alla romana",
@@ -4318,140 +3474,6 @@
    "Deglasează cu vin și lasă să scadă 2 minute."
   ],
   "n": 276,
-  "kind": "rețetă clasică internațională",
-  "suggested": true,
-  "cooked": false
- },
- {
-  "cat": "carne-peste",
-  "cuisine": "Portugalia",
-  "level": "Mediu",
-  "title": "Bacalhau à Brás",
-  "icon": "🐟",
-  "time": "40 minute",
-  "servings": 2,
-  "ingredients": [
-   "300 g cod desărat",
-   "4 ouă",
-   "1 ceapă",
-   "400 g cartofi",
-   "60 g măsline",
-   "Pătrunjel",
-   "4 linguri ulei de măsline"
-  ],
-  "steps": [
-   "Prăjește cartofii bețe fine în ulei.",
-   "Călește ceapa, adaugă codul destrămat 5 minute și cartofii.",
-   "Adaugă ouăle bătute și amestecă până se prind cremos; garnisește cu măsline și pătrunjel."
-  ],
-  "n": 277,
-  "kind": "rețetă clasică internațională",
-  "suggested": true,
-  "cooked": false
- },
- {
-  "cat": "carne-peste",
-  "cuisine": "Maroc",
-  "level": "Mediu",
-  "title": "Miel cu legume și cuscus",
-  "icon": "🍖",
-  "time": "80 minute",
-  "servings": 3,
-  "ingredients": [
-   "500 g carne de miel",
-   "200 g cuscus",
-   "2 morcovi",
-   "1 dovlecel",
-   "1 ceapă",
-   "1 linguriță ras el hanout",
-   "1 linguriță turmeric",
-   "Ulei"
-  ],
-  "steps": [
-   "Rumenește mielul cu ceapa și condimentele.",
-   "Adaugă morcovii și 400 ml apă; fierbe 50 de minute, adaugă dovlecelul în ultimele 15 minute.",
-   "Hidratează cuscusul cu apă fierbinte și servește cu tocană."
-  ],
-  "n": 278,
-  "kind": "rețetă clasică internațională",
-  "suggested": true,
-  "cooked": false
- },
- {
-  "cat": "carne-peste",
-  "cuisine": "Japonia",
-  "level": "Ușor",
-  "title": "Somon glazurat cu miso",
-  "icon": "🐟",
-  "time": "25 minute",
-  "servings": 2,
-  "ingredients": [
-   "2 file de somon",
-   "2 linguri miso",
-   "1 lingură miere",
-   "1 lingură sos de soia",
-   "1 lingură oțet de orez",
-   "Orez fiert",
-   "Ceapă verde"
-  ],
-  "steps": [
-   "Amestecă miso, miere, sos de soia și oțet.",
-   "Unge somonul și lasă-l 15 minute.",
-   "Coace la 200°C 10–12 minute; servește cu orez și ceapă verde."
-  ],
-  "n": 279,
-  "kind": "rețetă clasică internațională",
-  "suggested": true,
-  "cooked": false
- },
- {
-  "cat": "cereale-vegetal",
-  "cuisine": "Italia",
-  "level": "Mediu",
-  "title": "Risotto cu dovleac și salvie",
-  "icon": "🎃",
-  "time": "45 minute",
-  "servings": 2,
-  "ingredients": [
-   "180 g orez arborio",
-   "300 g dovleac",
-   "1 ceapă",
-   "800 ml supă de legume",
-   "100 ml vin alb",
-   "Salvie",
-   "40 g parmezan",
-   "2 linguri unt"
-  ],
-  "steps": [
-   "Coace sau sotează dovleacul cuburi 15 minute.",
-   "Prepară risotto ca în rețeta clasică, adăugând supa treptat.",
-   "Încorporează dovleacul, parmezanul și salvia la final."
-  ],
-  "n": 280,
-  "kind": "rețetă clasică internațională",
-  "suggested": true,
-  "cooked": false
- },
- {
-  "cat": "cereale-vegetal",
-  "cuisine": "Turcia",
-  "level": "Mediu",
-  "title": "Pilaf turcesc cu orez și vermicelli",
-  "icon": "🍚",
-  "time": "35 minute",
-  "servings": 2,
-  "ingredients": [
-   "200 g orez",
-   "50 g vermicelli",
-   "2 linguri unt",
-   "400 ml supă",
-   "Sare"
-  ],
-  "steps": [
-   "Rumenește vermicelli în unt până se colorează.",
-   "Adaugă orezul 2 minute, apoi supa fierbinte; gătește acoperit 15 minute și lasă 10 minute."
-  ],
-  "n": 281,
   "kind": "rețetă clasică internațională",
   "suggested": true,
   "cooked": false
@@ -4479,84 +3501,6 @@
    "Coace la 170°C 60 de minute."
   ],
   "n": 282,
-  "kind": "rețetă clasică internațională",
-  "suggested": true,
-  "cooked": false
- },
- {
-  "cat": "cereale-vegetal",
-  "cuisine": "India",
-  "level": "Ușor",
-  "title": "Orez basmati cu legume (pulao)",
-  "icon": "🍚",
-  "time": "35 minute",
-  "servings": 2,
-  "ingredients": [
-   "200 g orez basmati",
-   "1 morcov",
-   "50 g mazăre",
-   "1 ceapă",
-   "1 baton de scorțișoară",
-   "2 cuișoare",
-   "1 linguriță chimen",
-   "2 linguri ghee"
-  ],
-  "steps": [
-   "Prăjește condimentele în ghee 1 minut, adaugă ceapa și legumele.",
-   "Adaugă orezul spălat și 400 ml apă; gătește acoperit 15 minute."
-  ],
-  "n": 283,
-  "kind": "rețetă clasică internațională",
-  "suggested": true,
-  "cooked": false
- },
- {
-  "cat": "cereale-vegetal",
-  "cuisine": "Marea Britanie",
-  "level": "Ușor",
-  "title": "Fasole la cuptor stil britanic",
-  "icon": "🫘",
-  "time": "30 minute",
-  "servings": 2,
-  "ingredients": [
-   "400 g fasole albă fiartă",
-   "300 g roșii pasate",
-   "1 ceapă",
-   "1 lingură zahăr brun",
-   "1 lingură oțet",
-   "Boia afumată"
-  ],
-  "steps": [
-   "Călește ceapa, adaugă roșiile, zahărul, oțetul și boiaua.",
-   "Adaugă fasolea și fierbe 15 minute; servește cu pâine prăjită."
-  ],
-  "n": 284,
-  "kind": "rețetă clasică internațională",
-  "suggested": true,
-  "cooked": false
- },
- {
-  "cat": "cereale-vegetal",
-  "cuisine": "Israel",
-  "level": "Ușor",
-  "title": "Cuscus perlat cu legume coapte",
-  "icon": "🍆",
-  "time": "35 minute",
-  "servings": 2,
-  "ingredients": [
-   "150 g cuscus",
-   "1 dovlecel",
-   "1 ardei",
-   "1 vânătă mică",
-   "Ulei de măsline",
-   "Mentă",
-   "Suc de lămâie"
-  ],
-  "steps": [
-   "Coace legumele cuburi la 210°C 25 de minute cu ulei.",
-   "Hidratează cuscusul; amestecă cu legume, mentă și lămâie."
-  ],
-  "n": 285,
   "kind": "rețetă clasică internațională",
   "suggested": true,
   "cooked": false
@@ -4638,107 +3582,6 @@
    "Prăjește ouăle și servește totul cu pâine prăjită."
   ],
   "n": 288,
-  "kind": "rețetă clasică internațională",
-  "suggested": true,
-  "cooked": false
- },
- {
-  "cat": "mic-dejun",
-  "cuisine": "Franța",
-  "level": "Ușor",
-  "title": "Omletă franțuzească cu ierburi",
-  "icon": "🍳",
-  "time": "10 minute",
-  "servings": 1,
-  "ingredients": [
-   "3 ouă",
-   "1 lingură unt",
-   "Arpagic",
-   "Pătrunjel",
-   "Sare"
-  ],
-  "steps": [
-   "Bate ouăle cu sare și ierburi.",
-   "Gătește la foc mic în unt, amestecând, 2–3 minute, și rulează omleta."
-  ],
-  "n": 289,
-  "kind": "rețetă clasică internațională",
-  "suggested": true,
-  "cooked": false
- },
- {
-  "cat": "mic-dejun",
-  "cuisine": "Italia",
-  "level": "Ușor",
-  "title": "Granola caldă cu iaurt și miere",
-  "icon": "🥣",
-  "time": "30 minute",
-  "servings": 4,
-  "ingredients": [
-   "150 g ovăz",
-   "50 g nuci",
-   "2 linguri miere",
-   "1 lingură ulei",
-   "Scorțișoară",
-   "Iaurt"
-  ],
-  "steps": [
-   "Amestecă ovăzul cu nucile, mierea, uleiul și scorțișoara.",
-   "Coace la 160°C 20 de minute, amestecând o dată; servește cu iaurt."
-  ],
-  "n": 290,
-  "kind": "rețetă clasică internațională",
-  "suggested": true,
-  "cooked": false
- },
- {
-  "cat": "mic-dejun",
-  "cuisine": "Mexic",
-  "level": "Ușor",
-  "title": "Chilaquiles verdes",
-  "icon": "🌮",
-  "time": "25 minute",
-  "servings": 2,
-  "ingredients": [
-   "6 tortilla",
-   "300 g roșii verzi sau roșii",
-   "1 ardei iute",
-   "1 ceapă",
-   "2 ouă",
-   "Smântână",
-   "Brânză",
-   "Coriandru"
-  ],
-  "steps": [
-   "Taie tortilla triunghiuri și prăjește-le 3 minute la cuptor.",
-   "Fierbe roșiile cu ardeiul și mixează un sos.",
-   "Amestecă tortilla în sos și servește cu ouă ochiuri, smântână și brânză."
-  ],
-  "n": 291,
-  "kind": "rețetă clasică internațională",
-  "suggested": true,
-  "cooked": false
- },
- {
-  "cat": "mic-dejun",
-  "cuisine": "Japonia",
-  "level": "Ușor",
-  "title": "Tamagoyaki (omletă rulată japoneză)",
-  "icon": "🍳",
-  "time": "15 minute",
-  "servings": 2,
-  "ingredients": [
-   "4 ouă",
-   "1 lingură sos de soia",
-   "1 lingură zahăr",
-   "1 lingură mirin sau apă",
-   "Ulei"
-  ],
-  "steps": [
-   "Amestecă ouăle cu sosul de soia, zahărul și mirin.",
-   "Toarnă un strat subțire în tigaie și rulează; repetă cu restul compoziției."
-  ],
-  "n": 292,
   "kind": "rețetă clasică internațională",
   "suggested": true,
   "cooked": false

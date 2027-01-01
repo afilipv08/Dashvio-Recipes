@@ -4,7 +4,7 @@
   src_titles.tsv  n<TAB>titlu            src_steps.tsv  n.k<TAB>pas
   src_ui.txt      texte de interfață (din parcurs + literale), fără ce e deja în date
 Rulează după i18n_crawl.py ro și i18n_literals.py."""
-import json, re, pathlib
+import json, re, pathlib, sys
 R = pathlib.Path(__file__).resolve().parent.parent; D = R/'data/i18n'
 r = json.load(open(R/'data/recipes.json', encoding='utf-8')); al = json.load(open(R/'data/aisles.json', encoding='utf-8'))
 NUM = re.compile(r'\d*[¼½¾]|\d+(?:[.,]\d+)?')
@@ -55,6 +55,7 @@ names = sorted(dat, key=lambda s: (order.index(dat[s]), s.lower()))
 (D/'src_dat_groups.json').write_text(json.dumps(dat, ensure_ascii=False), encoding='utf-8')
 (D/'src_titles.tsv').write_text(''.join('%d\t%s\n' % (x['n'], x['title']) for x in r), encoding='utf-8')
 (D/'src_steps.tsv').write_text(''.join('%d.%d\t%s\n' % (x['n'], k, s) for x in r for k, s in enumerate(x['steps'])), encoding='utf-8')
+if '--data' in sys.argv: print('dat', len(names), 'titluri', len(r)); raise SystemExit   # doar datele: src_ui.txt are linii numerotate, nu se regenerează
 # --- UI
 crawl = json.load(open(D/'crawl_ro.json', encoding='utf-8')); lit = json.load(open(D/'literals_ro.json', encoding='utf-8'))
 months = 'ianuarie|februarie|martie|aprilie|iunie|iulie|august|septembrie|octombrie|noiembrie|decembrie'

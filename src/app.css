@@ -168,7 +168,7 @@ body{overscroll-behavior-y:none}
  .modal.pal{top:max(4vh,env(safe-area-inset-top));width:calc(100vw - 20px);max-width:none}.res{max-height:62vh}
  .cook{height:100dvh;padding:max(14px,env(safe-area-inset-top)) 16px max(14px,env(safe-area-inset-bottom))}
  .ck-nav .btn{flex:1;justify-content:center;min-height:54px}.ck-s{font-size:clamp(21px,5.6vw,30px)}
- .sec-tabs{margin-left:-14px;margin-right:-14px;padding-left:14px;padding-right:14px;scroll-snap-type:x proximity}.sec-tab{scroll-snap-align:start}
+ .sec-tabs{margin-left:-10px;margin-right:-10px;padding-left:10px;padding-right:10px;scroll-snap-type:x proximity}.sec-tab{scroll-snap-align:start}
  .tools-r .row{gap:8px}
  .plan-g{grid-template-columns:1fr}.pd-h{font-size:14px}
  .jr-i a,.pm-b a,.cr a{font-size:14px}
@@ -234,3 +234,5 @@ a{text-decoration:none}.src a,.si-d a,.facts a,.pack a,p a{text-decoration:under
 @media(max-width:600px){.mp-f{grid-template-columns:1fr;gap:6px}.mp-nav .seg{width:100%}.mp-nav .seg button{flex:1;justify-content:center}.mp-date{flex:1;justify-content:space-between}.mp-act .btn.pri{flex:1 1 100%;justify-content:center}.mp-act .btn{flex:1;justify-content:center}.mp-foot .btn{flex:1 1 auto;justify-content:center}.meal.big{flex-wrap:wrap}.meal.big .meal-a{flex-basis:100%}.meal.big .meal-b{width:100%}.mm-d{min-height:54px;padding:5px;align-items:center}.mm-t{display:none}.mm-d small{display:block}.mp-month{gap:4px;padding:10px}.dlg-b{padding:18px 16px}.mp-t{width:100%;justify-content:space-between;margin:0}}
 @media print{.mp-bar,.mp .kpis,.mp .impact,.meal-b,.sl-p,.slot-add{display:none!important}.plan-g{grid-template-columns:repeat(4,1fr)!important}}
 .toast button{color:#ff9a9e!important}
+.src-fig img{max-width:700px}
+.src-l{margin:0 0 10px;padding-left:18px;display:grid;gap:6px}

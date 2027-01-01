@@ -1,18 +1,21 @@
 # Dashivo Rețete
 
-Dashboard de rețete în stil Dashivo: **361 de rețete cu fotografie**, în 20 de secțiuni. Se afișează doar rețetele care au o fotografie reală; celelalte 212 sunt păstrate în `data/recipes_all.json`, dar ascunse în site.
+Dashboard de rețete în stil Dashivo, în 20 de secțiuni. **Regula: nicio rețetă fără fotografie.** `scripts/parse.py` oprește construirea dacă o rețetă nu are poză, dacă o poză e folosită de două ori sau dacă un titlu se repetă.
 
 ## De unde vine fiecare rețetă
-- **50 din Notion** („Retete de mancare”). Au fotografiile salvate acolo, preluate de pe alte site-uri (Rawpixel, WeightWatchers, Instacart etc.). Nu avem licența lor și nu putem verifica dacă poza arată exact preparatul, de aceea pagina rețetei spune de pe ce site vine poza.
-- **311 compuse de Claude** după varianta clasică a preparatului (nu sunt copiate de pe o pagină anume). Fiecare are o fotografie reală de pe Wikimedia Commons, cu autor, licență (CC BY, CC BY-SA, CC0 sau domeniu public) și link către pagina fișierului, afișate sub poză.
-- Rețeta 51 din Notion („Tocană de cartofi cu afumătură”) nu are poză, deci e ascunsă.
+- **Cu sursă și poza ei originală** (`data/sourced/`): ingredientele și cantitățile vin din pagina-sursă, pașii sunt rescriși pe scurt, iar poza este cea de pe aceeași pagină. Pagina rețetei arată site-ul, linkul original, autorul și drepturile.
+  - [TheMealDB](https://www.themealdb.com): termenii permit copierea și modificarea conținutului API cu link la sursă; pozele se încarcă direct de pe serverul lor și rămân ale autorilor. Nu se apelează API-ul la rulare. Timpul și porțiile sunt estimate, pentru că sursa nu le dă.
+  - [Public Domain Recipes](https://publicdomainrecipes.com) (Unlicense, domeniu public): pozele autorilor sunt copiate în `img/`.
+  - Rețete NHLBI de pe [MedlinePlus](https://medlineplus.gov/recipes/) (domeniu public): pozele sunt copiate în `img/`.
+- **Din Notion** („Retete de mancare”): pozele salvate acolo, preluate de pe alte site-uri; pagina rețetei spune de pe ce site vine poza.
+- **Compuse de Claude** după varianta clasică (nu au o pagină-sursă): au o poză reală a preparatului de pe Wikimedia Commons, cu autor și licență. Nu sunt poze ale rețetei scrise aici.
 
 ## Politica de fotografii
-- Nu se generează și nu se desenează imagini. Fiecare poză e un fișier existent, legat de un element Wikidata al preparatului.
-- Poza apare în capul paginii rețetei și într-un card „Așa arată preparatul”, imediat după ingrediente și pași.
-- Fotografia arată varianta clasică a preparatului, nu neapărat exact varianta din rețetă (garnitura sau porționarea pot diferi).
+- Nu se generează și nu se desenează imagini.
+- Dacă o poză externă nu se mai încarcă, rețeta iese din liste pe acel dispozitiv până la următoarea deschidere.
 - Dacă o poză nu se potrivește, butonul „Ascunde rețeta” o scoate din listă; o poți readuce din Setări.
-- `data/photos.json` leagă numărul rețetei de fotografie (fișier, pagină, autor, licență, element Wikidata). `scripts/parse.py` îl aplică și scrie `data/recipes.json` (doar rețetele cu poză) și `data/recipes_all.json` (toate).
+- `python3 scripts/check_images.py` verifică toate pozele (cu `--all` și pe cele de pe Wikimedia, care limitează cererile).
+- `python3 scripts/prune.py --nophoto <numere>` șterge definitiv rețete din datele-sursă.
 
 Site static, fără backend: `index.html` conține totul.
 
@@ -20,7 +23,7 @@ Site static, fără backend: `index.html` conține totul.
 Mic dejun · Supe & ciorbe · Mâncare gătită · Carne & pește · Paste, risotto & pizza · Cereale & vegetal · Salate & bowl-uri · Sandvișuri & wrap-uri · Gustări & aperitive · Asia · India · Mediterana & Orient · Mexic & America Latină · Clasice americane & britanice · România & Europa de Est · Europa de Vest & Nord · Pâine & patiserie · Conserve, dulcețuri & murături · Băuturi & smoothie · Deserturi
 
 ## Filtre avansate
-- Multi-selecție (sau între opțiuni, și între grupuri): dietă, proteine, masă, nivel, metodă de gătit, bucătării (44)
+- Multi-selecție (sau între opțiuni, și între grupuri): dietă, proteine, masă, nivel, metodă de gătit, bucătării
 - Restricții și gust, calculate orientativ din ingrediente: fără gluten, fără lactoză, fără ouă, fără nuci, fără zahăr adăugat, picant
 - Ingrediente: „conține” (toate sau oricare) și „fără”, cu sugestii
 - Glisoare: timp maxim, număr de ingrediente, porții minime, nota ta minimă
@@ -36,7 +39,7 @@ Mic dejun · Supe & ciorbe · Mâncare gătită · Carne & pește · Paste, riso
 
 ## Limbi (EN · DE · FR · ES · IT · RO)
 - Butonul cu steag din bara de sus schimbă limba; alegerea se salvează în `localStorage` sub cheia `dashivo-lang`, aceeași cheie ca la celelalte site-uri Dashivo de pe `afilipv08.github.io` (engleza e prima, ca standard Dashivo). Fără alegere salvată se folosește limba browserului, altfel engleza.
-- Româna e limba-sursă. Textele din interfață, titlurile, ingredientele (cantități, unități, nume) și cei 959 de pași de preparare au traduceri în celelalte 5 limbi. Traducerile sunt aplicate la rulare (`src/js/01-i18n.js`), cheia fiind textul românesc.
+- Româna e limba-sursă. Textele din interfață, titlurile, ingredientele (cantități, unități, nume) și pașii de preparare au traduceri în celelalte 5 limbi. Traducerile sunt aplicate la rulare (`src/js/01-i18n.js`), cheia fiind textul românesc.
 - Căutarea și filtrele „Conține / Fără" înțeleg și numele traduse (ex. „chicken").
 - Rămân neschimbate: textele scrise de tine (notițe, liste proprii), numele autorilor și licențele fotografiilor, numele de fișiere de pe Wikimedia.
 - Fișiere: `data/i18n/tr/*.txt` (traduceri, câmpuri separate prin `|`, ordine en|de|fr|es|it), `scripts/i18n_build.py` (le îmbină în `data/i18n/*.json`), `scripts/build.py` (le inserează în `index.html`), `scripts/i18n_crawl.py <limbă> <iesire.json>` (parcurge site-ul cu Playwright și listează textele rămase netraduse).
@@ -45,8 +48,8 @@ Mic dejun · Supe & ciorbe · Mâncare gătită · Carne & pește · Paste, riso
 ## Construire
 - Reconstruire: `python3 scripts/build.py` (citește `data/recipes.json` + `src/`)
 - Rețete din Notion: se exportă în `data/raw_*.json`
-- Sugestii sănătoase: `python3 scripts/extra_recipes.py` → `data/extra.json`
-- Rețete internaționale: `python3 scripts/extra_world.py` → `data/extra_world.json` și `python3 scripts/extra_world2.py` → `data/extra_world2.json` (orice `data/extra_*.json` se îmbină automat)
+- Rețete cu sursă: `data/sourced/*.txt` (rețetă + traduceri) și `index.json` (legături, autor, poză) → `python3 scripts/sourced.py` → `data/extra_sourced.json`
+- Rețete compuse de Claude: `data/extra.json`, `data/extra_world*.json` (orice `data/extra*.json` se îmbină automat)
 - Apoi `python3 scripts/parse.py` (ingrediente, dietă, proteine, nivel) și `python3 scripts/build.py`
 - Publicare: workflow-ul copiază `main` pe `gh-pages` la fiecare push
 

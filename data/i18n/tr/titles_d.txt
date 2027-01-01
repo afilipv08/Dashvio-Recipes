@@ -4,7 +4,6 @@
 446|Dal makhani (black lentils with butter)|Dal Makhani (schwarze Linsen mit Butter)|Dal makhani (lentilles noires au beurre)|Dal makhani (lentejas negras con mantequilla)|Dal makhani (lenticchie nere al burro)
 447|Khichdi (rice with lentils)|Khichdi (Reis mit Linsen)|Khichdi (riz aux lentilles)|Khichdi (arroz con lentejas)|Khichdi (riso con lenticchie)
 448|Pav bhaji (vegetables with bread rolls)|Pav Bhaji (Gemüse mit Brötchen)|Pav bhaji (légumes avec petits pains)|Pav bhaji (verduras con panecillos)|Pav bhaji (verdure con panini)
-453|Poha (flattened rice with vegetables)|Poha (Reisflocken mit Gemüse)|Poha (riz battu aux légumes)|Poha (arroz aplastado con verduras)|Poha (riso schiacciato con verdure)
 455|Cucumber raita|Gurken-Raita|Raïta de concombre|Raita de pepino|Raita di cetrioli
 456|Chicken gyros with tzatziki|Hähnchen-Gyros mit Tzatziki|Gyros de poulet avec tzatziki|Gyros de pollo con tzatziki|Gyros di pollo con tzatziki
 457|Homemade doner kebab|Döner Kebab selbstgemacht|Döner kebab maison|Döner kebab casero|Döner kebab fatto in casa
@@ -27,7 +26,6 @@
 484|Calzone with mozzarella and ham|Calzone mit Mozzarella und Schinken|Calzone à la mozzarella et au jambon|Calzone con mozzarella y jamón|Calzone con mozzarella e prosciutto
 485|Eggplant parmigiana|Auberginen-Parmigiana|Parmigiana d'aubergines|Parmigiana de berenjena|Parmigiana di melanzane
 487|Pasta e fagioli (pasta with beans)|Pasta e fagioli (Nudeln mit Bohnen)|Pasta e fagioli (pâtes aux haricots)|Pasta e fagioli (pasta con alubias)|Pasta e fagioli
-490|Avocado toast with poached egg|Avocado-Toast mit pochiertem Ei|Toast à l'avocat et à l'œuf poché|Tostada de aguacate con huevo poché|Toast all'avocado con uovo in camicia
 491|Belgian waffles|Belgische Waffeln|Gaufres belges|Gofres belgas|Waffle belgi
 494|Crispy hash browns|Knusprige Hash Browns|Hash browns croustillants|Hash browns crujientes|Hash browns croccanti
 496|Breakfast burrito with egg and beans|Frühstücks-Burrito mit Ei und Bohnen|Burrito du matin aux œufs et aux haricots|Burrito de desayuno con huevo y frijoles|Burrito da colazione con uovo e fagioli
@@ -38,9 +36,7 @@
 504|American potato salad|Amerikanischer Kartoffelsalat|Salade de pommes de terre américaine|Ensalada de patata americana|Insalata di patate americana
 507|Egg salad|Eiersalat|Salade d'œufs|Ensalada de huevo|Insalata di uova
 513|Breaded onion rings|Panierte Zwiebelringe|Rondelles d'oignon panées|Aros de cebolla rebozados|Anelli di cipolla impanati
-514|Mozzarella sticks|Mozzarella-Sticks|Bâtonnets de mozzarella|Palitos de mozzarella|Bastoncini di mozzarella
 515|Arancini with mozzarella|Arancini mit Mozzarella|Arancini à la mozzarella|Arancini con mozzarella|Arancini con mozzarella
-519|Roasted chicken with vegetables|Ofenhähnchen mit Gemüse|Poulet rôti aux légumes|Pollo asado con verduras|Pollo arrosto con verdure
 527|Creamy mashed potatoes|Cremiges Kartoffelpüree|Purée de pommes de terre crémeuse|Puré de patata cremoso|Purè di patate cremoso
 528|Baked potatoes with cheese and sour cream|Ofenkartoffeln mit Käse und saurer Sahne|Pommes de terre au four, fromage et crème aigre|Patatas asadas con queso y nata agria|Patate al forno con formaggio e panna acida
 533|BLT sandwich|BLT-Sandwich|Sandwich BLT|Sándwich BLT|Panino BLT

@@ -138,7 +138,9 @@ const fmtLong = s => { const d = parseYmd(s); return RO_DAYS[(d.getDay() + 6) % 
 const isCooked = r => !!r.cooked || S.log.some(l => l.id === r.n);
 const cookCount = r => S.log.filter(l => l.id === r.n).length + (r.cooked && !S.log.some(l => l.id === r.n) ? 1 : 0);
 const lastCooked = r => { const d = S.log.filter(l => l.id === r.n && l.date).map(l => l.date).sort().pop(); return d || null; };
-const excluded = r => (S.hideR && S.hideR[r.n]) || (S.excl.length && r.ings.some(i => S.excl.includes(i.canon)));
+/* poze externe care nu se mai încarcă: rețeta iese din liste până la următoarea deschidere (regula „fără poză nu apare”) */
+const NOIMG = new Set(); let imgOK = false;
+const excluded = r => NOIMG.has(r.n) || (S.hideR && S.hideR[r.n]) || (S.excl.length && r.ings.some(i => S.excl.includes(i.canon)));
 const pool = () => DATA.filter(r => !excluded(r));
 const SIDE_CATS = new Set(['desert', 'bauturi', 'panificatie', 'conserve']);
 const mealPool = () => pool().filter(r => !SIDE_CATS.has(r.cat));
@@ -204,7 +206,14 @@ function thumb(r, cls = '') {
   const box = h('div', { class: 'thumb ' + cls, style: { '--hue': hue } }, h('span', { class: 'th-em' }, r.icon || '🍽️'));
   if (r.img) {
     const im = h('img', { src: r.img, alt: r.title, loading: 'lazy', decoding: 'async', referrerpolicy: 'no-referrer' });
-    im.addEventListener('error', () => im.remove()); box.append(im);
+    let tries = 0;
+    im.addEventListener('load', () => { imgOK = true; });
+    im.addEventListener('error', () => {
+      if (!tries++) { setTimeout(() => { im.src = r.img; }, 1800); return; }   /* o a doua încercare, apoi renunță */
+      im.remove();
+      if (!r.photo && imgOK && navigator.onLine) { NOIMG.add(r.n); const c = box.closest('.rcard'); if (c) c.remove(); }
+    });
+    box.append(im);
   }
   return box;
 }

@@ -7,7 +7,6 @@
 7|Whole-wheat sandwich with avocado and egg|Vollkornsandwich mit Avocado und Ei|Sandwich complet à l'avocat et à l'œuf|Sándwich integral con aguacate y huevo|Panino integrale con avocado e uovo
 8|Vegetarian wrap with hummus|Vegetarischer Wrap mit Hummus|Wrap végétarien au houmous|Wrap vegetariano con hummus|Wrap vegetariano con hummus
 9|Whole-wheat pita with tuna and yogurt|Vollkorn-Pita mit Thunfisch und Joghurt|Pita complet au thon et au yaourt|Pan de pita integral con atún y yogur|Pita integrale con tonno e yogurt
-10|Chicken and roasted pepper sandwich|Sandwich mit Hähnchen und gerösteter Paprika|Sandwich au poulet et poivron rôti|Sándwich de pollo y pimiento asado|Panino con pollo e peperone arrosto
 11|Chicken with brown rice and broccoli|Hähnchen mit braunem Reis und Brokkoli|Poulet au riz brun et brocoli|Pollo con arroz integral y brócoli|Pollo con riso integrale e broccoli
 12|Whole-wheat pasta with chicken and tomatoes|Vollkornnudeln mit Hähnchen und Tomaten|Pâtes complètes au poulet et aux tomates|Pasta integral con pollo y tomates|Pasta integrale con pollo e pomodori
 13|Salmon with quinoa and green beans|Lachs mit Quinoa und grünen Bohnen|Saumon au quinoa et haricots verts|Salmón con quinoa y judías verdes|Salmone con quinoa e fagiolini
@@ -17,7 +16,6 @@
 17|Red lentil curry|Rotes Linsencurry|Curry de lentilles corail|Curry de lentejas rojas|Curry di lenticchie rosse
 18|Chickpea and chicken stew|Kichererbsen-Hähnchen-Eintopf|Ragoût de pois chiches et poulet|Guiso de garbanzos con pollo|Stufato di ceci e pollo
 19|Sweet potato with black beans|Süßkartoffel mit schwarzen Bohnen|Patate douce aux haricots noirs|Boniato con frijoles negros|Patata dolce con fagioli neri
-20|Chicken meatballs with zucchini|Hähnchenfrikadellen mit Zucchini|Boulettes de poulet aux courgettes|Albóndigas de pollo con calabacín|Polpette di pollo con zucchine
 21|Cottage cheese with vegetables and whole-grain crackers|Hüttenkäse mit Gemüse und Vollkorncrackern|Fromage blanc aux légumes et crackers complets|Requesón con verduras y crackers integrales|Fiocchi di latte con verdure e cracker integrali
 22|Overnight oats with yogurt and fruit|Overnight Oats mit Joghurt und Früchten|Overnight oats au yaourt et aux fruits|Overnight oats con yogur y fruta|Overnight oats con yogurt e frutta
 23|Edamame and quinoa salad|Edamame-Quinoa-Salat|Salade d'edamame et quinoa|Ensalada de edamame y quinoa|Insalata di edamame e quinoa
@@ -36,7 +34,6 @@
 36|Baked falafel with salad|Falafel aus dem Ofen mit Salat|Falafels au four avec salade|Falafel al horno con ensalada|Falafel al forno con insalata
 37|Mexican bowl with black beans|Mexikanische Bowl mit schwarzen Bohnen|Bowl mexicain aux haricots noirs|Bowl mexicano con frijoles negros|Bowl messicano con fagioli neri
 38|White beans with spinach and tomatoes|Weiße Bohnen mit Spinat und Tomaten|Haricots blancs aux épinards et tomates|Alubias blancas con espinacas y tomates|Fagioli bianchi con spinaci e pomodori
-39|Stuffed pepper with lentils and quinoa|Gefüllte Paprika mit Linsen und Quinoa|Poivron farci aux lentilles et quinoa|Pimiento relleno de lentejas y quinoa|Peperone ripieno di lenticchie e quinoa
 40|Asian salad with tofu and cabbage|Asiatischer Salat mit Tofu und Kohl|Salade asiatique au tofu et au chou|Ensalada asiática con tofu y repollo|Insalata asiatica con tofu e cavolo
 41|Pea stew with chicken|Erbseneintopf mit Hähnchen|Ragoût de petits pois au poulet|Guiso de guisantes con pollo|Stufato di piselli con pollo
 42|Green bean stew with chicken|Grüne-Bohnen-Eintopf mit Hähnchen|Ragoût de haricots verts au poulet|Guiso de judías verdes con pollo|Stufato di fagiolini con pollo
@@ -50,10 +47,7 @@
 50|Brown rice salad with lentils|Vollkornreissalat mit Linsen|Salade de riz complet aux lentilles|Ensalada de arroz integral con lentejas|Insalata di riso integrale con lenticchie
 53|Oatmeal porridge with apples and cinnamon|Haferbrei mit Äpfeln und Zimt|Porridge de flocons d'avoine aux pommes et à la cannelle|Gachas de avena con manzana y canela|Porridge d'avena con mele e cannella
 54|Chia pudding with berries|Chia-Pudding mit Beeren|Pudding de chia aux fruits rouges|Pudin de chía con frutos rojos|Budino di chia con frutti di bosco
-55|Whole-wheat toast with avocado and boiled egg|Vollkorntoast mit Avocado und gekochtem Ei|Toast complet à l'avocat et à l'œuf dur|Tostada integral con aguacate y huevo cocido|Toast integrale con avocado e uovo sodo
 60|Warm oat granola with yogurt|Warmes Hafer-Granola mit Joghurt|Granola d'avoine tiède au yaourt|Granola de avena templada con yogur|Granola d'avena calda con yogurt
-69|Tomato soup with basil and chickpeas|Tomatensuppe mit Basilikum und Kichererbsen|Soupe de tomates au basilic et pois chiches|Sopa de tomate con albahaca y garbanzos|Zuppa di pomodoro con basilico e ceci
-70|Mushroom soup with oats|Pilzsuppe mit Haferflocken|Soupe de champignons à l'avoine|Sopa de champiñones con avena|Zuppa di funghi con avena
 77|Vegetarian chili with beans and corn|Vegetarisches Chili mit Bohnen und Mais|Chili végétarien aux haricots et au maïs|Chili vegetariano con alubias y maíz|Chili vegetariano con fagioli e mais
 125|Spaghetti carbonara|Spaghetti Carbonara|Spaghetti carbonara|Espaguetis a la carbonara|Spaghetti alla carbonara
 126|Spaghetti aglio e olio|Spaghetti aglio e olio|Spaghetti aglio e olio|Espaguetis aglio e olio|Spaghetti aglio e olio

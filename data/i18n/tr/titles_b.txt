@@ -66,7 +66,6 @@
 252|Waldorf salad|Waldorfsalat|Salade Waldorf|Ensalada Waldorf|Insalata Waldorf
 254|Panzanella (bread and tomato salad)|Panzanella (Brot-Tomaten-Salat)|Panzanella (salade de pain et tomates)|Panzanella (ensalada de pan y tomate)|Panzanella (insalata di pane e pomodori)
 255|Thai green papaya salad (som tam)|Thailändischer grüner Papayasalat (Som Tam)|Salade thaïe de papaye verte (som tam)|Ensalada tailandesa de papaya verde (som tam)|Insalata thailandese di papaya verde (som tam)
-256|Bruschetta with tomatoes and mozzarella|Bruschetta mit Tomaten und Mozzarella|Bruschetta aux tomates et à la mozzarella|Bruschetta con tomate y mozzarella|Bruschetta con pomodori e mozzarella
 257|Patatas bravas|Patatas bravas|Patatas bravas|Patatas bravas|Patatas bravas
 258|Vegetable spring rolls|Gemüse-Frühlingsrollen|Rouleaux de printemps aux légumes|Rollitos de primavera de verduras|Involtini primavera di verdure
 259|Samosas with potatoes and peas|Samosas mit Kartoffeln und Erbsen|Samosas aux pommes de terre et petits pois|Samosas de patata y guisantes|Samosa con patate e piselli
