@@ -4,7 +4,6 @@
 325|Homemade tomato sugo|Hausgemachter Tomaten-Sugo|Sugo de tomates maison|Sugo de tomate casero|Sugo di pomodoro fatto in casa
 330|Mango lassi|Mango-Lassi|Lassi à la mangue|Lassi de mango|Lassi al mango
 333|Thick hot chocolate|Dicke heiße Schokolade|Chocolat chaud épais|Chocolate caliente espeso|Cioccolata calda densa
-335|Mulled wine (Glühwein)|Glühwein|Vin chaud (Glühwein)|Vino caliente (Glühwein)|Vin brulé (Glühwein)
 336|Aperol Spritz|Aperol Spritz|Aperol Spritz|Aperol Spritz|Aperol Spritz
 337|Mojito|Mojito|Mojito|Mojito|Mojito
 339|Sex on the beach|Sex on the Beach|Sex on the beach|Sex on the beach|Sex on the beach
@@ -13,11 +12,9 @@
 343|Soft pretzels|Weiche Brezeln|Bretzels moelleux|Pretzels blandos|Pretzel morbidi
 344|Homemade bagels|Bagels selbstgemacht|Bagels maison|Bagels caseros|Bagel fatti in casa
 345|French brioche|Französische Brioche|Brioche française|Brioche francés|Brioche francese
-346|Cinnamon rolls with icing|Zimtschnecken mit Glasur|Brioches à la cannelle glacées|Rollos de canela con glaseado|Cinnamon roll con glassa
 347|Hot cross buns|Hot Cross Buns|Hot cross buns|Hot cross buns|Hot cross buns
 348|Garlic bread with parsley|Knoblauchbrot mit Petersilie|Pain à l'ail et au persil|Pan de ajo con perejil|Pane all'aglio e prezzemolo
 351|Chapati (Indian flatbreads)|Chapati (indische Fladenbrote)|Chapati (galettes indiennes)|Chapati (panes planos indios)|Chapati (piadine indiane)
-353|Cassoulet with beans, sausages and duck|Cassoulet mit Bohnen, Würstchen und Ente|Cassoulet aux haricots, saucisses et canard|Cassoulet con alubias, salchichas y pato|Cassoulet con fagioli, salsicce e anatra
 354|Bouillabaisse (Marseille fish soup)|Bouillabaisse (Fischsuppe aus Marseille)|Bouillabaisse (soupe de poissons marseillaise)|Bouillabaisse (sopa de pescado de Marsella)|Bouillabaisse (zuppa di pesce marsigliese)
 355|Tartiflette with potatoes and reblochon|Tartiflette mit Kartoffeln und Reblochon|Tartiflette aux pommes de terre et au reblochon|Tartiflette con patatas y reblochon|Tartiflette con patate e reblochon
 357|Pot-au-feu (beef and vegetable stew)|Pot-au-feu (Rindfleisch-Gemüse-Eintopf)|Pot-au-feu (bouilli de bœuf aux légumes)|Pot-au-feu (cocido de ternera con verduras)|Pot-au-feu (bollito di manzo con verdure)
@@ -40,7 +37,6 @@
 379|Cornbread|Maisbrot|Pain de maïs|Pan de maíz|Pane di mais
 380|Sloppy joes|Sloppy Joes|Sloppy joes|Sloppy joes|Sloppy joes
 381|Grilled cheese (melted cheese sandwich)|Grilled Cheese (Sandwich mit geschmolzenem Käse)|Grilled cheese (sandwich au fromage fondu)|Grilled cheese (sándwich de queso fundido)|Grilled cheese (panino al formaggio fuso)
-382|Chicken pot pie|Chicken Pot Pie (Hähnchenpastete)|Chicken pot pie (tourte au poulet)|Chicken pot pie (pastel de pollo)|Chicken pot pie (torta di pollo)
 383|Pot roast (braised roast with vegetables)|Pot Roast (Schmorbraten mit Gemüse)|Pot roast (rôti braisé aux légumes)|Pot roast (asado estofado con verduras)|Pot roast (arrosto brasato con verdure)
 384|Classic hot dog|Klassischer Hotdog|Hot-dog classique|Hot dog clásico|Hot dog classico
 385|Lobster roll with shrimp or lobster|Lobster Roll mit Garnelen oder Hummer|Lobster roll aux crevettes ou au homard|Lobster roll con gambas o bogavante|Lobster roll con gamberi o aragosta
@@ -59,14 +55,11 @@
 407|Refried beans (frijoles refritos)|Refried Beans (Frijoles refritos)|Haricots refris (frijoles refritos)|Frijoles refritos|Fagioli rifritti (frijoles refritos)
 408|Tamales with chicken and green sauce|Tamales mit Hähnchen und grüner Soße|Tamales au poulet et à la sauce verte|Tamales de pollo con salsa verde|Tamales con pollo e salsa verde
 410|Lomo saltado|Lomo saltado|Lomo saltado|Lomo saltado|Lomo saltado
-411|Moqueca (fish stew with coconut milk)|Moqueca (Fischeintopf mit Kokosmilch)|Moqueca (ragoût de poisson au lait de coco)|Moqueca (guiso de pescado con leche de coco)|Moqueca (stufato di pesce al latte di cocco)
 412|Ropa vieja (shredded beef with peppers)|Ropa vieja (zerpflücktes Rindfleisch mit Paprika)|Ropa vieja (bœuf effiloché aux poivrons)|Ropa vieja (ternera deshilachada con pimientos)|Ropa vieja (manzo sfilacciato con peperoni)
-413|Jerk chicken|Jerk Chicken|Poulet jerk|Pollo jerk|Pollo jerk
 414|Pão de queijo (cheese bread rolls)|Pão de queijo (Käsebrötchen)|Pão de queijo (petits pains au fromage)|Pão de queijo (panecillos de queso)|Pão de queijo (panini al formaggio)
 415|Nasi goreng (Indonesian fried rice)|Nasi Goreng (indonesischer gebratener Reis)|Nasi goreng (riz sauté indonésien)|Nasi goreng (arroz frito indonesio)|Nasi goreng (riso fritto indonesiano)
 416|Tteokbokki (rice dumplings in spicy sauce)|Tteokbokki (Reisklößchen in scharfer Soße)|Tteokbokki (gâteaux de riz sauce épicée)|Tteokbokki (pasteles de arroz en salsa picante)|Tteokbokki (gnocchi di riso in salsa piccante)
 417|Kimchi fried rice|Kimchi-Reis (gebraten)|Riz sauté au kimchi|Arroz frito con kimchi|Riso fritto al kimchi
-419|Yaki udon with chicken and vegetables|Yaki Udon mit Hähnchen und Gemüse|Yaki udon au poulet et aux légumes|Yaki udon con pollo y verduras|Yaki udon con pollo e verdure
 420|Shrimp and vegetable tempura|Tempura mit Garnelen und Gemüse|Tempura de crevettes et de légumes|Tempura de gambas y verduras|Tempura di gamberi e verdure
 421|Tonkatsu (breaded pork cutlet)|Tonkatsu (paniertes Schweineschnitzel)|Tonkatsu (escalope de porc panée)|Tonkatsu (chuleta de cerdo empanada)|Tonkatsu (cotoletta di maiale impanata)
 422|Onigiri with salmon|Onigiri mit Lachs|Onigiri au saumon|Onigiri de salmón|Onigiri al salmone
@@ -85,6 +78,5 @@
 436|Kimbap (Korean rice rolls)|Kimbap (koreanische Reisrollen)|Kimbap (rouleaux de riz coréens)|Kimbap (rollos de arroz coreanos)|Kimbap (rotoli di riso coreani)
 438|Hot and sour soup|Scharf-saure Suppe|Soupe aigre-piquante|Sopa agripicante|Zuppa agropiccante
 439|Tom kha gai (chicken and coconut milk soup)|Tom Kha Gai (Hähnchen-Kokosmilch-Suppe)|Tom kha gai (soupe au poulet et au lait de coco)|Tom kha gai (sopa de pollo y leche de coco)|Tom kha gai (zuppa di pollo e latte di cocco)
-440|Congee (rice porridge with egg)|Congee (Reisbrei mit Ei)|Congee (bouillie de riz à l'œuf)|Congee (gachas de arroz con huevo)|Congee (porridge di riso con uovo)
 441|Idli with sambar|Idli mit Sambar|Idli avec sambar|Idli con sambar|Idli con sambar
 442|Masala dosa with potatoes|Masala Dosa mit Kartoffeln|Masala dosa aux pommes de terre|Masala dosa con patatas|Masala dosa con patate

@@ -1,1 +1,3057 @@
-{}
+{
+ "125": {
+  "time": "30 minute",
+  "servings": "4",
+  "ingredients": [
+   "320 g spaghete",
+   "5 gălbenușuri",
+   "150 g guanciale",
+   "50 g pecorino",
+   "Sare",
+   "Piper"
+  ],
+  "steps": [
+   "Bate gălbenușurile cu circa 35 g pecorino ras și piper. Fierbe spaghetele cu un minut mai puțin decât scrie pe ambalaj.",
+   "Rumenește guanciale, adaugă pastele scurse, ia tigaia de pe foc și amestecă repede cu crema de ou și puțină apă de la paste. Presară restul de pecorino."
+  ],
+  "img": "img/carbonara.webp",
+  "imgSource": null,
+  "source": {
+   "site": "Public Domain Recipes",
+   "license": "domeniu public (Unlicense)",
+   "licenseUrl": "https://github.com/ronaldl29/public-domain-recipes/blob/main/LICENSE",
+   "page": "https://publicdomainrecipes.com/carbonara/",
+   "orig": null,
+   "author": "Peter Piontek, Ladislao Blanchi",
+   "est": false
+  },
+  "suggested": false,
+  "photo": null
+ },
+ "130": {
+  "time": "90 minute",
+  "servings": "4",
+  "ingredients": [
+   "1 lingură ulei de măsline",
+   "2 felii bacon",
+   "1 ceapă",
+   "1 tulpină de țelină",
+   "1 morcov",
+   "2 căței usturoi",
+   "500 g carne tocată de vită",
+   "1 lingură pastă de roșii",
+   "800 g roșii la conservă",
+   "1 lingură miere",
+   "500 g foi de lasagna",
+   "400 ml smântână",
+   "125 g mozzarella",
+   "50 g parmezan",
+   "Busuioc"
+  ],
+  "steps": [
+   "Rumenește baconul, adaugă ceapa, țelina și morcovul 5 minute, apoi usturoiul și vita. Pune pasta de roșii, roșiile și mierea și fierbe 30 de minute.",
+   "Așază în tavă straturi de sos, foi și smântână, termină cu mozzarella și parmezan și coace la 200°C circa 30 de minute, până se rumenește."
+  ],
+  "img": "https://www.themealdb.com/images/media/meals/wtsvxx1511296896.jpg/large",
+  "imgSource": null,
+  "source": {
+   "site": "TheMealDB",
+   "license": "termenii TheMealDB",
+   "licenseUrl": "https://www.themealdb.com/terms_of_use.php",
+   "page": "https://www.themealdb.com/meal/52844",
+   "orig": "https://www.bbcgoodfood.com/recipes/classic-lasagne",
+   "author": null,
+   "est": true
+  },
+  "suggested": false,
+  "photo": null
+ },
+ "133": {
+  "time": "20 minute",
+  "servings": "4",
+  "ingredients": [
+   "450 g fettuccine",
+   "120 ml frișcă lichidă",
+   "115 g unt",
+   "50 g parmezan",
+   "2 linguri pătrunjel",
+   "Piper negru"
+  ],
+  "steps": [
+   "Fierbe pastele în apă cu sare. Încălzește frișca cu untul la foc mediu până face bule.",
+   "Amestecă parmezanul, sare și piper, lasă sosul să se îngroașe puțin, adaugă pastele și presară pătrunjel."
+  ],
+  "img": "https://www.themealdb.com/images/media/meals/0jv5gx1661040802.jpg/large",
+  "imgSource": null,
+  "source": {
+   "site": "TheMealDB",
+   "license": "termenii TheMealDB",
+   "licenseUrl": "https://www.themealdb.com/terms_of_use.php",
+   "page": "https://www.themealdb.com/meal/53064",
+   "orig": "https://www.delish.com/cooking/recipe-ideas/a55312/best-homemade-fettuccine-alfredo-recipe/",
+   "author": null,
+   "est": true
+  },
+  "suggested": false,
+  "photo": null
+ },
+ "140": {
+  "time": "60 minute",
+  "servings": "1",
+  "ingredients": [
+   "150 ml apă caldă",
+   "1 linguriță zahăr",
+   "15 g drojdie",
+   "225 g făină",
+   "1 linguriță sare",
+   "1 lingură ulei de măsline",
+   "80 g roșii pasate",
+   "70 g mozzarella",
+   "Oregano",
+   "Busuioc",
+   "Piper negru"
+  ],
+  "steps": [
+   "Activează drojdia cu zahărul în apă caldă 10–15 minute. Amestecă-o cu făina, sarea și uleiul, frământă și lasă aluatul la dospit până își dublează volumul.",
+   "Întinde blatul subțire, unge-l cu roșii pasate, presară oregano, piper și mozzarella și coace la 230°C 10–12 minute. Adaugă busuioc."
+  ],
+  "img": "https://www.themealdb.com/images/media/meals/x0lk931587671540.jpg/large",
+  "imgSource": null,
+  "source": {
+   "site": "TheMealDB",
+   "license": "termenii TheMealDB",
+   "licenseUrl": "https://www.themealdb.com/terms_of_use.php",
+   "page": "https://www.themealdb.com/meal/53014",
+   "orig": "https://www.dailymail.co.uk/femail/food/article-8240361/Pizza-Express-release-secret-recipe-Margherita-Pizza-make-home.html",
+   "author": null,
+   "est": true
+  },
+  "suggested": false,
+  "photo": null
+ },
+ "145": {
+  "time": "20 minute",
+  "servings": "2",
+  "ingredients": [
+   "125 g tăiței de orez",
+   "5 lime",
+   "½ linguriță cayenne",
+   "2 lingurițe zahăr brun",
+   "2 linguri sos de pește",
+   "2 linguri ulei",
+   "200 g creveți",
+   "4 cepe verzi",
+   "140 g germeni de fasole",
+   "25 g arahide",
+   "Coriandru proaspăt",
+   "Sos dulce de chili"
+  ],
+  "steps": [
+   "Înmoaie tăițeii 4 minute în apă clocotită și clătește-i cu apă rece. Amestecă sucul de la 3 lime cu cayenne, zahărul și sosul de pește.",
+   "Prăjește creveții în ulei până sunt roz și pătrunși, adaugă ceapa verde și tăițeii, apoi sosul, germenii, jumătate din arahide și coriandru. Servește cu lime, arahide și sos dulce de chili."
+  ],
+  "img": "https://www.themealdb.com/images/media/meals/rg9ze01763479093.jpg/large",
+  "imgSource": null,
+  "source": {
+   "site": "TheMealDB",
+   "license": "termenii TheMealDB",
+   "licenseUrl": "https://www.themealdb.com/terms_of_use.php",
+   "page": "https://www.themealdb.com/meal/53191",
+   "orig": "https://www.bbcgoodfood.com/recipes/easy-pad-thai",
+   "author": null,
+   "est": true
+  },
+  "suggested": false,
+  "photo": null
+ },
+ "151": {
+  "time": "25 minute",
+  "servings": "3",
+  "ingredients": [
+   "450 g tofu",
+   "100 g carne tocată de vită",
+   "½ lingură ulei de susan",
+   "2 lingurițe pastă de fasole picantă",
+   "½ linguriță piper Sichuan",
+   "1 lingură sos de soia",
+   "400 ml apă",
+   "2 linguri ulei",
+   "4 cepe verzi",
+   "2 căței usturoi",
+   "4 felii ghimbir",
+   "1 lingură amidon",
+   "Sare"
+  ],
+  "steps": [
+   "Fierbe tofu cuburi 1 minut în apă cu sare și scurge-l. Rumenește carnea amestecată cu ulei de susan și sare, apoi scoate jumătate.",
+   "Călește pasta de fasole cu usturoiul, ghimbirul și ceapa verde, adaugă apa, soia și tofu și fierbe 6–8 minute. Leagă cu amidonul dizolvat și presară piper Sichuan și restul de carne."
+  ],
+  "img": "https://www.themealdb.com/images/media/meals/1525874812.jpg/large",
+  "imgSource": null,
+  "source": {
+   "site": "TheMealDB",
+   "license": "termenii TheMealDB",
+   "licenseUrl": "https://www.themealdb.com/terms_of_use.php",
+   "page": "https://www.themealdb.com/meal/52947",
+   "orig": "https://www.chinasichuanfood.com/mapo-tofu-recipe/",
+   "author": null,
+   "est": true
+  },
+  "suggested": false,
+  "photo": null
+ },
+ "153": {
+  "time": "30 minute",
+  "servings": "4",
+  "ingredients": [
+   "225 g cartofi mici",
+   "100 g fasole verde",
+   "1 lingură ulei",
+   "1 cățel usturoi",
+   "4 lingurițe pastă de curry verde",
+   "400 ml lapte de cocos",
+   "2 lingurițe sos de pește",
+   "1 linguriță zahăr",
+   "450 g piept de pui",
+   "2 frunze de lime kaffir",
+   "1 mână de busuioc",
+   "300 g orez fiert"
+  ],
+  "steps": [
+   "Fierbe cartofii 5 minute, adaugă fasolea încă 3 minute și scurge-le. Rumenește usturoiul în ulei încins, pune pasta de curry, apoi laptele de cocos și dă în clocot.",
+   "Adaugă sosul de pește, zahărul și puiul bucăți și fierbe acoperit circa 8 minute, până e pătruns. Pune cartofii, fasolea, frunzele de lime și busuiocul și servește cu orez."
+  ],
+  "img": "https://www.themealdb.com/images/media/meals/sstssx1487349585.jpg/large",
+  "imgSource": null,
+  "source": {
+   "site": "TheMealDB",
+   "license": "termenii TheMealDB",
+   "licenseUrl": "https://www.themealdb.com/terms_of_use.php",
+   "page": "https://www.themealdb.com/meal/52814",
+   "orig": "http://www.bbcgoodfood.com/recipes/3235/thai-green-chicken-curry",
+   "author": null,
+   "est": true
+  },
+  "suggested": false,
+  "photo": null
+ },
+ "155": {
+  "time": "25 minute",
+  "servings": "4",
+  "ingredients": [
+   "450 g mușchi de vită",
+   "450 g broccoli",
+   "2 lingurițe sos de soia",
+   "2 lingurițe vin de orez",
+   "2 linguri sos de stridii",
+   "60 ml supă de pui",
+   "2 căței usturoi",
+   "2 lingurițe amidon",
+   "2 linguri ulei",
+   "Piper negru"
+  ],
+  "steps": [
+   "Marinează vita feliată 10 minute cu jumătate din soia, vin și amidon. Amestecă sosul de stridii cu supa și restul de soia și vin.",
+   "Opărește broccoli 1–2 minute. Prăjește vita la foc iute, adaugă usturoiul, sosul și broccoli și leagă cu restul de amidon dizolvat în apă."
+  ],
+  "img": "https://www.themealdb.com/images/media/meals/m0p0j81765568742.jpg/large",
+  "imgSource": null,
+  "source": {
+   "site": "TheMealDB",
+   "license": "termenii TheMealDB",
+   "licenseUrl": "https://www.themealdb.com/terms_of_use.php",
+   "page": "https://www.themealdb.com/meal/53366",
+   "orig": "https://www.simplyrecipes.com/recipes/broccoli_beef/",
+   "author": null,
+   "est": true
+  },
+  "suggested": false,
+  "photo": null
+ },
+ "156": {
+  "time": "45 minute",
+  "servings": "4",
+  "ingredients": [
+   "4 piepți de pui",
+   "4 linguri făină",
+   "1 ou",
+   "100 g pesmet",
+   "2 linguri ulei",
+   "2 cepe",
+   "5 căței usturoi",
+   "2 morcovi",
+   "4 lingurițe pudră de curry",
+   "600 ml supă de pui",
+   "2 lingurițe miere",
+   "4 lingurițe sos de soia",
+   "1 foaie de dafin",
+   "1 linguriță garam masala",
+   "Ulei pentru prăjit"
+  ],
+  "steps": [
+   "Înmoaie ceapa și usturoiul în ulei, adaugă morcovii 10 minute, apoi 2 linguri de făină și curry. Toarnă supa, pune mierea, soia și dafinul, fierbe 20 de minute, adaugă garam masala și strecoară.",
+   "Trece pieptul de pui bătut prin făină, ou și pesmet, prăjește-l circa 5 minute pe fiecare parte, până e auriu și pătruns, feliază-l și servește cu sosul."
+  ],
+  "img": "https://www.themealdb.com/images/media/meals/vwrpps1503068729.jpg/large",
+  "imgSource": null,
+  "source": {
+   "site": "TheMealDB",
+   "license": "termenii TheMealDB",
+   "licenseUrl": "https://www.themealdb.com/terms_of_use.php",
+   "page": "https://www.themealdb.com/meal/52820",
+   "orig": "http://allrecipes.co.uk/recipe/29578/chicken-katsu-curry.aspx",
+   "author": null,
+   "est": true
+  },
+  "suggested": false,
+  "photo": null,
+  "title": "Katsu curry (pui pane cu curry japonez)"
+ },
+ "163": {
+  "time": "120 minute",
+  "servings": "2",
+  "ingredients": [
+   "225 g piept de pui",
+   "30 g unt",
+   "2 cepe",
+   "2 roșii",
+   "2 linguri ulei",
+   "1 lingură suc de lămâie",
+   "3 căței usturoi",
+   "1 lingură ghimbir ras",
+   "1 lingură garam masala",
+   "4 linguri frișcă lichidă",
+   "1 lingură chili",
+   "¼ lingură turmeric",
+   "¼ lingură frunze de schinduf",
+   "Coriandru proaspăt"
+  ],
+  "steps": [
+   "Marinează puiul 1 oră cu sare, piper, puțin ghimbir, usturoi, jumătate din chili, turmericul și sucul de lămâie, apoi rumenește-l la cuptor.",
+   "Călește ceapa în unt și ulei, adaugă restul de usturoi, ghimbir și condimente, apoi roșiile pasate. Pune puiul și fierbe până e pătruns, leagă cu frișcă și presară schinduf și coriandru."
+  ],
+  "img": "img/butter-chicken-masala.webp",
+  "imgSource": null,
+  "source": {
+   "site": "Public Domain Recipes",
+   "license": "domeniu public (Unlicense)",
+   "licenseUrl": "https://github.com/ronaldl29/public-domain-recipes/blob/main/LICENSE",
+   "page": "https://publicdomainrecipes.com/butter-chicken-masala/",
+   "orig": null,
+   "author": "nihar-samantaray",
+   "est": false
+  },
+  "suggested": false,
+  "photo": null
+ },
+ "170": {
+  "time": "100 minute",
+  "servings": "8",
+  "ingredients": [
+   "16 pulpe de pui dezosate",
+   "2 lămâi",
+   "4 lingurițe boia",
+   "2 cepe roșii",
+   "300 ml iaurt grecesc",
+   "1 bucată de ghimbir",
+   "4 căței usturoi",
+   "¾ linguriță garam masala",
+   "¾ linguriță chimen",
+   "½ linguriță chili",
+   "¼ linguriță turmeric",
+   "Ulei"
+  ],
+  "steps": [
+   "Crestează pulpele și lasă-le 10 minute în suc de lămâie cu boia și ceapă tocată. Acoperă-le cu iaurtul amestecat cu ghimbir, usturoi și condimente și răcește minimum 1 oră.",
+   "Așază puiul pe grătarul cuptorului, unge-l cu ulei și gătește-l la foc puternic circa 8 minute pe fiecare parte, până se rumenește și e pătruns."
+  ],
+  "img": "https://www.themealdb.com/images/media/meals/qptpvt1487339892.jpg/large",
+  "imgSource": null,
+  "source": {
+   "site": "TheMealDB",
+   "license": "termenii TheMealDB",
+   "licenseUrl": "https://www.themealdb.com/terms_of_use.php",
+   "page": "https://www.themealdb.com/meal/52806",
+   "orig": "http://www.bbcgoodfood.com/recipes/1660651/tandoori-chicken",
+   "author": null,
+   "est": true
+  },
+  "suggested": false,
+  "photo": null
+ },
+ "173": {
+  "time": "30 minute",
+  "servings": "4",
+  "ingredients": [
+   "500 g carne tocată de vită",
+   "1 vânătă mare",
+   "150 g iaurt grecesc",
+   "1 ou",
+   "3 linguri parmezan",
+   "400 g roșii la conservă",
+   "4 linguri pastă de roșii",
+   "350 g cartofi fierți",
+   "Sare",
+   "Piper"
+  ],
+  "steps": [
+   "Rumenește vita 5 minute într-o tigaie care merge la cuptor. Înțeapă vânăta și gătește-o la microunde 3–5 minute, până se înmoaie. Bate iaurtul cu oul și parmezanul.",
+   "Amestecă vita cu roșiile, pasta de roșii și cartofii, acoperă cu felii de vânătă, toarnă iaurtul și ține sub grill până se rumenește."
+  ],
+  "img": "https://www.themealdb.com/images/media/meals/ctg8jd1585563097.jpg/large",
+  "imgSource": null,
+  "source": {
+   "site": "TheMealDB",
+   "license": "termenii TheMealDB",
+   "licenseUrl": "https://www.themealdb.com/terms_of_use.php",
+   "page": "https://www.themealdb.com/meal/53006",
+   "orig": "https://www.bbcgoodfood.com/recipes/must-make-moussaka",
+   "author": null,
+   "est": true
+  },
+  "suggested": false,
+  "photo": null
+ },
+ "174": {
+  "time": "150 minute",
+  "servings": "4",
+  "ingredients": [
+   "750 g pulpă de miel",
+   "2 căței usturoi",
+   "2 lingurițe sare",
+   "4 linguri ulei de măsline",
+   "1 lămâie",
+   "1 lingură mărar",
+   "4 lipii pita"
+  ],
+  "steps": [
+   "Zdrobește usturoiul cu sarea, amestecă-l cu uleiul, sucul și coaja de lămâie și mărarul. Marinează mielul cuburi minimum 2 ore.",
+   "Înfige carnea pe frigărui și gătește-o pe grătar încins 2–3 minute pe fiecare parte. Lasă-o puțin să se odihnească și servește în pita caldă."
+  ],
+  "img": "https://www.themealdb.com/images/media/meals/rjhf741585564676.jpg/large",
+  "imgSource": null,
+  "source": {
+   "site": "TheMealDB",
+   "license": "termenii TheMealDB",
+   "licenseUrl": "https://www.themealdb.com/terms_of_use.php",
+   "page": "https://www.themealdb.com/meal/53009",
+   "orig": "https://www.bbcgoodfood.com/recipes/lamb-lemon-dill-souvlaki",
+   "author": null,
+   "est": true
+  },
+  "suggested": false,
+  "photo": null,
+  "title": "Souvlaki de miel cu lămâie și pita"
+ },
+ "176": {
+  "time": "70 minute",
+  "servings": "4",
+  "ingredients": [
+   "250 g orez pentru paella",
+   "10 creveți",
+   "500 g midii",
+   "300 g calmar",
+   "150 g chorizo",
+   "1 ceapă",
+   "3 căței usturoi",
+   "2 roșii",
+   "100 g bob fiert",
+   "100 ml vin de Xeres sec",
+   "3 linguri ulei de măsline",
+   "1 lămâie",
+   "Șofran",
+   "1 legătură pătrunjel"
+  ],
+  "steps": [
+   "Prăjește capetele de creveți cu tulpinile de pătrunjel, stinge cu vinul și 300 ml apă și fierbe 10 minute; strecoară. Deschide midiile la foc iute 3–4 minute și aruncă-le pe cele închise.",
+   "Călește chorizo, ceapa și usturoiul, adaugă calmarul, roșiile, șofranul și orezul, apoi supa de creveți; fierbe 15–20 de minute fără să amesteci. Pune creveții, bobul și midiile și gătește până creveții sunt roz. Termină cu lămâie și pătrunjel."
+  ],
+  "img": "https://www.themealdb.com/images/media/meals/9bl20p1763248192.jpg/large",
+  "imgSource": null,
+  "source": {
+   "site": "TheMealDB",
+   "license": "termenii TheMealDB",
+   "licenseUrl": "https://www.themealdb.com/terms_of_use.php",
+   "page": "https://www.themealdb.com/meal/53151",
+   "orig": "https://www.bbcgoodfood.com/recipes/next-level-paella",
+   "author": null,
+   "est": true
+  },
+  "suggested": false,
+  "photo": null,
+  "title": "Paella cu fructe de mare și chorizo"
+ },
+ "177": {
+  "time": "40 minute",
+  "servings": "6",
+  "ingredients": [
+   "8 ouă",
+   "1 kg cartofi",
+   "1 ceapă",
+   "300 ml ulei de măsline",
+   "Sare"
+  ],
+  "steps": [
+   "Prăjește cartofii feliați subțire și sărați în ulei, la foc mic, circa 20 de minute. Călește separat ceapa tocată până prinde culoare.",
+   "Scurge totul, amestecă cu ouăle bătute și gătește în tigaie la foc mic; întoarce tortilla cu o farfurie și rumenește și cealaltă parte."
+  ],
+  "img": "img/spanish-tortilla.webp",
+  "imgSource": null,
+  "source": {
+   "site": "Public Domain Recipes",
+   "license": "domeniu public (Unlicense)",
+   "licenseUrl": "https://github.com/ronaldl29/public-domain-recipes/blob/main/LICENSE",
+   "page": "https://publicdomainrecipes.com/spanish-tortilla/",
+   "orig": null,
+   "author": "octopusonfire",
+   "est": false
+  },
+  "suggested": false,
+  "photo": null
+ },
+ "178": {
+  "time": "15 minute",
+  "servings": "2",
+  "ingredients": [
+   "12 creveți",
+   "3 căței usturoi",
+   "100 ml ulei de măsline",
+   "3 ardei iuți",
+   "1 lingură pătrunjel",
+   "Sare"
+  ],
+  "steps": [
+   "Curăță creveții, păstrând cozile, și sărează-i. Pune usturoiul, uleiul și ardeii într-o tigaie la foc iute.",
+   "Când usturoiul începe să se rumenească, adaugă creveții și gătește 1–2 minute pe fiecare parte, până sunt roz. Presară pătrunjel și servește în vasul fierbinte."
+  ],
+  "img": "https://www.themealdb.com/images/media/meals/ze8uwg1763196123.jpg/large",
+  "imgSource": null,
+  "source": {
+   "site": "TheMealDB",
+   "license": "termenii TheMealDB",
+   "licenseUrl": "https://www.themealdb.com/terms_of_use.php",
+   "page": "https://www.themealdb.com/meal/53144",
+   "orig": "https://www.bbcgoodfood.com/recipes/gambas-al-ajillo",
+   "author": null,
+   "est": true
+  },
+  "suggested": false,
+  "photo": null
+ },
+ "179": {
+  "time": "20 minute",
+  "servings": "6",
+  "ingredients": [
+   "400 g năut fiert",
+   "1 ceapă",
+   "1 cățel usturoi",
+   "1 linguriță chimen",
+   "1 linguriță coriandru măcinat",
+   "1 mână de pătrunjel",
+   "1 ou",
+   "2 linguri ulei"
+  ],
+  "steps": [
+   "Înmoaie ceapa și usturoiul într-o lingură de ulei 5 minute. Zdrobește-le cu năutul, chimenul și coriandrul, apoi adaugă pătrunjelul și oul.",
+   "Formează 6 chifteluțe turtite și prăjește-le în restul de ulei 3 minute pe fiecare parte, până se rumenesc."
+  ],
+  "img": "https://www.themealdb.com/images/media/meals/u5e9qq1763795441.jpg/large",
+  "imgSource": null,
+  "source": {
+   "site": "TheMealDB",
+   "license": "termenii TheMealDB",
+   "licenseUrl": "https://www.themealdb.com/terms_of_use.php",
+   "page": "https://www.themealdb.com/meal/53266",
+   "orig": "https://www.bbcgoodfood.com/recipes/spicy-falafels",
+   "author": null,
+   "est": true
+  },
+  "suggested": false,
+  "photo": null
+ },
+ "180": {
+  "time": "45 minute",
+  "servings": "6",
+  "ingredients": [
+   "1 kg piept de pui",
+   "3 căței usturoi",
+   "1 lingură coriandru măcinat",
+   "1 lingură chimen",
+   "1 lingură cardamom",
+   "1 linguriță cayenne",
+   "2 lingurițe boia afumată",
+   "2 lingurițe sare",
+   "3 linguri suc de lămâie",
+   "3 linguri ulei de măsline",
+   "240 ml iaurt grecesc"
+  ],
+  "steps": [
+   "Amestecă puiul feliat cu 2 căței de usturoi, condimentele, 2 linguri de suc de lămâie și uleiul și marinează la frigider, ideal 10–12 ore.",
+   "Prăjește puiul la foc mediu spre mare până se rumenește și e pătruns. Amestecă iaurtul cu usturoi, chimen și lămâie și servește-l alături."
+  ],
+  "img": "https://www.themealdb.com/images/media/meals/hcg6l91763596970.jpg/large",
+  "imgSource": null,
+  "source": {
+   "site": "TheMealDB",
+   "license": "termenii TheMealDB",
+   "licenseUrl": "https://www.themealdb.com/terms_of_use.php",
+   "page": "https://www.themealdb.com/meal/53218",
+   "orig": "https://cookpad.com/eng/recipes/24343467?ref=search&search_term=saudi+arabia",
+   "author": null,
+   "est": true
+  },
+  "suggested": false,
+  "photo": null
+ },
+ "184": {
+  "time": "25 minute",
+  "servings": "3",
+  "ingredients": [
+   "4 ardei lungi",
+   "4 roșii",
+   "4 ouă",
+   "2 cepe",
+   "20 g unt",
+   "1 linguriță cimbru",
+   "1 linguriță boia",
+   "Sare"
+  ],
+  "steps": [
+   "Opărește și decojește roșiile. Călește ceapa și ardeii tocați în unt cu puțină sare, până începe să se rumenească ceapa.",
+   "Adaugă roșiile și zdrobește-le, pune ouăle și condimentele, amestecă și ține acoperit 2–3 minute."
+  ],
+  "img": "img/menemen.webp",
+  "imgSource": null,
+  "source": {
+   "site": "Public Domain Recipes",
+   "license": "domeniu public (Unlicense)",
+   "licenseUrl": "https://github.com/ronaldl29/public-domain-recipes/blob/main/LICENSE",
+   "page": "https://publicdomainrecipes.com/menemen/",
+   "orig": null,
+   "author": "furkan",
+   "est": false
+  },
+  "suggested": false,
+  "photo": null
+ },
+ "185": {
+  "time": "30 minute",
+  "servings": "2",
+  "ingredients": [
+   "1 lingură ulei de măsline",
+   "2 cepe roșii",
+   "1 ardei iute",
+   "1 cățel usturoi",
+   "800 g roșii cherry",
+   "1 lingură zahăr",
+   "4 ouă",
+   "30 g feta",
+   "Coriandru proaspăt"
+  ],
+  "steps": [
+   "Înmoaie ceapa, ardeiul iute, usturoiul și tulpinile de coriandru 5 minute în ulei. Adaugă roșiile și zahărul și fierbe 8–10 minute, până se îngroașă.",
+   "Fă 4 adâncituri, sparge câte un ou în fiecare, acoperă și gătește la foc mic 6–8 minute. Presară feta și coriandru."
+  ],
+  "img": "https://www.themealdb.com/images/media/meals/g373701551450225.jpg/large",
+  "imgSource": null,
+  "source": {
+   "site": "TheMealDB",
+   "license": "termenii TheMealDB",
+   "licenseUrl": "https://www.themealdb.com/terms_of_use.php",
+   "page": "https://www.themealdb.com/meal/52963",
+   "orig": "https://www.bbcgoodfood.com/recipes/7573/spicy-tomato-baked-eggs",
+   "author": null,
+   "est": true
+  },
+  "suggested": false,
+  "photo": null
+ },
+ "186": {
+  "time": "60 minute",
+  "servings": "4",
+  "ingredients": [
+   "2 vinete",
+   "4 dovlecei",
+   "2 ardei grași",
+   "4 roșii mari",
+   "5 linguri ulei de măsline",
+   "1 legătură busuioc",
+   "1 ceapă",
+   "3 căței usturoi",
+   "1 linguriță oțet de vin roșu",
+   "1 linguriță zahăr"
+  ],
+  "steps": [
+   "Rumenește separat în ulei vinetele, dovleceii și ardeii tăiați bucăți și pune-le deoparte.",
+   "Înmoaie ceapa 5 minute, adaugă usturoiul, oțetul, zahărul, roșiile decojite și jumătate din busuioc. Pune legumele înapoi, fierbe 5 minute și servește cu restul de busuioc."
+  ],
+  "img": "https://www.themealdb.com/images/media/meals/wrpwuu1511786491.jpg/large",
+  "imgSource": null,
+  "source": {
+   "site": "TheMealDB",
+   "license": "termenii TheMealDB",
+   "licenseUrl": "https://www.themealdb.com/terms_of_use.php",
+   "page": "https://www.themealdb.com/meal/52908",
+   "orig": "https://www.bbcgoodfood.com/recipes/2903/ratatouille",
+   "author": null,
+   "est": true
+  },
+  "suggested": false,
+  "photo": null
+ },
+ "191": {
+  "time": "10 minute",
+  "servings": "1",
+  "ingredients": [
+   "250 g roșii pasate",
+   "1 ardei roșu",
+   "1 ardei iute",
+   "1 cățel usturoi",
+   "1 linguriță oțet de Xeres",
+   "½ lime",
+   "Sare",
+   "Piper"
+  ],
+  "steps": [
+   "Mixează roșiile pasate cu ardeiul, ardeiul iute, usturoiul, oțetul și sucul de lime până devine fin.",
+   "Potrivește de sare și piper și servește rece, cu cuburi de gheață."
+  ],
+  "img": "https://www.themealdb.com/images/media/meals/h5qmn31763304965.jpg/large",
+  "imgSource": null,
+  "source": {
+   "site": "TheMealDB",
+   "license": "termenii TheMealDB",
+   "licenseUrl": "https://www.themealdb.com/terms_of_use.php",
+   "page": "https://www.themealdb.com/meal/53173",
+   "orig": "https://www.bbcgoodfood.com/recipes/quick-gazpacho",
+   "author": null,
+   "est": true
+  },
+  "suggested": false,
+  "photo": null
+ },
+ "193": {
+  "time": "10 minute",
+  "servings": "4",
+  "ingredients": [
+   "400 g năut fiert",
+   "1 lingură tahini",
+   "1 cățel usturoi",
+   "3 linguri iaurt grecesc",
+   "½ lămâie",
+   "Sare"
+  ],
+  "steps": [
+   "Scurge năutul și păstrează lichidul. Mixează-l cu tahini, usturoiul și iaurtul până devine fin.",
+   "Subțiază cu câte o lingură din lichidul de năut, adaugă suc de lămâie și sare."
+  ],
+  "img": "https://www.themealdb.com/images/media/meals/gpon5u1763801180.jpg/large",
+  "imgSource": null,
+  "source": {
+   "site": "TheMealDB",
+   "license": "termenii TheMealDB",
+   "licenseUrl": "https://www.themealdb.com/terms_of_use.php",
+   "page": "https://www.themealdb.com/meal/53269",
+   "orig": "https://www.bbcgoodfood.com/recipes/easy-hummus-recipe",
+   "author": null,
+   "est": true
+  },
+  "suggested": false,
+  "photo": null,
+  "title": "Hummus cremos cu iaurt"
+ },
+ "194": {
+  "time": "50 minute",
+  "servings": "6",
+  "ingredients": [
+   "4 vinete",
+   "2 căței usturoi",
+   "2 lingurițe sare",
+   "1 lămâie",
+   "3 linguri tahini",
+   "3 linguri ulei de măsline extravirgin",
+   "2 linguri iaurt grecesc",
+   "1 praf de cayenne",
+   "2 linguri pătrunjel",
+   "Mentă"
+  ],
+  "steps": [
+   "Înțeapă vinetele și coace-le pe grătar 25–30 de minute, întorcându-le, până se înmoaie complet. Lasă-le acoperite 15 minute, scoate miezul și scurge-l.",
+   "Zdrobește usturoiul cu sarea, amestecă-l cu vinetele, sucul de lămâie, tahini, uleiul, iaurtul și cayenne. Răcește și presară mentă și pătrunjel."
+  ],
+  "img": "https://www.themealdb.com/images/media/meals/dlmh401760524897.jpg/large",
+  "imgSource": null,
+  "source": {
+   "site": "TheMealDB",
+   "license": "termenii TheMealDB",
+   "licenseUrl": "https://www.themealdb.com/terms_of_use.php",
+   "page": "https://www.themealdb.com/meal/53094",
+   "orig": "https://www.allrecipes.com/recipe/244553/chef-johns-baba-ghanoush/",
+   "author": null,
+   "est": true
+  },
+  "suggested": false,
+  "photo": null
+ },
+ "201": {
+  "time": "10 minute",
+  "servings": "2",
+  "ingredients": [
+   "2 avocado",
+   "¼ ceapă",
+   "1 roșie",
+   "1 lime",
+   "Coriandru proaspăt",
+   "Sare",
+   "Piper negru"
+  ],
+  "steps": [
+   "Zdrobește miezul de avocado cu sucul de lime.",
+   "Adaugă roșia, ceapa și coriandrul tocate mărunt, sare și piper, și servește imediat cu chipsuri de porumb."
+  ],
+  "img": "img/guacamole.webp",
+  "imgSource": null,
+  "source": {
+   "site": "Public Domain Recipes",
+   "license": "domeniu public (Unlicense)",
+   "licenseUrl": "https://github.com/ronaldl29/public-domain-recipes/blob/main/LICENSE",
+   "page": "https://publicdomainrecipes.com/guacamole/",
+   "orig": null,
+   "author": "yaroslav-smirnov",
+   "est": true
+  },
+  "suggested": false,
+  "photo": null
+ },
+ "215": {
+  "time": "100 minute",
+  "servings": "10",
+  "ingredients": [
+   "2 kg carne tocată de vită",
+   "1 ceapă",
+   "2 felii pâine albă",
+   "4 ouă",
+   "60 ml lapte",
+   "1 linguriță pudră de usturoi",
+   "2 linguri muștar",
+   "4 linguri ketchup",
+   "15 g zahăr brun",
+   "300 g supă cremă de roșii",
+   "Sare"
+  ],
+  "steps": [
+   "Amestecă vita cu ceapa și pâinea tăiate mărunt, ouăle, laptele, muștarul, ketchupul și condimentele și împarte în 2–3 tăvi.",
+   "Amestecă supa de roșii cu zahărul brun și puțin ketchup, întinde peste carne și coace circa 70 de minute la 175°C, până e pătrunsă."
+  ],
+  "img": "img/meatloaf.webp",
+  "imgSource": null,
+  "source": {
+   "site": "Public Domain Recipes",
+   "license": "domeniu public (Unlicense)",
+   "licenseUrl": "https://github.com/ronaldl29/public-domain-recipes/blob/main/LICENSE",
+   "page": "https://publicdomainrecipes.com/meatloaf/",
+   "orig": null,
+   "author": "ryan-wilson",
+   "est": false
+  },
+  "suggested": false,
+  "photo": null
+ },
+ "217": {
+  "time": "35 minute",
+  "servings": "2",
+  "ingredients": [
+   "4 ouă",
+   "3 gălbenușuri",
+   "1 lingură suc de lămâie",
+   "115 g unt topit",
+   "1 lingură oțet",
+   "2 chifle pentru burger",
+   "4 felii șuncă",
+   "1 praf de cayenne",
+   "Arpagic"
+  ],
+  "steps": [
+   "Mixează gălbenușurile cu sucul de lămâie, toarnă untul topit în fir subțire până se îngroașă sosul și condimentează cu sare și cayenne.",
+   "Fierbe ouăle poșate 3–4 minute în apă cu oțet. Prăjește șunca și chiflele, așază șunca și ouăle deasupra, toarnă sosul și presară arpagic."
+  ],
+  "img": "img/eggs-benedict.webp",
+  "imgSource": null,
+  "source": {
+   "site": "Public Domain Recipes",
+   "license": "domeniu public (Unlicense)",
+   "licenseUrl": "https://github.com/ronaldl29/public-domain-recipes/blob/main/LICENSE",
+   "page": "https://publicdomainrecipes.com/eggs-benedict/",
+   "orig": null,
+   "author": "Enzo Stever",
+   "est": false
+  },
+  "suggested": false,
+  "photo": null
+ },
+ "224": {
+  "time": "200 minute",
+  "servings": "8",
+  "ingredients": [
+   "4 ouă",
+   "100 g zahăr",
+   "500 g mascarpone",
+   "300 g pișcoturi",
+   "300 ml cafea",
+   "2 linguri cacao"
+  ],
+  "steps": [
+   "Bate gălbenușurile cu zahărul, încorporează mascarpone, apoi albușurile bătute spumă tare. Ouăle rămân crude, deci folosește unele foarte proaspete.",
+   "Alternează straturi de cremă și pișcoturi înmuiate în cafea, termină cu cremă și cacao și ține la frigider 3 ore."
+  ],
+  "img": "img/tiramisu.webp",
+  "imgSource": null,
+  "source": {
+   "site": "Public Domain Recipes",
+   "license": "domeniu public (Unlicense)",
+   "licenseUrl": "https://github.com/ronaldl29/public-domain-recipes/blob/main/LICENSE",
+   "page": "https://publicdomainrecipes.com/tiramisu/",
+   "orig": null,
+   "author": "pestanzul",
+   "est": false
+  },
+  "suggested": false,
+  "photo": null
+ },
+ "226": {
+  "time": "120 minute",
+  "servings": "10",
+  "ingredients": [
+   "85 g unt",
+   "140 g biscuiți",
+   "900 g cremă de brânză",
+   "265 g zahăr",
+   "3 linguri făină",
+   "3 lingurițe suc de lămâie",
+   "3 ouă",
+   "400 ml smântână",
+   "1 linguriță extract de vanilie"
+  ],
+  "steps": [
+   "Amestecă biscuiții zdrobiți cu untul topit și o lingură de zahăr, presează într-o formă de 23 cm și coace 10 minute la 180°C.",
+   "Bate crema de brânză cu 250 g zahăr, făina, vanilia, lămâia, ouăle și 250 ml smântână. Coace 10 minute la 220°C, apoi circa 45 de minute la 110°C, lasă la răcit în cuptor și acoperă cu restul de smântână."
+  ],
+  "img": "https://www.themealdb.com/images/media/meals/swttys1511385853.jpg/large",
+  "imgSource": null,
+  "source": {
+   "site": "TheMealDB",
+   "license": "termenii TheMealDB",
+   "licenseUrl": "https://www.themealdb.com/terms_of_use.php",
+   "page": "https://www.themealdb.com/meal/52858",
+   "orig": "https://www.bbcgoodfood.com/recipes/2869/new-york-cheesecake",
+   "author": null,
+   "est": true
+  },
+  "suggested": false,
+  "photo": null
+ },
+ "228": {
+  "time": "50 minute",
+  "servings": "15",
+  "ingredients": [
+   "300 g ciocolată neagră",
+   "250 g unt",
+   "400 g zahăr brun",
+   "4 ouă",
+   "140 g făină",
+   "50 g cacao",
+   "200 g zmeură"
+  ],
+  "steps": [
+   "Topește ciocolata cu untul și zahărul, ia de pe foc și încorporează ouăle unul câte unul, apoi făina și cacaoa cernute.",
+   "Adaugă jumătate din zmeură, toarnă într-o tavă de 20×30 cm, presară restul și coace 30 de minute la 180°C."
+  ],
+  "img": "https://www.themealdb.com/images/media/meals/yypvst1511386427.jpg/large",
+  "imgSource": null,
+  "source": {
+   "site": "TheMealDB",
+   "license": "termenii TheMealDB",
+   "licenseUrl": "https://www.themealdb.com/terms_of_use.php",
+   "page": "https://www.themealdb.com/meal/52860",
+   "orig": "https://www.bbcgoodfood.com/recipes/2121648/bestever-chocolate-raspberry-brownies",
+   "author": null,
+   "est": true
+  },
+  "suggested": false,
+  "photo": null,
+  "title": "Brownies cu ciocolată și zmeură"
+ },
+ "230": {
+  "time": "75 minute",
+  "servings": "7",
+  "ingredients": [
+   "2 albușuri",
+   "300 g zahăr",
+   "½ linguriță sare",
+   "1 linguriță oțet",
+   "1 linguriță amidon",
+   "4 linguri apă clocotită",
+   "200 ml frișcă",
+   "Fructe de sezon"
+  ],
+  "steps": [
+   "Bate albușurile cu zahărul, sarea, oțetul, amidonul și apa clocotită circa 12 minute, până devin o spumă tare și lucioasă.",
+   "Pune spuma pe hârtie de copt și coace 10 minute la 180°C, apoi 45 de minute la 150°C. Lasă la răcit în cuptor și servește cu frișcă și fructe."
+  ],
+  "img": "img/pavlova.webp",
+  "imgSource": null,
+  "source": {
+   "site": "Public Domain Recipes",
+   "license": "domeniu public (Unlicense)",
+   "licenseUrl": "https://github.com/ronaldl29/public-domain-recipes/blob/main/LICENSE",
+   "page": "https://publicdomainrecipes.com/pavlova/",
+   "orig": null,
+   "author": "u/Idzuna",
+   "est": false
+  },
+  "suggested": false,
+  "photo": null
+ },
+ "234": {
+  "time": "40 minute",
+  "servings": "8",
+  "ingredients": [
+   "50 g unt topit",
+   "1 linguriță extract de vanilie",
+   "250 g făină",
+   "1 linguriță praf de copt",
+   "200 g ciocolată neagră",
+   "100 ml frișcă lichidă",
+   "100 ml lapte",
+   "3 linguri sirop auriu",
+   "100 g zahăr",
+   "2 lingurițe scorțișoară",
+   "Ulei pentru prăjit",
+   "Sare"
+  ],
+  "steps": [
+   "Amestecă 300 ml apă clocotită cu untul și jumătate din vanilie, toarnă peste făina cu praf de copt și sare, bate repede și lasă 10–15 minute. Încălzește ciocolata cu frișca, laptele, siropul și vanilia până se topește.",
+   "Încinge uleiul până rumenește un cub de pâine în 45 de secunde, pune aluatul cu un poș stelat și prăjește până devine auriu. Tăvălește prin zahăr cu scorțișoară."
+  ],
+  "img": "https://www.themealdb.com/images/media/meals/nxnny61763250596.jpg/large",
+  "imgSource": null,
+  "source": {
+   "site": "TheMealDB",
+   "license": "termenii TheMealDB",
+   "licenseUrl": "https://www.themealdb.com/terms_of_use.php",
+   "page": "https://www.themealdb.com/meal/53153",
+   "orig": "https://www.bbcgoodfood.com/recipes/churros-chocolate-dipping-sauce",
+   "author": null,
+   "est": true
+  },
+  "suggested": false,
+  "photo": null
+ },
+ "237": {
+  "time": "22 minute",
+  "servings": "4",
+  "ingredients": [
+   "75 g ciocolată neagră",
+   "25 g unt",
+   "25 g făină",
+   "1 ou"
+  ],
+  "steps": [
+   "Unge 4 forme de brioșe cu unt. Topește ciocolata cu untul și amestecă-o cu oul și făina.",
+   "Umple formele și coace 7 minute la 200°C, ca mijlocul să rămână fluid. Servește cald, cu fructe de pădure sau înghețată."
+  ],
+  "img": "img/lavacake.webp",
+  "imgSource": null,
+  "source": {
+   "site": "Public Domain Recipes",
+   "license": "domeniu public (Unlicense)",
+   "licenseUrl": "https://github.com/ronaldl29/public-domain-recipes/blob/main/LICENSE",
+   "page": "https://publicdomainrecipes.com/lavacake/",
+   "orig": null,
+   "author": "benjamin-h",
+   "est": false
+  },
+  "suggested": false,
+  "photo": null
+ },
+ "239": {
+  "time": "75 minute",
+  "servings": "4",
+  "ingredients": [
+   "1 kg cepe",
+   "50 g unt",
+   "1 lingură ulei de măsline",
+   "1 linguriță zahăr",
+   "4 căței usturoi",
+   "2 linguri făină",
+   "250 ml vin alb",
+   "1 l supă de vită",
+   "4 felii baghetă",
+   "140 g gruyère"
+  ],
+  "steps": [
+   "Înmoaie ceapa acoperită în unt și ulei 10 minute, adaugă zahărul și gătește încă 20 de minute, până se caramelizează.",
+   "Adaugă usturoiul și făina, apoi vinul și supa fierbinte; fierbe 15–20 de minute. Pune pâinea și gruyère deasupra și gratinează."
+  ],
+  "img": "https://www.themealdb.com/images/media/meals/xvrrux1511783685.jpg/large",
+  "imgSource": null,
+  "source": {
+   "site": "TheMealDB",
+   "license": "termenii TheMealDB",
+   "licenseUrl": "https://www.themealdb.com/terms_of_use.php",
+   "page": "https://www.themealdb.com/meal/52903",
+   "orig": "https://www.bbcgoodfood.com/recipes/3020694/french-onion-soup",
+   "author": null,
+   "est": true
+  },
+  "suggested": false,
+  "photo": null
+ },
+ "241": {
+  "time": "15 minute",
+  "servings": "2",
+  "ingredients": [
+   "700 ml supă de pui",
+   "1 tulpină de lemongrass",
+   "5 felii galangal",
+   "3 frunze de lime kaffir",
+   "6 creveți",
+   "3 linguri sos de pește",
+   "6 ardei iuți",
+   "4 linguri suc de lime",
+   "1 legătură coriandru proaspăt"
+  ],
+  "steps": [
+   "Dă supa în clocot cu lemongrass, galangal, rădăcinile de coriandru și frunzele de lime și fierbe 2 minute.",
+   "Adaugă creveții, sosul de pește, ardeii și sucul de lime, readu la fierbere până creveții sunt roz și servește cu frunze de coriandru."
+  ],
+  "img": "https://www.themealdb.com/images/media/meals/9c5nlx1763424766.jpg/large",
+  "imgSource": null,
+  "source": {
+   "site": "TheMealDB",
+   "license": "termenii TheMealDB",
+   "licenseUrl": "https://www.themealdb.com/terms_of_use.php",
+   "page": "https://www.themealdb.com/meal/53196",
+   "orig": "https://www.bbcgoodfood.com/recipes/tom-yum-hot-sour-soup-prawns",
+   "author": null,
+   "est": true
+  },
+  "suggested": false,
+  "photo": null
+ },
+ "250": {
+  "time": "40 minute",
+  "servings": "4",
+  "ingredients": [
+   "450 g cartofi",
+   "400 g ton în apă",
+   "4 ouă",
+   "100 g spanac",
+   "2 linguri capere",
+   "½ ceapă roșie",
+   "50 g roșii uscate",
+   "1 lingură oțet de vin roșu",
+   "2 linguri ulei de măsline"
+  ],
+  "steps": [
+   "Coace cartofii cu puțin ulei 20 de minute la 200°C, până devin crocanți. Fierbe ouăle 8–10 minute, răcește-le și taie-le în jumătăți.",
+   "Amestecă restul de ulei cu oțetul, caperele și roșiile tocate, adaugă ceapa, spanacul, tonul și cartofii și pune ouăle deasupra."
+  ],
+  "img": "https://www.themealdb.com/images/media/meals/yypwwq1511304979.jpg/large",
+  "imgSource": null,
+  "source": {
+   "site": "TheMealDB",
+   "license": "termenii TheMealDB",
+   "licenseUrl": "https://www.themealdb.com/terms_of_use.php",
+   "page": "https://www.themealdb.com/meal/52852",
+   "orig": "https://www.bbcgoodfood.com/recipes/9529/winter-tuna-nioise",
+   "author": null,
+   "est": true
+  },
+  "suggested": false,
+  "photo": null
+ },
+ "257": {
+  "time": "65 minute",
+  "servings": "4",
+  "ingredients": [
+   "900 g cartofi",
+   "5 linguri ulei de măsline",
+   "1 ceapă",
+   "2 căței usturoi",
+   "225 g roșii la conservă",
+   "1 lingură pastă de roșii",
+   "2 lingurițe boia",
+   "1 praf de chili",
+   "1 praf de zahăr",
+   "Pătrunjel"
+  ],
+  "steps": [
+   "Înmoaie ceapa în 3 linguri de ulei 5 minute, adaugă usturoiul, roșiile, pasta de roșii, boiaua, chili, zahărul și sare și fierbe 10 minute.",
+   "Coace cartofii cuburi cu restul de ulei 40–50 de minute la 200°C, până se rumenesc. Toarnă sosul peste ei și presară pătrunjel."
+  ],
+  "img": "https://www.themealdb.com/images/media/meals/bvg8sn1763298713.jpg/large",
+  "imgSource": null,
+  "source": {
+   "site": "TheMealDB",
+   "license": "termenii TheMealDB",
+   "licenseUrl": "https://www.themealdb.com/terms_of_use.php",
+   "page": "https://www.themealdb.com/meal/53172",
+   "orig": "https://www.bbcgoodfood.com/recipes/patatas-bravas-0",
+   "author": null,
+   "est": true
+  },
+  "suggested": false,
+  "photo": null
+ },
+ "262": {
+  "time": "230 minute",
+  "servings": "6",
+  "ingredients": [
+   "600 g rasol de vită",
+   "100 g bacon",
+   "350 g șalote",
+   "250 g ciuperci",
+   "2 căței usturoi",
+   "1 lingură pastă de roșii",
+   "750 ml vin roșu",
+   "600 g rădăcină de țelină",
+   "2 linguri ulei de măsline",
+   "1 lingură untură",
+   "2 foi de dafin",
+   "Cimbru",
+   "Rozmarin"
+  ],
+  "steps": [
+   "Rumenește vita în untură, în porții, și scoate-o. Prăjește baconul, șalotele, ciupercile, usturoiul și dafinul, adaugă pasta de roșii, apoi carnea, vinul și 100 ml apă.",
+   "Acoperă și gătește la cuptor 3 ore la 150°C. Înăbușă țelina cuburi cu ulei, cimbru și rozmarin până se înmoaie, zdrobește-o și servește-o alături."
+  ],
+  "img": "https://www.themealdb.com/images/media/meals/vtqxtu1511784197.jpg/large",
+  "imgSource": null,
+  "source": {
+   "site": "TheMealDB",
+   "license": "termenii TheMealDB",
+   "licenseUrl": "https://www.themealdb.com/terms_of_use.php",
+   "page": "https://www.themealdb.com/meal/52904",
+   "orig": "https://www.bbcgoodfood.com/recipes/5032/beef-bourguignon",
+   "author": null,
+   "est": true
+  },
+  "suggested": false,
+  "photo": null
+ },
+ "263": {
+  "time": "100 minute",
+  "servings": "6",
+  "ingredients": [
+   "1,4 kg bucăți de pui",
+   "100 g bacon",
+   "12 șalote",
+   "250 g ciuperci",
+   "3 căței usturoi",
+   "3 linguri coniac",
+   "600 ml vin roșu",
+   "150 ml supă de pui",
+   "2 lingurițe pastă de roșii",
+   "2 linguri făină",
+   "2 linguri ulei de măsline",
+   "5 g unt",
+   "2 foi de dafin",
+   "Cimbru",
+   "Rozmarin",
+   "Pătrunjel"
+  ],
+  "steps": [
+   "Rumenește pe rând baconul, șalotele și puiul și scoate-le. Prăjește usturoiul, stinge cu coniac, pune puiul înapoi cu vinul, supa, pasta de roșii și ierburile.",
+   "Fierbe acoperit la foc mic 50–60 de minute, până puiul e pătruns și fraged. Leagă sosul cu făina frecată cu ulei și unt, adaugă ciupercile rumenite, baconul și pătrunjelul."
+  ],
+  "img": "https://www.themealdb.com/images/media/meals/qstyvs1505931190.jpg/large",
+  "imgSource": null,
+  "source": {
+   "site": "TheMealDB",
+   "license": "termenii TheMealDB",
+   "licenseUrl": "https://www.themealdb.com/terms_of_use.php",
+   "page": "https://www.themealdb.com/meal/52832",
+   "orig": "https://www.bbcgoodfood.com/recipes/1913655/coq-au-vin",
+   "author": null,
+   "est": true
+  },
+  "suggested": false,
+  "photo": null
+ },
+ "264": {
+  "time": "40 minute",
+  "servings": "4",
+  "ingredients": [
+   "500 g mușchi de vită",
+   "250 g ciuperci",
+   "1 ceapă",
+   "1 cățel usturoi",
+   "15 g unt",
+   "1 lingură ulei de măsline",
+   "1 lingură făină",
+   "150 g smântână",
+   "1 lingură muștar",
+   "100 ml supă de vită",
+   "Pătrunjel"
+  ],
+  "steps": [
+   "Înmoaie ceapa în ulei circa 15 minute, adaugă usturoiul, untul și ciupercile și gătește 5 minute, apoi scoate-le.",
+   "Rumenește fâșiile de vită trecute prin făină 3–4 minute, pune ciupercile înapoi, adaugă smântâna amestecată cu muștarul și supa și fierbe 5 minute. Presară pătrunjel."
+  ],
+  "img": "https://www.themealdb.com/images/media/meals/svprys1511176755.jpg/large",
+  "imgSource": null,
+  "source": {
+   "site": "TheMealDB",
+   "license": "termenii TheMealDB",
+   "licenseUrl": "https://www.themealdb.com/terms_of_use.php",
+   "page": "https://www.themealdb.com/meal/52834",
+   "orig": "https://www.bbcgoodfood.com/recipes/beef-stroganoff",
+   "author": null,
+   "est": true
+  },
+  "suggested": false,
+  "photo": null
+ },
+ "265": {
+  "time": "150 minute",
+  "servings": "4",
+  "ingredients": [
+   "4 rasoluri de vițel",
+   "60 g făină",
+   "2 linguri ulei de măsline",
+   "45 g unt",
+   "1 ceapă",
+   "1 morcov",
+   "1 tulpină de țelină",
+   "1 fenicul",
+   "4 căței usturoi",
+   "240 ml vin alb",
+   "120 ml supă de pui",
+   "250 g roșii la conservă",
+   "1 foaie de dafin",
+   "2 linguri pătrunjel",
+   "1 linguriță coajă de lămâie",
+   "Coajă de portocală"
+  ],
+  "steps": [
+   "Trece rasolurile prin făină și rumenește-le circa 5 minute pe fiecare parte în ulei cu puțin unt. Înmoaie legumele în restul de unt.",
+   "Adaugă vinul și lasă-l să scadă, apoi supa, roșiile, dafinul și coaja de portocală. Pune carnea înapoi și gătește acoperit la cuptor circa 2 ore la 150°C, până e fragedă. Presară pătrunjel amestecat cu usturoi și coajă de lămâie."
+  ],
+  "img": "https://www.themealdb.com/images/media/meals/wwuqvt1487345467.jpg/large",
+  "imgSource": null,
+  "source": {
+   "site": "TheMealDB",
+   "license": "termenii TheMealDB",
+   "licenseUrl": "https://www.themealdb.com/terms_of_use.php",
+   "page": "https://www.themealdb.com/meal/52810",
+   "orig": "https://www.cookstr.com/Meat/Osso-Buco-alla-Milanese",
+   "author": null,
+   "est": true
+  },
+  "suggested": false,
+  "photo": null
+ },
+ "269": {
+  "time": "160 minute",
+  "servings": "6",
+  "ingredients": [
+   "250 g fasole neagră uscată, înmuiată",
+   "100 g bacon",
+   "500 g coaste de porc",
+   "500 g spată de porc",
+   "3 cârnați chorizo",
+   "3 cepe",
+   "4 căței usturoi",
+   "1 praf de fulgi de ardei iute",
+   "1 lingură oțet",
+   "2 foi de dafin",
+   "1 lingură ulei",
+   "300 g orez fiert"
+  ],
+  "steps": [
+   "Prăjește baconul, apoi rumenește în porții coastele, cârnații și spata și scoate-le. Înmoaie ceapa, usturoiul și ardeiul 8 minute.",
+   "Pune carnea înapoi cu fasolea, dafinul, oțetul și apă cât să acopere, dă în clocot și fierbe acoperit 2 ore, până fasolea e moale. Servește cu orez."
+  ],
+  "img": "https://www.themealdb.com/images/media/meals/xrxz7h1782592711.jpg/large",
+  "imgSource": null,
+  "source": {
+   "site": "TheMealDB",
+   "license": "termenii TheMealDB",
+   "licenseUrl": "https://www.themealdb.com/terms_of_use.php",
+   "page": "https://www.themealdb.com/meal/53482",
+   "orig": "https://www.bbcgoodfood.com/recipes/black-bean-meat-stew-feijoada",
+   "author": null,
+   "est": true
+  },
+  "suggested": false,
+  "photo": null,
+  "title": "Feijoada (fasole neagră cu porc)"
+ },
+ "273": {
+  "time": "110 minute",
+  "servings": "6",
+  "ingredients": [
+   "750 g mușchi de vită",
+   "400 g ciuperci",
+   "2 linguri muștar",
+   "8 felii șuncă",
+   "500 g aluat foietaj",
+   "2 gălbenușuri",
+   "1 lingură ulei de măsline",
+   "Făină",
+   "Sare",
+   "Piper"
+  ],
+  "steps": [
+   "Mixează ciupercile și gătește-le 10 minute, până se evaporă apa. Rumenește mușchiul 30 de secunde pe fiecare parte, răcește-l și unge-l cu muștar.",
+   "Rulează mușchiul în șuncă unsă cu ciuperci și răcește 15–20 de minute. Învelește-l în foietaj, unge cu gălbenuș, mai răcește și coace la 200°C 15–20 de minute; lasă-l 10 minute înainte de tăiere."
+  ],
+  "img": "https://www.themealdb.com/images/media/meals/vvpprx1487325699.jpg/large",
+  "imgSource": null,
+  "source": {
+   "site": "TheMealDB",
+   "license": "termenii TheMealDB",
+   "licenseUrl": "https://www.themealdb.com/terms_of_use.php",
+   "page": "https://www.themealdb.com/meal/52803",
+   "orig": "http://www.goodtoknow.co.uk/recipes/164868/Gordon-Ramsay-s-beef-Wellington",
+   "author": null,
+   "est": true
+  },
+  "suggested": false,
+  "photo": null
+ },
+ "287": {
+  "time": "30 minute",
+  "servings": "1",
+  "ingredients": [
+   "2 ouă",
+   "120 ml lapte",
+   "5 felii pâine albă",
+   "20 g unt",
+   "Sirop de arțar"
+  ],
+  "steps": [
+   "Bate ouăle cu laptele până devin omogene și înmoaie feliile de pâine pe ambele părți.",
+   "Prăjește-le în unt la foc mic spre mediu, până se rumenesc pe ambele părți, și servește cu sirop de arțar."
+  ],
+  "img": "img/french-toast.webp",
+  "imgSource": null,
+  "source": {
+   "site": "Public Domain Recipes",
+   "license": "domeniu public (Unlicense)",
+   "licenseUrl": "https://github.com/ronaldl29/public-domain-recipes/blob/main/LICENSE",
+   "page": "https://publicdomainrecipes.com/french-toast/",
+   "orig": null,
+   "author": "ryan-wilson",
+   "est": false
+  },
+  "suggested": false,
+  "photo": null
+ },
+ "288": {
+  "time": "35 minute",
+  "servings": "2",
+  "ingredients": [
+   "4 cârnați de porc",
+   "4 felii bacon",
+   "4 ciuperci",
+   "3 roșii",
+   "2 felii sângerete",
+   "2 ouă",
+   "1 felie pâine albă",
+   "100 g fasole la cuptor"
+  ],
+  "steps": [
+   "Prăjește cârnații la foc mic 15–20 de minute, până sunt pătrunși, apoi baconul 2–4 minute pe fiecare parte. Ține-le calde la cuptor.",
+   "Gătește pe plită ciupercile, roșiile și sângeretele câteva minute pe fiecare parte, prăjește pâinea și ouăle, încălzește fasolea și așază totul pe farfurii."
+  ],
+  "img": "https://www.themealdb.com/images/media/meals/sqrtwu1511721265.jpg/large",
+  "imgSource": null,
+  "source": {
+   "site": "TheMealDB",
+   "license": "termenii TheMealDB",
+   "licenseUrl": "https://www.themealdb.com/terms_of_use.php",
+   "page": "https://www.themealdb.com/meal/52896",
+   "orig": "https://www.bbc.co.uk/food/recipes/stressfreefullenglis_67721",
+   "author": null,
+   "est": true
+  },
+  "suggested": false,
+  "photo": null
+ },
+ "312": {
+  "time": "90 minute",
+  "servings": "6",
+  "ingredients": [
+   "375 g făină",
+   "3 ouă",
+   "225 g smântână",
+   "1 lingură praf de copt",
+   "450 g cartofi fierți",
+   "200 g varză murată",
+   "2 cepe",
+   "75 g unt",
+   "Sare",
+   "Piper alb"
+  ],
+  "steps": [
+   "Călește o ceapă în unt cu varza murată 10 minute. Separat, călește cealaltă ceapă și amestec-o cu cartofii pisați. Potrivește de sare și piper.",
+   "Fă un aluat din ouă, smântână, făină, praf de copt și sare, întinde-l, taie cercuri de 7 cm, umple-le, lipește-le și fierbe-le 3–5 minute, până se ridică la suprafață."
+  ],
+  "img": "https://www.themealdb.com/images/media/meals/45xxr21593348847.jpg/large",
+  "imgSource": null,
+  "source": {
+   "site": "TheMealDB",
+   "license": "termenii TheMealDB",
+   "licenseUrl": "https://www.themealdb.com/terms_of_use.php",
+   "page": "https://www.themealdb.com/meal/53019",
+   "orig": "https://www.allrecipes.com/recipe/109914/pierogi-polish-dumplings/",
+   "author": null,
+   "est": true
+  },
+  "suggested": false,
+  "photo": null,
+  "title": "Pierogi cu varză murată și cartofi"
+ },
+ "313": {
+  "time": "180 minute",
+  "servings": "8",
+  "ingredients": [
+   "450 g carne de porc",
+   "450 g cârnați afumați",
+   "2 felii bacon",
+   "500 g varză murată",
+   "300 g varză",
+   "120 g ciuperci",
+   "1 ceapă",
+   "3 căței usturoi",
+   "30 g făină",
+   "60 ml vin roșu",
+   "1,2 l supă de vită",
+   "250 g roșii la conservă",
+   "2 linguri pastă de roșii",
+   "1 lingură boia",
+   "1 linguriță maghiran",
+   "1 linguriță busuioc",
+   "1 foaie de dafin",
+   "1 linguriță sos Worcestershire"
+  ],
+  "steps": [
+   "Rumenește baconul cu cârnații și scoate-le, apoi porcul trecut prin făină. Călește usturoiul, ceapa, ciupercile, varza și varza murată 10 minute.",
+   "Stinge cu vin, adaugă condimentele, supa, roșiile, pasta de roșii și sosul Worcestershire, dă în clocot, toarnă peste carne și gătește acoperit la cuptor 2–2½ ore la 175°C."
+  ],
+  "img": "https://www.themealdb.com/images/media/meals/md8w601593348504.jpg/large",
+  "imgSource": null,
+  "source": {
+   "site": "TheMealDB",
+   "license": "termenii TheMealDB",
+   "licenseUrl": "https://www.themealdb.com/terms_of_use.php",
+   "page": "https://www.themealdb.com/meal/53018",
+   "orig": "https://www.allrecipes.com/recipe/138131/bigos-hunters-stew/",
+   "author": null,
+   "est": true
+  },
+  "suggested": false,
+  "photo": null
+ },
+ "353": {
+  "time": "150 minute",
+  "servings": "4",
+  "ingredients": [
+   "350 g carne de porc",
+   "4 linguri untură",
+   "1 ceapă",
+   "10 căței usturoi",
+   "1 morcov",
+   "1 linguriță semințe de fenicul",
+   "2 linguri oțet de vin roșu",
+   "600 ml supă de legume",
+   "1 lingură pastă de roșii",
+   "400 g fasole albă fiartă",
+   "2 linguri pesmet",
+   "Rozmarin",
+   "Pătrunjel"
+  ],
+  "steps": [
+   "Rumenește porcul cuburi în untură, adaugă ceapa, usturoiul, morcovul și feniculul, apoi oțetul, supa, pasta de roșii și ierburile. Fierbe 10 minute.",
+   "Coace 2 ore la 140°C, ultima oră fără capac; adaugă fasolea cu 30 de minute înainte de final. Presară pesmet și gratinează 5–10 minute."
+  ],
+  "img": "https://www.themealdb.com/images/media/meals/wxuvuv1511299147.jpg/large",
+  "imgSource": null,
+  "source": {
+   "site": "TheMealDB",
+   "license": "termenii TheMealDB",
+   "licenseUrl": "https://www.themealdb.com/terms_of_use.php",
+   "page": "https://www.themealdb.com/meal/52847",
+   "orig": "https://www.bbcgoodfood.com/recipes/jacks-pork-cassoulet",
+   "author": null,
+   "est": true
+  },
+  "suggested": false,
+  "photo": null,
+  "title": "Cassoulet cu porc și fasole albă"
+ },
+ "359": {
+  "time": "60 minute",
+  "servings": "4",
+  "ingredients": [
+   "8 cârnați de porc",
+   "3 linguri ulei",
+   "100 g făină",
+   "2 ouă",
+   "1 lingură hrean",
+   "225 ml lapte",
+   "200 g roșii cherry",
+   "Sare"
+  ],
+  "steps": [
+   "Rumenește cârnații în tigaie. Încălzește uleiul într-o tavă adâncă 5 minute la 200°C. Bate făina cu ouăle, hreanul, laptele și sare.",
+   "Pune cârnații în tava fierbinte, toarnă aluatul, adaugă roșiile și coace circa 30 de minute, până crește și se rumenește."
+  ],
+  "img": "https://www.themealdb.com/images/media/meals/ytuvwr1503070420.jpg/large",
+  "imgSource": null,
+  "source": {
+   "site": "TheMealDB",
+   "license": "termenii TheMealDB",
+   "licenseUrl": "https://www.themealdb.com/terms_of_use.php",
+   "page": "https://www.themealdb.com/meal/52822",
+   "orig": "http://www.deliciousmagazine.co.uk/recipes/georgina-fuggles-horseradish-and-vine-tomato-toad-in-the-hole/",
+   "author": null,
+   "est": true
+  },
+  "suggested": false,
+  "photo": null
+ },
+ "362": {
+  "time": "80 minute",
+  "servings": "6",
+  "ingredients": [
+   "900 g cartofi",
+   "800 g file de pește alb",
+   "200 g creveți",
+   "600 ml lapte",
+   "1 praz",
+   "200 g topinambur",
+   "2 linguri ulei de măsline",
+   "1 lingură făină",
+   "3 linguri frișcă lichidă",
+   "1 lămâie",
+   "25 g gruyère",
+   "Nucșoară",
+   "Pătrunjel",
+   "Mărar"
+  ],
+  "steps": [
+   "Fierbe cartofii 15 minute și pisează-i cu o lingură de ulei. Dă laptele în clocot cu peștele, ia de pe foc și lasă 3 minute acoperit, apoi desfă peștele într-o tavă.",
+   "Fă un sos din ulei, făină, 250 ml din lapte, nucșoară, frișcă și lămâie. Pune în tavă topinamburul ras, prazul, creveții și ierburile, toarnă sosul, acoperă cu piure și gruyère și coace 35–40 de minute la 190°C."
+  ],
+  "img": "https://www.themealdb.com/images/media/meals/ysxwuq1487323065.jpg/large",
+  "imgSource": null,
+  "source": {
+   "site": "TheMealDB",
+   "license": "termenii TheMealDB",
+   "licenseUrl": "https://www.themealdb.com/terms_of_use.php",
+   "page": "https://www.themealdb.com/meal/52802",
+   "orig": null,
+   "author": null,
+   "est": true
+  },
+  "suggested": false,
+  "photo": null
+ },
+ "378": {
+  "time": "270 minute",
+  "servings": "8",
+  "ingredients": [
+   "2 kg piept de vită",
+   "3 cepe",
+   "5 căței usturoi",
+   "480 ml supă de vită",
+   "3 morcovi",
+   "1 lingură muștar",
+   "4 foi de dafin",
+   "Cimbru",
+   "Rozmarin",
+   "Sare"
+  ],
+  "steps": [
+   "Crestează grăsimea, sărează carnea și las-o 30 de minute. Rumenește-o 5–8 minute cu grăsimea în jos, apoi pe cealaltă parte, și scoate-o. Înmoaie ceapa și usturoiul.",
+   "Pune carnea înapoi cu supa și ierburile și gătește acoperit la cuptor 3–4 ore la 150°C, adăugând morcovii în ultima oră. Amestecă muștarul în sos și feliază carnea contra fibrei."
+  ],
+  "img": "https://www.themealdb.com/images/media/meals/ursuup1487348423.jpg/large",
+  "imgSource": null,
+  "source": {
+   "site": "TheMealDB",
+   "license": "termenii TheMealDB",
+   "licenseUrl": "https://www.themealdb.com/terms_of_use.php",
+   "page": "https://www.themealdb.com/meal/52812",
+   "orig": "http://www.simplyrecipes.com/recipes/beef_brisket_pot_roast/",
+   "author": null,
+   "est": true
+  },
+  "suggested": false,
+  "photo": null
+ },
+ "382": {
+  "time": "100 minute",
+  "servings": "6",
+  "ingredients": [
+   "3 piepți de pui",
+   "150 g șuncă",
+   "2 fire praz",
+   "450 ml supă de pui",
+   "275 g unt",
+   "400 g făină",
+   "2 căței usturoi",
+   "200 ml lapte",
+   "3 linguri vin alb",
+   "150 ml frișcă lichidă",
+   "2 ouă",
+   "1 lingură apă rece",
+   "Sare",
+   "Piper"
+  ],
+  "steps": [
+   "Fierbe puiul în supă 10 minute, până e pătruns, și păstrează lichidul. Înmoaie prazul și usturoiul în 75 g unt, adaugă 50 g făină, laptele, 250 ml din supă și vinul, fierbe 3 minute și pune frișca, puiul și șunca.",
+   "Fă un aluat din restul de făină și unt, un ou și apa. Căptușește forma, umple-o, acoperă cu aluat, unge cu ou și coace 35–40 de minute la 200°C."
+  ],
+  "img": "https://www.themealdb.com/images/media/meals/xrrtss1511555269.jpg/large",
+  "imgSource": null,
+  "source": {
+   "site": "TheMealDB",
+   "license": "termenii TheMealDB",
+   "licenseUrl": "https://www.themealdb.com/terms_of_use.php",
+   "page": "https://www.themealdb.com/meal/52875",
+   "orig": "https://www.bbc.co.uk/food/recipes/creamy_chicken_ham_and_03877",
+   "author": null,
+   "est": true
+  },
+  "suggested": false,
+  "photo": null,
+  "title": "Plăcintă cu pui, șuncă și praz"
+ },
+ "411": {
+  "time": "80 minute",
+  "servings": "4",
+  "ingredients": [
+   "450 g creveți",
+   "75 ml suc de lime",
+   "3 căței usturoi",
+   "3 linguri ulei de cocos",
+   "4 cepe verzi",
+   "1 ceapă",
+   "1 ardei roșu",
+   "1 linguriță fulgi de ardei iute",
+   "2 lingurițe boia",
+   "3 roșii",
+   "400 ml lapte de cocos",
+   "2 linguri coriandru proaspăt",
+   "300 g orez fiert"
+  ],
+  "steps": [
+   "Marinează creveții la frigider 1 oră cu 2 linguri de suc de lime, o linguriță de sare și o lingură de usturoi.",
+   "Călește cepele în ulei de cocos 5 minute, adaugă ardeiul, condimentele și usturoiul, apoi roșiile și laptele de cocos și fierbe 10 minute. Pune creveții cu marinada 3 minute, până se albesc, și servește cu orez și coriandru."
+  ],
+  "img": "https://www.themealdb.com/images/media/meals/e2kcut1782591669.jpg/large",
+  "imgSource": null,
+  "source": {
+   "site": "TheMealDB",
+   "license": "termenii TheMealDB",
+   "licenseUrl": "https://www.themealdb.com/terms_of_use.php",
+   "page": "https://www.themealdb.com/meal/53481",
+   "orig": "https://www.bbcgoodfood.com/recipes/bahia-style-moqueca-prawn-stew",
+   "author": null,
+   "est": true
+  },
+  "suggested": false,
+  "photo": null,
+  "title": "Moqueca de creveți din Bahia"
+ },
+ "412": {
+  "time": "190 minute",
+  "servings": "6",
+  "ingredients": [
+   "900 g flanc de vită",
+   "4 linguri ulei",
+   "1 ardei roșu",
+   "1 ardei gras",
+   "1 ceapă",
+   "6 căței usturoi",
+   "2 linguri pastă de roșii",
+   "1 lingură boia afumată",
+   "2 lingurițe chimen",
+   "2 lingurițe oregano",
+   "120 ml vin alb",
+   "400 g roșii la conservă",
+   "2 foi de dafin",
+   "150 g măsline verzi",
+   "3 lingurițe sare",
+   "Coriandru proaspăt",
+   "300 g orez fiert"
+  ],
+  "steps": [
+   "Rumenește vita 5–6 minute în ulei și scoate-o. Înmoaie ardeii și ceapa, adaugă usturoiul, pasta de roșii și condimentele, apoi vinul și lasă-l să scadă la jumătate.",
+   "Pune roșiile, dafinul, carnea și apă cât să o acopere și fierbe acoperit 2½–3 ore, până se destramă. Desfă carnea fâșii, pune-o înapoi cu măslinele și servește cu orez și coriandru."
+  ],
+  "img": "https://www.themealdb.com/images/media/meals/thvft91784576451.jpg/large",
+  "imgSource": null,
+  "source": {
+   "site": "TheMealDB",
+   "license": "termenii TheMealDB",
+   "licenseUrl": "https://www.themealdb.com/terms_of_use.php",
+   "page": "https://www.themealdb.com/meal/53545",
+   "orig": "https://www.delish.com/cooking/recipe-ideas/a40741177/ropa-vieja-recipe/",
+   "author": null,
+   "est": true
+  },
+  "suggested": false,
+  "photo": null
+ },
+ "413": {
+  "time": "120 minute",
+  "servings": "6",
+  "ingredients": [
+   "12 pulpe de pui",
+   "2 legături ceapă verde",
+   "1 lingură ghimbir ras",
+   "5 căței usturoi",
+   "½ ceapă",
+   "3 ardei iuți",
+   "2 lime",
+   "2 linguri sos de soia",
+   "2 linguri ulei",
+   "3 linguri zahăr brun",
+   "2 linguri ienibahar",
+   "200 g orez basmati",
+   "400 ml lapte de cocos",
+   "800 g fasole roșie fiartă",
+   "Cimbru"
+  ],
+  "steps": [
+   "Mixează ceapa verde, ghimbirul, 3 căței de usturoi, ceapa, ardeii, cimbrul, lime, soia, uleiul, zahărul și o lingură de ienibahar. Crestează puiul, unge-l cu pasta și marinează-l peste noapte.",
+   "Coace puiul 45 de minute la 180°C, până e pătruns. Fierbe orezul cu laptele de cocos, 300 ml apă, usturoiul, cimbrul și restul de ienibahar 10 minute, adaugă fasolea și lasă acoperit 5 minute."
+  ],
+  "img": "https://www.themealdb.com/images/media/meals/tytyxu1515363282.jpg/large",
+  "imgSource": null,
+  "source": {
+   "site": "TheMealDB",
+   "license": "termenii TheMealDB",
+   "licenseUrl": "https://www.themealdb.com/terms_of_use.php",
+   "page": "https://www.themealdb.com/meal/52937",
+   "orig": "https://www.bbcgoodfood.com/recipes/2369635/jerk-chicken-with-rice-and-peas",
+   "author": null,
+   "est": true
+  },
+  "suggested": false,
+  "photo": null,
+  "title": "Jerk chicken cu orez și fasole"
+ },
+ "414": {
+  "time": "50 minute",
+  "servings": "8",
+  "ingredients": [
+   "300 g făină de tapioca",
+   "250 ml lapte",
+   "125 g unt",
+   "2 ouă",
+   "100 g parmezan",
+   "1 linguriță sare",
+   "Ulei"
+  ],
+  "steps": [
+   "Dă laptele în clocot cu untul și sarea, ia-l de pe foc și amestecă energic cu făina de tapioca. Lasă să se răcorească.",
+   "Încorporează ouăle pe rând, apoi parmezanul. Pune bile de câte o lingură pe tava unsă, la 5 cm distanță, și coace 30 de minute la 220°C."
+  ],
+  "img": "https://www.themealdb.com/images/media/meals/sl7cr91782588539.jpg/large",
+  "imgSource": null,
+  "source": {
+   "site": "TheMealDB",
+   "license": "termenii TheMealDB",
+   "licenseUrl": "https://www.themealdb.com/terms_of_use.php",
+   "page": "https://www.themealdb.com/meal/53476",
+   "orig": "https://www.bbcgoodfood.com/recipes/brazilian-cheese-bread-pao-de-queijo",
+   "author": null,
+   "est": true
+  },
+  "suggested": false,
+  "photo": null
+ },
+ "419": {
+  "time": "20 minute",
+  "servings": "2",
+  "ingredients": [
+   "250 g tăiței udon",
+   "2 linguri ulei de susan",
+   "1 ceapă",
+   "¼ varză",
+   "10 ciuperci shiitake",
+   "4 cepe verzi",
+   "4 linguri mirin",
+   "2 linguri sos de soia",
+   "1 lingură zahăr",
+   "1 lingură sos Worcestershire"
+  ],
+  "steps": [
+   "Fierbe tăițeii conform ambalajului și scurge-i. Călește ceapa și varza în jumătate din ulei 5 minute, apoi ciupercile și puțină ceapă verde 1 minut.",
+   "Adaugă restul de ulei, tăițeii, mirinul, soia, zahărul și sosul Worcestershire și prăjește până devin lucioși și fierbinți. Presară ceapă verde."
+  ],
+  "img": "https://www.themealdb.com/images/media/meals/wrustq1511475474.jpg/large",
+  "imgSource": null,
+  "source": {
+   "site": "TheMealDB",
+   "license": "termenii TheMealDB",
+   "licenseUrl": "https://www.themealdb.com/terms_of_use.php",
+   "page": "https://www.themealdb.com/meal/52871",
+   "orig": "https://www.bbcgoodfood.com/recipes/yaki-udon",
+   "author": null,
+   "est": true
+  },
+  "suggested": false,
+  "photo": null,
+  "title": "Yaki udon cu varză și shiitake"
+ },
+ "421": {
+  "time": "30 minute",
+  "servings": "4",
+  "ingredients": [
+   "4 cotlete de porc",
+   "100 g făină",
+   "2 ouă",
+   "100 g pesmet",
+   "Ulei pentru prăjit",
+   "2 linguri ketchup",
+   "2 linguri sos Worcestershire",
+   "1 lingură sos de stridii",
+   "2 linguri zahăr"
+  ],
+  "steps": [
+   "Bate cotletele la 1 cm grosime, condimentează-le și trece-le prin făină, ou și pesmet.",
+   "Prăjește-le în ulei la 180°C, întorcându-le, până sunt aurii și pătrunse, și lasă-le 5 minute pe grătar. Servește feliate cu sosul din ketchup, Worcestershire, sos de stridii și zahăr."
+  ],
+  "img": "https://www.themealdb.com/images/media/meals/lwsnkl1604181187.jpg/large",
+  "imgSource": null,
+  "source": {
+   "site": "TheMealDB",
+   "license": "termenii TheMealDB",
+   "licenseUrl": "https://www.themealdb.com/terms_of_use.php",
+   "page": "https://www.themealdb.com/meal/53032",
+   "orig": "https://www.bbcgoodfood.com/recipes/tonkatsu-pork",
+   "author": null,
+   "est": true
+  },
+  "suggested": false,
+  "photo": null
+ },
+ "425": {
+  "time": "150 minute",
+  "servings": "4",
+  "ingredients": [
+   "600 g carne de vită",
+   "450 g cartofi",
+   "400 ml lapte de cocos",
+   "4 linguri pastă de curry Massaman",
+   "85 g arahide",
+   "1 ceapă",
+   "4 frunze de lime kaffir",
+   "1 baton de scorțișoară",
+   "1 lingură pastă de tamarind",
+   "1 lingură zahăr brun",
+   "1 lingură sos de pește",
+   "1 ardei iute",
+   "300 g orez jasmine"
+  ],
+  "steps": [
+   "Prăjește pasta de curry 1 minut în 2 linguri de lapte de cocos, adaugă vita fâșii și rumenește-o. Pune restul de lapte de cocos cu 200 ml apă, cartofii, ceapa, frunzele de lime, scorțișoara, tamarindul, zahărul, sosul de pește și mare parte din arahide.",
+   "Dă în clocot, acoperă și gătește la cuptor 2 ore la 180°C, până carnea e fragedă. Presară ardei iute și arahide și servește cu orez."
+  ],
+  "img": "https://www.themealdb.com/images/media/meals/tvttqv1504640475.jpg/large",
+  "imgSource": null,
+  "source": {
+   "site": "TheMealDB",
+   "license": "termenii TheMealDB",
+   "licenseUrl": "https://www.themealdb.com/terms_of_use.php",
+   "page": "https://www.themealdb.com/meal/52827",
+   "orig": "https://www.bbcgoodfood.com/recipes/420631/beef-massaman-curry",
+   "author": null,
+   "est": true
+  },
+  "suggested": false,
+  "photo": null
+ },
+ "426": {
+  "time": "20 minute",
+  "servings": "2",
+  "ingredients": [
+   "180 g tăiței de orez lați",
+   "200 g piept de pui",
+   "1 ou",
+   "300 g broccoli chinezesc",
+   "2 căței usturoi",
+   "3 linguri sos de soia",
+   "2 linguri sos de stridii",
+   "2 lingurițe oțet",
+   "2 lingurițe zahăr",
+   "2 linguri ulei de arahide"
+  ],
+  "steps": [
+   "Înmoaie tăițeii conform ambalajului. Amestecă soia, sosul de stridii, oțetul, zahărul și 2 linguri de apă.",
+   "Prăjește în wok usturoiul, puiul și tulpinile de broccoli până puiul e pătruns, fă jumări din ou într-o parte, apoi adaugă tăițeii, frunzele și sosul."
+  ],
+  "img": "https://www.themealdb.com/images/media/meals/uuuspp1468263334.jpg/large",
+  "imgSource": null,
+  "source": {
+   "site": "TheMealDB",
+   "license": "termenii TheMealDB",
+   "licenseUrl": "https://www.themealdb.com/terms_of_use.php",
+   "page": "https://www.themealdb.com/meal/52774",
+   "orig": null,
+   "author": null,
+   "est": true
+  },
+  "suggested": false,
+  "photo": null
+ },
+ "427": {
+  "time": "110 minute",
+  "servings": "4",
+  "ingredients": [
+   "450 g carne de vită",
+   "5 șalote",
+   "240 ml lapte de cocos",
+   "240 ml apă",
+   "5 linguri ulei",
+   "1 baton de scorțișoară",
+   "3 cuișoare",
+   "3 anason stelat",
+   "3 păstăi de cardamom",
+   "1 tulpină de lemongrass",
+   "2 linguri pastă de tamarind",
+   "6 frunze de lime kaffir",
+   "50 g cocos ras",
+   "1 lingură zahăr"
+  ],
+  "steps": [
+   "Mixează șalotele într-o pastă și prăjește-le în ulei cu scorțișoara, cuișoarele, anasonul și cardamomul. Adaugă vita cuburi și lemongrass 1 minut.",
+   "Pune laptele de cocos, tamarindul și apa și fierbe aproape până e gata carnea. Adaugă frunzele de lime, cocosul prăjit și zahărul și gătește acoperit 1–1½ ore la foc foarte mic, până sosul aproape se evaporă."
+  ],
+  "img": "https://www.themealdb.com/images/media/meals/bc8v651619789840.jpg/large",
+  "imgSource": null,
+  "source": {
+   "site": "TheMealDB",
+   "license": "termenii TheMealDB",
+   "licenseUrl": "https://www.themealdb.com/terms_of_use.php",
+   "page": "https://www.themealdb.com/meal/53053",
+   "orig": "https://rasamalaysia.com/beef-rendang-recipe-rendang-daging/",
+   "author": null,
+   "est": true
+  },
+  "suggested": false,
+  "photo": null
+ },
+ "428": {
+  "time": "15 minute",
+  "servings": "2",
+  "ingredients": [
+   "100 g tăiței de orez",
+   "150 g creveți",
+   "1 lingură ulei de măsline",
+   "1 ardei iute",
+   "2½ linguri pastă de curry roșu",
+   "700 ml supă de legume",
+   "400 ml lapte de cocos",
+   "2 lingurițe sos de pește",
+   "2 lime",
+   "Coriandru proaspăt"
+  ],
+  "steps": [
+   "Călește ardeiul iute 1 minut, adaugă pasta de curry încă 1 minut, apoi supa și laptele de cocos și dă în clocot.",
+   "Pune sosul de pește și tăițeii 3–4 minute, stoarce un lime, adaugă creveții și fierbe 2–3 minute, până sunt roz. Servește cu coriandru și felii de lime."
+  ],
+  "img": "https://www.themealdb.com/images/media/meals/rvypwy1503069308.jpg/large",
+  "imgSource": null,
+  "source": {
+   "site": "TheMealDB",
+   "license": "termenii TheMealDB",
+   "licenseUrl": "https://www.themealdb.com/terms_of_use.php",
+   "page": "https://www.themealdb.com/meal/52821",
+   "orig": "https://www.bbcgoodfood.com/recipes/prawn-laksa-curry-bowl",
+   "author": null,
+   "est": true
+  },
+  "suggested": false,
+  "photo": null
+ },
+ "430": {
+  "time": "40 minute",
+  "servings": "4",
+  "ingredients": [
+   "650 g pulpe de pui dezosate",
+   "1 portocală",
+   "60 ml suc de portocale",
+   "60 ml sos de soia",
+   "80 ml oțet de orez",
+   "100 g zahăr",
+   "1 lingură ulei de susan",
+   "75 g amidon",
+   "60 g făină",
+   "2 ouă",
+   "2 căței usturoi",
+   "1 șalotă",
+   "Ulei pentru prăjit",
+   "Ceapă verde",
+   "Susan"
+  ],
+  "steps": [
+   "Amestecă sucul și coaja de portocală cu soia, oțetul, zahărul, uleiul de susan, 60 ml apă și o lingură de amidon. Trece puiul cuburi prin ou, apoi prin făină cu restul de amidon.",
+   "Prăjește puiul în ulei la 175°C 6–8 minute, până e pătruns. Călește usturoiul și șalota, toarnă sosul, lasă-l să se îngroașe, amestecă puiul și presară ceapă verde și susan."
+  ],
+  "img": "https://www.themealdb.com/images/media/meals/s73ytv1765567838.jpg/large",
+  "imgSource": null,
+  "source": {
+   "site": "TheMealDB",
+   "license": "termenii TheMealDB",
+   "licenseUrl": "https://www.themealdb.com/terms_of_use.php",
+   "page": "https://www.themealdb.com/meal/53365",
+   "orig": "https://www.simplyrecipes.com/recipes/chinese_orange_chicken/",
+   "author": null,
+   "est": true
+  },
+  "suggested": false,
+  "photo": null
+ },
+ "439": {
+  "time": "30 minute",
+  "servings": "4",
+  "ingredients": [
+   "800 ml supă de pui",
+   "800 ml lapte de cocos",
+   "500 g pulpe de pui dezosate",
+   "300 g ciuperci",
+   "2 linguri pastă de galangal",
+   "2 tulpini de lemongrass",
+   "8 frunze de lime kaffir",
+   "6 ardei iuți",
+   "1 lingură zahăr",
+   "5 linguri sos de pește",
+   "3 lime",
+   "Coriandru proaspăt",
+   "300 g orez fiert"
+  ],
+  "steps": [
+   "Încălzește supa cu laptele de cocos, galangalul, lemongrass și frunzele de lime 6–8 minute. Adaugă puiul feliat și fierbe 8–10 minute, până e pătruns.",
+   "Pune ciupercile și ardeii 3–5 minute, ia de pe foc și condimentează cu zahăr, sos de pește și suc de lime. Servește cu coriandru și orez."
+  ],
+  "img": "https://www.themealdb.com/images/media/meals/ol2xxt1763582263.jpg/large",
+  "imgSource": null,
+  "source": {
+   "site": "TheMealDB",
+   "license": "termenii TheMealDB",
+   "licenseUrl": "https://www.themealdb.com/terms_of_use.php",
+   "page": "https://www.themealdb.com/meal/53207",
+   "orig": "https://www.bbcgoodfood.com/recipes/tom-kha-gai",
+   "author": null,
+   "est": true
+  },
+  "suggested": false,
+  "photo": null
+ },
+ "440": {
+  "time": "60 minute",
+  "servings": "4",
+  "ingredients": [
+   "225 g piept de pui",
+   "100 g orez",
+   "1,9 l apă",
+   "2 lingurițe ghimbir ras",
+   "1 lingură ceapă verde",
+   "Coriandru proaspăt",
+   "Sare",
+   "Piper alb"
+  ],
+  "steps": [
+   "Amestecă puiul feliat subțire cu sare, piper și jumătate din ghimbir. Spală orezul, pune-l la fiert în apă și dă în clocot.",
+   "Fierbe la foc mic circa 40 de minute, amestecând des, până devine cremos. Adaugă puiul și gătește-l până e pătruns, apoi presară ghimbir, ceapă verde și coriandru."
+  ],
+  "img": "https://www.themealdb.com/images/media/meals/1529446352.jpg/large",
+  "imgSource": null,
+  "source": {
+   "site": "TheMealDB",
+   "license": "termenii TheMealDB",
+   "licenseUrl": "https://www.themealdb.com/terms_of_use.php",
+   "page": "https://www.themealdb.com/meal/52956",
+   "orig": "https://sueandgambo.com/pages/chicken-congee",
+   "author": null,
+   "est": true
+  },
+  "suggested": false,
+  "photo": null,
+  "title": "Congee cu pui (terci de orez)"
+ },
+ "458": {
+  "time": "90 minute",
+  "servings": "4",
+  "ingredients": [
+   "500 g făină",
+   "10 g drojdie",
+   "375 ml apă",
+   "250 g carne tocată de vită",
+   "2 roșii",
+   "2 ardei iuți",
+   "4 cepe verzi",
+   "1 legătură pătrunjel",
+   "2 lingurițe fulgi de ardei iute",
+   "1 linguriță ienibahar",
+   "2 linguri ulei de măsline",
+   "½ lămâie",
+   "1 ceapă roșie",
+   "1 linguriță sare",
+   "Chimen"
+  ],
+  "steps": [
+   "Frământă făina cu drojdia, apa și sarea circa 10 minute și lasă aluatul la dospit 30 de minute. Mixează roșiile decojite cu ardeii, ceapa verde, pătrunjelul, carnea, condimentele și uleiul.",
+   "Întinde 4 blaturi foarte subțiri, acoperă-le cu amestecul de carne și coace la 240°C câte 6–8 minute. Servește cu ceapă roșie, pătrunjel și lămâie."
+  ],
+  "img": "https://www.themealdb.com/images/media/meals/tqd3ac1763786065.jpg/large",
+  "imgSource": null,
+  "source": {
+   "site": "TheMealDB",
+   "license": "termenii TheMealDB",
+   "licenseUrl": "https://www.themealdb.com/terms_of_use.php",
+   "page": "https://www.themealdb.com/meal/53251",
+   "orig": "https://www.bbcgoodfood.com/recipes/lahmacun",
+   "author": null,
+   "est": true
+  },
+  "suggested": false,
+  "photo": null
+ },
+ "465": {
+  "time": "130 minute",
+  "servings": "6",
+  "ingredients": [
+   "150 g leurdă",
+   "350 ml lapte",
+   "45 ml ulei de măsline",
+   "65 g făină",
+   "35 g manchego",
+   "80 g jamón serrano",
+   "1 ou",
+   "75 g pesmet",
+   "Ulei pentru prăjit"
+  ],
+  "steps": [
+   "Opărește leurda, stoarce-o și toac-o. Rumenește făina în ulei câteva minute, toarnă treptat laptele cald și amestecă până se îngroașă, apoi pune manchego, jamón și leurda. Răcește minimum 1 oră.",
+   "Formează 18–20 de bile, ține-le 30 de minute la congelator, trece-le prin ou și pesmet și prăjește-le în ulei la 180°C 2–3 minute, până se rumenesc."
+  ],
+  "img": "https://www.themealdb.com/images/media/meals/zc9cwz1763196177.jpg/large",
+  "imgSource": null,
+  "source": {
+   "site": "TheMealDB",
+   "license": "termenii TheMealDB",
+   "licenseUrl": "https://www.themealdb.com/terms_of_use.php",
+   "page": "https://www.themealdb.com/meal/53145",
+   "orig": "https://www.bbcgoodfood.com/recipes/jamon-wild-garlic-croquetas",
+   "author": null,
+   "est": true
+  },
+  "suggested": false,
+  "photo": null,
+  "title": "Croquetas de jamón cu leurdă"
+ },
+ "467": {
+  "time": "60 minute",
+  "servings": "4",
+  "ingredients": [
+   "4 ouă",
+   "2 cepe",
+   "4 căței usturoi",
+   "5 ardei grași",
+   "2 dovlecei",
+   "1 vânătă",
+   "4 roșii mari",
+   "2 linguri ulei de măsline",
+   "1 linguriță oregano",
+   "4 foi de dafin",
+   "Cimbru",
+   "Pătrunjel"
+  ],
+  "steps": [
+   "Înmoaie ceapa acoperită în ulei 15 minute, adaugă usturoiul 2 minute, apoi ardeii 5 minute. Pune ierburile, dovleceii și vânăta și gătește acoperit 10 minute.",
+   "Adaugă roșiile și fierbe acoperit 20 de minute. Sparge ouăle deasupra, gătește 5–6 minute și presară pătrunjel."
+  ],
+  "img": "https://www.themealdb.com/images/media/meals/0nswfe1763279040.jpg/large",
+  "imgSource": null,
+  "source": {
+   "site": "TheMealDB",
+   "license": "termenii TheMealDB",
+   "licenseUrl": "https://www.themealdb.com/terms_of_use.php",
+   "page": "https://www.themealdb.com/meal/53160",
+   "orig": "https://www.bbcgoodfood.com/recipes/pisto-con-huevos",
+   "author": null,
+   "est": true
+  },
+  "suggested": false,
+  "photo": null,
+  "title": "Pisto manchego cu ouă"
+ },
+ "491": {
+  "time": "30 minute",
+  "servings": "10",
+  "ingredients": [
+   "250 g unt",
+   "200 g zahăr",
+   "2 plicuri zahăr vanilat",
+   "5 ouă",
+   "500 g făină",
+   "2 linguri praf de copt",
+   "375 ml lapte"
+  ],
+  "steps": [
+   "Bate ouăle spumă, adaugă treptat zahărul și zahărul vanilat, apoi untul topit și praful de copt.",
+   "Încorporează alternativ laptele și făina, lasă aluatul câteva minute și coace vafele în aparatul încins până se rumenesc."
+  ],
+  "img": "img/basic-waffles.webp",
+  "imgSource": null,
+  "source": {
+   "site": "Public Domain Recipes",
+   "license": "domeniu public (Unlicense)",
+   "licenseUrl": "https://github.com/ronaldl29/public-domain-recipes/blob/main/LICENSE",
+   "page": "https://publicdomainrecipes.com/basic-waffles/",
+   "orig": null,
+   "author": "logianer",
+   "est": true
+  },
+  "suggested": false,
+  "photo": null,
+  "title": "Vafe clasice (waffles)"
+ },
+ "498": {
+  "time": "50 minute",
+  "servings": "6",
+  "ingredients": [
+   "1,5 kg roșii la conservă",
+   "500 g roșii pasate",
+   "2 cepe",
+   "2 tulpini de țelină",
+   "300 g morcovi",
+   "500 g cartofi",
+   "5 linguri pastă de roșii",
+   "2 linguri zahăr",
+   "2 linguri oțet",
+   "1 l supă de legume",
+   "400 ml lapte",
+   "4 foi de dafin",
+   "3 linguri ulei de măsline"
+  ],
+  "steps": [
+   "Călește ceapa, țelina, morcovii, cartofii și dafinul în ulei 10–15 minute. Adaugă pasta de roșii, zahărul, oțetul, roșiile, roșiile pasate și supa și fierbe acoperit 15 minute.",
+   "Scoate dafinul, mixează fin și încălzește supa cu laptele, fără să fiarbă."
+  ],
+  "img": "https://www.themealdb.com/images/media/meals/stpuws1511191310.jpg/large",
+  "imgSource": null,
+  "source": {
+   "site": "TheMealDB",
+   "license": "termenii TheMealDB",
+   "licenseUrl": "https://www.themealdb.com/terms_of_use.php",
+   "page": "https://www.themealdb.com/meal/52841",
+   "orig": "https://www.bbcgoodfood.com/recipes/2604646/creamy-tomato-soup",
+   "author": null,
+   "est": true
+  },
+  "suggested": false,
+  "photo": null,
+  "title": "Supă cremă de roșii"
+ },
+ "502": {
+  "time": "90 minute",
+  "servings": "6",
+  "ingredients": [
+   "300 g mazăre uscată",
+   "2 l apă",
+   "100 g piept de porc",
+   "450 g cârnați afumați",
+   "2 tulpini de țelină",
+   "2 morcovi",
+   "1 cartof",
+   "1 ceapă",
+   "1 praz",
+   "150 g rădăcină de țelină",
+   "Sare",
+   "Piper"
+  ],
+  "steps": [
+   "Fierbe mazărea cu apa și pieptul de porc, acoperit, 45 de minute, adunând spuma.",
+   "Adaugă legumele și mai fierbe 30 de minute, cu cârnații în ultimele 15. Scoate carnea, feliaz-o, pasează supa dacă o vrei fină și pune carnea înapoi."
+  ],
+  "img": "https://www.themealdb.com/images/media/meals/9ptx0a1565090843.jpg/large",
+  "imgSource": null,
+  "source": {
+   "site": "TheMealDB",
+   "license": "termenii TheMealDB",
+   "licenseUrl": "https://www.themealdb.com/terms_of_use.php",
+   "page": "https://www.themealdb.com/meal/52981",
+   "orig": "https://www.thespruceeats.com/traditional-dutch-split-pea-soup-1129011",
+   "author": null,
+   "est": true
+  },
+  "suggested": false,
+  "photo": null,
+  "title": "Snert (supă olandeză groasă de mazăre)"
+ },
+ "504": {
+  "time": "30 minute",
+  "servings": "4",
+  "ingredients": [
+   "600 g cartofi mici",
+   "150 g sparanghel",
+   "8 ridichi",
+   "1 ceapă roșie",
+   "120 ml smântână",
+   "120 ml maioneză",
+   "2 lingurițe muștar",
+   "1 linguriță zahăr",
+   "1 lingură oțet de mere",
+   "Arpagic",
+   "Sare",
+   "Piper"
+  ],
+  "steps": [
+   "Fierbe cartofii 10–12 minute în apă cu sare și lasă-i la răcit. Taie sparanghelul bucăți mici și opărește-l 2 minute.",
+   "Amestecă smântâna cu maioneza, muștarul, zahărul și oțetul, adaugă cartofii, sparanghelul, ridichile, ceapa și arpagicul tocate."
+  ],
+  "img": "https://www.themealdb.com/images/media/meals/5q88l31784664151.jpg/large",
+  "imgSource": null,
+  "source": {
+   "site": "TheMealDB",
+   "license": "termenii TheMealDB",
+   "licenseUrl": "https://www.themealdb.com/terms_of_use.php",
+   "page": "https://www.themealdb.com/meal/53555",
+   "orig": "https://denmark.dk/people-and-culture/recipes/potato-salad/",
+   "author": null,
+   "est": true
+  },
+  "suggested": false,
+  "photo": null,
+  "title": "Salată de cartofi noi cu sparanghel"
+ },
+ "527": {
+  "time": "45 minute",
+  "servings": "4",
+  "ingredients": [
+   "1 kg cartofi",
+   "200 ml lapte",
+   "200 ml maioneză",
+   "100 g cașcaval",
+   "14 felii bacon",
+   "30 g unt",
+   "4 cepe verzi",
+   "1 linguriță pudră de usturoi",
+   "Sare",
+   "Piper negru"
+  ],
+  "steps": [
+   "Fierbe cartofii bucăți până se înmoaie. Între timp, prăjește baconul tăiat mărunt și încălzește laptele cu maioneza.",
+   "Scurge cartofii, pisează-i cu laptele, untul, sarea, piperul și usturoiul, apoi adaugă cașcavalul ras și baconul. Presară ceapă verde."
+  ],
+  "img": "img/creamy-mashed-potatoes.webp",
+  "imgSource": null,
+  "source": {
+   "site": "Public Domain Recipes",
+   "license": "domeniu public (Unlicense)",
+   "licenseUrl": "https://github.com/ronaldl29/public-domain-recipes/blob/main/LICENSE",
+   "page": "https://publicdomainrecipes.com/creamy-mashed-potatoes/",
+   "orig": null,
+   "author": "yaroslav-smirnov",
+   "est": true
+  },
+  "suggested": false,
+  "photo": null,
+  "title": "Piure cremos de cartofi cu bacon"
+ },
+ "538": {
+  "time": "110 minute",
+  "servings": "12",
+  "ingredients": [
+   "500 g morcovi",
+   "400 g făină",
+   "450 ml ulei",
+   "450 g zahăr",
+   "5 ouă",
+   "2 lingurițe bicarbonat",
+   "2 lingurițe scorțișoară",
+   "½ linguriță sare",
+   "150 g nuci",
+   "200 g cremă de brânză",
+   "150 g zahăr fin",
+   "100 g unt"
+  ],
+  "steps": [
+   "Amestecă făina, uleiul, zahărul, ouăle, bicarbonatul, scorțișoara și sarea, apoi adaugă morcovii rași și nucile. Coace 75 de minute la 160°C într-o formă de 26 cm.",
+   "Lasă tortul să se răcească. Bate crema de brânză cu zahărul fin și untul până devine pufoasă și întinde-o deasupra."
+  ],
+  "img": "https://www.themealdb.com/images/media/meals/vrspxv1511722107.jpg/large",
+  "imgSource": null,
+  "source": {
+   "site": "TheMealDB",
+   "license": "termenii TheMealDB",
+   "licenseUrl": "https://www.themealdb.com/terms_of_use.php",
+   "page": "https://www.themealdb.com/meal/52897",
+   "orig": "https://www.bbc.co.uk/food/recipes/classic_carrot_cake_08513",
+   "author": null,
+   "est": true
+  },
+  "suggested": false,
+  "photo": null
+ },
+ "542": {
+  "time": "120 minute",
+  "servings": "8",
+  "ingredients": [
+   "750 g dovleac",
+   "350 g aluat pentru tartă",
+   "140 g zahăr",
+   "½ linguriță sare",
+   "½ linguriță nucșoară",
+   "1 linguriță scorțișoară",
+   "2 ouă",
+   "25 g unt topit",
+   "175 ml lapte",
+   "1 lingură zahăr pudră"
+  ],
+  "steps": [
+   "Fierbe dovleacul 15 minute, scurge-l și pasează-l. Căptușește o formă de 22 cm cu aluat, răcește 15 minute și coace-l gol 25 de minute la 180°C.",
+   "Amestecă zahărul, sarea, nucșoara și jumătate din scorțișoară cu ouăle, untul, laptele și piureul. Coace 10 minute la 220°C, apoi 35–40 de minute la 180°C. Presară zahăr pudră cu scorțișoară."
+  ],
+  "img": "https://www.themealdb.com/images/media/meals/usuqtp1511385394.jpg/large",
+  "imgSource": null,
+  "source": {
+   "site": "TheMealDB",
+   "license": "termenii TheMealDB",
+   "licenseUrl": "https://www.themealdb.com/terms_of_use.php",
+   "page": "https://www.themealdb.com/meal/52857",
+   "orig": "https://www.bbcgoodfood.com/recipes/1742633/pumpkin-pie",
+   "author": null,
+   "est": true
+  },
+  "suggested": false,
+  "photo": null
+ },
+ "543": {
+  "time": "230 minute",
+  "servings": "8",
+  "ingredients": [
+   "300 g biscuiți",
+   "150 g unt",
+   "400 g lapte condensat",
+   "3 gălbenușuri",
+   "4 lime",
+   "300 ml frișcă lichidă",
+   "1 lingură zahăr pudră"
+  ],
+  "steps": [
+   "Amestecă biscuiții zdrobiți cu untul topit, presează-i într-o formă de 22 cm și coace 10 minute la 160°C.",
+   "Bate gălbenușurile 1 minut, adaugă laptele condensat 3 minute, apoi coaja și sucul de lime încă 3 minute. Coace 15 minute, răcește minimum 3 ore și decorează cu frișcă bătută cu zahăr pudră."
+  ],
+  "img": "https://www.themealdb.com/images/media/meals/qpqtuu1511386216.jpg/large",
+  "imgSource": null,
+  "source": {
+   "site": "TheMealDB",
+   "license": "termenii TheMealDB",
+   "licenseUrl": "https://www.themealdb.com/terms_of_use.php",
+   "page": "https://www.themealdb.com/meal/52859",
+   "orig": "https://www.bbcgoodfood.com/recipes/2155644/key-lime-pie",
+   "author": null,
+   "est": true
+  },
+  "suggested": false,
+  "photo": null
+ },
+ "545": {
+  "time": "160 minute",
+  "servings": "8",
+  "ingredients": [
+   "300 g aluat foietaj",
+   "6 mere",
+   "100 g zahăr",
+   "85 g unt",
+   "200 g smântână"
+  ],
+  "steps": [
+   "Taie un cerc de 24 cm din foietaj, înțeapă-l și ține-l la congelator. Fă un caramel închis din zahăr, ia-l de pe foc și amestecă-l cu 60 g unt.",
+   "Așază strâns sferturile de mere, unge-le cu restul de unt și coace 30 de minute la 180°C. Pune foietajul deasupra, îndoaie marginile și mai coace 40–45 de minute. Răcește 1 oră, răstoarnă și servește cu smântână."
+  ],
+  "img": "https://www.themealdb.com/images/media/meals/ryspuw1511786688.jpg/large",
+  "imgSource": null,
+  "source": {
+   "site": "TheMealDB",
+   "license": "termenii TheMealDB",
+   "licenseUrl": "https://www.themealdb.com/terms_of_use.php",
+   "page": "https://www.themealdb.com/meal/52909",
+   "orig": "https://www.bbcgoodfood.com/recipes/tarte-tatin",
+   "author": null,
+   "est": true
+  },
+  "suggested": false,
+  "photo": null
+ },
+ "551": {
+  "time": "70 minute",
+  "servings": "4",
+  "ingredients": [
+   "145 g zahăr",
+   "350 ml lapte",
+   "1 baton de vanilie",
+   "4 gălbenușuri",
+   "2 ouă",
+   "50 g dulce de leche"
+  ],
+  "steps": [
+   "Topește 100 g zahăr până devine caramel auriu și împarte-l în 4 forme. Încălzește laptele cu restul de zahăr și vanilia, fără să fiarbă.",
+   "Amestecă ușor gălbenușurile cu ouăle, toarnă laptele, umple formele și coace în baie de apă 35–40 de minute la 150°C. Răcește peste noapte, răstoarnă și servește cu dulce de leche."
+  ],
+  "img": "https://www.themealdb.com/images/media/meals/0s80wo1764374393.jpg/large",
+  "imgSource": null,
+  "source": {
+   "site": "TheMealDB",
+   "license": "termenii TheMealDB",
+   "licenseUrl": "https://www.themealdb.com/terms_of_use.php",
+   "page": "https://www.themealdb.com/meal/53322",
+   "orig": "https://jennyisbaking.com/2019/12/20/uruguayan-flan-and-merry-christmas/",
+   "author": null,
+   "est": true
+  },
+  "suggested": false,
+  "photo": null
+ },
+ "555": {
+  "time": "45 minute",
+  "servings": "4",
+  "ingredients": [
+   "300 g mere",
+   "120 g mure",
+   "120 g făină",
+   "90 g unt",
+   "60 g zahăr",
+   "30 g zahăr brun",
+   "¼ linguriță scorțișoară"
+  ],
+  "steps": [
+   "Freacă făina cu zahărul și 60 g unt până devine firimituri, întinde pe o tavă și coace 15 minute la 190°C.",
+   "Topește restul de unt cu zahărul brun 3 minute, adaugă merele cuburi 3 minute, apoi murele și scorțișoara încă 3 minute. Pune fructele într-o formă, acoperă cu firimiturile și mai coace 5–10 minute."
+  ],
+  "img": "https://www.themealdb.com/images/media/meals/xvsurr1511719182.jpg/large",
+  "imgSource": null,
+  "source": {
+   "site": "TheMealDB",
+   "license": "termenii TheMealDB",
+   "licenseUrl": "https://www.themealdb.com/terms_of_use.php",
+   "page": "https://www.themealdb.com/meal/52893",
+   "orig": "https://www.bbcgoodfood.com/recipes/778642/apple-and-blackberry-crumble",
+   "author": null,
+   "est": true
+  },
+  "suggested": false,
+  "photo": null,
+  "title": "Crumble cu mere și mure"
+ },
+ "558": {
+  "time": "20 minute",
+  "servings": "4",
+  "ingredients": [
+   "500 g căpșuni",
+   "400 ml frișcă lichidă",
+   "3 bezele",
+   "1 lingură sirop de ghimbir",
+   "Mentă"
+  ],
+  "steps": [
+   "Pasează jumătate din căpșuni și taie-le pe celelalte, păstrând 4 pentru decor. Bate frișca tare.",
+   "Încorporează piureul de căpșuni și bezelele zdrobite, apoi bucățile de căpșuni și siropul de ghimbir. Servește în pahare reci, cu mentă."
+  ],
+  "img": "https://www.themealdb.com/images/media/meals/uuxwvq1483907861.jpg/large",
+  "imgSource": null,
+  "source": {
+   "site": "TheMealDB",
+   "license": "termenii TheMealDB",
+   "licenseUrl": "https://www.themealdb.com/terms_of_use.php",
+   "page": "https://www.themealdb.com/meal/52791",
+   "orig": null,
+   "author": null,
+   "est": true
+  },
+  "suggested": false,
+  "photo": null
+ },
+ "565": {
+  "time": "80 minute",
+  "servings": "24",
+  "ingredients": [
+   "375 g aluat foietaj",
+   "250 g zahăr",
+   "500 ml lapte",
+   "2 ouă",
+   "4 gălbenușuri",
+   "50 g amidon",
+   "1 baton de vanilie",
+   "1 baton de scorțișoară",
+   "Coajă de lămâie",
+   "Zahăr pudră"
+  ],
+  "steps": [
+   "Întinde foietajul cu puțină făină, rulează-l strâns, taie 24 de rondele și apasă-le în forme de mini-tarte. Fierbe zahărul cu 200 ml apă, coaja de lămâie și scorțișoara până devine sirop, apoi răcește-l.",
+   "Bate ouăle, gălbenușurile și amidonul, toarnă laptele fierbinte cu vanilie, apoi siropul, și amestecă la foc mic până se îngroașă. Strecoară crema în coșulețe și coace 15 minute la 220°C."
+  ],
+  "img": "https://www.themealdb.com/images/media/meals/vmz7gl1614350221.jpg/large",
+  "imgSource": null,
+  "source": {
+   "site": "TheMealDB",
+   "license": "termenii TheMealDB",
+   "licenseUrl": "https://www.themealdb.com/terms_of_use.php",
+   "page": "https://www.themealdb.com/meal/53046",
+   "orig": "https://www.olivemagazine.com/recipes/baking-and-desserts/portuguese-custard-tarts/",
+   "author": null,
+   "est": true
+  },
+  "suggested": false,
+  "photo": null
+ },
+ "573": {
+  "time": "130 minute",
+  "servings": "10",
+  "ingredients": [
+   "200 g orez",
+   "960 ml lapte",
+   "480 ml apă",
+   "340 g lapte condensat",
+   "200 g zahăr",
+   "30 g unt",
+   "2 linguri extract de vanilie",
+   "4 batoane de scorțișoară",
+   "1 praf de sare"
+  ],
+  "steps": [
+   "Fierbe apa cu scorțișoara 10 minute și scoate batoanele. Pune orezul în apa aromată 5 minute, apoi sarea, untul, vanilia, jumătate din lapte și zahărul și fierbe circa 15 minute.",
+   "Adaugă restul de lapte și laptele condensat și gătește la foc mic circa 75 de minute, amestecând, până se îngroașă. Servește rece."
+  ],
+  "img": "https://www.themealdb.com/images/media/meals/jp09191782856005.jpg/large",
+  "imgSource": null,
+  "source": {
+   "site": "TheMealDB",
+   "license": "termenii TheMealDB",
+   "licenseUrl": "https://www.themealdb.com/terms_of_use.php",
+   "page": "https://www.themealdb.com/meal/53522",
+   "orig": "https://www.mycolombianrecipes.com/arroz-con-leche-rice-pudding/",
+   "author": null,
+   "est": true
+  },
+  "suggested": false,
+  "photo": null,
+  "title": "Arroz con leche (orez cu lapte columbian)"
+ },
+ "346": {
+  "time": "150 minute",
+  "servings": "12",
+  "ingredients": [
+   "500 g făină",
+   "200 ml lapte",
+   "175 g unt",
+   "3 ouă",
+   "7 g drojdie",
+   "115 g zahăr",
+   "2 linguri scorțișoară",
+   "1 linguriță cardamom",
+   "1 linguriță sare"
+  ],
+  "steps": [
+   "Încălzește laptele cu 100 g unt și sarea și lasă-l călduț. Amestecă-l cu făina, drojdia, cardamomul, o lingură de zahăr și 2 ouă, frământă 5–8 minute și dospește 1 oră.",
+   "Întinde aluatul într-un dreptunghi de 36×24 cm, unge-l cu 75 g unt amestecat cu jumătate din zahăr și scorțișoară, rulează și taie 12 felii. Mai dospește 30 de minute, unge cu ou, presară zahăr cu scorțișoară și coace 20–25 de minute la 180°C."
+  ],
+  "img": "https://www.themealdb.com/images/media/meals/as88dq1762772486.jpg/large",
+  "imgSource": null,
+  "source": {
+   "site": "TheMealDB",
+   "license": "termenii TheMealDB",
+   "licenseUrl": "https://www.themealdb.com/terms_of_use.php",
+   "page": "https://www.themealdb.com/meal/53116",
+   "orig": "https://www.bbc.co.uk/food/recipes/cinnamon_buns_10634",
+   "author": null,
+   "est": true
+  },
+  "suggested": false,
+  "photo": null,
+  "title": "Cinnamon buns (rulouri nordice cu scorțișoară)"
+ },
+ "342": {
+  "time": "1500 minute",
+  "servings": "10",
+  "ingredients": [
+   "100 g maia activă",
+   "330 ml apă caldă",
+   "387 g făină",
+   "87 g făină integrală",
+   "7 g sare"
+  ],
+  "steps": [
+   "Dizolvă maiaua în apă, adaugă făina și lasă 30 de minute, apoi sarea. Dospește 4–5 ore la temperatura camerei, împăturind aluatul la fiecare 30 de minute.",
+   "Modelează pâinea, pune-o într-un coș înfăinat și ține-o la frigider 12–24 de ore. Coace-o la 245–260°C într-un vas încins, acoperit primele 15 minute, apoi descoperit până se rumenește bine."
+  ],
+  "img": "img/sourdough-loaf.webp",
+  "imgSource": null,
+  "source": {
+   "site": "Public Domain Recipes",
+   "license": "domeniu public (Unlicense)",
+   "licenseUrl": "https://github.com/ronaldl29/public-domain-recipes/blob/main/LICENSE",
+   "page": "https://publicdomainrecipes.com/sourdough-loaf/",
+   "orig": null,
+   "author": "Quinn & Alison",
+   "est": true
+  },
+  "suggested": false,
+  "photo": null
+ },
+ "335": {
+  "time": "20 minute",
+  "servings": "4",
+  "ingredients": [
+   "750 ml vin roșu",
+   "1 portocală",
+   "1 lămâie",
+   "1 lingură miere",
+   "1 linguriță extract de vanilie",
+   "1 baton de scorțișoară",
+   "1 anason stelat",
+   "1 foaie de dafin",
+   "1 praf de cuișoare",
+   "1 praf de nucșoară",
+   "1 praf de piper"
+  ],
+  "steps": [
+   "Încălzește vinul la foc mediu. Zdrobește anasonul, dafinul, cuișoarele și piperul în mojar; decojește citricele și stoarce-le.",
+   "Când vinul e aproape de fierbere, dă focul la minimum, adaugă toate ingredientele și lasă minimum 15 minute, fără să clocotească. Strecoară și servește cald."
+  ],
+  "img": "img/italian-mulled-wine.webp",
+  "imgSource": null,
+  "source": {
+   "site": "Public Domain Recipes",
+   "license": "domeniu public (Unlicense)",
+   "licenseUrl": "https://github.com/ronaldl29/public-domain-recipes/blob/main/LICENSE",
+   "page": "https://publicdomainrecipes.com/italian-mulled-wine/",
+   "orig": null,
+   "author": "mfed3",
+   "est": false
+  },
+  "suggested": false,
+  "photo": null,
+  "title": "Vin fiert italian cu citrice și condimente"
+ },
+ "407": {
+  "time": "25 minute",
+  "servings": "2",
+  "ingredients": [
+   "400 g fasole fiartă",
+   "¼ ceapă",
+   "4 căței usturoi",
+   "40 g unt",
+   "1 lingură ulei",
+   "Chimen",
+   "Boia",
+   "Sare"
+  ],
+  "steps": [
+   "Călește ceapa și usturoiul tocate în ulei și unt circa 3 minute, adaugă chimenul, boiaua și sarea și mai gătește 5 minute.",
+   "Pune fasolea cu puțin din lichidul ei, zdrobește-o și prăjește-o la foc mic 5–10 minute, amestecând. Servește cu chipsuri de porumb."
+  ],
+  "img": "img/refried-beans.webp",
+  "imgSource": null,
+  "source": {
+   "site": "Public Domain Recipes",
+   "license": "domeniu public (Unlicense)",
+   "licenseUrl": "https://github.com/ronaldl29/public-domain-recipes/blob/main/LICENSE",
+   "page": "https://publicdomainrecipes.com/refried-beans/",
+   "orig": null,
+   "author": "yaroslav-smirnov",
+   "est": true
+  },
+  "suggested": false,
+  "photo": null
+ },
+ "127": {
+  "time": "25 minute",
+  "servings": "5",
+  "ingredients": [
+   "500 g paste",
+   "800 g roșii la conservă",
+   "3 linguri ulei de măsline",
+   "Usturoi",
+   "Fulgi de ardei iute",
+   "Pătrunjel",
+   "Pecorino",
+   "Sare"
+  ],
+  "steps": [
+   "Prăjește scurt usturoiul zdrobit și ardeiul iute în ulei, la foc mic, fără să se ardă. Adaugă roșiile, sare și piper și fierbe 10–15 minute, până se îngroașă.",
+   "Fierbe pastele puțin sub al dente, amestecă-le în sos și presară pătrunjel și pecorino ras."
+  ],
+  "img": "img/pasta-arrabbiata.webp",
+  "imgSource": null,
+  "source": {
+   "site": "Public Domain Recipes",
+   "license": "domeniu public (Unlicense)",
+   "licenseUrl": "https://github.com/ronaldl29/public-domain-recipes/blob/main/LICENSE",
+   "page": "https://publicdomainrecipes.com/pasta-arrabbiata/",
+   "orig": null,
+   "author": "klisurovi4",
+   "est": true
+  },
+  "suggested": false,
+  "photo": null
+ },
+ "149": {
+  "time": "75 minute",
+  "servings": "5",
+  "ingredients": [
+   "2 piepți de pui",
+   "180 ml sos de soia",
+   "60 g zahăr brun",
+   "½ linguriță ghimbir măcinat",
+   "½ linguriță usturoi",
+   "4 linguri amidon",
+   "340 g legume mixte",
+   "500 g orez brun fiert",
+   "120 ml apă"
+  ],
+  "steps": [
+   "Fierbe soia cu apa, zahărul, ghimbirul și usturoiul, leagă cu amidonul dizolvat în puțină apă. Toarnă o cană de sos peste pui și coace 35 de minute la 175°C, până e pătruns.",
+   "Desfă puiul în fâșii, amestecă-l cu legumele gătite, orezul și mare parte din sos și mai coace 15 minute. Servește cu restul de sos."
+  ],
+  "img": "https://www.themealdb.com/images/media/meals/wvpsxx1468256321.jpg/large",
+  "imgSource": null,
+  "source": {
+   "site": "TheMealDB",
+   "license": "termenii TheMealDB",
+   "licenseUrl": "https://www.themealdb.com/terms_of_use.php",
+   "page": "https://www.themealdb.com/meal/52772",
+   "orig": null,
+   "author": null,
+   "est": true
+  },
+  "suggested": false,
+  "photo": null,
+  "title": "Pui teriyaki cu orez și legume la cuptor"
+ },
+ "445": {
+  "time": "110 minute",
+  "servings": "3",
+  "ingredients": [
+   "250 g paneer",
+   "100 g iaurt",
+   "200 ml roșii pasate",
+   "1 ceapă",
+   "1 ardei gras",
+   "1 roșie",
+   "150 g porumb",
+   "20 g usturoi",
+   "1 linguriță chili",
+   "1 linguriță turmeric",
+   "1 linguriță coriandru măcinat",
+   "½ linguriță garam masala",
+   "1 linguriță schinduf",
+   "1 linguriță chimen",
+   "2 linguri ulei",
+   "Cardamom",
+   "Ghimbir"
+  ],
+  "steps": [
+   "Marinează paneerul cuburi minimum 1 oră în jumătate din iaurt cu jumătate din condimente. Pune-l pe frigărui cu ceapă, ardei și roșie și coace la 200°C, întorcând la 5 minute, până se rumenește.",
+   "Încălzește cardamomul și chimenul în ulei, călește ceapă, ghimbir și usturoi, adaugă roșiile pasate și schinduful și fierbe 15 minute. Pune puțină apă, paneerul și porumbul și gătește până se îngroașă sosul."
+  ],
+  "img": "img/paneer-tikka-masala.webp",
+  "imgSource": null,
+  "source": {
+   "site": "Public Domain Recipes",
+   "license": "domeniu public (Unlicense)",
+   "licenseUrl": "https://github.com/ronaldl29/public-domain-recipes/blob/main/LICENSE",
+   "page": "https://publicdomainrecipes.com/paneer-tikka-masala/",
+   "orig": null,
+   "author": "arth-patel",
+   "est": true
+  },
+  "suggested": false,
+  "photo": null,
+  "title": "Paneer tikka masala"
+ },
+ "229": {
+  "time": "100 minute",
+  "servings": "8",
+  "ingredients": [
+   "900 g mere",
+   "350 g făină",
+   "450 g unt",
+   "80 g zahăr",
+   "65 g zahăr brun",
+   "1 lingură suc de lămâie",
+   "1 linguriță scorțișoară",
+   "15 g amidon",
+   "80 ml apă rece cu gheață",
+   "1 linguriță sare",
+   "1 ou",
+   "Nucșoară"
+  ],
+  "steps": [
+   "Amestecă merele feliate cu lămâia, 50 g zahăr, zahărul brun, scorțișoara, nucșoara și amidonul, lasă 15 minute, apoi adaugă jumătate din unt și fierbe până scade lichidul.",
+   "Fă un aluat din făină, sare, restul de zahăr și unt și apa rece. Întinde două foi, umple, lipește marginile, crestează, unge cu ou și coace 45 de minute la 175°C."
+  ],
+  "img": "img/apple-pie.webp",
+  "imgSource": null,
+  "source": {
+   "site": "Public Domain Recipes",
+   "license": "domeniu public (Unlicense)",
+   "licenseUrl": "https://github.com/ronaldl29/public-domain-recipes/blob/main/LICENSE",
+   "page": "https://publicdomainrecipes.com/apple-pie/",
+   "orig": null,
+   "author": "mfed3",
+   "est": false
+  },
+  "suggested": false,
+  "photo": null
+ },
+ "216": {
+  "time": "60 minute",
+  "servings": "6",
+  "ingredients": [
+   "1,5 kg bucăți de pui",
+   "180 g făină",
+   "1 albuș",
+   "1 lingură zahăr brun",
+   "1 lingură sare",
+   "1 lingură boia",
+   "1 linguriță pudră de usturoi",
+   "1 linguriță chili",
+   "1 linguriță piper negru",
+   "½ linguriță ienibahar",
+   "½ linguriță oregano",
+   "½ linguriță busuioc",
+   "½ linguriță maghiran",
+   "½ linguriță salvie",
+   "Ulei pentru prăjit"
+  ],
+  "steps": [
+   "Amestecă toate condimentele cu făina, zahărul și sarea. Unge bucățile de pui cu albuș, tăvălește-le bine prin făină și lasă-le 5 minute.",
+   "Prăjește-le în porții, în ulei la 175°C, 12–14 minute pieptul și aripile și puțin mai mult pulpele, până ating 74°C la mijloc."
+  ],
+  "img": "https://www.themealdb.com/images/media/meals/40r49m1763197022.jpg/large",
+  "imgSource": null,
+  "source": {
+   "site": "TheMealDB",
+   "license": "termenii TheMealDB",
+   "licenseUrl": "https://www.themealdb.com/terms_of_use.php",
+   "page": "https://www.themealdb.com/meal/52813",
+   "orig": "http://www.tablespoon.com/recipes/copycat-kfc-original-style-chicken/97c93d14-9d8c-4bc7-96dc-1e0b37e4fcaa",
+   "author": null,
+   "est": true
+  },
+  "suggested": false,
+  "photo": null
+ }
+}

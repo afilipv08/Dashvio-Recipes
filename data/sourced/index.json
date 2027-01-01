@@ -1446,5 +1446,741 @@
   "author": "NHLBI (National Heart, Lung, and Blood Institute)",
   "img": "img/summer-breeze-smoothie.webp",
   "est": false
+ },
+ "p_carbonara": {
+  "title": "Carbonara",
+  "page": "https://publicdomainrecipes.com/carbonara/",
+  "orig": null,
+  "author": "Peter Piontek, Ladislao Blanchi",
+  "img": "img/carbonara.webp",
+  "est": false
+ },
+ "m52844": {
+  "title": "Lasagne",
+  "page": "https://www.themealdb.com/meal/52844",
+  "orig": "https://www.bbcgoodfood.com/recipes/classic-lasagne",
+  "author": null,
+  "img": "https://www.themealdb.com/images/media/meals/wtsvxx1511296896.jpg/large",
+  "est": true
+ },
+ "m53064": {
+  "title": "Fettuccine Alfredo",
+  "page": "https://www.themealdb.com/meal/53064",
+  "orig": "https://www.delish.com/cooking/recipe-ideas/a55312/best-homemade-fettuccine-alfredo-recipe/",
+  "author": null,
+  "img": "https://www.themealdb.com/images/media/meals/0jv5gx1661040802.jpg/large",
+  "est": true
+ },
+ "m53014": {
+  "title": "Pizza Express Margherita",
+  "page": "https://www.themealdb.com/meal/53014",
+  "orig": "https://www.dailymail.co.uk/femail/food/article-8240361/Pizza-Express-release-secret-recipe-Margherita-Pizza-make-home.html",
+  "author": null,
+  "img": "https://www.themealdb.com/images/media/meals/x0lk931587671540.jpg/large",
+  "est": true
+ },
+ "m53191": {
+  "title": "Pad Thai",
+  "page": "https://www.themealdb.com/meal/53191",
+  "orig": "https://www.bbcgoodfood.com/recipes/easy-pad-thai",
+  "author": null,
+  "img": "https://www.themealdb.com/images/media/meals/rg9ze01763479093.jpg/large",
+  "est": true
+ },
+ "m52947": {
+  "title": "Ma Po Tofu",
+  "page": "https://www.themealdb.com/meal/52947",
+  "orig": "https://www.chinasichuanfood.com/mapo-tofu-recipe/",
+  "author": null,
+  "img": "https://www.themealdb.com/images/media/meals/1525874812.jpg/large",
+  "est": true
+ },
+ "m52814": {
+  "title": "Thai Green Curry",
+  "page": "https://www.themealdb.com/meal/52814",
+  "orig": "http://www.bbcgoodfood.com/recipes/3235/thai-green-chicken-curry",
+  "author": null,
+  "img": "https://www.themealdb.com/images/media/meals/sstssx1487349585.jpg/large",
+  "est": true
+ },
+ "m53366": {
+  "title": "Beef and Broccoli Stir-Fry",
+  "page": "https://www.themealdb.com/meal/53366",
+  "orig": "https://www.simplyrecipes.com/recipes/broccoli_beef/",
+  "author": null,
+  "img": "https://www.themealdb.com/images/media/meals/m0p0j81765568742.jpg/large",
+  "est": true
+ },
+ "m52820": {
+  "title": "Katsu Chicken curry",
+  "page": "https://www.themealdb.com/meal/52820",
+  "orig": "http://allrecipes.co.uk/recipe/29578/chicken-katsu-curry.aspx",
+  "author": null,
+  "img": "https://www.themealdb.com/images/media/meals/vwrpps1503068729.jpg/large",
+  "est": true
+ },
+ "p_butter-chicken-masala": {
+  "title": "Butter Chicken Masala Curry",
+  "page": "https://publicdomainrecipes.com/butter-chicken-masala/",
+  "orig": null,
+  "author": "nihar-samantaray",
+  "img": "img/butter-chicken-masala.webp",
+  "est": false
+ },
+ "m52806": {
+  "title": "Tandoori chicken",
+  "page": "https://www.themealdb.com/meal/52806",
+  "orig": "http://www.bbcgoodfood.com/recipes/1660651/tandoori-chicken",
+  "author": null,
+  "img": "https://www.themealdb.com/images/media/meals/qptpvt1487339892.jpg/large",
+  "est": true
+ },
+ "m53006": {
+  "title": "Moussaka",
+  "page": "https://www.themealdb.com/meal/53006",
+  "orig": "https://www.bbcgoodfood.com/recipes/must-make-moussaka",
+  "author": null,
+  "img": "https://www.themealdb.com/images/media/meals/ctg8jd1585563097.jpg/large",
+  "est": true
+ },
+ "m53009": {
+  "title": "Lamb and Lemon Souvlaki",
+  "page": "https://www.themealdb.com/meal/53009",
+  "orig": "https://www.bbcgoodfood.com/recipes/lamb-lemon-dill-souvlaki",
+  "author": null,
+  "img": "https://www.themealdb.com/images/media/meals/rjhf741585564676.jpg/large",
+  "est": true
+ },
+ "m53151": {
+  "title": "Paella",
+  "page": "https://www.themealdb.com/meal/53151",
+  "orig": "https://www.bbcgoodfood.com/recipes/next-level-paella",
+  "author": null,
+  "img": "https://www.themealdb.com/images/media/meals/9bl20p1763248192.jpg/large",
+  "est": true
+ },
+ "p_spanish-tortilla": {
+  "title": "Spanish Tortilla",
+  "page": "https://publicdomainrecipes.com/spanish-tortilla/",
+  "orig": null,
+  "author": "octopusonfire",
+  "img": "img/spanish-tortilla.webp",
+  "est": false
+ },
+ "m53144": {
+  "title": "Gambas al ajillo",
+  "page": "https://www.themealdb.com/meal/53144",
+  "orig": "https://www.bbcgoodfood.com/recipes/gambas-al-ajillo",
+  "author": null,
+  "img": "https://www.themealdb.com/images/media/meals/ze8uwg1763196123.jpg/large",
+  "est": true
+ },
+ "m53266": {
+  "title": "Falafel",
+  "page": "https://www.themealdb.com/meal/53266",
+  "orig": "https://www.bbcgoodfood.com/recipes/spicy-falafels",
+  "author": null,
+  "img": "https://www.themealdb.com/images/media/meals/u5e9qq1763795441.jpg/large",
+  "est": true
+ },
+ "m53218": {
+  "title": "Chicken Shawarma with homemade garlic herb yoghurt sauce",
+  "page": "https://www.themealdb.com/meal/53218",
+  "orig": "https://cookpad.com/eng/recipes/24343467?ref=search&search_term=saudi+arabia",
+  "author": null,
+  "img": "https://www.themealdb.com/images/media/meals/hcg6l91763596970.jpg/large",
+  "est": true
+ },
+ "p_menemen": {
+  "title": "Menemen",
+  "page": "https://publicdomainrecipes.com/menemen/",
+  "orig": null,
+  "author": "furkan",
+  "img": "img/menemen.webp",
+  "est": false
+ },
+ "m52963": {
+  "title": "Shakshuka",
+  "page": "https://www.themealdb.com/meal/52963",
+  "orig": "https://www.bbcgoodfood.com/recipes/7573/spicy-tomato-baked-eggs",
+  "author": null,
+  "img": "https://www.themealdb.com/images/media/meals/g373701551450225.jpg/large",
+  "est": true
+ },
+ "m52908": {
+  "title": "Ratatouille",
+  "page": "https://www.themealdb.com/meal/52908",
+  "orig": "https://www.bbcgoodfood.com/recipes/2903/ratatouille",
+  "author": null,
+  "img": "https://www.themealdb.com/images/media/meals/wrpwuu1511786491.jpg/large",
+  "est": true
+ },
+ "m53173": {
+  "title": "Quick gazpacho",
+  "page": "https://www.themealdb.com/meal/53173",
+  "orig": "https://www.bbcgoodfood.com/recipes/quick-gazpacho",
+  "author": null,
+  "img": "https://www.themealdb.com/images/media/meals/h5qmn31763304965.jpg/large",
+  "est": true
+ },
+ "m53269": {
+  "title": "Hummus",
+  "page": "https://www.themealdb.com/meal/53269",
+  "orig": "https://www.bbcgoodfood.com/recipes/easy-hummus-recipe",
+  "author": null,
+  "img": "https://www.themealdb.com/images/media/meals/gpon5u1763801180.jpg/large",
+  "est": true
+ },
+ "m53094": {
+  "title": "Baba Ghanoush",
+  "page": "https://www.themealdb.com/meal/53094",
+  "orig": "https://www.allrecipes.com/recipe/244553/chef-johns-baba-ghanoush/",
+  "author": null,
+  "img": "https://www.themealdb.com/images/media/meals/dlmh401760524897.jpg/large",
+  "est": true
+ },
+ "p_guacamole": {
+  "title": "Fresh Guacamole",
+  "page": "https://publicdomainrecipes.com/guacamole/",
+  "orig": null,
+  "author": "yaroslav-smirnov",
+  "img": "img/guacamole.webp",
+  "est": true
+ },
+ "p_meatloaf": {
+  "title": "Meatloaf",
+  "page": "https://publicdomainrecipes.com/meatloaf/",
+  "orig": null,
+  "author": "ryan-wilson",
+  "img": "img/meatloaf.webp",
+  "est": false
+ },
+ "p_eggs-benedict": {
+  "title": "Eggs Benedict",
+  "page": "https://publicdomainrecipes.com/eggs-benedict/",
+  "orig": null,
+  "author": "Enzo Stever",
+  "img": "img/eggs-benedict.webp",
+  "est": false
+ },
+ "p_tiramisu": {
+  "title": "Tiramisù",
+  "page": "https://publicdomainrecipes.com/tiramisu/",
+  "orig": null,
+  "author": "pestanzul",
+  "img": "img/tiramisu.webp",
+  "est": false
+ },
+ "m52858": {
+  "title": "New York cheesecake",
+  "page": "https://www.themealdb.com/meal/52858",
+  "orig": "https://www.bbcgoodfood.com/recipes/2869/new-york-cheesecake",
+  "author": null,
+  "img": "https://www.themealdb.com/images/media/meals/swttys1511385853.jpg/large",
+  "est": true
+ },
+ "m52860": {
+  "title": "Chocolate Raspberry Brownies",
+  "page": "https://www.themealdb.com/meal/52860",
+  "orig": "https://www.bbcgoodfood.com/recipes/2121648/bestever-chocolate-raspberry-brownies",
+  "author": null,
+  "img": "https://www.themealdb.com/images/media/meals/yypvst1511386427.jpg/large",
+  "est": true
+ },
+ "p_pavlova": {
+  "title": "Pavlova",
+  "page": "https://publicdomainrecipes.com/pavlova/",
+  "orig": null,
+  "author": "u/Idzuna",
+  "img": "img/pavlova.webp",
+  "est": false
+ },
+ "m53153": {
+  "title": "Churros",
+  "page": "https://www.themealdb.com/meal/53153",
+  "orig": "https://www.bbcgoodfood.com/recipes/churros-chocolate-dipping-sauce",
+  "author": null,
+  "img": "https://www.themealdb.com/images/media/meals/nxnny61763250596.jpg/large",
+  "est": true
+ },
+ "p_lavacake": {
+  "title": "Lavacake",
+  "page": "https://publicdomainrecipes.com/lavacake/",
+  "orig": null,
+  "author": "benjamin-h",
+  "img": "img/lavacake.webp",
+  "est": false
+ },
+ "m52903": {
+  "title": "French Onion Soup",
+  "page": "https://www.themealdb.com/meal/52903",
+  "orig": "https://www.bbcgoodfood.com/recipes/3020694/french-onion-soup",
+  "author": null,
+  "img": "https://www.themealdb.com/images/media/meals/xvrrux1511783685.jpg/large",
+  "est": true
+ },
+ "m53196": {
+  "title": "Tom yum (hot & sour) soup with prawns",
+  "page": "https://www.themealdb.com/meal/53196",
+  "orig": "https://www.bbcgoodfood.com/recipes/tom-yum-hot-sour-soup-prawns",
+  "author": null,
+  "img": "https://www.themealdb.com/images/media/meals/9c5nlx1763424766.jpg/large",
+  "est": true
+ },
+ "m52852": {
+  "title": "Tuna Nicoise",
+  "page": "https://www.themealdb.com/meal/52852",
+  "orig": "https://www.bbcgoodfood.com/recipes/9529/winter-tuna-nioise",
+  "author": null,
+  "img": "https://www.themealdb.com/images/media/meals/yypwwq1511304979.jpg/large",
+  "est": true
+ },
+ "m53172": {
+  "title": "Patatas bravas",
+  "page": "https://www.themealdb.com/meal/53172",
+  "orig": "https://www.bbcgoodfood.com/recipes/patatas-bravas-0",
+  "author": null,
+  "img": "https://www.themealdb.com/images/media/meals/bvg8sn1763298713.jpg/large",
+  "est": true
+ },
+ "m52904": {
+  "title": "Beef Bourguignon",
+  "page": "https://www.themealdb.com/meal/52904",
+  "orig": "https://www.bbcgoodfood.com/recipes/5032/beef-bourguignon",
+  "author": null,
+  "img": "https://www.themealdb.com/images/media/meals/vtqxtu1511784197.jpg/large",
+  "est": true
+ },
+ "m52832": {
+  "title": "Coq au vin",
+  "page": "https://www.themealdb.com/meal/52832",
+  "orig": "https://www.bbcgoodfood.com/recipes/1913655/coq-au-vin",
+  "author": null,
+  "img": "https://www.themealdb.com/images/media/meals/qstyvs1505931190.jpg/large",
+  "est": true
+ },
+ "m52834": {
+  "title": "Beef stroganoff",
+  "page": "https://www.themealdb.com/meal/52834",
+  "orig": "https://www.bbcgoodfood.com/recipes/beef-stroganoff",
+  "author": null,
+  "img": "https://www.themealdb.com/images/media/meals/svprys1511176755.jpg/large",
+  "est": true
+ },
+ "m52810": {
+  "title": "Osso Buco alla Milanese",
+  "page": "https://www.themealdb.com/meal/52810",
+  "orig": "https://www.cookstr.com/Meat/Osso-Buco-alla-Milanese",
+  "author": null,
+  "img": "https://www.themealdb.com/images/media/meals/wwuqvt1487345467.jpg/large",
+  "est": true
+ },
+ "m53482": {
+  "title": "Black bean & meat stew - feijoada",
+  "page": "https://www.themealdb.com/meal/53482",
+  "orig": "https://www.bbcgoodfood.com/recipes/black-bean-meat-stew-feijoada",
+  "author": null,
+  "img": "https://www.themealdb.com/images/media/meals/xrxz7h1782592711.jpg/large",
+  "est": true
+ },
+ "m52803": {
+  "title": "Beef Wellington",
+  "page": "https://www.themealdb.com/meal/52803",
+  "orig": "http://www.goodtoknow.co.uk/recipes/164868/Gordon-Ramsay-s-beef-Wellington",
+  "author": null,
+  "img": "https://www.themealdb.com/images/media/meals/vvpprx1487325699.jpg/large",
+  "est": true
+ },
+ "p_french-toast": {
+  "title": "French Toast",
+  "page": "https://publicdomainrecipes.com/french-toast/",
+  "orig": null,
+  "author": "ryan-wilson",
+  "img": "img/french-toast.webp",
+  "est": false
+ },
+ "m52896": {
+  "title": "Full English Breakfast",
+  "page": "https://www.themealdb.com/meal/52896",
+  "orig": "https://www.bbc.co.uk/food/recipes/stressfreefullenglis_67721",
+  "author": null,
+  "img": "https://www.themealdb.com/images/media/meals/sqrtwu1511721265.jpg/large",
+  "est": true
+ },
+ "m53019": {
+  "title": "Pierogi (Polish Dumplings)",
+  "page": "https://www.themealdb.com/meal/53019",
+  "orig": "https://www.allrecipes.com/recipe/109914/pierogi-polish-dumplings/",
+  "author": null,
+  "img": "https://www.themealdb.com/images/media/meals/45xxr21593348847.jpg/large",
+  "est": true
+ },
+ "m53018": {
+  "title": "Bigos (Hunters Stew)",
+  "page": "https://www.themealdb.com/meal/53018",
+  "orig": "https://www.allrecipes.com/recipe/138131/bigos-hunters-stew/",
+  "author": null,
+  "img": "https://www.themealdb.com/images/media/meals/md8w601593348504.jpg/large",
+  "est": true
+ },
+ "m52847": {
+  "title": "Pork Cassoulet",
+  "page": "https://www.themealdb.com/meal/52847",
+  "orig": "https://www.bbcgoodfood.com/recipes/jacks-pork-cassoulet",
+  "author": null,
+  "img": "https://www.themealdb.com/images/media/meals/wxuvuv1511299147.jpg/large",
+  "est": true
+ },
+ "m52822": {
+  "title": "Toad In The Hole",
+  "page": "https://www.themealdb.com/meal/52822",
+  "orig": "http://www.deliciousmagazine.co.uk/recipes/georgina-fuggles-horseradish-and-vine-tomato-toad-in-the-hole/",
+  "author": null,
+  "img": "https://www.themealdb.com/images/media/meals/ytuvwr1503070420.jpg/large",
+  "est": true
+ },
+ "m52802": {
+  "title": "Fish pie",
+  "page": "https://www.themealdb.com/meal/52802",
+  "orig": null,
+  "author": null,
+  "img": "https://www.themealdb.com/images/media/meals/ysxwuq1487323065.jpg/large",
+  "est": true
+ },
+ "m52812": {
+  "title": "Beef Brisket Pot Roast",
+  "page": "https://www.themealdb.com/meal/52812",
+  "orig": "http://www.simplyrecipes.com/recipes/beef_brisket_pot_roast/",
+  "author": null,
+  "img": "https://www.themealdb.com/images/media/meals/ursuup1487348423.jpg/large",
+  "est": true
+ },
+ "m52875": {
+  "title": "Chicken Ham and Leek Pie",
+  "page": "https://www.themealdb.com/meal/52875",
+  "orig": "https://www.bbc.co.uk/food/recipes/creamy_chicken_ham_and_03877",
+  "author": null,
+  "img": "https://www.themealdb.com/images/media/meals/xrrtss1511555269.jpg/large",
+  "est": true
+ },
+ "m53481": {
+  "title": "Bahia-style Moqueca prawn stew",
+  "page": "https://www.themealdb.com/meal/53481",
+  "orig": "https://www.bbcgoodfood.com/recipes/bahia-style-moqueca-prawn-stew",
+  "author": null,
+  "img": "https://www.themealdb.com/images/media/meals/e2kcut1782591669.jpg/large",
+  "est": true
+ },
+ "m53545": {
+  "title": "Ropa Veija",
+  "page": "https://www.themealdb.com/meal/53545",
+  "orig": "https://www.delish.com/cooking/recipe-ideas/a40741177/ropa-vieja-recipe/",
+  "author": null,
+  "img": "https://www.themealdb.com/images/media/meals/thvft91784576451.jpg/large",
+  "est": true
+ },
+ "m52937": {
+  "title": "Jerk chicken with rice & peas",
+  "page": "https://www.themealdb.com/meal/52937",
+  "orig": "https://www.bbcgoodfood.com/recipes/2369635/jerk-chicken-with-rice-and-peas",
+  "author": null,
+  "img": "https://www.themealdb.com/images/media/meals/tytyxu1515363282.jpg/large",
+  "est": true
+ },
+ "m53476": {
+  "title": "Brazilian cheese bread (pão de queijo)",
+  "page": "https://www.themealdb.com/meal/53476",
+  "orig": "https://www.bbcgoodfood.com/recipes/brazilian-cheese-bread-pao-de-queijo",
+  "author": null,
+  "img": "https://www.themealdb.com/images/media/meals/sl7cr91782588539.jpg/large",
+  "est": true
+ },
+ "m52871": {
+  "title": "Yaki Udon",
+  "page": "https://www.themealdb.com/meal/52871",
+  "orig": "https://www.bbcgoodfood.com/recipes/yaki-udon",
+  "author": null,
+  "img": "https://www.themealdb.com/images/media/meals/wrustq1511475474.jpg/large",
+  "est": true
+ },
+ "m53032": {
+  "title": "Tonkatsu pork",
+  "page": "https://www.themealdb.com/meal/53032",
+  "orig": "https://www.bbcgoodfood.com/recipes/tonkatsu-pork",
+  "author": null,
+  "img": "https://www.themealdb.com/images/media/meals/lwsnkl1604181187.jpg/large",
+  "est": true
+ },
+ "m52827": {
+  "title": "Massaman Beef curry",
+  "page": "https://www.themealdb.com/meal/52827",
+  "orig": "https://www.bbcgoodfood.com/recipes/420631/beef-massaman-curry",
+  "author": null,
+  "img": "https://www.themealdb.com/images/media/meals/tvttqv1504640475.jpg/large",
+  "est": true
+ },
+ "m52774": {
+  "title": "Pad See Ew",
+  "page": "https://www.themealdb.com/meal/52774",
+  "orig": null,
+  "author": null,
+  "img": "https://www.themealdb.com/images/media/meals/uuuspp1468263334.jpg/large",
+  "est": true
+ },
+ "m53053": {
+  "title": "Beef Rendang",
+  "page": "https://www.themealdb.com/meal/53053",
+  "orig": "https://rasamalaysia.com/beef-rendang-recipe-rendang-daging/",
+  "author": null,
+  "img": "https://www.themealdb.com/images/media/meals/bc8v651619789840.jpg/large",
+  "est": true
+ },
+ "m52821": {
+  "title": "Laksa King Prawn Noodles",
+  "page": "https://www.themealdb.com/meal/52821",
+  "orig": "https://www.bbcgoodfood.com/recipes/prawn-laksa-curry-bowl",
+  "author": null,
+  "img": "https://www.themealdb.com/images/media/meals/rvypwy1503069308.jpg/large",
+  "est": true
+ },
+ "m53365": {
+  "title": "Chinese Orange Chicken",
+  "page": "https://www.themealdb.com/meal/53365",
+  "orig": "https://www.simplyrecipes.com/recipes/chinese_orange_chicken/",
+  "author": null,
+  "img": "https://www.themealdb.com/images/media/meals/s73ytv1765567838.jpg/large",
+  "est": true
+ },
+ "m53207": {
+  "title": "Tom kha gai",
+  "page": "https://www.themealdb.com/meal/53207",
+  "orig": "https://www.bbcgoodfood.com/recipes/tom-kha-gai",
+  "author": null,
+  "img": "https://www.themealdb.com/images/media/meals/ol2xxt1763582263.jpg/large",
+  "est": true
+ },
+ "m52956": {
+  "title": "Chicken Congee",
+  "page": "https://www.themealdb.com/meal/52956",
+  "orig": "https://sueandgambo.com/pages/chicken-congee",
+  "author": null,
+  "img": "https://www.themealdb.com/images/media/meals/1529446352.jpg/large",
+  "est": true
+ },
+ "m53251": {
+  "title": "Turkish lahmacun",
+  "page": "https://www.themealdb.com/meal/53251",
+  "orig": "https://www.bbcgoodfood.com/recipes/lahmacun",
+  "author": null,
+  "img": "https://www.themealdb.com/images/media/meals/tqd3ac1763786065.jpg/large",
+  "est": true
+ },
+ "m53145": {
+  "title": "Jamon & wild garlic croquetas",
+  "page": "https://www.themealdb.com/meal/53145",
+  "orig": "https://www.bbcgoodfood.com/recipes/jamon-wild-garlic-croquetas",
+  "author": null,
+  "img": "https://www.themealdb.com/images/media/meals/zc9cwz1763196177.jpg/large",
+  "est": true
+ },
+ "m53160": {
+  "title": "Pisto con huevos",
+  "page": "https://www.themealdb.com/meal/53160",
+  "orig": "https://www.bbcgoodfood.com/recipes/pisto-con-huevos",
+  "author": null,
+  "img": "https://www.themealdb.com/images/media/meals/0nswfe1763279040.jpg/large",
+  "est": true
+ },
+ "p_basic-waffles": {
+  "title": "Basic Waffles",
+  "page": "https://publicdomainrecipes.com/basic-waffles/",
+  "orig": null,
+  "author": "logianer",
+  "img": "img/basic-waffles.webp",
+  "est": true
+ },
+ "m52841": {
+  "title": "Creamy Tomato Soup",
+  "page": "https://www.themealdb.com/meal/52841",
+  "orig": "https://www.bbcgoodfood.com/recipes/2604646/creamy-tomato-soup",
+  "author": null,
+  "img": "https://www.themealdb.com/images/media/meals/stpuws1511191310.jpg/large",
+  "est": true
+ },
+ "m52981": {
+  "title": "Snert (Dutch Split Pea Soup)",
+  "page": "https://www.themealdb.com/meal/52981",
+  "orig": "https://www.thespruceeats.com/traditional-dutch-split-pea-soup-1129011",
+  "author": null,
+  "img": "https://www.themealdb.com/images/media/meals/9ptx0a1565090843.jpg/large",
+  "est": true
+ },
+ "m53555": {
+  "title": "Classic Potato Salad",
+  "page": "https://www.themealdb.com/meal/53555",
+  "orig": "https://denmark.dk/people-and-culture/recipes/potato-salad/",
+  "author": null,
+  "img": "https://www.themealdb.com/images/media/meals/5q88l31784664151.jpg/large",
+  "est": true
+ },
+ "p_creamy-mashed-potatoes": {
+  "title": "Creamy Mashed Potatoes",
+  "page": "https://publicdomainrecipes.com/creamy-mashed-potatoes/",
+  "orig": null,
+  "author": "yaroslav-smirnov",
+  "img": "img/creamy-mashed-potatoes.webp",
+  "est": true
+ },
+ "m53442": {
+  "title": "Cheese Sticks",
+  "page": "https://www.themealdb.com/meal/53442",
+  "orig": "https://www.visitaruba.com/aruba-recipes/cheese-sticks/",
+  "author": null,
+  "img": "https://www.themealdb.com/images/media/meals/7i6csk1780094394.jpg/large",
+  "est": true
+ },
+ "m52897": {
+  "title": "Carrot Cake",
+  "page": "https://www.themealdb.com/meal/52897",
+  "orig": "https://www.bbc.co.uk/food/recipes/classic_carrot_cake_08513",
+  "author": null,
+  "img": "https://www.themealdb.com/images/media/meals/vrspxv1511722107.jpg/large",
+  "est": true
+ },
+ "m52857": {
+  "title": "Pumpkin Pie",
+  "page": "https://www.themealdb.com/meal/52857",
+  "orig": "https://www.bbcgoodfood.com/recipes/1742633/pumpkin-pie",
+  "author": null,
+  "img": "https://www.themealdb.com/images/media/meals/usuqtp1511385394.jpg/large",
+  "est": true
+ },
+ "m52859": {
+  "title": "Key Lime Pie",
+  "page": "https://www.themealdb.com/meal/52859",
+  "orig": "https://www.bbcgoodfood.com/recipes/2155644/key-lime-pie",
+  "author": null,
+  "img": "https://www.themealdb.com/images/media/meals/qpqtuu1511386216.jpg/large",
+  "est": true
+ },
+ "m52909": {
+  "title": "Tarte Tatin",
+  "page": "https://www.themealdb.com/meal/52909",
+  "orig": "https://www.bbcgoodfood.com/recipes/tarte-tatin",
+  "author": null,
+  "img": "https://www.themealdb.com/images/media/meals/ryspuw1511786688.jpg/large",
+  "est": true
+ },
+ "m53322": {
+  "title": "Flan",
+  "page": "https://www.themealdb.com/meal/53322",
+  "orig": "https://jennyisbaking.com/2019/12/20/uruguayan-flan-and-merry-christmas/",
+  "author": null,
+  "img": "https://www.themealdb.com/images/media/meals/0s80wo1764374393.jpg/large",
+  "est": true
+ },
+ "m52893": {
+  "title": "Apple & Blackberry Crumble",
+  "page": "https://www.themealdb.com/meal/52893",
+  "orig": "https://www.bbcgoodfood.com/recipes/778642/apple-and-blackberry-crumble",
+  "author": null,
+  "img": "https://www.themealdb.com/images/media/meals/xvsurr1511719182.jpg/large",
+  "est": true
+ },
+ "m52791": {
+  "title": "Eton Mess",
+  "page": "https://www.themealdb.com/meal/52791",
+  "orig": null,
+  "author": null,
+  "img": "https://www.themealdb.com/images/media/meals/uuxwvq1483907861.jpg/large",
+  "est": true
+ },
+ "m53046": {
+  "title": "Portuguese custard tarts",
+  "page": "https://www.themealdb.com/meal/53046",
+  "orig": "https://www.olivemagazine.com/recipes/baking-and-desserts/portuguese-custard-tarts/",
+  "author": null,
+  "img": "https://www.themealdb.com/images/media/meals/vmz7gl1614350221.jpg/large",
+  "est": true
+ },
+ "m53522": {
+  "title": "Arroz con Leche Recipe",
+  "page": "https://www.themealdb.com/meal/53522",
+  "orig": "https://www.mycolombianrecipes.com/arroz-con-leche-rice-pudding/",
+  "author": null,
+  "img": "https://www.themealdb.com/images/media/meals/jp09191782856005.jpg/large",
+  "est": true
+ },
+ "m53116": {
+  "title": "Cinnamon buns",
+  "page": "https://www.themealdb.com/meal/53116",
+  "orig": "https://www.bbc.co.uk/food/recipes/cinnamon_buns_10634",
+  "author": null,
+  "img": "https://www.themealdb.com/images/media/meals/as88dq1762772486.jpg/large",
+  "est": true
+ },
+ "p_sourdough-loaf": {
+  "title": "Sourdough Table Loaf",
+  "page": "https://publicdomainrecipes.com/sourdough-loaf/",
+  "orig": null,
+  "author": "Quinn & Alison",
+  "img": "img/sourdough-loaf.webp",
+  "est": true
+ },
+ "p_italian-mulled-wine": {
+  "title": "Italian Mulled Wine",
+  "page": "https://publicdomainrecipes.com/italian-mulled-wine/",
+  "orig": null,
+  "author": "mfed3",
+  "img": "img/italian-mulled-wine.webp",
+  "est": false
+ },
+ "p_refried-beans": {
+  "title": "Refried Beans",
+  "page": "https://publicdomainrecipes.com/refried-beans/",
+  "orig": null,
+  "author": "yaroslav-smirnov",
+  "img": "img/refried-beans.webp",
+  "est": true
+ },
+ "p_pasta-arrabbiata": {
+  "title": "Pasta Arrabbiata",
+  "page": "https://publicdomainrecipes.com/pasta-arrabbiata/",
+  "orig": null,
+  "author": "klisurovi4",
+  "img": "img/pasta-arrabbiata.webp",
+  "est": true
+ },
+ "m52772": {
+  "title": "Teriyaki Chicken Casserole",
+  "page": "https://www.themealdb.com/meal/52772",
+  "orig": null,
+  "author": null,
+  "img": "https://www.themealdb.com/images/media/meals/wvpsxx1468256321.jpg/large",
+  "est": true
+ },
+ "p_paneer-tikka-masala": {
+  "title": "Paneer Tikka Masala",
+  "page": "https://publicdomainrecipes.com/paneer-tikka-masala/",
+  "orig": null,
+  "author": "arth-patel",
+  "img": "img/paneer-tikka-masala.webp",
+  "est": true
+ },
+ "p_apple-pie": {
+  "title": "Apple Pie",
+  "page": "https://publicdomainrecipes.com/apple-pie/",
+  "orig": null,
+  "author": "mfed3",
+  "img": "img/apple-pie.webp",
+  "est": false
+ },
+ "m52813": {
+  "title": "Kentucky Fried Chicken",
+  "page": "https://www.themealdb.com/meal/52813",
+  "orig": "http://www.tablespoon.com/recipes/copycat-kfc-original-style-chicken/97c93d14-9d8c-4bc7-96dc-1e0b37e4fcaa",
+  "author": null,
+  "img": "https://www.themealdb.com/images/media/meals/40r49m1763197022.jpg/large",
+  "est": true
  }
 }

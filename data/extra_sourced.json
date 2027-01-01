@@ -7157,5 +7157,44 @@
   },
   "suggested": false,
   "photo": null
+ },
+ {
+  "n": 782,
+  "id": null,
+  "title": "Mozzarella sticks în spirale de aluat",
+  "icon": "🧀",
+  "cat": "gustari",
+  "cuisine": "Aruba",
+  "kind": null,
+  "time": "40 minute",
+  "servings": "10",
+  "ingredients": [
+   "1 kg mozzarella",
+   "125 g făină",
+   "120 ml lapte",
+   "1 ou",
+   "20 g unt",
+   "1 linguriță zahăr",
+   "1 linguriță sare",
+   "1 linguriță ulei de măsline",
+   "Ulei pentru prăjit"
+  ],
+  "steps": [
+   "Taie mozzarella bastoane și ține-o la frigider. Frământă un aluat din făină, unt, ou, zahăr, sare, ulei și laptele adăugat treptat.",
+   "Întinde aluatul, taie fâșii de 2–3 cm și înfășoară-le în spirală pe brânză, ca să fie acoperită complet. Trece-le prin făină și prăjește-le în ulei încins până se rumenesc."
+  ],
+  "img": "https://www.themealdb.com/images/media/meals/7i6csk1780094394.jpg/large",
+  "imgSource": null,
+  "source": {
+   "site": "TheMealDB",
+   "license": "termenii TheMealDB",
+   "licenseUrl": "https://www.themealdb.com/terms_of_use.php",
+   "page": "https://www.themealdb.com/meal/53442",
+   "orig": "https://www.visitaruba.com/aruba-recipes/cheese-sticks/",
+   "author": null,
+   "est": true
+  },
+  "suggested": false,
+  "photo": null
  }
 ]

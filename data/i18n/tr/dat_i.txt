@@ -202,3 +202,46 @@ zahăr vanilat|vanilla sugar|Vanillezucker|sucre vanillé|azúcar de vainilla|zu
 zmeură|raspberries|Himbeeren|framboises|frambuesas|lamponi
 șalotă|shallot|Schalotte|échalote|chalota|scalogno
 șnițel de porc pane|breaded pork cutlet|paniertes Schweineschnitzel|escalope de porc panée|filete de cerdo empanado|cotoletta di maiale impanata
+Aruba|Aruba|Aruba|Aruba|Aruba|Aruba
+apă clocotită|boiling water|kochendes Wasser|eau bouillante|agua hirviendo|acqua bollente
+apă rece|cold water|kaltes Wasser|eau froide|agua fría|acqua fredda
+baton de vanilie|vanilla pod|Vanilleschote|gousse de vanille|vaina de vainilla|baccello di vaniglia
+broccoli chinezesc|Chinese broccoli|chinesischer Brokkoli|brocoli chinois|brócoli chino|broccoli cinesi
+ciuperci shiitake|shiitake mushrooms|Shiitake-Pilze|champignons shiitaké|setas shiitake|funghi shiitake
+cârnați chorizo|chorizo sausages|Chorizo-Würste|saucisses chorizo|chorizos|salsicce chorizo
+cârnați de porc|pork sausages|Schweinswürste|saucisses de porc|salchichas de cerdo|salsicce di maiale
+fasole neagră uscată, înmuiată|dried black beans, soaked|getrocknete schwarze Bohnen, eingeweicht|haricots noirs secs, trempés|frijoles negros secos, remojados|fagioli neri secchi, ammollati
+fire praz|leeks|Lauchstangen|poireaux|puerros|porri
+făină de tapioca|tapioca flour|Tapiokamehl|farine de tapioca|harina de tapioca|farina di tapioca
+galangal|galangal|Galgant|galanga|galanga|galanga
+hrean|horseradish|Meerrettich|raifort|rábano picante|rafano
+legume mixte|mixed vegetables|gemischtes Gemüse|légumes mélangés|verduras variadas|verdure miste
+legături ceapă verde|bunches of spring onions|Bund Frühlingszwiebeln|bottes d'oignons verts|manojos de cebolletas|mazzi di cipollotti
+leurdă|wild garlic|Bärlauch|ail des ours|ajo de oso|aglio orsino
+lipii pita|pita breads|Pitabrote|pains pita|panes de pita|pane pita
+maghiran|marjoram|Majoran|marjolaine|mejorana|maggiorana
+manchego|manchego|Manchego|manchego|manchego|manchego
+mazăre uscată|dried split peas|getrocknete Schälerbsen|pois cassés secs|guisantes secos|piselli spezzati secchi
+orez brun fiert|cooked brown rice|gekochter brauner Reis|riz complet cuit|arroz integral cocido|riso integrale cotto
+oțet de mere|apple cider vinegar|Apfelessig|vinaigre de cidre|vinagre de manzana|aceto di mele
+oțet de Xeres|sherry vinegar|Sherryessig|vinaigre de xérès|vinagre de Jerez|aceto di sherry
+pastă de curry Massaman|Massaman curry paste|Massaman-Currypaste|pâte de curry Massaman|pasta de curry Massaman|pasta di curry Massaman
+pastă de galangal|galangal paste|Galgantpaste|pâte de galanga|pasta de galanga|pasta di galanga
+pișcoturi|ladyfingers|Löffelbiskuits|biscuits à la cuillère|bizcochos de soletilla|savoiardi
+praf de cayenne|pinch of cayenne|Prise Cayennepfeffer|pincée de cayenne|pizca de cayena|pizzico di cayenna
+praf de chili|pinch of chili powder|Prise Chilipulver|pincée de piment|pizca de chile en polvo|pizzico di peperoncino
+praf de cuișoare|pinch of cloves|Prise Nelken|pincée de clous de girofle|pizca de clavo|pizzico di chiodi di garofano
+praf de fulgi de ardei iute|pinch of chili flakes|Prise Chiliflocken|pincée de flocons de piment|pizca de copos de chile|pizzico di fiocchi di peperoncino
+praf de nucșoară|pinch of nutmeg|Prise Muskat|pincée de muscade|pizca de nuez moscada|pizzico di noce moscata
+praf de piper|pinch of pepper|Prise Pfeffer|pincée de poivre|pizca de pimienta|pizzico di pepe
+praf de zahăr|pinch of sugar|Prise Zucker|pincée de sucre|pizca de azúcar|pizzico di zucchero
+rasoluri de vițel|veal shanks|Kalbsbeinscheiben|jarrets de veau|jarretes de ternera|ossibuchi di vitello
+semințe de fenicul|fennel seeds|Fenchelsamen|graines de fenouil|semillas de hinojo|semi di finocchio
+sirop de ghimbir|ginger syrup|Ingwersirup|sirop de gingembre|sirope de jengibre|sciroppo di zenzero
+spată de porc|pork shoulder|Schweineschulter|épaule de porc|paletilla de cerdo|spalla di maiale
+supă cremă de roșii|cream of tomato soup|Tomatencremesuppe|velouté de tomates|crema de tomate|crema di pomodoro
+sângerete|black pudding|Blutwurst|boudin noir|morcilla|sanguinaccio
+topinambur|Jerusalem artichoke|Topinambur|topinambour|tupinambo|topinambur
+tăiței udon|udon noodles|Udon-Nudeln|nouilles udon|fideos udon|udon
+ulei de cocos|coconut oil|Kokosöl|huile de coco|aceite de coco|olio di cocco
+zahăr fin|caster sugar|feiner Zucker|sucre en poudre|azúcar fino|zucchero semolato

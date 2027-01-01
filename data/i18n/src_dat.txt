@@ -75,7 +75,6 @@ Uleiuri, oțet și sosuri
 200 g
 cheese curds
 dorada
-dulce de leche
 proteine din ton, fibre din fasole și grăsimi nesaturate din uleiul de măsline.
 Transportă salata la rece, într-o geantă termoizolantă cu acumulator rece dacă nu ai acces imediat la frigider. Nu o lăsa la temperatura camerei mai mult de 2 ore.
 Afganistan
@@ -84,6 +83,7 @@ Algeria
 Angola
 Arabia Saudită
 Argentina
+Aruba
 Australia
 Austria
 Barbados
@@ -145,8 +145,8 @@ Uruguay
 Venezuela
 Vietnam
 alge nori
-aluat foietaj
 alune / arahide
+amidon de porumb
 anason
 anșoa
 apă
@@ -154,14 +154,10 @@ ardei copt
 ardei iute
 arpagic
 avocado
-bacon
 bere
 brânză
 brânză cottage
 busuioc
-cacao
-cafea
-cardamom
 carne de miel
 carne de porc
 carne de vită
@@ -176,16 +172,17 @@ cinci condimente chinezești
 coacăze
 cod
 coriandru proaspăt
+cuișoare
+cârnați
 dafin
-dovleac
 dovlecei
-drojdie
 edamame
 extract de vanilie
 fasole fiartă
 file de pește alb
 foi de aluat / filo
 foi de wonton
+frișcă
 fructe de sezon
 fulgi de ardei iute
 făină
@@ -215,17 +212,16 @@ ou (albușuri)
 ou (gălbenușuri)
 oțet
 pak choi
+pancetta
 parmezan / pecorino
 paste făinoase
 pastă de curry
-pesmet
 piper
 piscoturi / biscuiți
 piure de mere
 portocale
 porumb fără zahăr
 pui
-pulpe de pui
 pâine naan
 păstrăv
 quinoa
@@ -233,23 +229,21 @@ rață
 ricotta
 rozmarin
 roșii
-salvie
 sare
 schinduf
 sfeclă roșie fiartă
 sirop de arțar
 skyr
-smântână
+sos dulce de chili
 supă / bulion
 tarhon
 tofu
 ton în apă
 tăiței asiatici
-untură
+ulei vegetal
 vin
 vinete
 zahăr
-zară
 țelină
 afine
 afumătură
@@ -257,24 +251,23 @@ albuș
 albușuri
 Alge nori
 Aluat de choux
+aluat foietaj
 aluat pentru tartă
-aluaturi pentru tartă
 alune
-alune prăjite
 amidon
 amidon de cartofi
-amidon de porumb
-amidon de tapioca
 ananas
 anason stelat
 antricoate de vită
 antricot
 Aperol
 apă caldă
+apă clocotită
 apă călduță
 apă de trandafiri
 apă minerală
 Apă minerală
+apă rece
 apă rece cu gheață
 arahide
 ardei
@@ -288,7 +281,6 @@ Ardei iute
 ardei iute habanero
 ardei iute uscat
 ardei iuți
-ardei iuți habanero
 ardei lung
 ardei lungi
 ardei Padrón
@@ -298,6 +290,7 @@ aripioare de pui
 aripioare sau pulpe
 Arpagic
 avocado mic
+bacon
 Bacon
 bacon sau șuncă
 baghete
@@ -307,6 +300,7 @@ banane
 banană
 batoane de scorțișoară
 baton de scorțișoară
+baton de vanilie
 bere rece
 bezele
 bicarbonat
@@ -319,8 +313,8 @@ Boia
 boia afumată
 boia iute
 borș
-brioșă sau pâine
 broccoli
+broccoli chinezesc
 brânză cheag
 brânză cottage slabă
 brânză de burduf
@@ -333,28 +327,27 @@ brânză telemea
 bucată de alge nori
 bucată de ghimbir
 bucată de tofu
-bucăți de ciolan de vițel
 bucăți de pui
 bulgur
 burtă de vită
 Busuioc
 Busuioc proaspăt
 busuioc thailandez
-Cacao
-cafea espresso rece
+cacao
+cafea
 caise uscate
 calmar
 calmari mici
 cannelloni
 capere
 caracatiță
+cardamom
 Cardamom
 carne de homar sau creveți fierți
 carne de kebab
 carne de miel cu os
 carne de vită cu os
 carne de vită fiartă
-carne de vită sau pui
 carne de vită sărată fiartă
 carne tocată de miel
 carne tocată de miel sau vită
@@ -380,7 +373,6 @@ Cartofi prăjiți
 castane de apă
 castravete
 Castravete
-Castraveți murați
 castraveți murați
 cayenne
 Cașcaval
@@ -392,7 +384,6 @@ ceafă de porc
 ceapă
 Ceapă
 ceapă cu cuișoare
-ceapă mici
 ceapă mică
 Ceapă prăjită
 ceapă prăjită crocantă
@@ -410,7 +401,6 @@ chefir
 chia
 chifle
 Chifle
-chifle englezești sau felii de pâine
 chifle lungi
 chifle mari
 chifle mici
@@ -426,9 +416,10 @@ ciocolată bucăți
 ciocolată neagră
 Ciocolată rasă
 ciuperci
+ciuperci shiitake
 coacăze roșii
-Coajă de lămâie
 coajă de lămâie
+Coajă de lămâie
 Coajă de portocală
 coaste de porc
 cocos ras
@@ -445,7 +436,6 @@ Coriandru proaspăt
 Cornișoni
 cotlete de miel
 cotlete de porc
-cotlete de pui sau porc
 cottage slabă
 crackers integrali
 cremă de brânză
@@ -453,22 +443,24 @@ crenvurști
 creveți
 creveți fierți
 cuburi de gheață
-cuișoare
 Cuișoare
 curmale
 curry
 cușcuș
 cușcuș integral
-cârnați
 cârnați afumați
 cârnați cabanos
+cârnați chorizo
 cârnați chorizo proaspeți
+cârnați de porc
 cârnați fierți
 cârnați italienești cu fenicul
 căpșuni
-Dafin
 Dip de iaurt
+dovleac
 dovlecel
+drojdie
+dulce de leche
 dulceață de afine
 edamame decorticat congelat
 emmental
@@ -482,13 +474,12 @@ fasole albă înmuiată
 fasole la cuptor
 fasole neagră
 fasole neagră fiartă
-fasole pinto sau neagră fiartă
+fasole neagră uscată, înmuiată
 fasole roșie
 fasole roșie fiartă
 fasole verde
 fenicul
 feta
-Feta
 fettuccine
 fidea
 fidea kataifi
@@ -499,17 +490,16 @@ file de somon cu piele
 file păstrăv
 filete de anșoa
 fire ceapă verde
+fire praz
 fistic
 five spice
 flanc de vită
-foaie de aluat foietaj
 foaie de dafin
 foaie de foietaj
 Foaie de hârtie de copt
 foi de alge nori
 foi de aluat
 foi de aluat filo
-foi de aluat foietaj
 foi de aluat pentru gyoza
 foi de aluat pentru plăcintă
 foi de dafin
@@ -527,12 +517,11 @@ Frigărui
 Frigărui de lemn
 friptură de curcan
 friptură de vită
-frișcă
 Frișcă
 frișcă lichidă
 Fructe
 fructe de pădure
-Fructe de pădure
+Fructe de sezon
 Frunze de curry
 frunze de lime kaffir
 frunze de mentă
@@ -549,7 +538,9 @@ făină de hrișcă
 făină de ovăz
 făină de porumb masa harina
 făină de porumb pentru arepas
+făină de tapioca
 făină integrală
+galangal
 garam masala
 Gem
 gem de caise
@@ -575,9 +566,9 @@ guanciale
 gulie sau morcov
 gălbenuș
 gălbenușuri
-gălbenușuri de ou
 găluște de orez tteok
 harissa
+hrean
 Hrean
 hummus
 Iaurt
@@ -603,11 +594,14 @@ lapte pentru glazură
 lapte pentru umplutură
 lapte praf
 legume congelate pentru wok
+legume mixte
+legături ceapă verde
 legătură busuioc
 legătură ceapă verde
 legătură coriandru proaspăt
 legătură mentă
 legătură pătrunjel
+leurdă
 Leuștean
 lichior de piersici
 lime
@@ -621,20 +615,23 @@ linte verde
 lipie integrală
 lipii
 Lipii
+lipii pita
 lămâi
 Lămâie
 macaroane
+maghiran
 maia activă
 Maioneză
 maioneză
+manchego
 mandarină
 mango
 mascarpone
 Mazăre
 mazăre
 mazăre congelată
-mazăre despicată
 mazăre păstăi
+mazăre uscată
 mei
 melasă de rodie
 mentă
@@ -646,7 +643,6 @@ Mentă și pătrunjel
 mere
 midii
 miere
-Miere
 migdale
 migdale măcinate
 mirin
@@ -654,7 +650,6 @@ miso
 morcov
 morcov mic
 morcov ras
-morcovi răzuiți
 mozzarella
 mure
 Murături
@@ -689,10 +684,11 @@ Orez
 orez arborio fiert
 orez basmati
 Orez basmati
+orez brun fiert
 orez brun uscat cu fierbere rapidă
 orez cu bob rotund
-Orez fiert
 orez fiert
+Orez fiert
 orez fiert rece
 orez glutinos
 orez integral cu fierbere rapidă
@@ -708,20 +704,19 @@ ou fiert
 ouă
 ouă fierte
 ovăz
-Oțet
+oțet de mere
 oțet de orez
 oțet de vin roșu
+oțet de Xeres
 pachet foi de plăcintă
 pachet foi de wonton
-pancetta
-pancetta sau bacon
 paneer
 papaya verde sau morcov
 paprika
 parmezan
 Parmezan
-parmezan ras
 Parmezan ras
+parmezan ras
 pară rasă
 paste
 paste integrale
@@ -731,22 +726,23 @@ pastă de ardei iute
 pastă de ardei roșu
 pastă de curmale
 pastă de curry Madras
+pastă de curry Massaman
 pastă de curry Panang
 pastă de curry roșu
 pastă de curry verde
 pastă de fasole picantă
+pastă de galangal
 pastă de roșii
 pastă de tamarind
 pastă de vanilie
-pastă laksa
-pastă massaman
 pastă miso
 pate de ficat
 pecorino
+Pecorino
 pecorino ras fin
 penne
+pesmet
 Pesmet
-pesmet panko
 pește afumat
 pește alb
 pește întreg
@@ -761,24 +757,22 @@ piept sau pulpe de pui
 piepți de pui
 piepți de pui gătiți
 Piper
-piper alb
 Piper alb
+piper alb
 Piper negru
+piper negru
 piper negru boabe
 Piper negru boabe
-Piper negru proaspăt măcinat
 piper Sichuan
-piscoturi
-pita
 Pita
+pita
 pita integrală
-piure de dovleac
 Piure de mere
+pișcoturi
 plic drojdie uscată
 plicuri praf de copt
 plicuri zahăr vanilat
 porc glazurat char siu
-Portocală
 portocală
 portocală mare
 porumb
@@ -786,11 +780,17 @@ Porumb
 porumb boabe fiert
 porumb fără zahăr adăugat
 porții tăiței ramen
-porții tăiței udon
 praf de budincă de vanilie
+praf de cayenne
+praf de chili
 praf de copt
+praf de cuișoare
+praf de fulgi de ardei iute
+praf de nucșoară
+praf de piper
 praf de sare
 praf de scorțișoară
+praf de zahăr
 praz
 prosciutto
 prosecco
@@ -798,19 +798,17 @@ prăjitură de pește
 pudră de chili
 pudră de curry
 pudră de sambar
-pudră de tandoori
 pudră de usturoi
 pudră pav bhaji
 pui fiert
 pui gătit
 pui sau creveți
 pui întreg
+pulpe de pui
 pulpe de pui dezosate
 pulpe de rață
-pulpe de rață sau pui
 pulpă de miel
 pulpă de pui
-Pâine
 pâine
 pâine albă
 Pâine albă
@@ -826,10 +824,10 @@ păstăi de cardamom
 pătrunjel
 Pătrunjel
 Pătrunjel proaspăt
-Pătrunjel și coriandru proaspăt
 quinoa fiartă
 quinoa uscată
 rasol de vită
+rasoluri de vițel
 ricotta sărată sau feta
 ridichi
 rigatoni
@@ -853,6 +851,7 @@ salată romană
 salată verde
 Salată verde
 Salsa
+salvie
 Salvie
 sardine conservate
 sardine proaspete
@@ -862,26 +861,27 @@ sare grunjoasă
 scoici
 scorțișoară
 Scorțișoară
+semințe de fenicul
 semințe de muștar
 semințe de pin
 sfeclă roșie
 sirop auriu
 Sirop de arțar
+sirop de ghimbir
 sirop de pere și mere
 sirop de zahăr
 skyr simplu
 smocuri pătrunjel
+smântână
 Smântână
 somon
 somon gătit
 somon gătit și răcit
 somon proaspăt pentru sushi
 sos BBQ
-Sos BBQ
 sos chimichurri
 Sos de carne
 sos de carne
-Sos de ceapă
 Sos de iaurt cu usturoi
 sos de pește
 sos de roșii
@@ -889,27 +889,25 @@ sos de soia
 Sos de soia
 sos de soia dulce
 sos de soia redus în sare
-sos de soia închis
 sos de stridii
 Sos de usturoi
-sos dulce de chili
+Sos dulce de chili
 Sos dulce-acrișor
 Sos hoisin
 sos hoisin
 sos picant
 Sos picant
-Sos tonkatsu sau Worcestershire
 sos verde
 sos Worcestershire
 spaghete
 spanac
 spanac baby
 sparanghel
+spată de porc
 stafide
 struguri
 Suc de la {0} lime
 Suc de la {0} lămâi
-Suc de la {0} portocale
 Suc de lime
 suc de lime
 suc de lămâie
@@ -919,6 +917,7 @@ suc de portocale
 Suc și coajă de la {0} lămâi
 sumac
 supă
+supă cremă de roșii
 supă de legume
 supă de legume fierbinte
 supă de pește
@@ -926,41 +925,40 @@ supă de pui
 supă de pui fierbinte
 supă de vită
 supă de vită rece
-supă fierbinte
 susan
 Susan
+sângerete
 tagliatelle
 tahini
 telemea
 tofu ferm
 ton în apă, scurs
+topinambur
 tortilla
 Tortilla
 tortilla mari
 tulpini de lemongrass
-tulpini de lemongrass sau coajă de lime
 tulpini de țelină
 tulpină de lemongrass
 tulpină de țelină
 turmeric
 Tzatziki
-tăiței
 tăiței de orez
 tăiței de orez lați
 tăiței de ou
 tăiței integrali
-Ulei
+tăiței udon
 ulei
+Ulei
 ulei de arahide
+ulei de cocos
 ulei de măsline
 Ulei de măsline
 ulei de măsline extravirgin
 ulei de rapiță
 ulei de susan
-Ulei de susan
 ulei fierbinte
 Ulei pentru prăjit
-ulei vegetal
 unt
 Unt
 Unt clarifiat sau ulei
@@ -971,9 +969,11 @@ unt pentru glazură
 unt rece
 Unt sau ulei
 unt topit
+untură
 untură sau unt
 urad dal
 usturoi
+Usturoi
 usturoi tocat
 Vanilie
 varză
@@ -981,8 +981,6 @@ varză albă
 varză chinezească
 varză mică
 varză murată
-Varză mărunțită
-varză proaspătă
 varză roșie
 vin alb
 vin de orez
@@ -990,24 +988,21 @@ vin de Xeres sec
 vin roșu
 Vinaigretă
 vinete coapte
-vinete mari
 vită feliată subțire
 vodcă
 vânătă
 vânătă mare
-vânătă mică
 Wasabi
 zahăr brun
 zahăr brun pentru sos
-zahăr pentru caramel
+zahăr fin
 Zahăr pentru caramelizat
 zahăr pentru sirop
 zahăr pentru umplutură
 zahăr pudră
 Zahăr pudră
 zahăr vanilat
-Zahăr și scorțișoară
-zară sau iaurt
+zară
 zeamă de lămâie
 zmeură
 șalote
@@ -1016,9 +1011,9 @@ zmeură
 șnițele de vițel sau porc
 șnițele mici de vițel
 șofran
+Șofran
 știuleți de porumb
 șuncă
 Șuncă
-șuncă afumată
 Șuncă sau tofu
 Țelină

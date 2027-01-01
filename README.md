@@ -10,6 +10,8 @@ Dashboard de rețete în stil Dashivo, în 20 de secțiuni. **Regula: nicio reț
 - **Din Notion** („Retete de mancare”): pozele salvate acolo, preluate de pe alte site-uri; pagina rețetei spune de pe ce site vine poza.
 - **Compuse de Claude** după varianta clasică (nu au o pagină-sursă): au o poză reală a preparatului de pe Wikimedia Commons, cu autor și licență. Nu sunt poze ale rețetei scrise aici.
 
+Numărul la zi pe fiecare origine apare în site, la Setări → Sursa datelor. La 01.01.2027: 273 cu sursă, 47 din Notion, 212 compuse de Claude.
+
 ## Politica de fotografii
 - Nu se generează și nu se desenează imagini.
 - Dacă o poză externă nu se mai încarcă, rețeta iese din liste pe acel dispozitiv până la următoarea deschidere.

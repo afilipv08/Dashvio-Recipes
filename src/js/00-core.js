@@ -207,7 +207,7 @@ function thumb(r, cls = '') {
   if (r.img) {
     const im = h('img', { src: r.img, alt: r.title, loading: 'lazy', decoding: 'async', referrerpolicy: 'no-referrer' });
     let tries = 0;
-    im.addEventListener('load', () => { imgOK = true; });
+    im.addEventListener('load', () => { if (/^https?:/.test(r.img)) imgOK = true; });   /* dovadă că rețeaua merge; pozele locale nu contează */
     im.addEventListener('error', () => {
       if (!tries++) { setTimeout(() => { im.src = r.img; }, 1800); return; }   /* o a doua încercare, apoi renunță */
       im.remove();

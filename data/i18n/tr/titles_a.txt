@@ -66,13 +66,11 @@
 145|Pad Thai with shrimp|Pad Thai mit Garnelen|Pad thaï aux crevettes|Pad thai con gambas|Pad Thai con gamberi
 146|Bibimbap with beef and vegetables|Bibimbap mit Rindfleisch und Gemüse|Bibimbap au bœuf et aux légumes|Bibimbap con ternera y verduras|Bibimbap con manzo e verdure
 148|Gyoza (Japanese pan-fried dumplings)|Gyoza (japanische gebratene Teigtaschen)|Gyoza (raviolis japonais poêlés)|Gyoza (empanadillas japonesas a la plancha)|Gyoza (ravioli giapponesi in padella)
-149|Chicken teriyaki with rice|Hähnchen Teriyaki mit Reis|Poulet teriyaki avec du riz|Pollo teriyaki con arroz|Pollo teriyaki con riso
 150|Yangzhou-style fried rice|Gebratener Reis nach Yangzhou-Art|Riz sauté façon Yangzhou|Arroz frito al estilo Yangzhou|Riso fritto alla Yangzhou
 151|Mapo tofu|Mapo-Tofu|Mapo tofu|Mapo tofu|Mapo tofu
 152|Gỏi cuốn (Vietnamese shrimp rolls)|Gỏi cuốn (vietnamesische Garnelenrollen)|Gỏi cuốn (rouleaux vietnamiens aux crevettes)|Gỏi cuốn (rollitos vietnamitas de gambas)|Gỏi cuốn (involtini vietnamiti di gamberi)
 153|Thai green curry with chicken|Thailändisches grünes Curry mit Hähnchen|Curry vert thaï au poulet|Curry verde tailandés con pollo|Curry verde thailandese con pollo
 155|Beef with broccoli|Rindfleisch mit Brokkoli|Bœuf au brocoli|Ternera con brócoli|Manzo con broccoli
-156|Katsu curry (breaded cutlet with Japanese curry)|Katsu-Curry (paniertes Schnitzel mit japanischem Curry)|Katsu curry (escalope panée au curry japonais)|Katsu curry (chuleta empanada con curry japonés)|Katsu curry (cotoletta impanata con curry giapponese)
 157|Chicken satay with peanut sauce|Hähnchen-Satay mit Erdnusssoße|Poulet satay à la sauce cacahuète|Pollo satay con salsa de cacahuete|Pollo satay con salsa di arachidi
 158|Beef bulgogi|Rindfleisch-Bulgogi|Bulgogi de bœuf|Bulgogi de ternera|Bulgogi di manzo
 159|Lo mein with vegetables and egg|Lo Mein mit Gemüse und Ei|Lo mein aux légumes et à l'œuf|Lo mein con verduras y huevo|Lo mein con verdure e uovo

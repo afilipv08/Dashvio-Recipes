@@ -66,13 +66,13 @@
 145	Pad Thai cu creveți
 146	Bibimbap cu vită și legume
 148	Gyoza (găluște japoneze la tigaie)
-149	Pui teriyaki cu orez
+149	Pui teriyaki cu orez și legume la cuptor
 150	Orez prăjit stil Yangzhou
 151	Mapo tofu
 152	Gỏi cuốn (rulouri vietnameze cu creveți)
 153	Curry verde thailandez cu pui
 155	Vită cu broccoli
-156	Katsu curry (cotlet pane cu curry japonez)
+156	Katsu curry (pui pane cu curry japonez)
 157	Pui satay cu sos de arahide
 158	Bulgogi de vită
 159	Lo mein cu legume și ou
@@ -88,9 +88,9 @@
 169	Aloo gobi (cartofi cu conopidă)
 170	Pui tandoori la cuptor
 173	Moussaka
-174	Souvlaki de pui cu tzatziki și pita
+174	Souvlaki de miel cu lămâie și pita
 175	Spanakopita (plăcintă grecească cu spanac)
-176	Paella cu fructe de mare și pui
+176	Paella cu fructe de mare și chorizo
 177	Tortilla española (omletă cu cartofi)
 178	Gambas al ajillo (creveți cu usturoi)
 179	Falafel
@@ -106,7 +106,7 @@
 190	Salată caprese
 191	Gazpacho andaluz
 192	Tzatziki
-193	Hummus clasic
+193	Hummus cremos cu iaurt
 194	Baba ganoush (pastă de vinete)
 196	Fajitas cu vită și ardei
 197	Quesadilla cu pui și cașcaval
@@ -135,7 +135,7 @@
 225	Panna cotta cu fructe de pădure
 226	Cheesecake New York
 227	Crème brûlée
-228	Brownies cu ciocolată
+228	Brownies cu ciocolată și zmeură
 229	Plăcintă cu mere (apple pie)
 230	Pavlova cu fructe
 233	Clătite crêpes
@@ -165,7 +165,7 @@
 265	Osso buco alla milanese
 266	Pui cacciatore
 268	Giouvetsi (carne de vită cu orzo)
-269	Feijoada simplificată
+269	Feijoada (fasole neagră cu porc)
 270	Wiener Schnitzel
 271	Steak frites
 273	Beef Wellington
@@ -188,7 +188,7 @@
 306	Fasole bătută
 309	Ardei umpluți cu carne și orez
 311	Pelmeni rusești cu smântână
-312	Pierogi ruskie (cartofi și brânză)
+312	Pierogi cu varză murată și cartofi
 313	Bigos (tocană de varză cu carne)
 314	Khachapuri adjaruli (pâine cu brânză și ou)
 315	Borș rusesc (borscht) cu smântână
@@ -197,7 +197,7 @@
 325	Sugo de roșii de casă
 330	Mango lassi
 333	Ciocolată caldă densă
-335	Vin fiert (Glühwein)
+335	Vin fiert italian cu citrice și condimente
 336	Aperol Spritz
 337	Mojito
 339	Sex on the beach
@@ -206,11 +206,11 @@
 343	Covrigi moi (pretzels)
 344	Bagels acasă
 345	Brioșe franțuzești (brioche)
-346	Cinnamon rolls cu glazură
+346	Cinnamon buns (rulouri nordice cu scorțișoară)
 347	Hot cross buns
 348	Pâine cu usturoi și pătrunjel
 351	Chapati (lipii indiene)
-353	Cassoulet cu fasole, cârnați și rață
+353	Cassoulet cu porc și fasole albă
 354	Bouillabaisse (supă de pește marsiliană)
 355	Tartiflette cu cartofi și reblochon
 357	Pot-au-feu (fiertură de vită cu legume)
@@ -233,7 +233,7 @@
 379	Pâine de porumb (cornbread)
 380	Sloppy joes
 381	Grilled cheese (sandviș cu cașcaval topit)
-382	Chicken pot pie (plăcintă cu pui)
+382	Plăcintă cu pui, șuncă și praz
 383	Pot roast (friptură înăbușită cu legume)
 384	Hot dog clasic
 385	Lobster roll cu creveți sau homar
@@ -252,14 +252,14 @@
 407	Frijoles refritos (fasole prăjită)
 408	Tamales cu pui și sos verde
 410	Lomo saltado
-411	Moqueca (tocană de pește cu lapte de cocos)
+411	Moqueca de creveți din Bahia
 412	Ropa vieja (carne de vită destrămată cu ardei)
-413	Jerk chicken
+413	Jerk chicken cu orez și fasole
 414	Pão de queijo (chifle cu brânză)
 415	Nasi goreng (orez prăjit indonezian)
 416	Tteokbokki (găluște de orez în sos picant)
 417	Kimchi fried rice
-419	Yaki udon cu pui și legume
+419	Yaki udon cu varză și shiitake
 420	Tempura de creveți și legume
 421	Tonkatsu (cotlet de porc pane)
 422	Onigiri cu somon
@@ -278,12 +278,12 @@
 436	Kimbap (rulade coreene cu orez)
 438	Supă iute-acrișoară (hot and sour)
 439	Tom kha gai (supă cu pui și lapte de cocos)
-440	Congee (terci de orez cu ou)
+440	Congee cu pui (terci de orez)
 441	Idli cu sambar
 442	Masala dosa cu cartofi
 443	Rajma masala (fasole roșie în sos)
 444	Aloo paratha (lipii umplute cu cartofi)
-445	Paneer tikka la cuptor
+445	Paneer tikka masala
 446	Dal makhani (linte neagră cu unt)
 447	Khichdi (orez cu linte)
 448	Pav bhaji (legume cu chifle)
@@ -295,8 +295,8 @@
 462	Fasolada (supă de fasole grecească)
 463	Spanakorizo (orez cu spanac)
 464	Salmorejo cordobez
-465	Croquetas de jamón
-467	Pisto manchego (legume înăbușite)
+465	Croquetas de jamón cu leurdă
+467	Pisto manchego cu ouă
 469	Shish tawook (frigărui de pui libaneze)
 470	Harira (supă marocană cu năut și linte)
 471	Pastitsio (paste coapte cu carne)
@@ -309,18 +309,18 @@
 484	Calzone cu mozzarella și șuncă
 485	Parmigiana de vinete
 487	Pasta e fagioli (paste cu fasole)
-491	Waffles belgiene
+491	Vafe clasice (waffles)
 494	Hash browns crocante
 496	Burrito de dimineață cu ou și fasole
-498	Supă cremă de roșii cu busuioc
+498	Supă cremă de roșii
 501	Supă cremă de ciuperci
-502	Supă de mazăre despicată cu șuncă
+502	Snert (supă olandeză groasă de mazăre)
 503	Coleslaw cremos
-504	Salată de cartofi americană
+504	Salată de cartofi noi cu sparanghel
 507	Salată de ouă
 513	Inele de ceapă pane
 515	Arancini cu mozzarella
-527	Piure de cartofi cremos
+527	Piure cremos de cartofi cu bacon
 528	Cartofi copți cu cașcaval și smântână
 533	Sandviș BLT
 534	Tuna melt (sandviș cald cu ton și cașcaval)
@@ -338,7 +338,7 @@
 551	Flan de vanilie cu caramel
 553	Gulab jamun
 554	Kheer (budincă de orez cu lapte)
-555	Apple crumble
+555	Crumble cu mere și mure
 557	Banoffee pie
 558	Eton mess
 559	Sticky toffee pudding
@@ -347,7 +347,7 @@
 566	Mango sticky rice
 567	Papanași prăjiți cu smântână și dulceață
 569	Salam de biscuiți
-573	Orez cu lapte (sütlaç)
+573	Arroz con leche (orez cu lapte columbian)
 601	Kedgeree (orez cu pește afumat și ou)
 602	Blini rusești cu hrișcă
 603	Boxty irlandez (clătite de cartofi) cu bacon și ou
@@ -529,3 +529,4 @@
 779	Smoothie de afine cu iaurt grecesc
 780	Shake de mango și banană
 781	Smoothie cu căpșuni, ananas și banană
+782	Mozzarella sticks în spirale de aluat

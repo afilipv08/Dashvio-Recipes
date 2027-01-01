@@ -1,7 +1,5 @@
 173|Moussaka|Moussaka|Moussaka|Musaka|Moussaka
-174|Chicken souvlaki with tzatziki and pita|Hähnchen-Souvlaki mit Tzatziki und Pita|Souvlaki de poulet avec tzatziki et pita|Souvlaki de pollo con tzatziki y pan de pita|Souvlaki di pollo con tzatziki e pita
 175|Spanakopita (Greek spinach pie)|Spanakopita (griechische Spinattorte)|Spanakopita (tourte grecque aux épinards)|Spanakopita (pastel griego de espinacas)|Spanakopita (torta greca di spinaci)
-176|Paella with seafood and chicken|Paella mit Meeresfrüchten und Hähnchen|Paella aux fruits de mer et au poulet|Paella de mariscos y pollo|Paella di frutti di mare e pollo
 177|Tortilla española (potato omelette)|Tortilla española (Kartoffelomelett)|Tortilla española (omelette aux pommes de terre)|Tortilla española (tortilla de patatas)|Tortilla española (frittata di patate)
 178|Gambas al ajillo (garlic shrimp)|Gambas al ajillo (Knoblauchgarnelen)|Gambas al ajillo (crevettes à l'ail)|Gambas al ajillo (gambas al ajillo)|Gambas al ajillo (gamberi all'aglio)
 179|Falafel|Falafel|Falafels|Falafel|Falafel
@@ -17,7 +15,6 @@
 190|Caprese salad|Caprese-Salat|Salade caprese|Ensalada caprese|Insalata caprese
 191|Andalusian gazpacho|Andalusischer Gazpacho|Gaspacho andalou|Gazpacho andaluz|Gazpacho andaluso
 192|Tzatziki|Tzatziki|Tzatziki|Tzatziki|Tzatziki
-193|Classic hummus|Klassischer Hummus|Houmous classique|Hummus clásico|Hummus classico
 194|Baba ganoush (eggplant dip)|Baba Ganoush (Auberginenpaste)|Baba ganoush (purée d'aubergines)|Baba ganoush (pasta de berenjena)|Baba ganoush (crema di melanzane)
 196|Beef and pepper fajitas|Fajitas mit Rindfleisch und Paprika|Fajitas au bœuf et aux poivrons|Fajitas de ternera y pimientos|Fajitas di manzo e peperoni
 197|Quesadilla with chicken and cheese|Quesadilla mit Hähnchen und Käse|Quesadilla au poulet et au fromage|Quesadilla de pollo y queso|Quesadilla con pollo e formaggio
@@ -46,7 +43,6 @@
 225|Panna cotta with berries|Panna cotta mit Beeren|Panna cotta aux fruits rouges|Panna cotta con frutos rojos|Panna cotta ai frutti di bosco
 226|New York cheesecake|New-York-Käsekuchen|Cheesecake new-yorkais|Tarta de queso estilo Nueva York|Cheesecake di New York
 227|Crème brûlée|Crème brûlée|Crème brûlée|Crème brûlée|Crème brûlée
-228|Chocolate brownies|Schokoladen-Brownies|Brownies au chocolat|Brownies de chocolate|Brownies al cioccolato
 229|Apple pie|Apfelkuchen (Apple Pie)|Tarte aux pommes (apple pie)|Tarta de manzana (apple pie)|Torta di mele (apple pie)
 230|Pavlova with fruit|Pavlova mit Früchten|Pavlova aux fruits|Pavlova con fruta|Pavlova con frutta
 233|Crêpes|Crêpes|Crêpes|Crepes|Crêpes
@@ -76,7 +72,6 @@
 265|Osso buco alla milanese|Ossobuco alla milanese|Osso buco à la milanaise|Osobuco a la milanesa|Ossobuco alla milanese
 266|Chicken cacciatore|Hähnchen Cacciatore|Poulet chasseur (cacciatore)|Pollo cacciatore|Pollo alla cacciatora
 268|Giouvetsi (beef with orzo)|Giouvetsi (Rindfleisch mit Kritharaki)|Giouvetsi (bœuf au orzo)|Giouvetsi (ternera con orzo)|Giouvetsi (manzo con orzo)
-269|Simplified feijoada|Vereinfachte Feijoada|Feijoada simplifiée|Feijoada simplificada|Feijoada semplificata
 270|Wiener Schnitzel|Wiener Schnitzel|Wiener Schnitzel|Wiener Schnitzel|Wiener Schnitzel
 271|Steak frites|Steak frites|Steak frites|Steak con patatas fritas|Steak e patatine fritte
 273|Beef Wellington|Beef Wellington|Bœuf Wellington|Beef Wellington|Beef Wellington
@@ -99,6 +94,5 @@
 306|Mashed beans (fasole bătută)|Bohnenpüree (Fasole bătută)|Purée de haricots (fasole bătută)|Puré de alubias (fasole bătută)|Purè di fagioli (fasole bătută)
 309|Peppers stuffed with meat and rice|Paprika gefüllt mit Fleisch und Reis|Poivrons farcis à la viande et au riz|Pimientos rellenos de carne y arroz|Peperoni ripieni di carne e riso
 311|Russian pelmeni with sour cream|Russische Pelmeni mit saurer Sahne|Pelmeni russes à la crème aigre|Pelmeni rusos con nata agria|Pelmeni russi con panna acida
-312|Pierogi ruskie (potato and cheese)|Pierogi ruskie (Kartoffeln und Käse)|Pierogi ruskie (pommes de terre et fromage)|Pierogi ruskie (patata y queso)|Pierogi ruskie (patate e formaggio)
 313|Bigos (cabbage stew with meat)|Bigos (Kohleintopf mit Fleisch)|Bigos (ragoût de chou à la viande)|Bigos (guiso de col con carne)|Bigos (stufato di cavolo con carne)
 314|Khachapuri adjaruli (cheese and egg bread)|Khachapuri Adjaruli (Käse-Ei-Brot)|Khatchapouri adjaruli (pain au fromage et à l'œuf)|Khachapuri adjaruli (pan con queso y huevo)|Khachapuri adjaruli (pane con formaggio e uovo)
