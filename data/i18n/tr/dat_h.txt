@@ -1,0 +1,129 @@
+Meal planner|Meal planner|Essensplaner|Planificateur de repas|Planificador de comidas|Pianificatore dei pasti
+Planifici mesele, primești lista de cumpărături|Plan your meals, get the shopping list|Mahlzeiten planen, Einkaufsliste erhalten|Planifie tes repas, obtiens la liste de courses|Planifica tus comidas y obtén la lista de la compra|Pianifica i pasti, ottieni la lista della spesa
+Descoperă|Discover|Entdecken|Découvrir|Descubrir|Scopri
+Gustare|Snack|Snack|Collation|Merienda|Spuntino
+Orice|Anything|Alles|Tout|Todo|Tutto
+Fără carne, cu pește|No meat, with fish|Kein Fleisch, mit Fisch|Sans viande, avec poisson|Sin carne, con pescado|Senza carne, con pesce
+Echilibrat|Balanced|Ausgewogen|Équilibré|Equilibrado|Equilibrato
+Rapid|Quick|Schnell|Rapide|Rápido|Veloce
+Gătesc o dată, mănânc de două ori|Cook once, eat twice|Einmal kochen, zweimal essen|Cuisiner une fois, manger deux fois|Cocinar una vez, comer dos|Cucino una volta, mangio due volte
+Pește și legume|Fish and vegetables|Fisch und Gemüse|Poisson et légumes|Pescado y verduras|Pesce e verdure
+Notat în jurnal|Logged in the journal|Im Tagebuch notiert|Noté dans le journal|Anotado en el diario|Annotato nel diario
+Refă planul vechi|Restore previous plan|Alten Plan wiederherstellen|Rétablir l'ancien plan|Restaurar el plan anterior|Ripristina il piano precedente
+Mese adăugate: {0} · fără rețetă potrivită: {1}. Relaxează timpul sau filtrele.|Meals added: {0} · no matching recipe: {1}. Loosen the time or the filters.|Hinzugefügte Mahlzeiten: {0} · kein passendes Rezept: {1}. Lockere Zeit oder Filter.|Repas ajoutés : {0} · sans recette adaptée : {1}. Assouplis le temps ou les filtres.|Comidas añadidas: {0} · sin receta adecuada: {1}. Amplía el tiempo o quita filtros.|Pasti aggiunti: {0} · senza ricetta adatta: {1}. Allenta il tempo o i filtri.
+Mese adăugate: {0}|Meals added: {0}|Hinzugefügte Mahlzeiten: {0}|Repas ajoutés : {0}|Comidas añadidas: {0}|Pasti aggiunti: {0}
+Nu era nimic de completat|There was nothing to fill in|Es gab nichts zu ergänzen|Il n'y avait rien à compléter|No había nada que completar|Non c'era nulla da completare
+Închide|Close|Schließen|Fermer|Cerrar|Chiudi
+Timp maxim luni–vineri|Maximum time Monday–Friday|Maximale Zeit Montag–Freitag|Temps maximum lundi–vendredi|Tiempo máximo de lunes a viernes|Tempo massimo lunedì–venerdì
+Timp maxim în weekend|Maximum time on weekends|Maximale Zeit am Wochenende|Temps maximum le week-end|Tiempo máximo el fin de semana|Tempo massimo nel weekend
+oricât|any|beliebig|illimité|sin límite|illimitato
+≤ {0} min|≤ {0} min|≤ {0} Min.|≤ {0} min|≤ {0} min|≤ {0} min
+Persoane|People|Personen|Personnes|Personas|Persone
+Mese|Meals|Mahlzeiten|Repas|Comidas|Pasti
+Zile|Days|Tage|Jours|Días|Giorni
+Dietă|Diet|Ernährung|Régime|Dieta|Dieta
+Fără|Without|Ohne|Sans|Sin|Senza
+Timp pe rețetă|Time per recipe|Zeit pro Rezept|Temps par recette|Tiempo por receta|Tempo per ricetta
+Luni–vineri|Monday–Friday|Montag–Freitag|Lundi–vendredi|Lunes a viernes|Lunedì–venerdì
+Weekend|Weekend|Wochenende|Week-end|Fin de semana|Weekend
+Reguli|Rules|Regeln|Règles|Reglas|Regole
+Cina devine prânzul de a doua zi|Dinner becomes next day's lunch|Abendessen wird Mittagessen am nächsten Tag|Le dîner devient le déjeuner du lendemain|La cena es el almuerzo del día siguiente|La cena diventa il pranzo del giorno dopo
+Preferă favoritele|Prefer favorites|Favoriten bevorzugen|Préférer les favoris|Preferir favoritas|Preferisci le preferite
+Folosește ce am în frigider|Use what's in my fridge|Nutzen, was im Kühlschrank ist|Utiliser ce que j'ai au frigo|Usar lo que hay en la nevera|Usa quello che ho in frigo
+se potrivesc {0} rețete de prânz sau cină și {1} de mic dejun, deci unele se pot repeta sau pot lipsi. Mărește timpul ori scoate un filtru pentru mai multă varietate.|{0} lunch or dinner recipes and {1} breakfast recipes match, so some may repeat or be missing. Allow more time or remove a filter for more variety.|{0} Rezepte für Mittag oder Abend und {1} fürs Frühstück passen, daher können sich manche wiederholen oder fehlen. Mehr Zeit oder ein Filter weniger bringt mehr Abwechslung.|{0} recettes de déjeuner ou dîner et {1} de petit-déjeuner correspondent : certaines peuvent se répéter ou manquer. Augmente le temps ou retire un filtre pour plus de variété.|encajan {0} recetas de almuerzo o cena y {1} de desayuno, así que algunas pueden repetirse o faltar. Amplía el tiempo o quita un filtro para tener más variedad.|corrispondono {0} ricette per pranzo o cena e {1} per colazione, quindi alcune possono ripetersi o mancare. Aumenta il tempo o togli un filtro per più varietà.
+se potrivesc {0} rețete de prânz sau cină și {1} de mic dejun, destule pentru o săptămână variată.|{0} lunch or dinner recipes and {1} breakfast recipes match, enough for a varied week.|{0} Rezepte für Mittag oder Abend und {1} fürs Frühstück passen, genug für eine abwechslungsreiche Woche.|{0} recettes de déjeuner ou dîner et {1} de petit-déjeuner correspondent, assez pour une semaine variée.|encajan {0} recetas de almuerzo o cena y {1} de desayuno, suficientes para una semana variada.|corrispondono {0} ricette per pranzo o cena e {1} per colazione, abbastanza per una settimana varia.
+Filtrele „Fără” sunt calculate automat din ingrediente. Dacă ai o alergie, verifică rețeta și etichetele produselor.|The “Without” filters are worked out automatically from the ingredients. If you have an allergy, check the recipe and the product labels.|Die „Ohne“-Filter werden automatisch aus den Zutaten berechnet. Prüfe bei einer Allergie das Rezept und die Produktetiketten.|Les filtres « Sans » sont calculés automatiquement à partir des ingrédients. En cas d'allergie, vérifie la recette et les étiquettes des produits.|Los filtros «Sin» se calculan automáticamente a partir de los ingredientes. Si tienes alergia, revisa la receta y las etiquetas de los productos.|I filtri «Senza» sono calcolati automaticamente dagli ingredienti. In caso di allergia, controlla la ricetta e le etichette dei prodotti.
+Generează meniul|Generate menu|Menü erstellen|Générer le menu|Generar menú|Genera menù
+Alege o dată ce îți place; setările se păstrează|Choose what you like once; your settings are kept|Wähle einmal, was dir schmeckt; die Einstellungen bleiben|Choisis une fois ce que tu aimes ; les réglages sont conservés|Elige una vez lo que te gusta; los ajustes se guardan|Scegli una volta cosa ti piace; le impostazioni restano
+Alege cel puțin o zi și o masă|Choose at least one day and one meal|Wähle mindestens einen Tag und eine Mahlzeit|Choisis au moins un jour et un repas|Elige al menos un día y una comida|Scegli almeno un giorno e un pasto
+Săptămâna aceasta|This week|Diese Woche|Cette semaine|Esta semana|Questa settimana
+Săptămâna viitoare|Next week|Nächste Woche|Semaine prochaine|Próxima semana|Prossima settimana
+Zilele care au trecut rămân neatinse.|Past days stay untouched.|Vergangene Tage bleiben unverändert.|Les jours passés restent inchangés.|Los días pasados no se tocan.|I giorni passati restano invariati.
+Completează ce lipsește|Fill in what's missing|Fehlendes ergänzen|Compléter ce qui manque|Completar lo que falta|Completa ciò che manca
+Regenerează tot|Regenerate all|Alles neu erstellen|Tout régénérer|Regenerar todo|Rigenera tutto
+La regenerare rămân mesele blocate și cele gătite.|Locked and cooked meals are kept when you regenerate.|Gesperrte und gekochte Mahlzeiten bleiben beim Neuerstellen erhalten.|Les repas verrouillés et cuisinés sont conservés lors de la régénération.|Al regenerar se conservan las comidas bloqueadas y las cocinadas.|Rigenerando restano i pasti bloccati e quelli cucinati.
+Caută o rețetă…|Search for a recipe…|Rezept suchen…|Chercher une recette…|Buscar una receta…|Cerca una ricetta…
+Doar ce se potrivește preferințelor|Only what matches my preferences|Nur was zu meinen Vorlieben passt|Seulement ce qui correspond à mes préférences|Solo lo que encaja con mis preferencias|Solo ciò che rispetta le preferenze
+Mănânc în oraș|Eating out|Auswärts essen|Je mange dehors|Como fuera|Mangio fuori
+Resturi din frigider|Leftovers from the fridge|Reste aus dem Kühlschrank|Restes du frigo|Sobras de la nevera|Avanzi dal frigo
+Comandăm mâncare|Ordering in|Essen bestellen|On commande à manger|Pedimos comida|Ordiniamo da mangiare
+Nicio rețetă potrivită. Oprește filtrul de mai sus ca să vezi toate rețetele.|No matching recipe. Turn off the filter above to see all recipes.|Kein passendes Rezept. Schalte den Filter oben aus, um alle Rezepte zu sehen.|Aucune recette adaptée. Désactive le filtre ci-dessus pour voir toutes les recettes.|Ninguna receta adecuada. Desactiva el filtro de arriba para ver todas las recetas.|Nessuna ricetta adatta. Disattiva il filtro qui sopra per vedere tutte le ricette.
+Adaugă ca text: „{0}”|Add as text: “{0}”|Als Text hinzufügen: „{0}“|Ajouter comme texte : « {0} »|Añadir como texto: «{0}»|Aggiungi come testo: «{0}»
+Pune în plan|Add to plan|In den Plan|Mettre au plan|Poner en el plan|Metti nel piano
+Porții|Servings|Portionen|Portions|Raciones|Porzioni
+Pus în plan: {0} · {1}|Added to plan: {0} · {1}|In den Plan gesetzt: {0} · {1}|Mis au plan : {0} · {1}|Añadido al plan: {0} · {1}|Messo nel piano: {0} · {1}
+Vezi planul|View plan|Plan ansehen|Voir le plan|Ver el plan|Vedi il piano
+Adaugă în plan|Add to plan|Zum Plan hinzufügen|Ajouter au plan|Añadir al plan|Aggiungi al piano
+Resturi: porțiile sunt deja incluse în masa gătită, deci nu se cumpără și nu se gătesc din nou.|Leftovers: the servings are already included in the cooked meal, so nothing is bought or cooked again.|Reste: Die Portionen stecken schon in der gekochten Mahlzeit, es wird also nichts noch einmal gekauft oder gekocht.|Restes : les portions sont déjà comprises dans le repas cuisiné, rien n'est racheté ni recuisiné.|Sobras: las raciones ya están incluidas en la comida cocinada, así que no se compra ni se cocina otra vez.|Avanzi: le porzioni sono già incluse nel pasto cucinato, quindi non si compra né si cucina di nuovo.
+Nu e gătită|Not cooked|Nicht gekocht|Pas cuisinée|No cocinada|Non cucinata
+Mâncată|Eaten|Gegessen|Mangée|Comida hecha|Mangiata
+Gătită|Cooked|Gekocht|Cuisinée|Cocinada|Cucinata
+Deblochează|Unlock|Entsperren|Déverrouiller|Desbloquear|Sblocca
+Blochează la regenerare|Keep when regenerating|Beim Neuerstellen behalten|Garder lors de la régénération|Conservar al regenerar|Mantieni quando rigeneri
+Porții dublate; resturile sunt la prânzul de a doua zi|Servings doubled; the leftovers are at next day's lunch|Portionen verdoppelt; die Reste gibt es am nächsten Tag zu Mittag|Portions doublées ; les restes sont au déjeuner du lendemain|Raciones duplicadas; las sobras van al almuerzo del día siguiente|Porzioni raddoppiate; gli avanzi sono a pranzo del giorno dopo
+Gătesc dublu, pentru mâine|Cook double, for tomorrow|Doppelt kochen, für morgen|Cuisiner le double, pour demain|Cocinar el doble, para mañana|Cucino doppio, per domani
+Mută sau copiază|Move or copy|Verschieben oder kopieren|Déplacer ou copier|Mover o copiar|Sposta o copia
+Mută|Move|Verschieben|Déplacer|Mover|Sposta
+Copiază|Copy|Kopieren|Copier|Copiar|Copia
+Masă scoasă din plan|Meal removed from the plan|Mahlzeit aus dem Plan entfernt|Repas retiré du plan|Comida quitada del plan|Pasto tolto dal piano
+Scoate|Remove|Entfernen|Retirer|Quitar|Togli
+Pune altceva în loc|Swap for something else|Durch etwas anderes ersetzen|Remplacer par autre chose|Cambiar por otra cosa|Sostituisci con altro
+Caută altă rețetă|Find another recipe|Anderes Rezept suchen|Chercher une autre recette|Buscar otra receta|Cerca un'altra ricetta
+Șabloane|Templates|Vorlagen|Modèles|Plantillas|Modelli
+Salvează o săptămână reușită și refolosește-o oricând|Save a good week and reuse it anytime|Speichere eine gelungene Woche und nutze sie jederzeit wieder|Enregistre une semaine réussie et réutilise-la quand tu veux|Guarda una buena semana y reutilízala cuando quieras|Salva una settimana riuscita e riusala quando vuoi
+Numele șablonului|Template name|Name der Vorlage|Nom du modèle|Nombre de la plantilla|Nome del modello
+Planul a fost aplicat|Plan applied|Plan übernommen|Plan appliqué|Plan aplicado|Piano applicato
+Salvează săptămâna|Save week|Woche speichern|Enregistrer la semaine|Guardar semana|Salva settimana
+Copiază săptămâna anterioară|Copy previous week|Vorherige Woche kopieren|Copier la semaine précédente|Copiar la semana anterior|Copia la settimana precedente
+Mese: {0}|Meals: {0}|Mahlzeiten: {0}|Repas : {0}|Comidas: {0}|Pasti: {0}
+Aplică|Apply|Übernehmen|Appliquer|Aplicar|Applica
+Șterge șablonul|Delete template|Vorlage löschen|Supprimer le modèle|Eliminar plantilla|Elimina modello
+Încă nu ai șabloane.|You have no templates yet.|Du hast noch keine Vorlagen.|Tu n'as pas encore de modèles.|Aún no tienes plantillas.|Non hai ancora modelli.
+o săptămână care a mers bine se repetă din două atingeri, fără să mai alegi fiecare masă.|a week that went well can be repeated in two taps, without choosing every meal again.|eine gelungene Woche wiederholst du mit zwei Klicks, ohne jede Mahlzeit neu zu wählen.|une semaine réussie se répète en deux clics, sans rechoisir chaque repas.|una semana que salió bien se repite con dos toques, sin elegir cada comida otra vez.|una settimana riuscita si ripete con due tocchi, senza riscegliere ogni pasto.
+resturi|leftovers|Reste|restes|sobras|avanzi
+Mai multe|More|Mehr|Plus|Más|Altro
+Salvează în calendarul telefonului (.ics)|Save to phone calendar (.ics)|Im Handykalender speichern (.ics)|Enregistrer dans le calendrier du téléphone (.ics)|Guardar en el calendario del teléfono (.ics)|Salva nel calendario del telefono (.ics)
+Trimite meniul|Send menu|Menü senden|Envoyer le menu|Enviar menú|Invia menù
+Meniul săptămânii|This week's menu|Wochenmenü|Menu de la semaine|Menú de la semana|Menù della settimana
+Tipărește săptămâna|Print week|Woche drucken|Imprimer la semaine|Imprimir semana|Stampa settimana
+Golește săptămâna|Clear week|Woche leeren|Vider la semaine|Vaciar semana|Svuota settimana
+Săptămâna a fost golită|Week cleared|Woche geleert|Semaine vidée|Semana vaciada|Settimana svuotata
+Opțiuni|Options|Optionen|Options|Opciones|Opzioni
+resturi, doar încălzești|leftovers, just reheat|Reste, nur aufwärmen|restes, à réchauffer|sobras, solo calentar|avanzi, solo da scaldare
+{0} min · porții: {1}|{0} min · servings: {1}|{0} Min. · Portionen: {1}|{0} min · portions : {1}|{0} min · raciones: {1}|{0} min · porzioni: {1}
+blocată|locked|gesperrt|verrouillé|bloqueada|bloccato
+Altă rețetă|Another recipe|Anderes Rezept|Autre recette|Otra receta|Altra ricetta
+Nicio altă rețetă nu se potrivește preferințelor|No other recipe matches your preferences|Kein anderes Rezept passt zu deinen Vorlieben|Aucune autre recette ne correspond à tes préférences|Ninguna otra receta encaja con tus preferencias|Nessun'altra ricetta rispetta le tue preferenze
+Rețetă schimbată|Recipe swapped|Rezept getauscht|Recette changée|Receta cambiada|Ricetta cambiata
+Adaugă încă un fel|Add another dish|Weiteres Gericht hinzufügen|Ajouter un autre plat|Añadir otro plato|Aggiungi un altro piatto
+Zi|Day|Tag|Jour|Día|Giorno
+Săptămână|Week|Woche|Semaine|Semana|Settimana
+Lună|Month|Monat|Mois|Mes|Mese
+Înapoi|Back|Zurück|Précédent|Atrás|Indietro
+Înainte|Next|Weiter|Suivant|Siguiente|Avanti
+Azi|Today|Heute|Aujourd'hui|Hoy|Oggi
+Lista de cumpărături e la zi cu planul|The shopping list is up to date with the plan|Die Einkaufsliste entspricht dem Plan|La liste de courses est à jour avec le plan|La lista de la compra está al día con el plan|La lista della spesa è aggiornata con il piano
+Deschide lista|Open list|Liste öffnen|Ouvrir la liste|Abrir lista|Apri lista
+Lista e la zi|List is up to date|Liste ist aktuell|Liste à jour|Lista al día|Lista aggiornata
+Fă lista de cumpărături|Make shopping list|Einkaufsliste erstellen|Faire la liste de courses|Hacer la lista de la compra|Crea la lista della spesa
+Săptămâna aceasta s-a încheiat fără plan|This week ended without a plan|Diese Woche endete ohne Plan|Cette semaine s'est terminée sans plan|Esta semana terminó sin plan|Questa settimana è finita senza piano
+Ce mâncăm săptămâna asta?|What are we eating this week?|Was essen wir diese Woche?|On mange quoi cette semaine ?|¿Qué comemos esta semana?|Cosa mangiamo questa settimana?
+Alege preferințele, iar meniul se completează singur. Apoi schimbi ce vrei și ai lista de cumpărături gata.|Choose your preferences and the menu fills itself in. Then change whatever you want, and your shopping list is ready.|Wähle deine Vorlieben und das Menü füllt sich von selbst. Danach änderst du, was du willst, und die Einkaufsliste ist fertig.|Choisis tes préférences et le menu se remplit tout seul. Ensuite, change ce que tu veux et ta liste de courses est prête.|Elige tus preferencias y el menú se completa solo. Después cambia lo que quieras y tendrás lista la compra.|Scegli le preferenze e il menù si compila da solo. Poi cambi ciò che vuoi e la lista della spesa è pronta.
+Planifică săptămâna viitoare|Plan next week|Nächste Woche planen|Planifier la semaine prochaine|Planificar la próxima semana|Pianifica la prossima settimana
+Săptămâna aceasta se completează doar de azi încolo.|This week is filled in only from today onwards.|Diese Woche wird erst ab heute ausgefüllt.|Cette semaine n'est remplie qu'à partir d'aujourd'hui.|Esta semana se completa solo a partir de hoy.|Questa settimana si compila solo da oggi in poi.
+Mese planificate|Planned meals|Geplante Mahlzeiten|Repas planifiés|Comidas planificadas|Pasti pianificati
+Gătite sau mâncate: {0}|Cooked or eaten: {0}|Gekocht oder gegessen: {0}|Cuisinés ou mangés : {0}|Cocinadas o comidas: {0}|Cucinati o mangiati: {0}
+Timp de gătit|Cooking time|Kochzeit|Temps de cuisine|Tiempo de cocina|Tempo di cottura
+în medie {0} min pe zi|{0} min per day on average|im Schnitt {0} Min. pro Tag|{0} min par jour en moyenne|{0} min al día de media|in media {0} min al giorno
+Cea mai plină zi|Busiest day|Vollster Tag|Jour le plus chargé|Día más cargado|Giorno più pieno
+Ingrediente de cumpărat|Ingredients to buy|Zutaten zum Kaufen|Ingrédients à acheter|Ingredientes por comprar|Ingredienti da comprare
+Ai deja: {0}|You already have: {0}|Schon vorhanden: {0}|Tu as déjà : {0}|Ya tienes: {0}|Hai già: {0}
+{0} ai {1} min de gătit. Mută o masă în altă zi sau gătește dublu în ziua dinainte, ca să nu renunți la plan când ești obosit.|{0}: {1} min of cooking. Move a meal to another day or cook double the day before, so you don't drop the plan when you're tired.|{0}: {1} Min. Kochzeit. Verschiebe eine Mahlzeit oder koche am Vortag doppelt, damit du den Plan auch müde durchhältst.|{0} : {1} min de cuisine. Déplace un repas ou cuisine le double la veille, pour ne pas abandonner le plan quand tu es fatigué.|{0}: {1} min de cocina. Mueve una comida a otro día o cocina el doble el día anterior, para no abandonar el plan cuando estés cansado.|{0}: {1} min ai fornelli. Sposta un pasto o cucina il doppio il giorno prima, così non molli il piano quando sei stanco.
+{0} ingrediente apar în mai multe rețete, deci le cumperi o dată și le folosești până la capăt, cu mai puțină risipă.|{0} ingredients appear in more than one recipe, so you buy them once and use them up, with less waste.|{0} Zutaten kommen in mehreren Rezepten vor: einmal kaufen, ganz aufbrauchen, weniger wegwerfen.|{0} ingrédients servent dans plusieurs recettes : tu les achètes une fois et les utilises jusqu'au bout, avec moins de gaspillage.|{0} ingredientes aparecen en varias recetas: los compras una vez y los aprovechas del todo, con menos desperdicio.|{0} ingredienti compaiono in più ricette: li compri una volta e li usi fino in fondo, con meno sprechi.
+mesele rămase sunt gata sau nu cer cumpărături, deci nu mai ai drumuri la magazin pentru planul acesta.|the remaining meals are done or need no shopping, so no more trips to the store for this plan.|die übrigen Mahlzeiten sind fertig oder brauchen keinen Einkauf, also keine weiteren Wege zum Laden für diesen Plan.|les repas restants sont faits ou ne demandent pas de courses : plus besoin d'aller au magasin pour ce plan.|las comidas restantes están hechas o no requieren compra, así que no hay más viajes a la tienda para este plan.|i pasti rimasti sono pronti o non richiedono spesa, quindi niente altri giri al negozio per questo piano.
+{0} min de gătit|{0} min of cooking|{0} Min. Kochzeit|{0} min de cuisine|{0} min de cocina|{0} min ai fornelli
+{0} · mese: {1}|{0} · meals: {1}|{0} · Mahlzeiten: {1}|{0} · repas : {1}|{0} · comidas: {1}|{0} · pasti: {1}
+ai mese planificate în {0} zile din lună. Zilele goale sunt cele în care ajungi cel mai ușor să comanzi sau să improvizezi.|you have meals planned on {0} days this month. Empty days are when you're most likely to order in or improvise.|an {0} Tagen des Monats sind Mahlzeiten geplant. An leeren Tagen wird am ehesten bestellt oder improvisiert.|tu as des repas planifiés sur {0} jours du mois. Les jours vides sont ceux où l'on commande ou improvise le plus facilement.|tienes comidas planificadas en {0} días del mes. Los días vacíos son los que más invitan a pedir comida o improvisar.|hai pasti pianificati in {0} giorni del mese. Nei giorni vuoti è più facile ordinare o improvvisare.
+luna e goală. Apasă pe o zi ca să începi; chiar și trei cine planificate pe săptămână scurtează cumpărăturile.|the month is empty. Tap a day to start; even three planned dinners a week make shopping shorter.|der Monat ist leer. Tippe auf einen Tag, um zu beginnen; schon drei geplante Abendessen pro Woche verkürzen den Einkauf.|le mois est vide. Touche un jour pour commencer ; même trois dîners planifiés par semaine raccourcissent les courses.|el mes está vacío. Toca un día para empezar; incluso tres cenas planificadas por semana acortan la compra.|il mese è vuoto. Tocca un giorno per iniziare; anche tre cene pianificate a settimana accorciano la spesa.
+Deschide Meal planner|Open Meal planner|Essensplaner öffnen|Ouvrir le planificateur|Abrir el planificador|Apri il pianificatore
+REȚETE · din Notion · v2.0|RECIPES · from Notion · v2.0|REZEPTE · aus Notion · v2.0|RECETTES · depuis Notion · v2.0|RECETAS · de Notion · v2.0|RICETTE · da Notion · v2.0

@@ -5,7 +5,7 @@ const BY_ID = new Map(DATA.map(r => [r.n, r]));
 const RO_DAYS = ['Luni', 'Marți', 'Miercuri', 'Joi', 'Vineri', 'Sâmbătă', 'Duminică'];
 const RO_DAYS_S = ['Lun', 'Mar', 'Mie', 'Joi', 'Vin', 'Sâm', 'Dum'];
 const RO_MONTHS = ['ianuarie', 'februarie', 'martie', 'aprilie', 'mai', 'iunie', 'iulie', 'august', 'septembrie', 'octombrie', 'noiembrie', 'decembrie'];
-const SLOTS = [['b', 'Mic dejun', '🌅'], ['l', 'Prânz', '☀️'], ['d', 'Cină', '🌙']];
+const SLOTS = [['b', 'Mic dejun', '🌅'], ['l', 'Prânz', '☀️'], ['s', 'Gustare', '🍎'], ['d', 'Cină', '🌙']];
 const DIETS = { carne: 'Carne', 'pește': 'Pește', vegetarian: 'Vegetarian', vegan: 'Vegetal' };
 const PROTS = ['pui', 'curcan', 'vită', 'porc', 'miel', 'somon', 'păstrăv', 'cod', 'ton', 'sardine', 'creveți', 'fructe de mare', 'ou', 'tofu', 'leguminoase', 'lactate'];
 const LEVELS = ['Ușor', 'Mediu', 'Avansat'];
@@ -111,7 +111,7 @@ function ic(name, size) {
 
 /* ---- state (localStorage with in-memory fallback) ---- */
 const KEY = 'dashivo-recipes-v1';
-const DEF = () => ({ v: 1, presets: [], hideR: {}, fav: {}, rating: {}, notes: {}, log: [], plan: {}, cart: {}, checked: {}, extra: [], prices: {}, pantry: {}, staples: true, hideHave: false, showPrices: false, theme: 'dashivo', scale: 1, view: 'grid', sort: 'n', excl: [], chk: {}, widePlan: false });
+const DEF = () => ({ v: 1, presets: [], hideR: {}, fav: {}, rating: {}, notes: {}, log: [], plan: {}, cart: {}, checked: {}, extra: [], prices: {}, pantry: {}, staples: true, hideHave: false, showPrices: false, theme: 'dashivo', scale: 1, view: 'grid', sort: 'n', excl: [], chk: {}, mp: null, tpl: [], planCart: {}, planView: null });
 let memStore = null, S = DEF();
 function loadState() {
   let raw = null;

@@ -1,18 +1,18 @@
 'use strict';
 /* ================= Pornire: router · meniu · paletă · mod gătit · cronometre ================= */
 const ROUTES = [
-  ['', 'home', 'Acasă', pageHome], ['retete', 'book', 'Rețete', pageRecipes], ['saptamana', 'cal', 'Planificator', pagePlan],
-  ['cumparaturi', 'cart', 'Cumpărături', pageCart], ['frigider', 'fridge', 'Ce am în frigider', pagePantry],
+  ['', 'cal', 'Meal planner', pagePlan], ['cumparaturi', 'cart', 'Cumpărături', pageCart],
+  ['descopera', 'home', 'Descoperă', pageHome], ['retete', 'book', 'Rețete', pageRecipes], ['frigider', 'fridge', 'Ce am în frigider', pagePantry],
   ['jurnal', 'log', 'Jurnal', pageJournal], ['statistici', 'chart', 'Statistici', pageStats], ['setari', 'cog', 'Setări', pageSettings]
 ];
-const NAV_GROUPS = { '': 'REȚETE', saptamana: 'PLANIFICARE', jurnal: 'URMĂRIRE' };
+const NAV_GROUPS = { '': 'PLANIFICARE', descopera: 'REȚETE', jurnal: 'URMĂRIRE' };
 function parseRoute() { const p = location.hash.replace(/^#\/?/, '').split('?')[0].split('/'); return { name: p[0] || '', arg: p[1] }; }
 let timerTick = null;
 
 function updateBadges() {
   const c = Object.keys(S.cart).length + S.extra.length, f = Object.keys(S.fav).filter(k => S.fav[k]).length;
   const set = (k, n, hot) => { const el = $('[data-badge="' + k + '"]'); if (el) { el.textContent = n || ''; el.style.display = n ? '' : 'none'; el.classList.toggle('hot', !!hot); } };
-  set('cumparaturi', c, true); set('retete', DATA.length); const w = planRecipes(weekKey(0)).length; set('saptamana', w);
+  set('cumparaturi', c, true); set('retete', DATA.length); const w = planRecipes(weekKey(0)).length; set('', w);
 }
 function buildShell() {
   const side = $('#side'), nav = h('nav', { class: 'nav', 'aria-label': 'Navigare' });
@@ -24,7 +24,7 @@ function buildShell() {
   });
   side.replaceChildren(h('button', { class: 'ico-btn side-close', 'aria-label': 'Închide meniul', onclick: closeSide }, ic('x')),
     h('div', { class: 'brand' }, h('div', { class: 'brand-logo' }, h('img', { class: 'logo-red', src: window.__LOGO__, alt: 'Dashivo' }), h('img', { class: 'logo-white', src: window.__LOGOW__, alt: '' })), h('div', { class: 'brand-app' }, 'REȚETE')), nav,
-    h('div', { class: 'side-foot' }, 'DASHIVO', h('br'), 'REȚETE · din Notion · v1.1'));
+    h('div', { class: 'side-foot' }, 'DASHIVO', h('br'), 'REȚETE · din Notion · v2.0'));
   const pop = h('div', { class: 'pop', id: 'theme-pop' }), lpop = h('div', { class: 'pop', id: 'lang-pop' });
   const drawPop = () => pop.replaceChildren(h('div', { class: 'pop-t' }, 'Alege designul'), THEMES.map(t => h('button', { class: 'ti' + (S.theme === t.id ? ' on' : ''), onclick: () => { applyTheme(t.id); drawPop(); pop.classList.remove('on'); render(); } }, h('b', {}, t.name), h('small', {}, t.desc))));
   $('#top').replaceChildren(h('button', { class: 'ico-btn burger', id: 'side-toggle', 'aria-label': 'Meniu', onclick: toggleSide }, ic('menu')),
@@ -40,7 +40,7 @@ function buildShell() {
   document.addEventListener('click', window.__shellClick);
   $('#to-top') && $('#to-top').remove(); $('#tabbar') && $('#tabbar').remove();
   document.body.append(h('button', { id: 'to-top', 'aria-label': 'Sus', onclick: () => scrollTo({ top: 0, behavior: 'smooth' }) }, ic('up', 20)));
-  const tabs = [['', 'home', 'Acasă'], ['retete', 'book', 'Rețete'], ['saptamana', 'cal', 'Plan'], ['cumparaturi', 'cart', 'Cumpărături']];
+  const tabs = [['', 'cal', 'Plan'], ['cumparaturi', 'cart', 'Cumpărături'], ['retete', 'book', 'Rețete'], ['descopera', 'home', 'Descoperă']];
   document.body.append(h('nav', { id: 'tabbar', 'aria-label': 'Navigare rapidă' }, tabs.map(([k, icn, lab]) => h('a', { href: '#/' + k, 'data-t': k }, ic(icn, 22), h('span', {}, lab), k === 'cumparaturi' ? h('i', { class: 'tb-dot', 'data-badge': 'cumparaturi', style: { display: 'none' } }) : null)),
     h('button', { 'aria-label': 'Meniu complet', onclick: toggleSide }, ic('menu', 22), h('span', {}, 'Meniu'))));
 }
@@ -55,6 +55,7 @@ function mount(res) {
   document.title = tr('Rețete'); updateBadges();
 }
 function render() {
+  if (parseRoute().name === 'saptamana') { location.replace('#/'); return; }
   const { name, arg } = parseRoute();
   const k = name === 'reteta' ? 'retete' : name;
   const route = ROUTES.find(r => r[0] === name) || (name === 'reteta' ? [null, null, null, () => pageDetail(arg)] : ROUTES[0]);
@@ -81,7 +82,7 @@ function openPalette() {
   const back = h('div', { class: 'back on' }), list = h('div', { class: 'res' }); let idx = 0, items = [];
   const close = () => { back.remove(); box.remove(); };
   const pages = ROUTES.map(([k, , lab]) => ({ t: lab, s: 'pagină', fn: () => go(k) }));
-  const acts = [{ t: 'Rețetă aleatorie', s: 'acțiune', fn: randomRecipe }, { t: 'Completează planul săptămânii', s: 'acțiune', fn: () => { autoPlan(weekKey(0), true, false); go('saptamana'); render(); } }, { t: 'Rețete rapide (≤ 10 min)', s: 'filtru', fn: () => go('retete?t=10') }, { t: 'Doar favorite', s: 'filtru', fn: () => go('retete?f=1') }];
+  const acts = [{ t: 'Rețetă aleatorie', s: 'acțiune', fn: randomRecipe }, { t: 'Generează meniul', s: 'acțiune', fn: () => { if (parseRoute().name !== '') go(''); setTimeout(openGenerator, 60); } }, { t: 'Rețete rapide (≤ 10 min)', s: 'filtru', fn: () => go('retete?t=10') }, { t: 'Doar favorite', s: 'filtru', fn: () => go('retete?f=1') }];
   const inp = h('input', { type: 'search', placeholder: 'Caută rețete, ingrediente sau pagini…', 'aria-label': 'Căutare', oninput: () => { idx = 0; draw(); }, onkeydown: e => {
     if (e.key === 'ArrowDown') { idx = Math.min(items.length - 1, idx + 1); mark(); e.preventDefault(); } else if (e.key === 'ArrowUp') { idx = Math.max(0, idx - 1); mark(); e.preventDefault(); }
     else if (e.key === 'Enter' && items[idx]) { close(); items[idx].fn(); } else if (e.key === 'Escape') close(); } });
@@ -142,5 +143,5 @@ function openCook(r, servings) {
 }
 
 /* ---------- start ---------- */
-loadState(); applyTheme(S.theme); applyScale(); buildShell(); lastHash = location.hash.split('?')[0]; render(); I18N.apply(); I18N.observe();
+loadState(); normalizePlan(); applyTheme(S.theme); applyScale(); buildShell(); lastHash = location.hash.split('?')[0]; render(); I18N.apply(); I18N.observe();
 if ('serviceWorker' in navigator && location.protocol.startsWith('http')) navigator.serviceWorker.register('sw.js').catch(() => { });

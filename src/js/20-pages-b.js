@@ -1,84 +1,5 @@
 'use strict';
-/* ================= Pagini: Planificator · Cumpărături · Frigider · Jurnal · Statistici · Setări ================= */
-let planWeekOff = 0;
-const weekKey = off => ymd(addDays(mondayOf(new Date()), off * 7));
-function planGet(wk, di, slot) { return ((S.plan[wk] || {})[di] || {})[slot]; }
-function planSet(wk, di, slot, id) {
-  S.plan[wk] = S.plan[wk] || {}; S.plan[wk][di] = S.plan[wk][di] || {};
-  if (id) S.plan[wk][di][slot] = id; else delete S.plan[wk][di][slot];
-  save();
-}
-function pickRecipe(title, preferMeal, onPick) {
-  const back = h('div', { class: 'back on' }), list = h('div', { class: 'res' });
-  const close = () => { back.remove(); box.remove(); };
-  const inp = h('input', { type: 'search', placeholder: 'Caută o rețetă…', 'aria-label': 'Caută', oninput: () => draw() });
-  const draw = () => {
-    const q = fold(inp.value.trim()); list.replaceChildren();
-    const items = pool().filter(r => !q || fold(r.title + ' ' + r.ingredients.join(' ')).includes(q)).sort((a, b) => (preferMeal ? (b.meal === preferMeal) - (a.meal === preferMeal) : 0) || a.n - b.n);
-    if (!items.length) list.append(h('div', { class: 'empty' }, 'Nimic găsit'));
-    items.forEach(r => list.append(h('div', { class: 'it', onclick: () => { close(); onPick(r.n); } }, thumb(r, 'sm'), h('div', {}, h('b', {}, pad(r.n) + ' · ' + r.title), h('div', { class: 'muted', style: { fontSize: '12px' } }, DIETS[r.diet] + (r.minutes ? ' · ' + r.minutes + ' min' : ''))), h('small', {}, isCooked(r) ? '✓ gătită' : ''))));
-  };
-  const box = h('div', { class: 'modal on pal' }, h('div', { class: 'pal-t' }, title), inp, list);
-  back.onclick = close; box.addEventListener('keydown', e => { if (e.key === 'Escape') close(); }); document.body.append(back, box); draw(); inp.focus();
-}
-function addToPlanPrompt(r) {
-  const back = h('div', { class: 'back on' }), close = () => { back.remove(); box.remove(); };
-  const wk = weekKey(planWeekOff), mon = parseYmd(wk);
-  let sel = Math.max(0, Math.min(6, (new Date().getDay() + 6) % 7)), slot = r.meal === 'mic dejun' ? 'b' : 'l';
-  const daySeg = h('div', { class: 'seg wrap' }), slotSeg = h('div', { class: 'seg' });
-  const draw = () => {
-    daySeg.replaceChildren(RO_DAYS_S.map((d, i) => h('button', { class: sel === i ? 'on' : '', onclick: () => { sel = i; draw(); } }, d + ' ' + addDays(mon, i).getDate())));
-    slotSeg.replaceChildren(SLOTS.map(([k, l]) => h('button', { class: slot === k ? 'on' : '', onclick: () => { slot = k; draw(); } }, l)));
-  };
-  const box = h('div', { class: 'modal on dlg' }, h('div', { class: 'dlg-b' }, h('h3', {}, 'Pune în plan'), h('p', { class: 'muted' }, tf('{0} · săptămâna din {1}', r.title, fmtDay(mon))), daySeg, h('div', { style: { height: '10px' } }), slotSeg,
-    h('div', { class: 'row', style: { justifyContent: 'flex-end', marginTop: '16px' } }, h('button', { class: 'btn ghost', onclick: close }, 'Anulează'), h('button', { class: 'btn pri', onclick: () => { planSet(wk, sel, slot, r.n); close(); toast('Pus în plan: ' + RO_DAYS[sel] + ' · ' + SLOTS.find(x => x[0] === slot)[1], { label: 'Planificator', fn: () => go('saptamana') }); } }, 'Adaugă'))));
-  back.onclick = close; document.body.append(back, box); draw();
-}
-function autoPlan(wk, weekdaysOnly, overwrite) {
-  const plan = S.plan[wk] = S.plan[wk] || {}; const used = new Set(); let lastProt = null;
-  Object.values(plan).forEach(d => Object.values(d).forEach(id => used.add(id)));
-  const bf = pool().filter(r => r.meal === 'mic dejun'), main = mealPool().filter(r => r.meal !== 'mic dejun');
-  const pick = (arr, seed) => {
-    let c = arr.filter(r => !used.has(r.n) && r.proteins[0] !== lastProt);
-    if (!c.length) c = arr.filter(r => !used.has(r.n)); if (!c.length) c = arr; if (!c.length) return null;
-    c.sort((a, b) => (isCooked(a) - isCooked(b)) || (hashStr(a.title + seed) - hashStr(b.title + seed)));
-    const r = c[Math.floor(Math.random() * Math.min(4, c.length))]; used.add(r.n); lastProt = r.proteins[0] || null; return r;
-  };
-  for (let i = 0; i < (weekdaysOnly ? 5 : 7); i++) {
-    plan[i] = plan[i] || {};
-    for (const [k] of SLOTS) { if (plan[i][k] && !overwrite) continue; const r = pick(k === 'b' ? bf : main, wk + i + k); if (r) plan[i][k] = r.n; }
-  }
-  save();
-}
-function planRecipes(wk) { const ids = []; Object.values(S.plan[wk] || {}).forEach(d => Object.values(d).forEach(id => ids.push(id))); return ids; }
-function pagePlan() {
-  const el = h('div', { class: 'page' }), wk = weekKey(planWeekOff), mon = parseYmd(wk), plan = S.plan[wk] || {}, today = todayStr();
-  const ids = planRecipes(wk), rs = ids.map(i => BY_ID.get(i)).filter(Boolean), mins = rs.reduce((a, r) => a + (r.minutes || 0), 0);
-  const rerender = () => { const y = scrollY; mount(pagePlan()); scrollTo(0, y); };
-  el.append(h('div', { class: 'card tools-r' }, h('div', { class: 'row' },
-    h('button', { class: 'btn', 'aria-label': 'Săptămâna anterioară', onclick: () => { planWeekOff--; rerender(); } }, ic('left')), h('b', { class: 'wk-t' }, fmtDay(mon) + ' – ' + fmtDay(addDays(mon, 6))), h('button', { class: 'btn', 'aria-label': 'Săptămâna următoare', onclick: () => { planWeekOff++; rerender(); } }, ic('right')),
-    planWeekOff ? h('button', { class: 'btn ghost sm', onclick: () => { planWeekOff = 0; rerender(); } }, 'Săptămâna aceasta') : null, h('span', { class: 'sp' }),
-    h('button', { class: 'btn pri', onclick: () => { autoPlan(wk, true, false); rerender(); toast('Plan completat pentru zilele lucrătoare'); } }, ic('wand'), 'Completează automat'),
-    h('button', { class: 'btn', onclick: () => { autoPlan(wk, false, false); rerender(); } }, 'Toată săptămâna'),
-    h('button', { class: 'btn danger', onclick: async () => { if (await ask('Ștergi tot planul din săptămâna aceasta?', 'Șterge')) { delete S.plan[wk]; save(); rerender(); } } }, ic('trash'), 'Golește')),
-    h('div', { class: 'row sum-r' }, h('span', { class: 'badge' }, rs.length + ' mese planificate'), h('span', { class: 'badge', style: { '--c': 'var(--info)' } }, ic('clock', 12), mins + ' min de gătit'),
-      ['pește', 'carne', 'vegan'].map(d => { const n = rs.filter(r => r.diet === d || (d === 'vegan' && r.diet === 'vegetarian')).length; return n ? h('span', { class: 'badge', style: { '--c': 'var(--good)' } }, (d === 'vegan' ? 'vegetal' : d) + ' × ' + n) : null; }),
-      h('span', { class: 'sp' }), h('button', { class: 'btn sm', disabled: !rs.length, onclick: () => { [...new Set(ids)].filter(i => BY_ID.has(i)).forEach(i => { if (!S.cart[i]) S.cart[i] = BY_ID.get(i).servings || 1; }); save(); updateBadges(); toast('Planul a fost adăugat în lista de cumpărături', { label: 'Deschide', fn: () => go('cumparaturi') }); } }, ic('cart', 14), 'Planul → lista de cumpărături'))));
-  el.append(h('div', { class: 'mt' }, impact(rs.length ? ('planul are ' + rs.length + ' mese și ' + mins + ' min de gătit în total (≈ ' + Math.round(mins / 7) + ' min/zi). Dacă o zi iese încărcată, schimbă o masă cu una fără foc din secțiunea Salate sau Sandvișuri.') : 'cu un plan complet generezi dintr-un click lista de cumpărături, deci cumperi o singură dată și nu arunci mâncare.')));
-  const grid = h('div', { class: 'plan-g mt' });
-  for (let i = 0; i < 7; i++) {
-    const d = addDays(mon, i), isT = ymd(d) === today;
-    grid.append(h('div', { class: 'card plan-d' + (isT ? ' today' : '') }, h('div', { class: 'pd-h' }, h('b', {}, RO_DAYS[i]), h('span', {}, d.getDate() + ' ' + RO_MONTHS[d.getMonth()].slice(0, 3))),
-      SLOTS.map(([k, lab, em]) => { const id = (plan[i] || {})[k], r = BY_ID.get(id);
-        return h('div', { class: 'slot' + (r ? ' full' : '') }, h('div', { class: 'sl-l' }, em + ' ' + lab),
-          r ? h('div', { class: 'sl-r' }, h('a', { href: '#/reteta/' + r.n }, thumb(r, 'sm'), h('span', {}, r.title)), h('div', { class: 'sl-a' }, h('button', { class: 'ib sm', title: 'Schimbă', 'aria-label': 'Schimbă', onclick: () => pickRecipe(lab + ' · ' + RO_DAYS[i], k === 'b' ? 'mic dejun' : 'prânz / cină', n => { planSet(wk, i, k, n); rerender(); }) }, ic('shuffle', 13)), h('button', { class: 'ib sm', title: 'Gătită', 'aria-label': 'Marchează gătită', onclick: () => { logCook(r, ymd(d)); toast('Notat în jurnal'); } }, ic('check', 13)), h('button', { class: 'ib sm', title: 'Scoate', 'aria-label': 'Scoate', onclick: () => { planSet(wk, i, k, null); rerender(); } }, ic('x', 13))))
-            : h('button', { class: 'slot-add', onclick: () => pickRecipe(lab + ' · ' + RO_DAYS[i], k === 'b' ? 'mic dejun' : 'prânz / cină', n => { planSet(wk, i, k, n); rerender(); }) }, ic('plus', 15), 'Adaugă'));
-      })));
-  }
-  el.append(grid);
-  return { title: 'Planificator săptămânal', sub: 'Planifică mesele, apoi generează lista de cumpărături', el };
-}
-
+/* ================= Pagini: Cumpărături · Frigider · Jurnal · Statistici · Setări ================= */
 /* ---------- lista de cumpărături ---------- */
 const STAPLE_AISLES = new Set(['condimente', 'apa']), STAPLE_CANON = new Set(['ulei de măsline', 'sare', 'piper', 'apă']);
 const isStaple = c => STAPLE_CANON.has(c.canon || c) || STAPLE_AISLES.has(c.aisle);
@@ -112,7 +33,7 @@ function pageCart() {
     h('button', { class: 'btn sm', onclick: () => pickRecipe('Adaugă în lista de cumpărături', '', n => { if (!S.cart[n]) S.cart[n] = BY_ID.get(n).servings || 1; save(); rerender(); }) }, ic('plus', 14), 'Adaugă rețetă')),
     ids.length ? h('div', { class: 'cart-recs' }, ids.map(n => { const r = BY_ID.get(n); return h('div', { class: 'cr' }, thumb(r, 'sm'), h('a', { href: '#/reteta/' + n }, pad(n) + ' · ' + r.title),
       h('div', { class: 'stepper sm' }, h('button', { class: 'ib sm', 'aria-label': '−', onclick: () => { S.cart[n] = Math.max(1, S.cart[n] - 1); save(); rerender(); } }, ic('minus', 13)), h('b', {}, S.cart[n]), h('button', { class: 'ib sm', 'aria-label': '+', onclick: () => { S.cart[n] = Math.min(24, S.cart[n] + 1); save(); rerender(); } }, ic('plus', 13))),
-      h('button', { class: 'ib sm', 'aria-label': 'Scoate', onclick: () => { delete S.cart[n]; save(); rerender(); } }, ic('x', 13))); })) : h('div', { class: 'empty' }, h('div', { style: { fontSize: '34px' } }, '🛒'), h('p', {}, 'Lista e goală. Apasă coșul de pe o rețetă sau planifică săptămâna.'), h('a', { class: 'btn', href: '#/retete' }, 'Răsfoiește rețetele'))));
+      h('button', { class: 'ib sm', 'aria-label': 'Scoate', onclick: () => { delete S.cart[n]; save(); rerender(); } }, ic('x', 13))); })) : h('div', { class: 'empty' }, h('div', { style: { fontSize: '34px' } }, '🛒'), h('p', {}, 'Lista e goală. Apasă coșul de pe o rețetă sau planifică săptămâna.'), h('a', { class: 'btn pri', href: '#/' }, 'Deschide Meal planner'), ' ', h('a', { class: 'btn', href: '#/retete' }, 'Răsfoiește rețetele'))));
   if (!ids.length && !S.extra.length) return { title: 'Lista de cumpărături', sub: 'Cantitățile se adună automat din rețetele alese', el };
   // bara de unelte
   const tot = items.reduce((a, e) => a + (+S.prices[e.canon] || 0), 0);
@@ -124,7 +45,7 @@ function pageCart() {
     h('button', { class: 'btn sm', onclick: () => shareText('Lista de cumpărături', listText(items, true)) }, ic('share', 14), 'Trimite'),
     h('button', { class: 'btn sm', onclick: () => window.print() }, ic('print', 14), 'Tipărește'),
     h('button', { class: 'btn sm danger', onclick: () => { S.checked = {}; save(); rerender(); } }, 'Debifează tot'),
-    h('button', { class: 'btn sm danger', onclick: async () => { if (await ask('Golești lista de cumpărături (rețetele și articolele extra)?', 'Golește')) { S.cart = {}; S.extra = []; S.checked = {}; save(); rerender(); } } }, ic('trash', 14), 'Golește'))));
+    h('button', { class: 'btn sm danger', onclick: async () => { if (await ask('Golești lista de cumpărături (rețetele și articolele extra)?', 'Golește')) { S.cart = {}; S.planCart = {}; S.extra = []; S.checked = {}; save(); rerender(); } } }, ic('trash', 14), 'Golește'))));
   const by = {}; items.forEach(e => (by[e.aisle] = by[e.aisle] || []).push(e));
   const done = items.filter(e => S.checked[e.canon]).length;
   el.append(h('div', { class: 'row prog-r mt' }, h('div', { class: 'pbar g grow' }, h('i', { style: { width: (items.length ? done / items.length * 100 : 0) + '%' } })), h('b', {}, done + '/' + items.length + ' bifate'), S.showPrices ? h('b', { class: 'tot-p' }, 'Total estimat: ' + tot.toFixed(2).replace('.', ',') + ' lei') : null));
@@ -265,9 +186,9 @@ function pageSettings() {
     Object.keys(S.hideR || {}).length ? h('div', { class: 'card c6' }, h('div', { class: 'card-h' }, h('div', {}, h('h3', {}, 'Rețete ascunse de tine'), h('p', {}, 'Ascunse pentru că fotografia nu arăta preparatul'))), h('p', { class: 'muted' }, Object.keys(S.hideR).map(n => BY_ID.get(+n)).filter(Boolean).map(r => r.title).join(', ')), h('button', { class: 'btn', onclick: () => { S.hideR = {}; save(); toast('Rețetele sunt din nou vizibile'); rerender(); } }, 'Arată-le din nou')) : null,
     h('div', { class: 'card c6' }, h('div', { class: 'card-h' }, h('div', {}, h('h3', {}, 'Copie de siguranță'), h('p', {}, 'Favorite, note, jurnal, plan și listă sunt salvate doar în acest browser'))),
       h('div', { class: 'row' }, h('button', { class: 'btn', onclick: () => { const b = new Blob([JSON.stringify(S, null, 1)], { type: 'application/json' }), a = h('a', { href: URL.createObjectURL(b), download: 'dashivo-retete-' + todayStr() + '.json' }); document.body.append(a); a.click(); a.remove(); } }, ic('down', 14), 'Exportă'),
-        h('label', { class: 'btn' }, ic('up', 14), 'Importă', h('input', { type: 'file', accept: 'application/json', hidden: true, onchange: async e => { const f = e.target.files[0]; if (!f) return; try { const d = JSON.parse(await f.text()); if (typeof d !== 'object' || !d || d.v !== 1) throw 0; if (await ask('Înlocuiești datele curente cu cele din fișier?', 'Importă')) { S = Object.assign(DEF(), d); save(); applyTheme(S.theme); applyScale(); updateBadges(); rerender(); toast('Date importate'); } } catch (x) { toast('Fișier invalid'); } } })))),
+        h('label', { class: 'btn' }, ic('up', 14), 'Importă', h('input', { type: 'file', accept: 'application/json', hidden: true, onchange: async e => { const f = e.target.files[0]; if (!f) return; try { const d = JSON.parse(await f.text()); if (typeof d !== 'object' || !d || d.v !== 1) throw 0; if (await ask('Înlocuiești datele curente cu cele din fișier?', 'Importă')) { S = Object.assign(DEF(), d); normalizePlan(); save(); applyTheme(S.theme); applyScale(); updateBadges(); rerender(); toast('Date importate'); } } catch (x) { toast('Fișier invalid'); } } })))),
     h('div', { class: 'card c6' }, h('div', { class: 'card-h' }, h('div', {}, h('h3', {}, 'Resetare'), h('p', {}, 'Șterge datele locale (nu atinge Notion)'))), h('button', { class: 'btn danger', onclick: async () => { if (await ask('Ștergi toate datele locale: favorite, note, jurnal, plan, listă?', 'Șterge tot')) { S = DEF(); save(); applyTheme(S.theme); applyScale(); updateBadges(); rerender(); } } }, ic('trash', 14), 'Șterge datele locale')),
-    h('div', { class: 'card c12' }, h('div', { class: 'card-h' }, h('h3', {}, 'Scurtături')), h('ul', { class: 'facts keys' }, [['/ sau Ctrl+K', 'căutare rapidă'], ['R', 'rețetă aleatorie'], ['H', 'acasă'], ['L', 'lista de cumpărături'], ['← →', 'pași în modul gătit'], ['Esc', 'închide'], ['G', 'pe pagina unei rețete: pornește modul gătit']].map(([k, d]) => h('li', {}, h('kbd', {}, k), ' ' + d)))));
+    h('div', { class: 'card c12' }, h('div', { class: 'card-h' }, h('h3', {}, 'Scurtături')), h('ul', { class: 'facts keys' }, [['/ sau Ctrl+K', 'căutare rapidă'], ['R', 'rețetă aleatorie'], ['H', 'Meal planner'], ['L', 'lista de cumpărături'], ['← →', 'pași în modul gătit'], ['Esc', 'închide'], ['G', 'pe pagina unei rețete: pornește modul gătit']].map(([k, d]) => h('li', {}, h('kbd', {}, k), ' ' + d)))));
   el.append(g);
   return { title: 'Setări', sub: 'Teme, text, copie de siguranță', el };
 }

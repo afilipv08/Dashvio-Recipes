@@ -28,6 +28,12 @@ Mic dejun · Supe & ciorbe · Mâncare gătită · Carne & pește · Paste, riso
 - Filtre rapide integrate și filtre salvate de tine (rămân în browser)
 - Pastile cu filtrele active, ștergere cu un clic, contoare pe secțiuni și o linie de impact: câte rețete rămân și care filtru taie cel mai mult
 
+## Meal planner (pagina principală, v2.0)
+- `src/js/15-planner.js`. Generează meniul după persoane, mese, zile, dietă, filtre „Fără”, timp maxim (luni–vineri / weekend), favorite și frigider; evită repetările și ce ai gătit în ultimele 14 zile.
+- Vizualizare pe zi, săptămână și lună; mutare prin tragere (desktop) sau din Opțiuni (telefon); porții pe masă, resturi pentru a doua zi, mese blocate, șabloane, export `.ics`, trimitere și tipărire.
+- „Fă lista de cumpărături” înlocuiește contribuția anterioară a planului, deci nu dublează cantitățile. Resturile, mesele gătite și zilele trecute nu se cumpără.
+- Date: `S.plan[luni][zi][masă] = [{u, id, sv, done, lock, left, src}]`; planurile vechi (un id pe masă) se migrează singure. Fosta pagină „Acasă” este acum `#/descopera`.
+
 ## Limbi (EN · DE · FR · ES · IT · RO)
 - Butonul cu steag din bara de sus schimbă limba; alegerea se salvează în `localStorage` sub cheia `dashivo-lang`, aceeași cheie ca la celelalte site-uri Dashivo de pe `afilipv08.github.io` (engleza e prima, ca standard Dashivo). Fără alegere salvată se folosește limba browserului, altfel engleza.
 - Româna e limba-sursă. Textele din interfață, titlurile, ingredientele (cantități, unități, nume) și cei 959 de pași de preparare au traduceri în celelalte 5 limbi. Traducerile sunt aplicate la rulare (`src/js/01-i18n.js`), cheia fiind textul românesc.

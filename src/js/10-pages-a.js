@@ -39,14 +39,10 @@ function pageHome() {
   };
   fill(); el.append(box);
 
-  // plan de azi
-  const wk = ymd(mondayOf(new Date())), di = (new Date().getDay() + 6) % 7, day = (S.plan[wk] || {})[di] || {};
   const g = h('div', { class: 'grid mt' });
-  const planCard = h('div', { class: 'card c6' }, h('div', { class: 'card-h' }, h('div', {}, h('h3', {}, 'Planul de azi'), h('p', {}, fmtLong(todayStr()))), h('span', { class: 'sp' }), h('a', { class: 'btn sm', href: '#/saptamana' }, 'Planificator')),
-    SLOTS.map(([k, lab, em]) => { const r = BY_ID.get(day[k]); return h('div', { class: 'ti-row' }, h('span', { class: 'sl-em' }, em), h('b', {}, lab), r ? link('reteta/' + r.n, r.title) : h('span', { class: 'muted' }, '— nepus în plan'), h('span', { class: 'sp' }), r ? h('small', { class: 'muted' }, r.minutes ? r.minutes + ' min' : '') : null); }));
   const quick = DATA.filter(r => r.minutes && r.minutes <= 10 && !excluded(r)).sort((a, b) => a.minutes - b.minutes || a.n - b.n).slice(0, 6);
-  const quickCard = h('div', { class: 'card c6' }, h('div', { class: 'card-h' }, h('div', {}, h('h3', {}, 'Rapide, sub 10 minute'), h('p', {}, 'Când nu ai timp')), h('span', { class: 'sp' }), h('a', { class: 'btn sm', href: '#/retete?t=10' }, 'Vezi toate')), h('div', { class: 'mini-list' }, quick.map(miniCard)));
-  g.append(planCard, quickCard);
+  const quickCard = h('div', { class: 'card c12' }, h('div', { class: 'card-h' }, h('div', {}, h('h3', {}, 'Rapide, sub 10 minute'), h('p', {}, 'Când nu ai timp')), h('span', { class: 'sp' }), h('a', { class: 'btn sm', href: '#/retete?t=10' }, 'Vezi toate')), h('div', { class: 'mini-list wide' }, quick.map(miniCard)));
+  g.append(quickCard);
   g.append(h('div', { class: 'card c12' }, h('div', { class: 'card-h' }, h('div', {}, h('h3', {}, 'Secțiuni'), h('p', {}, 'Răsfoiește rețetele după tipul de preparat'))),
     h('div', { class: 'cat-tiles' }, CATS.map(c => { const n = DATA.filter(r => r.cat === c.id && !excluded(r)).length; return h('a', { class: 'cat-tile' + (n ? '' : ' zero'), href: '#/retete?s=' + c.id }, h('span', { class: 'ct-em' }, c.em), h('b', {}, c.l), h('small', {}, n ? n + (n === 1 ? ' rețetă' : ' rețete') : 'în curând')); }))));
   const prot = {}; DATA.forEach(r => (r.proteins.length ? r.proteins.slice(0, 1) : ['alte legume']).forEach(p => prot[p] = (prot[p] || 0) + 1));
@@ -57,7 +53,7 @@ function pageHome() {
   const todo = pool().filter(r => !isCooked(r)).sort((a, b) => hashStr(a.title + todayStr()) - hashStr(b.title + todayStr())).slice(0, 6);
   g.append(h('div', { class: 'card c12' }, h('div', { class: 'card-h' }, h('div', {}, h('h3', {}, 'De încercat'), h('p', {}, 'Rețete negătite încă, alese pentru azi')), h('span', { class: 'sp' }), h('button', { class: 'btn sm', onclick: () => go('reteta/' + todo[Math.floor(Math.random() * todo.length)].n) }, ic('shuffle'), 'Surprinde-mă')), h('div', { class: 'mini-list wide' }, todo.map(miniCard))));
   el.append(g);
-  return { title: 'Acasă', sub: DATA.length + ' rețete · ' + fmtLong(todayStr()), el };
+  return { title: 'Descoperă', sub: DATA.length + ' rețete · ' + fmtLong(todayStr()), el };
 }
 
 /* ---------- Rețete: filtre avansate ---------- */
@@ -285,7 +281,7 @@ function similar(r) {
 function logCook(r, date, note) { S.log.push({ id: r.n, date: date || todayStr(), note: note || '' }); save(); }
 function pageDetail(arg) {
   const r = BY_ID.get(+arg); if (!r) return { title: 'Rețetă negăsită', sub: '', el: h('div', { class: 'page' }, h('div', { class: 'card empty' }, 'Rețeta nu există.', h('p', {}, link('retete', 'Înapoi la rețete')))) };
-  let servings = S.cart[r.n] || r.servings || 1; const f0 = () => servings / (r.servings || 1);
+  const qsv = /[?&]sv=(\d+)/.exec(location.hash); let servings = qsv ? Math.max(1, Math.min(24, +qsv[1])) : S.cart[r.n] || r.servings || 1; const f0 = () => servings / (r.servings || 1);
   const el = h('div', { class: 'page detail' });
   const ingBox = h('div', {}), stepBox = h('div', {});
   const drawIng = () => {
